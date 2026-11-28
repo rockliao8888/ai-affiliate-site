@@ -6,7 +6,7 @@ from urllib.parse import quote
 
 NAV = [("index.html", "首頁"), ("stocks.html", "潛力觀察股"), ("etf.html", "ETF 折溢價"),
        ("fx.html", "匯率"), ("music.html", "音樂榜"), ("books.html", "暢銷書"),
-       ("movies.html", "電影榜"), ("top10.html", "10大熱門"), ("apps.html", "App/Podcast"), ("news.html", "熱門新聞"),
+       ("movies.html", "電影榜"), ("top10.html", "10大熱門"), ("apps.html", "App/Podcast"),
        ("health.html", "健康小百科"), ("blog/index.html", "專欄")]
 
 CSS = """
@@ -130,8 +130,8 @@ def page(ctx, path, title, body, desc="", side=""):
 <p><b>聯盟行銷揭露：</b>本站部分連結為聯盟行銷連結，您透過連結購買或申辦時，本站可能獲得佣金，不影響您的價格。</p>
 <p><b>投資免責聲明：</b>本站理財資訊由程式自公開資料彙整並由 AI 輔助撰寫，僅供參考與教育用途，不構成任何投資建議或要約；
 投資有風險，請自行判斷並承擔損益。健康內容僅為一般衛教，不能取代專業醫療診斷。</p>
-<p>資料來源：臺灣證券交易所 OpenAPI、Apple Marketing Tools RSS、Google 新聞 RSS、ExchangeRate-API。最後更新：%(now)s
-｜<a href="%(pre)sabout.html">關於與揭露</a>｜<a href="%(pre)srss.xml">RSS</a></p></div></footer>
+<p>資料來源：臺灣證券交易所、Apple Marketing Tools RSS、Netflix Top 10、<a href="https://www.exchangerate-api.com" target="_blank" rel="noopener">Rates By Exchange Rate API</a>。最後更新：%(now)s
+｜<a href="%(pre)sabout.html">關於與揭露</a>｜<a href="%(pre)sprivacy.html">隱私權政策</a>｜<a href="%(pre)srss.xml">RSS</a></p></div></footer>
 </body></html>""" % {
         "lang": site.get("lang", "zh-Hant"), "t": e(full_title), "d": e(desc or site["tagline"]),
         "c": e(canonical), "pre": pre, "he": head_extra, "name": e(site["name"]), "tag": e(site["tagline"]),
@@ -205,7 +205,7 @@ def fx_page(ctx, d):
     f = d.get("fx") or {}
     rows = "".join("<tr><td>%s</td><td>%s</td><td>%s</td></tr>" % (e(r["cur"]), e(r["name"]), r["twd_per"]) for r in f.get("rates", []))
     body = ('<h1>今日匯率</h1><p class="sub">1 單位外幣可換新台幣（中間價參考）｜%s</p>%s<div class="card tbl"><table>'
-            '<tr><th>幣別</th><th>名稱</th><th>新台幣</th></tr>%s</table></div><p class="note">實際換匯請以銀行牌告買賣價為準。</p>'
+            '<tr><th>幣別</th><th>名稱</th><th>新台幣</th></tr>%s</table></div><p class="mini">匯率資料：<a href="https://www.exchangerate-api.com" target="_blank" rel="noopener">Rates By Exchange Rate API</a></p><p class="note">實際換匯請以銀行牌告買賣價為準。</p>'
             % (e(f.get("updated", "")), note_stale(d, "fx"), rows))
     return page(ctx, "fx.html", "今日匯率", body, "主要外幣兌新台幣匯率", aff_box(ctx, "fx", 2))
 
@@ -225,6 +225,8 @@ def music_page(ctx, d):
 def books_page(ctx, d):
     b = d.get("books") or {}
     items = b.get("items", [])
+    if ctx.book("x"):  # 連到博客來等非 Apple 商店時，不使用 Apple 提供的封面圖
+        items = [dict(x, img="") for x in items]
     body = ('<h1>暢銷書排行</h1><p class="sub">%s｜點書名可查詢購買</p>%s<div class="card">%s</div>'
             % (e(b.get("source", "")), note_stale(d, "books"),
                _rank_list(items, lambda x: ctx.book(x["name"]) or ctx.apple(x["url"]), lambda x: x.get("artist") or "")))
@@ -245,15 +247,6 @@ def apps_page(ctx, d):
             % (note_stale(d, "apps"), _rank_list(a.get("apps", []), lambda x: ctx.apple(x["url"]), lambda x: x.get("genre") or "", 20),
                _rank_list(a.get("podcasts", []), lambda x: ctx.apple(x["url"]), lambda x: x.get("artist") or "", 20)))
     return page(ctx, "apps.html", "熱門 App 與 Podcast 排行", body, "App 與 Podcast 排行榜", aff_box(ctx, "apps", 2))
-
-
-def news_page(ctx, d):
-    n = d.get("news") or {}
-    cards = "".join('<div class="card"><h3>%s</h3><ol>%s</ol></div>' % (
-        e(sec), "".join('<li><a href="%s" target="_blank" rel="noopener">%s</a></li>' % (e(x["url"]), e(x["title"]))
-                        for x in items)) for sec, items in n.items())
-    body = '<h1>熱門新聞排行</h1><p class="sub">各分類焦點新聞標題，點擊前往原始媒體閱讀</p>%s<div class="grid">%s</div>' % (note_stale(d, "news"), cards)
-    return page(ctx, "news.html", "熱門新聞排行", body, "今日熱門新聞排行", aff_box(ctx, "news", 2))
 
 
 def post_card(p, pre=""):
@@ -397,19 +390,6 @@ HOME_CSS = """
 """
 
 WX_JS = """
-(function(){var C={"台北":[25.04,121.56],"新北":[25.01,121.46],"基隆":[25.13,121.74],"桃園":[24.99,121.30],"新竹":[24.80,120.97],
-"台中":[24.15,120.67],"彰化":[24.08,120.54],"嘉義":[23.48,120.45],"台南":[22.99,120.21],"高雄":[22.63,120.30],"屏東":[22.67,120.49],
-"宜蘭":[24.75,121.75],"花蓮":[23.98,121.60],"台東":[22.76,121.14],"澎湖":[23.57,119.58],"金門":[24.43,118.32]};
-function ic(c){return c==0?"☀️":c<3?"🌤️":c<4?"☁️":c<50?"🌫️":c<70?"🌧️":c<80?"🌨️":c<95?"🌦️":"⛈️"}
-var sel=document.getElementById("wxc"),box=document.getElementById("wxb");if(!sel)return;
-Object.keys(C).forEach(function(k){var o=document.createElement("option");o.textContent=k;sel.appendChild(o)});
-try{var s=localStorage.getItem("wxcity");if(s&&C[s])sel.value=s}catch(e){}
-function load(){var p=C[sel.value];try{localStorage.setItem("wxcity",sel.value)}catch(e){}
-fetch("https://api.open-meteo.com/v1/forecast?latitude="+p[0]+"&longitude="+p[1]+"&current=temperature_2m,relative_humidity_2m,weather_code&hourly=temperature_2m,weather_code&forecast_hours=7&timezone=Asia%2FTaipei")
-.then(function(r){return r.json()}).then(function(j){var c=j.current,h=j.hourly,hs="";for(var i=1;i<7;i++){hs+="<div>"+h.time[i].slice(11,16)+"<b>"+ic(h.weather_code[i])+"</b>"+Math.round(h.temperature_2m[i])+"°</div>"}
-box.innerHTML='<div class="big">'+ic(c.weather_code)+" "+Math.round(c.temperature_2m)+'°C</div><div class="mini">💧 濕度 '+c.relative_humidity_2m+'%</div><div class="hrs">'+hs+"</div>"})
-.catch(function(){box.innerHTML='<p class="mini">天氣暫時無法載入</p>'})}
-sel.onchange=load;load()})();
 (function(){var s=document.querySelectorAll(".slide"),d=document.querySelectorAll(".dots b"),i=0,t;if(!s.length)return;
 function go(n){s[i].classList.remove("on");d[i].classList.remove("on");i=(n+s.length)%s.length;s[i].classList.add("on");d[i].classList.add("on")}
 function auto(){clearInterval(t);t=setInterval(function(){go(i+1)},6000)}
@@ -448,7 +428,7 @@ def _aff_tile(p, cls):
 
 
 def home_page(ctx, d, brief, posts):
-    s, t, m, n, b, mv, ap = (d.get(k) or {} for k in ("stocks", "etf", "music", "news", "books", "movies", "apps"))
+    s, t, m, b, mv, ap = (d.get(k) or {} for k in ("stocks", "etf", "music", "books", "movies", "apps"))
     fx = d.get("fx") or {}
 
     # ---- 輪播大圖 ----
@@ -467,22 +447,15 @@ def home_page(ctx, d, brief, posts):
                              re.sub(r"/\d+x\d+bb\.", "/600x900bb.", x.get("img", "")), True))
     if m.get("zh"):
         x = m["zh"][0]
-        slides.append(_slide("", "music.html", "華語熱歌第一名", x["name"], x.get("artist") or "", x["img"].replace("200x200", "600x600")))
-    for x in (n.get("焦點") or [])[:2]:
-        slides.append(_slide("g5", x["url"], "焦點新聞 · " + (x.get("source") or ""), x["title"].rsplit(" - ", 1)[0], "點擊閱讀全文", ext=True))
+        slides.append(_slide("", ctx.apple(x["url"]), "華語熱歌第一名", x["name"], x.get("artist") or "", x["img"].replace("200x200", "600x600"), True))
     carousel = ('<div class="tile span2 car">%s<button class="nav prev" aria-label="上一則">‹</button><button class="nav next" aria-label="下一則">›</button>'
                 '<div class="dots">%s</div></div>' % ("".join(slides), "".join("<b></b>" for _ in slides))) if slides else ""
     carousel = carousel.replace('class="slide ', 'class="slide on ', 1).replace("<b></b>", '<b class="on"></b>', 1)
 
-    def news_li(items, k=6):
-        return '<ul class="lst">%s</ul>' % "".join(
-            '<li><a href="%s" target="_blank" rel="noopener">%s</a><small>%s</small></li>'
-            % (e(x["url"]), e(x["title"].rsplit(" - ", 1)[0]), e(x.get("source") or "")) for x in items[:k])
-
     def thumbs(items, link, sub, k=5):
         return '<ul class="lst thumbs">%s</ul>' % "".join(
-            '<li><img loading="lazy" alt="" src="%s"><div><a href="%s" target="_blank" rel="sponsored nofollow noopener">%d. %s</a><small>%s</small></div></li>'
-            % (e(x.get("img") or ""), e(link(x) or "#"), x["rank"], e(x["name"]), e(sub(x))) for x in items[:k])
+            '<li>%s<div><a href="%s" target="_blank" rel="sponsored nofollow noopener">%d. %s</a><small>%s</small></div></li>'
+            % ('<img loading="lazy" alt="" src="%s">' % e(x["img"]) if x.get("img") else "", e(link(x) or "#"), x["rank"], e(x["name"]), e(sub(x))) for x in items[:k])
 
     stock_li = '<ul class="lst">%s</ul>' % "".join(
         "<li>%s %s <span style=\"float:right\">殖利率 %.1f%%</span><small>本益比 %.1f · 淨值比 %.2f</small></li>"
@@ -491,7 +464,8 @@ def home_page(ctx, d, brief, posts):
         '<li>%s %s <span style="float:right">%s</span></li>' % (e(x["code"]), e((x["name"] or "")[:12]), _pct(x["premium"]))
         for x in t.get("top_premium", [])[:4] + t.get("top_discount", [])[:3])
     fx_li = '<ul class="lst">%s</ul>' % "".join(
-        '<li>%s %s <span style="float:right">%s</span></li>' % (e(x["cur"]), e(x["name"]), x["twd_per"]) for x in fx.get("rates", [])[:6])
+        '<li>%s %s <span style="float:right">%s</span></li>' % (e(x["cur"]), e(x["name"]), x["twd_per"]) for x in fx.get("rates", [])[:6]) + \
+        '<p class="mini"><a href="https://www.exchangerate-api.com" target="_blank" rel="noopener">Rates By Exchange Rate API</a></p>' 
     post_li = '<ul class="lst">%s</ul>' % ("".join(
         '<li><a href="blog/%s.html">%s</a><small>%s · %s</small></li>' % (e(p["slug"]), e(p["title"]), e(p.get("label", "")), e(p["date"]))
         for p in posts[:6]) or "<li>文章即將上線</li>")
@@ -500,13 +474,9 @@ def home_page(ctx, d, brief, posts):
 
     tiles = [
         carousel,
-        _tile("🔥 熱門故事", "news.html", news_li(n.get("焦點", []))),
-        '<div class="tile wx"><div class="pad"><h3>🌤️ 天氣 <select id="wxc" aria-label="選擇城市"></select></h3><div id="wxb" class="mini">載入中…</div></div>'
-        '<a class="more" href="https://www.cwa.gov.tw/" target="_blank" rel="noopener">中央氣象署 →</a></div>',
         _tile("📈 AI 潛力觀察股", "stocks.html", stock_li),
         _tile("⚖️ ETF 折溢價", "etf.html", etf_li),
         _aff_tile(affs[0], gcls[0]) if affs else "",
-        _tile("💹 財經新聞", "news.html", news_li(n.get("財經", []))),
         _tile("🎤 華語熱歌", "music.html", thumbs(m.get("zh", []), lambda x: ctx.apple(x["url"]), lambda x: x.get("artist") or "")),
         _tile("🎧 英文熱歌", "music.html", thumbs(m.get("en", []), lambda x: ctx.apple(x["url"]), lambda x: x.get("artist") or "")),
         _tile("🎬 熱門電影", "movies.html", thumbs(mv.get("items", []), lambda x: ctx.apple(x["url"]), lambda x: x.get("genre") or "")),
@@ -518,19 +488,17 @@ def home_page(ctx, d, brief, posts):
         for k, t, ic, desc, items, sub in top10_sets(d)
     ] + [
         _aff_tile(affs[1], gcls[1]) if len(affs) > 1 else "",
-        _tile("📚 暢銷書", "books.html", thumbs(b.get("items", []), lambda x: ctx.book(x["name"]), lambda x: x.get("artist") or "")),
+        _tile("📚 暢銷書", "books.html", thumbs([dict(x, img="") for x in b.get("items", [])] if ctx.book("x") else b.get("items", []),
+                                             lambda x: ctx.book(x["name"]) or ctx.apple(x["url"]), lambda x: x.get("artist") or "")),
         _tile("💱 今日匯率", "fx.html", fx_li),
-        _tile("🩺 健康新聞", "news.html", news_li(n.get("健康", []))),
         _aff_tile(affs[2], gcls[2]) if len(affs) > 2 else "",
         _tile("🎙️ 熱門 Podcast", "apps.html", thumbs(ap.get("podcasts", []), lambda x: ctx.apple(x["url"]), lambda x: x.get("artist") or "")),
         _tile("📱 熱門 App", "apps.html", thumbs(ap.get("apps", []), lambda x: ctx.apple(x["url"]), lambda x: x.get("genre") or "")),
         _tile("✍️ 最新專欄", "blog/index.html", post_li),
-        _tile("💻 科技新聞", "news.html", news_li(n.get("科技", []))),
         _aff_tile(affs[3], gcls[3]) if len(affs) > 3 else "",
-        _tile("🎭 娛樂新聞", "news.html", news_li(n.get("娛樂", []))),
     ]
     tabs = [("index.html", "探索"), ("stocks.html", "財經"), ("etf.html", "ETF"), ("music.html", "音樂"), ("movies.html", "影音"), ("top10.html", "10大熱門"),
-            ("books.html", "閱讀"), ("news.html", "新聞"), ("health.html", "健康"), ("blog/index.html", "專欄")]
+            ("books.html", "閱讀"), ("health.html", "健康"), ("blog/index.html", "專欄")]
     body = ('<style>%s</style><div class="portal">'
             '%s%s'
             '<div class="panel"><div class="ptabs">%s</div><div class="pgrid">%s</div></div>%s</div><script>%s</script>'
@@ -541,11 +509,13 @@ def home_page(ctx, d, brief, posts):
 
 def about_page(ctx):
     body = """<h1>關於本站與揭露</h1><div class="card"><article>
-<p>%s 以程式自動彙整公開資料（臺灣證券交易所、Apple 排行榜、Google 新聞、匯率 API），並由 AI 協助撰寫摘要與專欄，每日自動更新。</p>
+<p>%s 以程式自動彙整公開資料（臺灣證券交易所、Apple 排行榜、Netflix Top 10、匯率 API），並由 AI 協助撰寫摘要與專欄，每日自動更新。</p>
 <h2>聯盟行銷揭露</h2><p>本站部分連結為聯盟行銷連結（標示「贊助推薦」或連往購物平台），若您透過連結消費，本站可能獲得佣金，您的購買價格不會因此提高。商品推薦依主題相關性自動配對。</p>
 <h2>投資免責</h2><p>本站所有理財內容為數據整理與教育資訊，非證券投資顧問業務，不提供個別有價證券之買賣建議。投資前請詳閱公開說明書並自行評估風險。</p>
-<h2>AI 內容說明</h2><p>專欄由 AI 輔助產生，可能有疏漏；若發現錯誤歡迎來信更正。</p>
-<h2>著作權</h2><p>排行榜與新聞僅列標題並連結至原始來源，著作權屬原權利人所有。</p></article></div>""" % e(ctx.site["name"])
+<h2>AI 內容說明</h2><p>專欄由 AI 輔助產生，可能有疏漏；若發現錯誤歡迎來信更正。另請參閱<a href="privacy.html">隱私權政策</a>。</p>
+<h2>著作權</h2><p>排行榜僅列標題並連結至原始平台，封面與縮圖由各平台提供，著作權屬原權利人所有。如認為本站內容侵害您的權利，請來信告知，我們會儘速處理。</p>%s</article></div>""" % (
+        e(ctx.site["name"]), ('<h2>聯絡我們</h2><p><a href="mailto:%s">%s</a></p>' % (e(ctx.site["contact_email"]), e(ctx.site["contact_email"])))
+        if ctx.site.get("contact_email") else "")
     return page(ctx, "about.html", "關於與揭露", body)
 
 
@@ -588,7 +558,7 @@ def search_bar(pre="", q=""):
     return ('<div class="sbox">'
             '<form class="search" action="%(pre)ssearch.html" role="search">'
             '<button type="button" class="ib plus" aria-label="更多輸入方式" aria-expanded="false">%(plus)s</button>'
-            '<input name="q" value="%(q)s" placeholder="搜尋本站文章、榜單、新聞…" aria-label="搜尋" autocomplete="off" enterkeyhint="search">'
+            '<input name="q" value="%(q)s" placeholder="搜尋本站文章、榜單、影音…" aria-label="搜尋" autocomplete="off" enterkeyhint="search">'
             '<button type="button" class="ib mic" aria-label="語音搜尋" hidden>%(mic)s</button>'
             '<button class="go">搜尋</button></form>'
             '<div class="smenu" hidden>'
@@ -643,7 +613,7 @@ function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{"&":"&amp
 function norm(s){return String(s||"").toLowerCase().normalize("NFKC")}
 var g="https://www.google.com/search?q="+encodeURIComponent(q);
 function gBtn(big){return '<a class="btn gbtn" href="'+g+'" target="_blank" rel="noopener">'+(big?"改用 Google 搜尋「"+esc(q)+"」":"在 Google 搜尋更多")+" →</a>"}
-if(!q){hd.textContent="輸入關鍵字，搜尋本站的文章、排行榜與新聞";return}
+if(!q){hd.textContent="輸入關鍵字，搜尋本站的文章、排行榜與影音";return}
 document.title="搜尋：「"+q+"」｜"+document.title.split("｜").pop();
 hd.textContent="正在搜尋「"+q+"」…";
 fetch("search.json").then(function(r){return r.json()}).then(function(idx){
@@ -716,10 +686,6 @@ def search_index(ctx, d, posts):
     for k, t, ic, desc, items, sub in top10_sets(d):
         for x in items:
             add(x["name"], x["url"], t, "第 %d 名 · %s" % (x["rank"], sub(x)), w=1)
-    for sec, items in (d.get("news") or {}).items():
-        for x in items:
-            title = re.sub(r"\s*｜.*$", "", x["title"].rsplit(" - ", 1)[0])
-            add(title, x["url"], "新聞", "%s · %s" % (sec, x.get("source") or ""))
     for p in ctx.products:
         add(p["name"], p["url"], "推薦商品", p.get("desc", ""), sp=True)
     return idx
@@ -729,5 +695,29 @@ def search_page(ctx):
     body = ('<style>%s</style><h1>搜尋</h1>%s<p class="sub" id="shd"></p><div class="sres" id="sres"></div>'
             '<noscript><p class="note">搜尋功能需要開啟 JavaScript。</p></noscript><script>%s%s</script>'
             % (SEARCH_CSS, search_bar(), SEARCH_BAR_JS, SEARCH_PAGE_JS))
-    html = page(ctx, "search.html", "搜尋", body, "搜尋本站文章、排行榜與新聞")
+    html = page(ctx, "search.html", "搜尋", body, "搜尋本站文章、排行榜與影音")
     return html.replace("<head><meta charset=\"utf-8\">", "<head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex,follow\">", 1)
+
+
+def privacy_page(ctx):
+    site = ctx.site
+    extra = []
+    if site.get("ga4_id"):
+        extra.append("<li>Google Analytics：統計瀏覽量與點擊，會使用 Cookie。可參考 <a href=\"https://policies.google.com/technologies/partner-sites\" target=\"_blank\" rel=\"noopener\">Google 如何使用合作夥伴網站的資訊</a>。</li>")
+    if site.get("adsense_client"):
+        extra.append("<li>Google AdSense：顯示廣告，Google 與合作廠商可能使用 Cookie 依您的瀏覽紀錄投放廣告。您可在 <a href=\"https://adssettings.google.com\" target=\"_blank\" rel=\"noopener\">Google 廣告設定</a> 關閉個人化廣告。</li>")
+    contact = ('<p>如有任何隱私問題，請來信 <a href="mailto:%s">%s</a>。</p>' % (e(site["contact_email"]), e(site["contact_email"]))) \
+        if site.get("contact_email") else '<p>如有任何隱私問題，請透過<a href="about.html">關於頁</a>的聯絡方式與我們聯繫。</p>'
+    body = """<h1>隱私權政策</h1><p class="sub">最後更新：%(d)s</p><div class="card"><article>
+<p>%(name)s（以下稱本站）重視您的隱私。本站不需要註冊，也不會要求您提供姓名、電話等個人資料。</p>
+<h2>本站蒐集的資訊</h2><ul>
+<li>網站主機：本站由 GitHub Pages 提供主機服務，GitHub 可能為了安全與維運記錄連線的 IP 位址等技術資訊，詳見 <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub 隱私權聲明</a>。</li>
+<li>瀏覽器本機儲存：本站可能在您的瀏覽器儲存少量偏好設定，不會傳送給本站。</li>%(extra)s</ul>
+<h2>聯盟行銷連結</h2><p>本站部分連結為聯盟行銷連結。點擊後，購物平台或聯盟行銷平台（例如通路王、聯盟網、博客來）可能使用 Cookie 記錄這次點擊，以計算推薦佣金。這些資料由各平台依其隱私權政策處理。</p>
+<h2>搜尋功能</h2><ul>
+<li>站內搜尋在您的瀏覽器內完成，關鍵字不會傳送給本站。</li>
+<li>語音搜尋使用瀏覽器內建的語音辨識，部分瀏覽器（例如 Chrome）會把語音送到其供應商的伺服器辨識。</li>
+<li>選擇圖片後，只有在您按下「用 Google 智慧鏡頭搜尋」時，圖片才會傳送給 Google；文字檔只在您的瀏覽器內讀取。</li></ul>
+<h2>第三方內容</h2><p>本站的排行榜使用 YouTube API 服務、Apple、Netflix 等平台的公開資料，點擊連結會前往這些平台，並適用其隱私權政策。使用 YouTube 相關內容即表示您同意 <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">YouTube 服務條款</a>，Google 對資料的處理請見 <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 隱私權政策</a>。</p>
+<h2>聯絡我們</h2>%(contact)s</article></div>""" % {"d": ctx.now.strftime("%Y-%m-%d"), "name": e(site["name"]), "extra": "".join(extra), "contact": contact}
+    return page(ctx, "privacy.html", "隱私權政策", body, "每日榜單研究所的隱私權政策")

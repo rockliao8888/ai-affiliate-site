@@ -145,32 +145,6 @@ def fetch_apps_podcasts():
     return {"apps": apps, "podcasts": pods} if (apps or pods) else None
 
 
-def fetch_news():
-    """Google 新聞 RSS：只取標題、來源與連結（不轉載內文）。"""
-    sections = {
-        "焦點": "https://news.google.com/rss?hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-        "財經": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-        "科技": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-        "健康": "https://news.google.com/rss/headlines/section/topic/HEALTH?hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-        "娛樂": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-    }
-    out = {}
-    for name, url in sections.items():
-        try:
-            root = ET.fromstring(http_get(url))
-        except Exception:  # noqa: BLE001
-            continue
-        items = []
-        for it in root.iter("item"):
-            src = it.find("source")
-            items.append({"title": it.findtext("title"), "url": it.findtext("link"),
-                          "source": src.text if src is not None else "", "date": it.findtext("pubDate")})
-            if len(items) >= 15:
-                break
-        out[name] = items
-    return out or None
-
-
 # ---------------------------------------------------------- 10 大熱門 ----
 def _yt(category=None, n=10):
     key = os.environ.get("YOUTUBE_API_KEY")
@@ -280,7 +254,6 @@ ALL = {
     "books": fetch_books,
     "movies": fetch_movies,
     "apps": fetch_apps_podcasts,
-    "news": fetch_news,
     "youtube": fetch_youtube,
     "anime": fetch_anime,
     "drama": fetch_drama,

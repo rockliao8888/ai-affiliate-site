@@ -140,7 +140,7 @@ def topic_context(cat, d):
                 "etf_premium": (d.get("etf") or {}).get("top_premium", [])[:5],
                 "fx": (d.get("fx") or {}).get("rates", [])}
     if cat == "health":
-        return {"health_news_titles": [x["title"] for x in (d.get("news") or {}).get("健康", [])[:10]]}
+        return {}
     return {"songs_tw": [(x["name"], x["artist"]) for x in (d.get("music") or {}).get("zh", [])[:10]],
             "songs_us": [(x["name"], x["artist"]) for x in (d.get("music") or {}).get("en", [])[:10]],
             "books": [x["name"] for x in (d.get("books") or {}).get("items", [])[:10]],
@@ -186,7 +186,7 @@ def write_articles(site, d, products, posts, n):
 
 def write_feeds(ctx, posts):
     base = ctx.site["base_url"].rstrip("/")
-    urls = [h for h, _ in R.NAV] + ["about.html"] + ["blog/%s.html" % p["slug"] for p in posts]
+    urls = [h for h, _ in R.NAV] + ["about.html", "privacy.html"] + ["blog/%s.html" % p["slug"] for p in posts]
     write_text(os.path.join(PUBLIC_DIR, "sitemap.xml"),
                '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">%s</urlset>'
                % "".join("<url><loc>%s/%s</loc><lastmod>%s</lastmod></url>" % (base, u, ctx.now.strftime("%Y-%m-%d")) for u in urls))
@@ -224,10 +224,10 @@ def main():
         "movies.html": R.movies_page(ctx, d),
         "top10.html": R.top10_page(ctx, d),
         "apps.html": R.apps_page(ctx, d),
-        "news.html": R.news_page(ctx, d),
         "health.html": R.health_page(ctx, posts),
         "blog/index.html": R.blog_index(ctx, posts),
         "about.html": R.about_page(ctx),
+        "privacy.html": R.privacy_page(ctx),
         "search.html": R.search_page(ctx),
     }
     for p in posts:

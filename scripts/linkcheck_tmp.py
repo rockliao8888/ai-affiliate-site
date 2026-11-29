@@ -1,19 +1,7 @@
 import re, ssl, urllib.request
-URLS = """https://health99.hpa.gov.tw/
-https://www.hpa.gov.tw/
-https://consumer.fda.gov.tw/
-https://epaper.ntuh.gov.tw/health/
-https://www.ntuh.gov.tw/
-https://www.vghtpe.gov.tw/nutr/
-https://www.vghtpe.gov.tw/Index.action
-https://www1.cgmh.org.tw/
-https://www.cgmh.org.tw/
-https://www.mmh.org.tw/
-https://www.cgh.org.tw/
-https://www.mohw.gov.tw/fp-3792-40152-1.html
-https://www.tzuchi.com.tw/
-https://www.vghtc.gov.tw/
-https://www.vghks.gov.tw/""".split()
+URLS = """https://mis.twse.com.tw/stock/various-areas/etf-price/indicator-disclosure-etf?lang=zhHant
+https://tw.stock.yahoo.com/quote/2330.TW/broker-trading
+""".split()
 for u in URLS:
     try:
         req = urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0 (compatible; DailyRankBot/1.0; +https://www.yours-news.com/about.html)"})

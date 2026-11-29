@@ -275,8 +275,13 @@ def fetch_travel_spots():
                 except UnicodeDecodeError:
                     txt = None
             print("[debug] url:", url, "bytes:", len(raw), "enc:", enc)
-            for i, line in enumerate((txt or "").splitlines()[:6]):
-                print("[debug] line%d: %s" % (i, line[:400]))
+            ls = (txt or "").splitlines()
+            ys = [l for l in ls if l.startswith(("2024", "2025", "113", "114"))]
+            print("[debug] total lines", len(ls), "recent", len(ys))
+            for line in ys[:8] + ys[-4:]:
+                print("[debug] %s" % line[:300].replace("\n", "\\n"))
+            import collections
+            print("[debug] years:", sorted(collections.Counter(l.split(",")[0] for l in ls[1:]).items())[-5:])
             got = parse_spots_csv(raw)
         if got and (not best or got["year"] > best["year"]):
             best = got

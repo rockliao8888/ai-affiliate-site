@@ -74,19 +74,19 @@
   },
   {
    "rank": 10,
-   "name": "NORMAL",
-   "artist": "防彈少年團",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/83/cb/bc/83cbbc49-cfad-aeaf-3292-0dd428290d81/198704942365_Cover.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/normal/1868862375?i=1868862387",
-   "genre": "流行樂"
-  },
-  {
-   "rank": 11,
    "name": "Good Goodbye",
    "artist": "HWASA",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7c/bd/f4/7cbdf4a9-50e6-ec52-7e54-644c80e6b86d/cover_KM0023526_1.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/tw/album/good-goodbye/1843518967?i=1843518968",
    "genre": "韓國流行樂"
+  },
+  {
+   "rank": 11,
+   "name": "NORMAL",
+   "artist": "防彈少年團",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/83/cb/bc/83cbbc49-cfad-aeaf-3292-0dd428290d81/198704942365_Cover.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/normal/1868862375?i=1868862387",
+   "genre": "流行樂"
   },
   {
    "rank": 12,
@@ -178,18 +178,18 @@
   },
   {
    "rank": 23,
-   "name": "如果雨之後",
-   "artist": "周興哲",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e9/7f/5c/e97f5cd3-b170-62d8-5695-57054dcafe54/886446853208.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/%E5%A6%82%E6%9E%9C%E9%9B%A8%E4%B9%8B%E5%BE%8C/1321295182?i=1321295662",
-   "genre": "華語流行樂"
-  },
-  {
-   "rank": 24,
    "name": "太陽與地球",
    "artist": "盧廣仲",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ee/85/8f/ee858f39-7c88-5390-4061-6f2de8c43279/4711508138732.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/tw/album/%E5%A4%AA%E9%99%BD%E8%88%87%E5%9C%B0%E7%90%83/1839368226?i=1839368232",
+   "genre": "華語流行樂"
+  },
+  {
+   "rank": 24,
+   "name": "如果雨之後",
+   "artist": "周興哲",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e9/7f/5c/e97f5cd3-b170-62d8-5695-57054dcafe54/886446853208.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/%E5%A6%82%E6%9E%9C%E9%9B%A8%E4%B9%8B%E5%BE%8C/1321295182?i=1321295662",
    "genre": "華語流行樂"
   },
   {
@@ -244,19 +244,19 @@
   },
   {
    "rank": 6,
-   "name": "Last Thing You Need",
-   "artist": "Morgan Wallen",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/last-thing-you-need/6812476961?i=6812477290",
-   "genre": "Country"
-  },
-  {
-   "rank": 7,
    "name": "The Christmas Song (Merry Christmas to You)",
    "artist": "Nat \"King\" Cole",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0f/19/eb/0f19eb0e-1d72-9b00-6e3b-4a8a6fca817d/18UMGIM52342.rgb.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/us/album/the-christmas-song-merry-christmas-to-you/1435551048?i=1435551062",
    "genre": "Holiday"
+  },
+  {
+   "rank": 7,
+   "name": "Last Thing You Need",
+   "artist": "Morgan Wallen",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/last-thing-you-need/6812476961?i=6812477290",
+   "genre": "Country"
   },
   {
    "rank": 8,
@@ -308,14 +308,6 @@
   },
   {
    "rank": 14,
-   "name": "Janice STFU",
-   "artist": "Drake",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/35/b9/06/35b90629-a873-14f8-4789-ffc324960038/26UMGIM63614.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/janice-stfu/6769568449?i=6769568596",
-   "genre": "Hip-Hop/Rap"
-  },
-  {
-   "rank": 15,
    "name": "It's Beginning To Look a Lot Like Christmas",
    "artist": "Michael Bublé",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/37/2d/6e/372d6e16-7a32-91f0-1a03-0f2d9dbe389e/093624942788.jpg/200x200bb.jpg",
@@ -323,7 +315,7 @@
    "genre": "Holiday"
   },
   {
-   "rank": 16,
+   "rank": 15,
    "name": "Like It's Christmas",
    "artist": "Jonas Brothers",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/27/9d/df/279ddfe1-74db-1929-b48e-8faade18e3a1/19UMGIM98457.rgb.jpg/200x200bb.jpg",
@@ -331,7 +323,7 @@
    "genre": "Holiday"
   },
   {
-   "rank": 17,
+   "rank": 16,
    "name": "Rockin' Around the Christmas Tree (Single)",
    "artist": "Brenda Lee",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d4/ea/6b/d4ea6b89-f9ac-f476-270d-66931315bc4c/06UMGIM02727.rgb.jpg/100x99bb.jpg",
@@ -339,7 +331,23 @@
    "genre": "Holiday"
   },
   {
+   "rank": 17,
+   "name": "Janice STFU",
+   "artist": "Drake",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/35/b9/06/35b90629-a873-14f8-4789-ffc324960038/26UMGIM63614.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/janice-stfu/6769568449?i=6769568596",
+   "genre": "Hip-Hop/Rap"
+  },
+  {
    "rank": 18,
+   "name": "Santa Tell Me",
+   "artist": "Ariana Grande",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/60/c8/2b/60c82b22-cd58-cdcd-5b51-6fad7a8b7055/14UMGIM55455.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/santa-tell-me/1444319981?i=1444319982",
+   "genre": "Holiday"
+  },
+  {
+   "rank": 19,
    "name": "Housewife",
    "artist": "Tate McRae",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/69/64/e4/6964e483-c02c-e389-14f4-c426e8c65f2c/196874840146.jpg/200x200bb.jpg",
@@ -347,20 +355,12 @@
    "genre": "Pop"
   },
   {
-   "rank": 19,
+   "rank": 20,
    "name": "In A Minute",
    "artist": "Lil Baby",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/9f/c0/99/9fc09958-180d-e66a-bbf7-9462289435f6/22UM1IM13098.rgb.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/us/album/in-a-minute/1648587138?i=1648587330",
    "genre": "Hip-Hop/Rap"
-  },
-  {
-   "rank": 20,
-   "name": "Santa Tell Me",
-   "artist": "Ariana Grande",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/60/c8/2b/60c82b22-cd58-cdcd-5b51-6fad7a8b7055/14UMGIM55455.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/santa-tell-me/1444319981?i=1444319982",
-   "genre": "Holiday"
   },
   {
    "rank": 21,
@@ -396,11 +396,11 @@
   },
   {
    "rank": 25,
-   "name": "Solar Eclipse",
-   "artist": "Drake & Don Toliver",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bb/45/62/bb4562a3-45a2-539c-b557-a18ea060a476/26UMGIM63616.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/solar-eclipse/6818209777?i=6818209989",
-   "genre": "R&B/Soul"
+   "name": "Please Come Home for Christmas",
+   "artist": "Eagles",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/b7/b1/5a/b7b15a8e-bf61-11be-4a64-cde4904c5daa/603497214266.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/please-come-home-for-christmas/635815754?i=635815759",
+   "genre": "Holiday"
   }
  ]
 }

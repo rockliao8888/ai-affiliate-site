@@ -51,6 +51,7 @@ class Ctx(object):
         self.site, self.products, self.now = site, products, now
         self.deals = deals or []
         self.anime = []
+        self.health_links = []
         self.aff = site.get("affiliate", {})
 
     # ---- 聯盟連結 ----
@@ -279,11 +280,31 @@ def post_card(p, pre=""):
             '<p class="mini">%s</p></div>' % (e(p.get("label", "")), e(p["date"]), pre, e(p["slug"]), e(p["title"]), e(p["excerpt"])))
 
 
+HEALTH_CATS = [("diet", "🥗 健康飲食"), ("knowledge", "🏥 健康知識"), ("wellness", "🌿 養生保健")]
+
+
+def health_links_html(ctx):
+    out = []
+    for k, t in HEALTH_CATS:
+        items = [x for x in ctx.health_links if x.get("cat") == k]
+        if not items:
+            continue
+        out.append('<h2 id="%s">%s</h2><div class="grid">%s</div>' % (k, t, "".join(
+            '<div class="card"><span class="tag">%s</span><h3>%s</h3><p class="mini">%s</p>'
+            '<a href="%s" target="_blank" rel="noopener">%s</a></div>'
+            % (e(x.get("org") or ""), e(x["title"]), e(x.get("desc") or ""), e(x["url"]), e(x.get("label") or "前往官網 →"))
+            for x in items)))
+    if not out:
+        return ""
+    return ('<h2 style="margin-top:8px">醫院與政府衛教資源</h2><p class="sub">連到各醫院與衛生福利部的官方網站，內容著作權屬各機關所有；'
+            '本站只提供連結，每天自動檢查連結是否有效。</p>%s' % "".join(out))
+
+
 def health_page(ctx, posts):
     hp = [p for p in posts if p.get("cat") == "health"]
-    body = ('<h1>健康小百科</h1><p class="sub">AI 輔助整理的日常保健知識，每日新增</p><div class="grid">%s</div>'
-            '<p class="note">本區內容為一般衛教資訊，如有身體不適請諮詢醫師。</p>'
-            % ("".join(post_card(p) for p in hp) or '<p class="mini">文章即將上線。</p>'))
+    body = ('<h1>健康小百科</h1><p class="sub">日常保健知識與醫院、政府的官方衛教資源</p>%s'
+            '%s<p class="note">本區內容為一般衛教資訊，不能取代醫師診斷；如有身體不適請諮詢醫師。</p>'
+            % (health_links_html(ctx), ('<h2>本站健康文章</h2><div class="grid">%s</div>' % "".join(post_card(p) for p in hp)) if hp else ""))
     return page(ctx, "health.html", "健康小百科", body, "日常保健、睡眠、飲食與運動小知識", aff_box(ctx, "health", 3))
 
 
@@ -844,6 +865,8 @@ def search_index(ctx, d, posts):
     for k, lab in (("food", "美食影片"), ("sports", "運動影片"), ("travel", "旅遊影片")):
         for x in (d.get("lifestyle") or {}).get(k, []):
             add(x["name"], x["url"], lab, x.get("artist") or "")
+    for x in ctx.health_links:
+        add(x["title"], x["url"], "醫院衛教", "%s · %s" % (x.get("org") or "", x.get("desc") or ""), w=1)
     for x in ctx.anime:
         if x.get("title") and x.get("links"):
             add(x["title"], "top10.html#anime-%s" % x.get("kind", "jp"), "動漫推薦", "%s · %s" % (x.get("alt") or "", x.get("desc") or ""))

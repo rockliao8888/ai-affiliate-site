@@ -268,7 +268,16 @@ def fetch_travel_spots():
         url = quote(url.strip(), safe=":/?&=%#+,;@~")  # 下載網址可能含中文檔名，需轉成 %XX
         req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; DailyRankBot/1.0)"})
         with urllib.request.urlopen(req, timeout=60) as r:
-            got = parse_spots_csv(r.read())
+            raw = r.read()
+            for enc in ("utf-8-sig", "cp950"):
+                try:
+                    txt = raw.decode(enc); break
+                except UnicodeDecodeError:
+                    txt = None
+            print("[debug] url:", url, "bytes:", len(raw), "enc:", enc)
+            for i, line in enumerate((txt or "").splitlines()[:6]):
+                print("[debug] line%d: %s" % (i, line[:400]))
+            got = parse_spots_csv(raw)
         if got and (not best or got["year"] > best["year"]):
             best = got
     return best

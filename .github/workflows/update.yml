@@ -46,6 +46,7 @@ jobs:
             python scripts/build.py --articles 0
           fi
       - name: Commit data snapshot
+        if: github.ref == 'refs/heads/main'
         run: |
           git config user.name "site-bot"
           git config user.email "site-bot@users.noreply.github.com"

@@ -208,13 +208,16 @@ def main():
     site = config("site.json")
     products = config("affiliates.json").get("products", [])
     d = gather(not args.no_fetch)
-    brief = get_brief(site, d) if (d.get("stocks") or d.get("etf")) else None
+    if site.get("ai_market_brief", True):
+        brief = get_brief(site, d) if (d.get("stocks") or d.get("etf")) else None
+    else:  # 關閉 AI 市場摘要以節省費用，沿用最後一次的摘要（若有）
+        brief = load_json(os.path.join(LATEST, "brief.json"))
     posts = load_posts()
     n = site.get("articles_per_run", 1) if args.articles is None else args.articles
     new_posts = write_articles(site, d, products, posts, n)
     posts = load_posts()
 
-    deals = deals_mod.refresh(site, now_tw(), ai.MODEL, do_network=not args.no_fetch)
+    deals = deals_mod.refresh(site, now_tw(), site.get("deals_search_model") or ai.MODEL, do_network=not args.no_fetch)
     ctx = R.Ctx(site, products, now_tw(), deals)
     pages = {
         "index.html": R.home_page(ctx, d, brief, posts),

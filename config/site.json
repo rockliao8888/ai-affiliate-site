@@ -8,7 +8,9 @@
  "ga4_id": "",
  "cf_beacon_token": "",
  "contact_email": "rockliao8888@gmail.com",
- "articles_per_run": 2,
+ "articles_per_run": 0,
+ "ai_market_brief": false,
+ "deals_search_model": "claude-haiku-5-5",
  "_shortcuts說明": "首頁捷徑入口。外部網站的 url 請換成你的聯盟追蹤連結（sponsored: true 會標示為贊助連結）；domain 用來自動抓網站圖示，沒有 domain 就顯示 icon 表情符號。",
  "shortcuts": [
   {"name": "潛力股", "url": "stocks.html", "icon": "📈"},

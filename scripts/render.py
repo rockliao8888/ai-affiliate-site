@@ -50,6 +50,7 @@ class Ctx(object):
     def __init__(self, site, products, now, deals=None):
         self.site, self.products, self.now = site, products, now
         self.deals = deals or []
+        self.anime = []
         self.aff = site.get("affiliate", {})
 
     # ---- 聯盟連結 ----
@@ -332,14 +333,12 @@ def _views(n):
 
 def top10_sets(d):
     """回傳 [(key, 標題, 圖示, 說明, items, 副標函式)]，沒有資料的榜單不列出。"""
-    yt, an, dr = d.get("youtube") or {}, d.get("anime") or {}, d.get("drama") or {}
+    yt, dr = d.get("youtube") or {}, d.get("drama") or {}
     sets = [
         ("yt", "YouTube 熱門影片", "▶️", "YouTube 台灣發燒影片，依觀看熱度排序", yt.get("videos", []),
          lambda x: "%s · %s" % (x.get("artist") or "", _views(x.get("views")))),
         ("ytm", "YouTube 熱門音樂", "🎵", "YouTube 台灣熱門音樂影片", yt.get("music", []),
          lambda x: "%s · %s" % (x.get("artist") or "", _views(x.get("views")))),
-        ("anime", "本季熱門動漫", "🍿", "本季播出中的動畫，依 %s 追蹤人數排序" % ("AniList" if an.get("source") == "AniList" else "MyAnimeList"), an.get("items", []),
-         lambda x: " · ".join(t for t in (x.get("jp") or x.get("alt"), "%s 人追蹤" % "{:,}".format(x["members"]) if x.get("members") else "") if t)),
         ("drama", "Netflix 台灣熱門影集", "📺", "Netflix 官方每週 Top 10（%s 當週）" % dr.get("week", ""), dr.get("items", []),
          lambda x: " · ".join(t for t in (x.get("season"), "上榜第 %d 週" % x["weeks"] if x.get("weeks") else "") if t)),
     ]
@@ -356,15 +355,35 @@ def _top_list(items, sub, k=10, extra=None):
     return '<ol class="rank">%s</ol>' % "".join(lis)
 
 
+def anime_picks_html(ctx):
+    out = []
+    for kind, title in (("jp", "🍿 日本動畫推薦"), ("cn", "🐉 國漫推薦（中國動畫）")):
+        items = [x for x in ctx.anime if x.get("kind") == kind and x.get("title")]
+        if not items:
+            continue
+        lis = []
+        for x in items:
+            links = "".join('<a href="%s" target="_blank" rel="noopener">%s →</a>' % (e(l["url"]), e(l["label"]))
+                            for l in x.get("links", []) if str(l.get("url", "")).startswith("https://") and l.get("label"))
+            lis.append('<li><div class="t"><div><b>%s</b> <small>%s</small></div><small>%s</small>%s%s<div class="mlinks">%s</div></div></li>'
+                       % (e(x["title"]), e(x.get("alt") or ""), e(x.get("desc") or ""),
+                          ('<br><small>%s</small>' % e(x["producer"])) if x.get("producer") else "",
+                          ('<br><small>⚠️ %s</small>' % e(x["note"])) if x.get("note") else "", links))
+        out.append('<div class="card" id="anime-%s"><h3>%s</h3><p class="mini">站長推薦，不是排行；不提供盜版連結</p><ul class="rank">%s</ul></div>'
+                   % (kind, title, "".join(lis)))
+    return "".join(out)
+
+
 def top10_page(ctx, d):
     sets = top10_sets(d)
     cards = "".join('<div class="card" id="%s"><h3>%s %s</h3><p class="mini">%s</p>%s</div>'
                     % (k, ic, e(t), e(desc), _top_list(items, sub))
                     for k, t, ic, desc, items, sub in sets)
+    cards += anime_picks_html(ctx)
     body = ('<h1>10 大熱門：影片、音樂、動漫、追劇</h1><p class="sub">每日自動更新｜點標題前往官方平台觀看</p>%s'
-            '<div class="grid">%s</div>%s<p class="note">排行資料來自 YouTube、MyAnimeList（Jikan API）／AniList與 Netflix Top 10 官方公開資料，'
+            '<style>.mlinks{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;margin-top:4px}</style><div class="grid">%s</div>%s<p class="note">排行資料來自 YouTube、MyAnimeList（Jikan API）／AniList與 Netflix Top 10 官方公開資料，'
             '僅列標題並連結至原平台，著作權屬原權利人所有。</p>'
-            % ("".join(note_stale(d, k) for k in ("youtube", "anime", "drama")),
+            % ("".join(note_stale(d, k) for k in ("youtube", "drama")),
                cards or '<p class="mini">排行資料準備中。</p>', ad_slot(ctx)))
     return page(ctx, "top10.html", "10 大熱門影片、音樂、動漫、追劇", body,
                 "YouTube 熱門影片與音樂、本季熱門動漫、Netflix 台灣熱門影集排行", aff_box(ctx, "movies", 2))
@@ -771,6 +790,9 @@ def search_index(ctx, d, posts):
     for k, t, ic, desc, items, sub in top10_sets(d):
         for x in items:
             add(x["name"], x["url"], t, "第 %d 名 · %s" % (x["rank"], sub(x)), w=1)
+    for x in ctx.anime:
+        if x.get("title") and x.get("links"):
+            add(x["title"], "top10.html#anime-%s" % x.get("kind", "jp"), "動漫推薦", "%s · %s" % (x.get("alt") or "", x.get("desc") or ""))
     for x in active_deals(ctx):
         add(x["title"], x["url"], "優惠活動", "%s · %s · %s" % (x.get("store") or "", dict((k, t) for k, t, _ in DEAL_CATS).get(x.get("cat"), ""), x.get("desc") or ""),
             w=2, sp=bool(x.get("affiliate")))

@@ -1,0 +1,17 @@
+{
+ "_說明": "動漫推薦清單（站長推薦，不是排行）。kind：jp（日本動畫）或 cn（國漫／中國動畫）。links 只放官方或正式授權的平台，label 要寫清楚點下去會看到什麼（例如「看官方預告」「Netflix 觀看」）。不要放片商海報或劇照。",
+ "_範例": {"title": "作品名稱", "alt": "原文或英文名", "kind": "jp", "desc": "一兩句自己寫的簡介", "producer": "出品／製作公司", "links": [{"label": "Netflix 觀看", "url": "https://www.netflix.com/title/..."}]},
+ "items": [
+  {"title": "完美世界", "alt": "Perfect World", "kind": "cn",
+   "desc": "改編自辰東的同名網路小說，描寫天生至尊骨被奪的少年石昊，在荒域一路修煉成長的熱血玄幻故事。2021 年開播，每週更新。",
+   "producer": "騰訊企鵝影視出品、福煦影視製作，騰訊視頻播出",
+   "note": "目前查不到台灣的正版串流平台",
+   "links": [{"label": "在 YouTube 搜尋官方預告", "url": "https://www.youtube.com/results?search_query=%E5%AE%8C%E7%BE%8E%E4%B8%96%E7%95%8C+%E5%8B%95%E7%95%AB+%E5%AE%98%E6%96%B9+%E9%A0%90%E5%91%8A"}]},
+  {"title": "仙逆", "alt": "Renegade Immortal", "kind": "cn",
+   "desc": "改編自耳根的同名網路小說，資質平凡的少年王林踏上修仙之路，靠意志與心計逆天改命。2023 年 9 月首播。",
+   "producer": "騰訊企鵝影視、鑄夢動畫製作，騰訊視頻播出",
+   "note": "台灣上架狀態會變動，請以 JustWatch 查詢結果為準",
+   "links": [{"label": "查詢台灣哪裡能看（JustWatch）", "url": "https://www.justwatch.com/tw/%E7%AF%80%E7%9B%AE/xian-ni/%E5%AD%A3-1"},
+             {"label": "在 YouTube 搜尋官方預告", "url": "https://www.youtube.com/results?search_query=%E4%BB%99%E9%80%86+%E5%8B%95%E7%95%AB+%E5%AE%98%E6%96%B9+%E9%A0%90%E5%91%8A"}]}
+ ]
+}

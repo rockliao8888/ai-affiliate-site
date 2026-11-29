@@ -1,0 +1,14 @@
+{
+ "_說明": "醫院與政府的健康衛教連結（只放連結，不轉載內容）。cat：diet（健康飲食）、knowledge（健康知識）、wellness（養生保健）。label 要寫清楚點下去會到哪裡。每天會自動檢查連結，連續 2 天打不開就先隱藏。",
+ "items": [
+  {"cat": "diet", "org": "衛生福利部國民健康署", "title": "每日飲食指南（六大類食物怎麼吃）", "desc": "國健署公布的均衡飲食建議：每日飲食指南、國民飲食指標與各生命期營養建議。", "url": "https://www.mohw.gov.tw/fp-3792-40152-1.html", "label": "看衛福部說明 →"},
+  {"cat": "diet", "org": "臺北榮民總醫院 營養部", "title": "營養衛教文章", "desc": "營養師撰寫的疾病營養、癌症營養、健康減重與節慶飲食文章。", "url": "https://www.vghtpe.gov.tw/nutr/Index.action", "label": "前往北榮營養部 →"},
+  {"cat": "knowledge", "org": "衛生福利部國民健康署", "title": "國民健康署官網", "desc": "癌症篩檢、慢性病防治、菸害防制、健康促進等官方資訊。", "url": "https://www.hpa.gov.tw/Home/Index.aspx", "label": "前往國健署官網 →"},
+  {"cat": "knowledge", "org": "國立臺灣大學醫學院附設醫院", "title": "臺大醫院官網", "desc": "可在官網查詢各科衛教資訊與健康講座。", "url": "https://www.ntuh.gov.tw/", "label": "前往臺大醫院官網 →"},
+  {"cat": "knowledge", "org": "臺北榮民總醫院", "title": "臺北榮總官網", "desc": "可在官網各科部頁面查看衛教資訊。", "url": "https://www.vghtpe.gov.tw/Index.action", "label": "前往臺北榮總官網 →"},
+  {"cat": "knowledge", "org": "長庚醫療財團法人", "title": "長庚醫院官網", "desc": "可在官網查詢各院區的衛教資訊。", "url": "https://www.cgmh.org.tw/", "label": "前往長庚醫院官網 →"},
+  {"cat": "knowledge", "org": "馬偕紀念醫院", "title": "馬偕醫院官網", "desc": "可在官網查詢衛教資訊與健康講座。", "url": "https://www.mmh.org.tw/", "label": "前往馬偕醫院官網 →"},
+  {"cat": "knowledge", "org": "臺中榮民總醫院", "title": "臺中榮總官網", "desc": "可在官網查詢衛教資訊。", "url": "https://www.vghtc.gov.tw/", "label": "前往臺中榮總官網 →"},
+  {"cat": "knowledge", "org": "高雄榮民總醫院", "title": "高雄榮總官網", "desc": "可在官網查詢衛教資訊。", "url": "https://www.vghks.gov.tw/", "label": "前往高雄榮總官網 →"}
+ ]
+}

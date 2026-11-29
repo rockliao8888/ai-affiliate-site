@@ -238,18 +238,23 @@ def parse_spots_csv(raw):
     year = max(_num(r[c_year]) for r in rows if _num(r[c_year]))
     groups = {}
     for r in rows:
-        if _num(r[c_year]) != year or not (r.get(c_name) or "").strip():
+        if _num(r[c_year]) != year:
             continue
-        name = r[c_name].strip()
-        g = groups.setdefault(name, {"whole": None, "parts": 0, "city": (r.get(c_city) or "").strip() if c_city else "",
-                                     "type": (r.get(c_type) or "").strip() if c_type else ""})
+        top = (r.get(c_name) or "").strip()
         sub = (r.get(c_sub) or "").strip() if c_sub else ""
-        if sub in ("", "-", "－", name):
+        if top in ("", "-", "－"):  # 新格式：觀光遊憩區為「-」，據點名稱在「細分」
+            top, sub = sub, ""
+        if not top:
+            continue
+        city = ((r.get(c_city) or "").strip().splitlines() or [""])[0].strip() if c_city else ""  # 縣市可能是「屏東縣\nPingtung County」
+        g = groups.setdefault((top, city), {"whole": None, "parts": 0, "city": city,
+                                            "type": (r.get(c_type) or "").strip() if c_type else ""})
+        if sub in ("", "-", "－", top):
             g["whole"] = max(g["whole"] or 0, _num(r[c_total]))
         else:
             g["parts"] += _num(r[c_total])
     items = [{"name": n, "city": g["city"], "type": g["type"], "visitors": g["whole"] if g["whole"] is not None else g["parts"]}
-             for n, g in groups.items()]
+             for (n, _c), g in groups.items()]
     items = sorted([x for x in items if x["visitors"] > 0], key=lambda x: -x["visitors"])[:10]
     for i, x in enumerate(items):
         x["rank"] = i + 1

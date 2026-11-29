@@ -160,6 +160,11 @@ def _rank_list(items, link_fn, sub_fn, limit=25):
     return '<ol class="rank">%s</ol>' % "".join(lis)
 
 
+def kline_url(code):
+    """Yahoo 股市技術分析頁（含日／週／月 K 線圖）。觀察股皆為上市股票，代號加 .TW。"""
+    return "https://tw.stock.yahoo.com/quote/%s.TW/technical-analysis" % quote(str(code))
+
+
 def note_stale(d, key):
     return '<p class="note">⚠️ 今日資料暫時無法取得，顯示上次成功更新的內容。</p>' if d.get("_stale_" + key) else ""
 
@@ -169,15 +174,16 @@ def stocks_page(ctx, d, brief):
     s = d.get("stocks") or {}
     notes = {n["code"]: n["note"] for n in (brief or {}).get("stock_notes", [])}
     rows = "".join(
-        "<tr><td>%s</td><td>%s</td><td>%.2f</td><td>%s</td><td>%.1f%%</td><td>%.1f</td><td>%.2f</td><td>%s</td><td>%.1f</td></tr>%s"
-        % (e(p["code"]), e(p["name"]), p["close"], _pct(p["chg_pct"]), p["yield"], p["pe"], p["pb"],
-           "{:,}".format(p["value_m"]), p["score"],
-           ('<tr><td colspan="9" class="mini" style="text-align:left;white-space:normal">🤖 %s</td></tr>' % e(notes[p["code"]]))
+        "<tr><td>%s</td><td><a href=\"%s\" target=\"_blank\" rel=\"noopener\" title=\"在 Yahoo 股市看 K 線圖\">%s</a></td><td>%.2f</td><td>%s</td><td>%.1f%%</td><td>%.1f</td><td>%.2f</td><td>%s</td><td>%.1f</td>"
+        "<td><a href=\"%s\" target=\"_blank\" rel=\"noopener\">📈 K 線</a></td></tr>%s"
+        % (e(p["code"]), e(kline_url(p["code"])), e(p["name"]), p["close"], _pct(p["chg_pct"]), p["yield"], p["pe"], p["pb"],
+           "{:,}".format(p["value_m"]), p["score"], e(kline_url(p["code"])),
+           ('<tr><td colspan="10" class="mini" style="text-align:left;white-space:normal">🤖 %s</td></tr>' % e(notes[p["code"]]))
            if p["code"] in notes else "")
         for p in s.get("picks", []))
     body = """<h1>AI 量化潛力觀察股</h1><p class="sub">資料日期 %s｜從 %s 檔上市股票中，依「殖利率 ≥4%%、本益比 ≤18、股價淨值比 ≤2、單日成交值 ≥5000 萬」篩選並評分。</p>
 %s<p class="note">此為依公開數據的程式化篩選結果，<b>不是買賣建議</b>。高殖利率可能來自股價下跌或一次性配息，請搭配財報與產業前景自行研究。</p>
-<div class="card tbl"><table><tr><th>代號</th><th>名稱</th><th>收盤</th><th>漲跌</th><th>殖利率</th><th>本益比</th><th>淨值比</th><th>成交值(百萬)</th><th>分數</th></tr>%s</table></div>%s""" % (
+<div class="card tbl"><table><tr><th>代號</th><th>名稱</th><th>收盤</th><th>漲跌</th><th>殖利率</th><th>本益比</th><th>淨值比</th><th>成交值(百萬)</th><th>分數</th><th>K 線圖</th></tr>%s</table></div><p class="mini">點股票名稱或「📈 K 線」會在新分頁開啟 Yahoo 股市的技術分析頁，可切換日／週／月 K 線。</p>%s""" % (
         e(s.get("date", "")), s.get("universe", "-"), note_stale(d, "stocks"), rows, ad_slot(ctx))
     if brief:
         body = ('<div class="card"><h3>📌 %s</h3><p>%s</p><ul>%s</ul><p class="mini">%s</p></div>'
@@ -594,8 +600,8 @@ def home_page(ctx, d, brief, posts):
             % ('<img loading="lazy" alt="" src="%s">' % e(x["img"]) if x.get("img") else "", e(link(x) or "#"), x["rank"], e(x["name"]), e(sub(x))) for x in items[:k])
 
     stock_li = '<ul class="lst">%s</ul>' % "".join(
-        "<li>%s %s <span style=\"float:right\">殖利率 %.1f%%</span><small>本益比 %.1f · 淨值比 %.2f</small></li>"
-        % (e(x["code"]), e(x["name"]), x["yield"], x["pe"], x["pb"]) for x in s.get("picks", [])[:6])
+        "<li>%s <a href=\"%s\" target=\"_blank\" rel=\"noopener\">%s</a> <span style=\"float:right\">殖利率 %.1f%%</span><small>本益比 %.1f · 淨值比 %.2f · <a href=\"%s\" target=\"_blank\" rel=\"noopener\">📈 K 線</a></small></li>"
+        % (e(x["code"]), e(kline_url(x["code"])), e(x["name"]), x["yield"], x["pe"], x["pb"], e(kline_url(x["code"]))) for x in s.get("picks", [])[:6])
     etf_li = '<ul class="lst">%s</ul>' % "".join(
         '<li>%s %s <span style="float:right">%s</span></li>' % (e(x["code"]), e((x["name"] or "")[:12]), _pct(x["premium"]))
         for x in t.get("top_premium", [])[:4] + t.get("top_discount", [])[:3])
@@ -802,7 +808,7 @@ def search_index(ctx, d, posts):
         add(p["title"], "blog/%s.html" % p["slug"], "專欄文章", "%s · %s · %s" % (p.get("label", ""), p["date"], p.get("excerpt", "")), w=3)
     s = d.get("stocks") or {}
     for x in s.get("picks", []):
-        add("%s %s" % (x["code"], x["name"]), "stocks.html", "潛力觀察股", "殖利率 %.1f%% · 本益比 %.1f · 淨值比 %.2f" % (x["yield"], x["pe"], x["pb"]), w=1)
+        add("%s %s" % (x["code"], x["name"]), kline_url(x["code"]), "潛力觀察股（K 線圖）", "殖利率 %.1f%% · 本益比 %.1f · 淨值比 %.2f" % (x["yield"], x["pe"], x["pb"]), w=1)
     t = d.get("etf") or {}
     seen = set()
     for key, lab in (("top_premium", "溢價"), ("top_discount", "折價"), ("inflow", "申購熱度")):

@@ -290,8 +290,34 @@ def fetch_lifestyle_videos():
     return out if any(out.values()) else None
 
 
+def fetch_mops_news():
+    """證交所 OpenAPI「上市公司每日重大訊息」（開放資料授權，可商用、需標示出處）。
+    每次只提供當日資料，所以和上次快照合併，保留各公司近 30 天、最多 5 則。"""
+    from util import DATA_DIR, load_json
+    rows = http_json("https://openapi.twse.com.tw/v1/opendata/t187ap04_L")
+    old = load_json(os.path.join(DATA_DIR, "latest", "mops.json")) or {}
+    hist = old.get("by_code", {})
+    for r in rows if isinstance(rows, list) else []:
+        code = str(r.get("公司代號") or "").strip()
+        title = " ".join(str(r.get("主旨") or "").split())
+        if not code or not title:
+            continue
+        date = roc_to_iso(str(r.get("發言日期") or "").strip())
+        item = {"date": date, "time": str(r.get("發言時間") or "").strip(), "title": title[:120]}
+        lst = hist.setdefault(code, [])
+        if not any(x["date"] == item["date"] and x["title"] == item["title"] for x in lst):
+            lst.append(item)
+    cutoff = (datetime.now(timezone.utc) + timedelta(hours=8) - timedelta(days=30)).strftime("%Y-%m-%d")
+    for code in list(hist):
+        hist[code] = sorted([x for x in hist[code] if x["date"] >= cutoff], key=lambda x: (x["date"], x["time"]), reverse=True)[:5]
+        if not hist[code]:
+            del hist[code]
+    return {"by_code": hist} if hist else None
+
+
 ALL = {
     "stocks": fetch_stock_screen,
+    "mops": fetch_mops_news,
     "fx": fetch_fx,
     "music": fetch_music,
     "books": fetch_books,

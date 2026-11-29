@@ -1,0 +1,14 @@
+{
+ "date": "2026-11-29",
+ "fails": {
+  "https://www.mohw.gov.tw/fp-3792-40152-1.html": 0,
+  "https://www.vghtpe.gov.tw/nutr/Index.action": 0,
+  "https://www.hpa.gov.tw/Home/Index.aspx": 0,
+  "https://www.ntuh.gov.tw/": 0,
+  "https://www.vghtpe.gov.tw/Index.action": 0,
+  "https://www.cgmh.org.tw/": 0,
+  "https://www.mmh.org.tw/": 0,
+  "https://www.vghtc.gov.tw/": 0,
+  "https://www.vghks.gov.tw/": 0
+ }
+}

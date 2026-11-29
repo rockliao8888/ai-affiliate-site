@@ -103,6 +103,17 @@ def content_stats(day):
     return {"posts": len([p for p in posts if p]) + len(md), "new": new}
 
 
+def deals_status(day):
+    """day = 昨天（YYYY-MM-DD）。回傳進行中、3 天內結束、昨天到期的活動數。"""
+    from datetime import date
+    today = (date.fromisoformat(day) + timedelta(days=1)).isoformat()
+    soon = (date.fromisoformat(day) + timedelta(days=4)).isoformat()
+    ds = [x for x in (config("deals.json") or {}).get("deals", []) if x.get("title")]
+    act = [x for x in ds if (not x.get("start") or x["start"] <= today) and (not x.get("end") or x["end"] >= today)]
+    return {"active": len(act), "soon": [x["title"] for x in act if x.get("end") and x["end"] < soon],
+            "expired": [x["title"] for x in ds if x.get("end") == day]}
+
+
 def affiliate_status():
     prods = (config("affiliates.json") or {}).get("products", [])
     todo = [p["name"] for p in prods if "example.com" in (p.get("url") or "")]
@@ -121,7 +132,7 @@ def _table(title, rows, head=("項目", "瀏覽次數")):
             % (e(title), head[0], head[1], tr))
 
 
-def build_report(site, day_label, cf, cf_err, gh, content, aff):
+def build_report(site, day_label, cf, cf_err, gh, content, aff, deals=None):
     base = site["base_url"].rstrip("/")
     text, html = [], []
     if cf:
@@ -150,6 +161,12 @@ def build_report(site, day_label, cf, cf_err, gh, content, aff):
     html.append("<h3 style='margin:18px 0 6px'>📝 內容與推薦商品</h3><p>文章共 %d 篇，昨天新增 %d 篇。<br>推薦商品共 %d 個，還沒換成真實推廣連結：%d 個%s</p>"
                 % (content["posts"], content["new"], aff["total"], len(aff["todo"]),
                    ("（%s）" % e("、".join(aff["todo"][:6]) + ("…" if len(aff["todo"]) > 6 else ""))) if aff["todo"] else ""))
+    if deals is not None:
+        line = "優惠活動：進行中 %d 個，3 天內結束 %d 個，昨天到期 %d 個" % (deals["active"], len(deals["soon"]), len(deals["expired"]))
+        text += [line]
+        html.append("<h3 style='margin:18px 0 6px'>🎁 優惠活動</h3><p>%s%s%s</p>" % (e(line),
+                    ("<br>即將結束：%s" % e("、".join(deals["soon"]))) if deals["soon"] else "",
+                    ("<br>昨天到期（可以補新活動了）：%s" % e("、".join(deals["expired"]))) if deals["expired"] else ""))
     footer = ("<p style='color:#667085;font-size:12px;margin-top:24px'>統計期間：%s（台灣時間 00:00–24:00）。數據來自 Cloudflare Web Analytics，"
               "只含匯總數字，不含任何訪客個人資料。<br><a href='https://dash.cloudflare.com/?to=/:account/web-analytics'>到 Cloudflare 後台看完整統計</a>"
               "｜<a href='%s'>打開網站</a></p>" % (e(day_label), e(base)))
@@ -201,7 +218,7 @@ def main():
     except Exception as ex:  # noqa: BLE001
         print("[report] GitHub 失敗：", ex)
         gh = None
-    subject, text, html = build_report(site, day_label, cf, cf_err, gh, content_stats(day_label), affiliate_status())
+    subject, text, html = build_report(site, day_label, cf, cf_err, gh, content_stats(day_label), affiliate_status(), deals_status(day_label))
     print(subject)
     print(text)
     if not dry:

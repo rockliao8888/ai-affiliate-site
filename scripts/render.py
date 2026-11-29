@@ -6,7 +6,7 @@ from urllib.parse import quote
 
 NAV = [("index.html", "首頁"), ("stocks.html", "潛力觀察股"), ("etf.html", "ETF 折溢價"),
        ("fx.html", "匯率"), ("music.html", "音樂榜"), ("books.html", "暢銷書"),
-       ("movies.html", "電影榜"), ("top10.html", "10大熱門"), ("apps.html", "App/Podcast"),
+       ("movies.html", "電影榜"), ("top10.html", "10大熱門"), ("deals.html", "優惠活動"), ("apps.html", "App/Podcast"),
        ("health.html", "健康小百科"), ("blog/index.html", "專欄")]
 
 CSS = """
@@ -47,8 +47,9 @@ article p{margin:0 0 14px}article ul{padding-left:20px}.tabs a{margin-right:12px
 
 
 class Ctx(object):
-    def __init__(self, site, products, now):
+    def __init__(self, site, products, now, deals=None):
         self.site, self.products, self.now = site, products, now
+        self.deals = deals or []
         self.aff = site.get("affiliate", {})
 
     # ---- 聯盟連結 ----
@@ -369,6 +370,71 @@ def top10_page(ctx, d):
                 "YouTube 熱門影片與音樂、本季熱門動漫、Netflix 台灣熱門影集排行", aff_box(ctx, "movies", 2))
 
 
+# ------------------------------------------------------------ 優惠活動 ----
+DEAL_CATS = [("food", "🍜 食", "美食外送、餐廳、超市"), ("clothing", "👕 衣", "服飾、鞋包、美妝"),
+             ("home", "🏠 住", "家電、家具、住宿"), ("travel", "✈️ 行", "機票、交通、旅遊"),
+             ("fun", "🎮 娛樂", "影音、遊戲、票券"), ("anniversary", "🎉 週年慶／特惠", "百貨週年慶、電商大促")]
+
+
+def active_deals(ctx):
+    """進行中的活動，依結束日由近到遠排序；沒有結束日的放最後。"""
+    today = ctx.now.strftime("%Y-%m-%d")
+    out = []
+    for x in ctx.deals:
+        if not (x.get("title") and str(x.get("url", "")).startswith(("https://", "http://"))):
+            continue
+        if x.get("start") and x["start"] > today:
+            continue
+        if x.get("end") and x["end"] < today:
+            continue
+        out.append(x)
+    return sorted(out, key=lambda x: x.get("end") or "9999-12-31")
+
+
+def _deal_left(ctx, x):
+    if not x.get("end"):
+        return "長期活動", ""
+    from datetime import date
+    n = (date.fromisoformat(x["end"]) - ctx.now.date()).days
+    if n <= 0:
+        return "今天最後一天", "hot"
+    return ("剩 %d 天" % n, "hot" if n <= 3 else "")
+
+
+def _deal_card(ctx, x):
+    left, hot = _deal_left(ctx, x)
+    rel = "sponsored nofollow noopener" if x.get("affiliate") else "noopener"
+    when = "%s ～ %s" % (x.get("start") or "即日起", x.get("end") or "售完為止")
+    code = ('<p class="mini">優惠碼：<b>%s</b></p>' % e(x["code"])) if x.get("code") else ""
+    return ('<div class="card deal"><div class="dh"><span class="tag">%s</span><span class="left %s">%s</span></div>'
+            '<h3>%s</h3><p class="mini">%s</p>%s<p class="mini">活動期間：%s</p>'
+            '<a class="btn" href="%s" target="_blank" rel="%s">%s →</a></div>'
+            % (e(x.get("store") or ""), hot, e(left), e(x["title"]), e(x.get("desc") or ""), code, e(when),
+               e(x["url"]), rel, "前往活動頁（推廣連結）" if x.get("affiliate") else "前往官方活動頁"))
+
+
+def deals_page(ctx):
+    deals = active_deals(ctx)
+    tabs = "".join('<a href="#%s">%s</a>' % (k, t) for k, t, _ in DEAL_CATS)
+    secs = []
+    for k, t, sub in DEAL_CATS:
+        items = [x for x in deals if x.get("cat") == k]
+        secs.append('<h2 id="%s">%s <span class="mini">%s</span></h2>%s' % (k, t, e(sub), (
+            '<div class="grid">%s</div>' % "".join(_deal_card(ctx, x) for x in items)) if items else '<p class="mini">目前沒有整理到進行中的活動。</p>'))
+    shops = "".join('<a href="%s" target="_blank" rel="%snoopener">%s</a>' % (e(s["url"]), "sponsored nofollow " if s.get("sponsored") else "", e(s["name"]))
+                    for s in ctx.site.get("shortcuts", []) if s["url"].startswith("http"))
+    body = ('<style>.deal .dh{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}'
+            '.deal .left{font-size:12px;color:var(--mute)}.deal .left.hot{color:var(--up);font-weight:700}'
+            '.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}.tabs a{padding:4px 12px;border:1px solid var(--line);border-radius:999px;font-size:14px}'
+            '.shops{display:flex;gap:8px;flex-wrap:wrap}.shops a{padding:4px 12px;background:var(--card);border:1px solid var(--line);border-radius:8px;font-size:14px}</style>'
+            '<h1>優惠活動：食衣住行娛樂</h1><p class="sub">整理各大平台官方公告的優惠、週年慶與特惠活動，依結束日排序，過期自動下架</p>'
+            '<div class="tabs">%s</div>%s<p class="note">活動內容與期間以各商家官方公告為準，本站僅整理連結。標示「推廣連結」的連結為聯盟行銷連結，透過它購買本站可能獲得佣金，不影響您的價格。</p>'
+            '<h2>常用購物與旅遊平台</h2><p class="mini">到官網看最新優惠：</p><div class="shops">%s</div>%s'
+            % (tabs, "".join(secs), shops, ad_slot(ctx)))
+    return page(ctx, "deals.html", "優惠活動：食衣住行娛樂、週年慶特惠", body,
+                "整理美食、服飾、家電、旅遊、娛樂各類優惠與週年慶活動", aff_box(ctx, "home", 2))
+
+
 HOME_CSS = """
 .portal{max-width:1480px}
 .shortcuts{display:grid;grid-template-columns:repeat(auto-fill,minmax(86px,1fr));gap:6px;max-width:1000px;margin:0 auto 22px}
@@ -504,6 +570,10 @@ def home_page(ctx, d, brief, posts):
         _aff_tile(affs[1], gcls[1]) if len(affs) > 1 else "",
         _tile("📚 暢銷書", "books.html", thumbs([dict(x, img="") for x in b.get("items", [])] if ctx.book("x") else b.get("items", []),
                                              lambda x: ctx.book(x["name"]) or ctx.apple(x["url"]), lambda x: x.get("artist") or "")),
+        _tile("🎁 優惠活動", "deals.html", '<ul class="lst">%s</ul>' % "".join(
+            '<li><a href="%s" target="_blank" rel="%s">%s</a><small>%s · %s</small></li>'
+            % (e(x["url"]), "sponsored nofollow noopener" if x.get("affiliate") else "noopener", e(x["title"]),
+               e(x.get("store") or ""), e(_deal_left(ctx, x)[0])) for x in active_deals(ctx)[:6])) if active_deals(ctx) else "",
         _tile("💱 今日匯率", "fx.html", fx_li),
         _aff_tile(affs[2], gcls[2]) if len(affs) > 2 else "",
         _tile("🎙️ 熱門 Podcast", "apps.html", thumbs(ap.get("podcasts", []), lambda x: ctx.apple(x["url"]), lambda x: x.get("artist") or "")),
@@ -511,7 +581,7 @@ def home_page(ctx, d, brief, posts):
         _tile("✍️ 最新專欄", "blog/index.html", post_li),
         _aff_tile(affs[3], gcls[3]) if len(affs) > 3 else "",
     ]
-    tabs = [("index.html", "探索"), ("stocks.html", "財經"), ("etf.html", "ETF"), ("music.html", "音樂"), ("movies.html", "影音"), ("top10.html", "10大熱門"),
+    tabs = [("index.html", "探索"), ("stocks.html", "財經"), ("etf.html", "ETF"), ("music.html", "音樂"), ("movies.html", "影音"), ("top10.html", "10大熱門"), ("deals.html", "優惠"),
             ("books.html", "閱讀"), ("health.html", "健康"), ("blog/index.html", "專欄")]
     body = ('<style>%s</style><div class="portal">'
             '%s%s'
@@ -700,6 +770,9 @@ def search_index(ctx, d, posts):
     for k, t, ic, desc, items, sub in top10_sets(d):
         for x in items:
             add(x["name"], x["url"], t, "第 %d 名 · %s" % (x["rank"], sub(x)), w=1)
+    for x in active_deals(ctx):
+        add(x["title"], x["url"], "優惠活動", "%s · %s · %s" % (x.get("store") or "", dict((k, t) for k, t, _ in DEAL_CATS).get(x.get("cat"), ""), x.get("desc") or ""),
+            w=2, sp=bool(x.get("affiliate")))
     for p in ctx.products:
         add(p["name"], p["url"], "推薦商品", p.get("desc", ""), sp=True)
     return idx

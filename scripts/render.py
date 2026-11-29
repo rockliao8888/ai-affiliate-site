@@ -235,9 +235,20 @@ def books_page(ctx, d):
 
 def movies_page(ctx, d):
     m = d.get("movies") or {}
-    body = ('<h1>熱門電影排行</h1><p class="sub">iTunes 台灣電影排行</p>%s<div class="card">%s</div>'
-            % (note_stale(d, "movies"), _rank_list(m.get("items", []), lambda x: ctx.apple(x["url"]), lambda x: x.get("genre") or "")))
-    return page(ctx, "movies.html", "熱門電影排行", body, "本週熱門電影排行榜", aff_box(ctx, "movies", 2))
+    lis = []
+    for x in m.get("items", [])[:25]:
+        img = '<img loading="lazy" src="%s" alt="">' % e(x["img"]) if x.get("img") else ""
+        yt = "https://www.youtube.com/results?search_query=" + quote("%s 預告" % (x["name"] or ""))
+        lis.append('<li><b>%d</b>%s<div class="t"><div>%s</div><small>%s</small>'
+                   '<div class="mlinks"><a href="%s" target="_blank" rel="noopener">▶ 看預告片</a>'
+                   '<a href="%s" target="_blank" rel="sponsored nofollow noopener">Apple TV 租借／購買 →</a></div></div></li>'
+                   % (x["rank"], img, e(x["name"] or ""), e(x.get("genre") or ""), e(yt), e(ctx.apple(x["url"]) or "#")))
+    body = ('<style>.mlinks{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;margin-top:2px}</style>'
+            '<h1>熱門電影排行</h1><p class="sub">Apple TV（iTunes）台灣電影銷售排行，每日更新</p>%s'
+            '<p class="note">這是付費電影的排行榜：「看預告片」會在 YouTube 搜尋該片預告；完整電影需在 Apple TV 租借或購買後觀看'
+            '（需登入 Apple 帳號，iPhone、iPad、Mac、Apple TV，以及部分智慧電視與瀏覽器可播放）。</p>'
+            '<div class="card"><ol class="rank">%s</ol></div>' % (note_stale(d, "movies"), "".join(lis)))
+    return page(ctx, "movies.html", "熱門電影排行", body, "本週熱門電影排行榜，附預告片與租借連結", aff_box(ctx, "movies", 2))
 
 
 def apps_page(ctx, d):
@@ -479,7 +490,7 @@ def home_page(ctx, d, brief, posts):
         _aff_tile(affs[0], gcls[0]) if affs else "",
         _tile("🎤 華語熱歌", "music.html", thumbs(m.get("zh", []), lambda x: ctx.apple(x["url"]), lambda x: x.get("artist") or "")),
         _tile("🎧 英文熱歌", "music.html", thumbs(m.get("en", []), lambda x: ctx.apple(x["url"]), lambda x: x.get("artist") or "")),
-        _tile("🎬 熱門電影", "movies.html", thumbs(mv.get("items", []), lambda x: ctx.apple(x["url"]), lambda x: x.get("genre") or "")),
+        _tile("🎬 熱門電影", "movies.html", thumbs(mv.get("items", []), lambda x: ctx.apple(x["url"]), lambda x: (x.get("genre") or "") + " · Apple TV 租借／購買")),
     ] + [
         _tile("%s %s" % (ic, t), "top10.html#" + k, '<ul class="lst thumbs">%s</ul>' % "".join(
             '<li>%s<div><a href="%s" target="_blank" rel="noopener">%d. %s</a><small>%s</small></div></li>'

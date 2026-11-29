@@ -7,6 +7,8 @@
  "adsense_client": "",
  "ga4_id": "",
  "cf_beacon_token": "",
+ "_google_site_verification說明": "Google Search Console 驗證碼。建議改用「網域」方式在 DNS 加 TXT 記錄驗證（不用改這裡）；若選「網址前置字元 → HTML 標記」，只要貼上 content=\"...\" 引號裡那串字。",
+ "google_site_verification": "",
  "contact_email": "rockliao8888@gmail.com",
  "articles_per_run": 0,
  "ai_market_brief": false,

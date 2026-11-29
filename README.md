@@ -36,7 +36,13 @@
    - `TELEGRAM_BOT_TOKEN`、`TELEGRAM_CHAT_ID`（選填，推播到 Telegram 頻道）
    - `DISCORD_WEBHOOK_URL`（選填）
 5. 到 **Actions → Auto update site → Run workflow**，手動執行一次。完成後網站就上線了，之後會依排程自動更新。
-6. 到 Google Search Console 提交 `sitemap.xml`。
+6. 讓 Google 收錄網站（[Google Search Console](https://search.google.com/search-console)，免費）：
+   1. 新增資源，選「**網域**」，輸入 `yours-news.com`。Google 會給你一筆 TXT 記錄，到中華電信的 DNS 管理介面新增後按「驗證」（DNS 生效可能要幾小時）。這個方式會同時涵蓋 `www` 和沒有 `www` 的網址，不用改程式。
+      - 如果改用「網址前置字元 → HTML 標記」驗證，把 `content="..."` 引號裡那串字填到 `config/site.json` 的 `google_site_verification`，推上 main，網站重建後再按驗證。
+   2. 左側「Sitemap」→ 提交 `sitemap.xml`。
+   3. 用最上方的「網址檢查」輸入首頁 `https://www.yours-news.com/`，按「要求建立索引」。重要的新文章也可以這樣做。
+   - 所有頁面的 canonical 都指向 `https://www.yours-news.com/...`；首頁固定為 `/`（不是 `/index.html`），避免 Google 把同一頁當成兩頁。
+   - 收錄通常需要幾天到幾週；可在 Google 輸入 `site:yours-news.com` 查看進度。
 
 ## 本機測試
 

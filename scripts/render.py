@@ -102,12 +102,25 @@ def ad_slot(ctx):
             '<script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></div>' % e(cid))
 
 
+def abs_url(site, path):
+    """頁面的正式網址（canonical）。index.html 一律寫成資料夾網址：/、/blog/，
+    讓 Google 只收錄一個版本，不會把 / 和 /index.html 當成兩頁。"""
+    base = site["base_url"].rstrip("/")
+    if path == "index.html":
+        return base + "/"
+    if path.endswith("/index.html"):
+        return "%s/%s" % (base, path[:-len("index.html")])
+    return "%s/%s" % (base, path)
+
+
 def page(ctx, path, title, body, desc="", side=""):
     depth = path.count("/")
     pre = "../" * depth
     site = ctx.site
     nav = "".join('<a href="%s%s"%s>%s</a>' % (pre, h, ' class="on"' if h == path else "", t) for h, t in NAV)
     head_extra = ""
+    if site.get("google_site_verification"):  # Google Search Console「HTML 標記」驗證碼
+        head_extra += '<meta name="google-site-verification" content="%s">' % e(site["google_site_verification"])
     if site.get("adsense_client"):
         head_extra += ('<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=%s" '
                        'crossorigin="anonymous"></script>' % e(site["adsense_client"]))
@@ -120,12 +133,12 @@ def page(ctx, path, title, body, desc="", side=""):
                        'window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}'
                        'gtag("js",new Date());gtag("config","%s");</script>' % (g, g))
     full_title = "%s｜%s" % (title, site["name"]) if title != site["name"] else title
-    canonical = site["base_url"].rstrip("/") + "/" + path
+    canonical = abs_url(site, path)
     content = ('<div class="layout"><div>%s</div><aside>%s</aside></div>' % (body, side)) if side else body
     return """<!doctype html><html lang="%(lang)s"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>%(t)s</title>
 <meta name="description" content="%(d)s"><link rel="canonical" href="%(c)s">
-<meta property="og:title" content="%(t)s"><meta property="og:description" content="%(d)s"><meta property="og:type" content="website">
+<meta property="og:title" content="%(t)s"><meta property="og:description" content="%(d)s"><meta property="og:type" content="website"><meta property="og:url" content="%(c)s"><meta property="og:site_name" content="%(name)s">
 <link rel="alternate" type="application/rss+xml" title="RSS" href="%(pre)srss.xml">
 <link rel="stylesheet" href="%(pre)sassets/style.css">%(he)s</head><body>
 <header><div class="wrap"><div class="top"><a class="logo" href="%(pre)sindex.html">📊 <span>%(name)s</span></a>

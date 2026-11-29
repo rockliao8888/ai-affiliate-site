@@ -185,13 +185,21 @@ def write_articles(site, d, products, posts, n):
     return created
 
 
-def write_feeds(ctx, posts):
+NOINDEX_PAGES = {"search.html"}  # 有 noindex 的頁面不放進 sitemap
+
+
+def write_feeds(ctx, posts, pages):
     base = ctx.site["base_url"].rstrip("/")
-    urls = [h for h, _ in R.NAV] + ["about.html", "privacy.html"] + ["blog/%s.html" % p["slug"] for p in posts]
+    today = ctx.now.strftime("%Y-%m-%d")
+    post_dates = {"blog/%s.html" % p["slug"]: p["date"] for p in posts}
+    # 每日更新的榜單頁用今天；文章用發表日期，Google 才知道哪些頁面真的有變動
+    entries = ["<url><loc>%s</loc><lastmod>%s</lastmod></url>"
+               % (e(R.abs_url(ctx.site, u)), e(post_dates.get(u, today)))
+               for u in pages if u not in NOINDEX_PAGES]
     write_text(os.path.join(PUBLIC_DIR, "sitemap.xml"),
-               '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">%s</urlset>'
-               % "".join("<url><loc>%s/%s</loc><lastmod>%s</lastmod></url>" % (base, u, ctx.now.strftime("%Y-%m-%d")) for u in urls))
-    write_text(os.path.join(PUBLIC_DIR, "robots.txt"), "User-agent: *\nAllow: /\nSitemap: %s/sitemap.xml\n" % base)
+               '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n%s\n</urlset>\n'
+               % "\n".join(entries))
+    write_text(os.path.join(PUBLIC_DIR, "robots.txt"), "User-agent: *\nAllow: /\n\nSitemap: %s/sitemap.xml\n" % base)
     items = "".join("<item><title>%s</title><link>%s/blog/%s.html</link><guid>%s/blog/%s.html</guid><description>%s</description><pubDate>%s</pubDate></item>"
                     % (e(p["title"]), base, p["slug"], base, p["slug"], e(p["excerpt"]), e(p["date"])) for p in posts[:30])
     write_text(os.path.join(PUBLIC_DIR, "rss.xml"),
@@ -250,7 +258,7 @@ def main():
         shutil.copytree(img_src, os.path.join(PUBLIC_DIR, "images"), dirs_exist_ok=True)
     if site.get("custom_domain"):  # GitHub Pages 自訂網域
         write_text(os.path.join(PUBLIC_DIR, "CNAME"), site["custom_domain"] + "\n")
-    write_feeds(ctx, posts)
+    write_feeds(ctx, posts, pages)
     print("[build] %d pages -> %s" % (len(pages), PUBLIC_DIR))
 
     base = site["base_url"].rstrip("/")

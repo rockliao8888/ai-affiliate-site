@@ -109,9 +109,13 @@ def deals_status(day):
     today = (date.fromisoformat(day) + timedelta(days=1)).isoformat()
     soon = (date.fromisoformat(day) + timedelta(days=4)).isoformat()
     ds = [x for x in (config("deals.json") or {}).get("deals", []) if x.get("title")]
+    ds += (load_json(os.path.join(ROOT, "data", "latest", "deals_auto.json")) or {}).get("deals", [])
+    log = load_json(os.path.join(ROOT, "data", "latest", "deals_log.json")) or {}
     act = [x for x in ds if (not x.get("start") or x["start"] <= today) and (not x.get("end") or x["end"] >= today)]
     return {"active": len(act), "soon": [x["title"] for x in act if x.get("end") and x["end"] < soon],
-            "expired": [x["title"] for x in ds if x.get("end") == day]}
+            "expired": [x["title"] for x in ds if x.get("end") == day],
+            "removed": log.get("removed", []) if log.get("date") == today else [],
+            "auto": sum(1 for x in act if x.get("auto")), "searched": log.get("searched") if log.get("date") == today else None}
 
 
 def affiliate_status():
@@ -162,11 +166,13 @@ def build_report(site, day_label, cf, cf_err, gh, content, aff, deals=None):
                 % (content["posts"], content["new"], aff["total"], len(aff["todo"]),
                    ("（%s）" % e("、".join(aff["todo"][:6]) + ("…" if len(aff["todo"]) > 6 else ""))) if aff["todo"] else ""))
     if deals is not None:
-        line = "優惠活動：進行中 %d 個，3 天內結束 %d 個，昨天到期 %d 個" % (deals["active"], len(deals["soon"]), len(deals["expired"]))
+        line = "優惠活動：進行中 %d 個（自動搜尋 %d 個），3 天內結束 %d 個" % (deals["active"], deals["auto"], len(deals["soon"]))
+        if deals["searched"] is False:
+            line += "；今天沒有執行自動搜尋（未設定 ANTHROPIC_API_KEY 或搜尋失敗）"
         text += [line]
         html.append("<h3 style='margin:18px 0 6px'>🎁 優惠活動</h3><p>%s%s%s</p>" % (e(line),
                     ("<br>即將結束：%s" % e("、".join(deals["soon"]))) if deals["soon"] else "",
-                    ("<br>昨天到期（可以補新活動了）：%s" % e("、".join(deals["expired"]))) if deals["expired"] else ""))
+                    ("<br>今天自動移除：%s" % e("、".join(deals["removed"]))) if deals["removed"] else ""))
     footer = ("<p style='color:#667085;font-size:12px;margin-top:24px'>統計期間：%s（台灣時間 00:00–24:00）。數據來自 Cloudflare Web Analytics，"
               "只含匯總數字，不含任何訪客個人資料。<br><a href='https://dash.cloudflare.com/?to=/:account/web-analytics'>到 Cloudflare 後台看完整統計</a>"
               "｜<a href='%s'>打開網站</a></p>" % (e(day_label), e(base)))

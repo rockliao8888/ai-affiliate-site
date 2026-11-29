@@ -18,6 +18,7 @@ from html import escape as e
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 import ai  # noqa: E402
+import deals as deals_mod  # noqa: E402
 import fetchers  # noqa: E402
 import render as R  # noqa: E402
 import social  # noqa: E402
@@ -213,7 +214,7 @@ def main():
     new_posts = write_articles(site, d, products, posts, n)
     posts = load_posts()
 
-    deals = (config("deals.json") or {}).get("deals", [])
+    deals = deals_mod.refresh(site, now_tw(), ai.MODEL, do_network=not args.no_fetch)
     ctx = R.Ctx(site, products, now_tw(), deals)
     pages = {
         "index.html": R.home_page(ctx, d, brief, posts),

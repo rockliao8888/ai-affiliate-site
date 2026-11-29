@@ -406,7 +406,8 @@ def _deal_card(ctx, x):
     rel = "sponsored nofollow noopener" if x.get("affiliate") else "noopener"
     when = "%s ～ %s" % (x.get("start") or "即日起", x.get("end") or "售完為止")
     code = ('<p class="mini">優惠碼：<b>%s</b></p>' % e(x["code"])) if x.get("code") else ""
-    return ('<div class="card deal"><div class="dh"><span class="tag">%s</span><span class="left %s">%s</span></div>'
+    auto = ' <span class="tag" title="每日自動搜尋整理，內容以官方公告為準">自動整理</span>' if x.get("auto") else ""
+    return ('<div class="card deal"><div class="dh"><span><span class="tag">%s</span>' + auto + '</span><span class="left %s">%s</span></div>'
             '<h3>%s</h3><p class="mini">%s</p>%s<p class="mini">活動期間：%s</p>'
             '<a class="btn" href="%s" target="_blank" rel="%s">%s →</a></div>'
             % (e(x.get("store") or ""), hot, e(left), e(x["title"]), e(x.get("desc") or ""), code, e(when),
@@ -428,7 +429,7 @@ def deals_page(ctx):
             '.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}.tabs a{padding:4px 12px;border:1px solid var(--line);border-radius:999px;font-size:14px}'
             '.shops{display:flex;gap:8px;flex-wrap:wrap}.shops a{padding:4px 12px;background:var(--card);border:1px solid var(--line);border-radius:8px;font-size:14px}</style>'
             '<h1>優惠活動：食衣住行娛樂</h1><p class="sub">整理各大平台官方公告的優惠、週年慶與特惠活動，依結束日排序，過期自動下架</p>'
-            '<div class="tabs">%s</div>%s<p class="note">活動內容與期間以各商家官方公告為準，本站僅整理連結。標示「推廣連結」的連結為聯盟行銷連結，透過它購買本站可能獲得佣金，不影響您的價格。</p>'
+            '<div class="tabs">%s</div>%s<p class="note">活動內容與期間以各商家官方公告為準，本站僅整理連結。標示「自動整理」的活動由程式每日搜尋官方網站整理，可能有疏漏。標示「推廣連結」的連結為聯盟行銷連結，透過它購買本站可能獲得佣金，不影響您的價格。</p>'
             '<h2>常用購物與旅遊平台</h2><p class="mini">到官網看最新優惠：</p><div class="shops">%s</div>%s'
             % (tabs, "".join(secs), shops, ad_slot(ctx)))
     return page(ctx, "deals.html", "優惠活動：食衣住行娛樂、週年慶特惠", body,

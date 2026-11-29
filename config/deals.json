@@ -1,0 +1,5 @@
+{
+ "_說明": "優惠活動清單。每個活動一個 {...}，用逗號分隔。cat 分類：food（食）、clothing（衣）、home（住）、travel（行）、fun（娛樂）、anniversary（週年慶／大型特惠）。start、end 是活動起訖日（YYYY-MM-DD，end 當天仍顯示，過期自動隱藏；長期活動 end 留空）。url 填官方活動頁或你的聯盟推廣連結，是推廣連結就把 affiliate 設 true。code 是優惠碼（選填）。請只填官方公告的活動，並在活動結束或內容改變時更新。",
+ "_範例": {"title": "雙 12 全站 9 折", "store": "momo購物網", "cat": "anniversary", "start": "2026-12-01", "end": "2026-12-12", "url": "https://www.momoshop.com.tw/", "desc": "指定商品滿千再折百", "code": "", "affiliate": false},
+ "deals": []
+}

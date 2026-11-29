@@ -213,7 +213,8 @@ def main():
     new_posts = write_articles(site, d, products, posts, n)
     posts = load_posts()
 
-    ctx = R.Ctx(site, products, now_tw())
+    deals = (config("deals.json") or {}).get("deals", [])
+    ctx = R.Ctx(site, products, now_tw(), deals)
     pages = {
         "index.html": R.home_page(ctx, d, brief, posts),
         "stocks.html": R.stocks_page(ctx, d, brief),
@@ -223,6 +224,7 @@ def main():
         "books.html": R.books_page(ctx, d),
         "movies.html": R.movies_page(ctx, d),
         "top10.html": R.top10_page(ctx, d),
+        "deals.html": R.deals_page(ctx),
         "apps.html": R.apps_page(ctx, d),
         "health.html": R.health_page(ctx, posts),
         "blog/index.html": R.blog_index(ctx, posts),

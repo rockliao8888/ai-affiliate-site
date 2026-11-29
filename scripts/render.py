@@ -172,13 +172,34 @@ def chip_urls(code):
     return base + "institutional-trading", base + "broker-trading"
 
 
+def pick_reason(p):
+    """入選原因：只描述量化篩選條件，不做買賣判斷。"""
+    return ("殖利率 %.1f%%（門檻 ≥4%%）、本益比 %.1f（門檻 5～18）、股價淨值比 %.2f（門檻 ≤2）、單日成交值 %s 百萬元（門檻 ≥50）"
+            % (p["yield"], p["pe"], p["pb"], "{:,}".format(p["value_m"])))
+
+
 def note_stale(d, key):
     return '<p class="note">⚠️ 今日資料暫時無法取得，顯示上次成功更新的內容。</p>' if d.get("_stale_" + key) else ""
 
 
 # ------------------------------------------------------------- 頁面 ----
+def stock_detail_row(p, notes, news):
+    items = news.get(str(p["code"]), [])
+    news_html = ("<ul style=\"margin:4px 0 0;padding-left:18px\">%s</ul>" % "".join(
+        "<li>%s　%s</li>" % (e(x["date"]), e(x["title"])) for x in items[:3])) if items else "<span>近 30 天沒有重大訊息。</span>"
+    yahoo_news = "https://tw.stock.yahoo.com/quote/%s.TW/news" % quote(str(p["code"]))
+    return ('<tr><td colspan="11" class="mini" style="text-align:left;white-space:normal;padding:4px 6px 12px">'
+            '<details><summary>📋 入選原因與近期公司重大訊息</summary>'
+            '<p style="margin:6px 0"><b>入選原因（量化條件）：</b>%s</p>%s'
+            '<p style="margin:6px 0 0"><b>公司重大訊息（公開資訊觀測站，近 30 天）：</b></p>%s'
+            '<p style="margin:6px 0 0"><a href="%s" target="_blank" rel="noopener">看這檔股票的相關新聞（Yahoo 股市）→</a></p></details></td></tr>'
+            % (e(pick_reason(p)), ('<p style="margin:6px 0">🤖 %s</p>' % e(notes[p["code"]])) if p["code"] in notes else "",
+               news_html, e(yahoo_news)))
+
+
 def stocks_page(ctx, d, brief):
     s = d.get("stocks") or {}
+    news = (d.get("mops") or {}).get("by_code", {})
     notes = {n["code"]: n["note"] for n in (brief or {}).get("stock_notes", [])}
     rows = "".join(
         "<tr><td>%s</td><td><a href=\"%s\" target=\"_blank\" rel=\"noopener\" title=\"在 Yahoo 股市看 K 線圖\">%s</a></td><td>%.2f</td><td>%s</td><td>%.1f%%</td><td>%.1f</td><td>%.2f</td><td>%s</td><td>%.1f</td>"
@@ -187,12 +208,12 @@ def stocks_page(ctx, d, brief):
         % (e(p["code"]), e(kline_url(p["code"])), e(p["name"]), p["close"], _pct(p["chg_pct"]), p["yield"], p["pe"], p["pb"],
            "{:,}".format(p["value_m"]), p["score"], e(kline_url(p["code"])),
            e(chip_urls(p["code"])[0]), e(chip_urls(p["code"])[1]),
-           ('<tr><td colspan="11" class="mini" style="text-align:left;white-space:normal">🤖 %s</td></tr>' % e(notes[p["code"]]))
-           if p["code"] in notes else "")
+           stock_detail_row(p, notes, news))
         for p in s.get("picks", []))
     body = """<h1>AI 量化潛力觀察股</h1><p class="sub">資料日期 %s｜從 %s 檔上市股票中，依「殖利率 ≥4%%、本益比 ≤18、股價淨值比 ≤2、單日成交值 ≥5000 萬」篩選並評分。</p>
 %s<p class="note">此為依公開數據的程式化篩選結果，<b>不是買賣建議</b>。高殖利率可能來自股價下跌或一次性配息，請搭配財報與產業前景自行研究。</p>
-<div class="card tbl"><table><tr><th>代號</th><th>名稱</th><th>收盤</th><th>漲跌</th><th>殖利率</th><th>本益比</th><th>淨值比</th><th>成交值(百萬)</th><th>分數</th><th>K 線圖</th><th>籌碼</th></tr>%s</table></div><p class="mini">點股票名稱或「📈 K 線」會在新分頁開啟 Yahoo 股市的技術分析頁，可切換日／週／月 K 線；「🏦 法人」開啟三大法人（外資、投信、自營商）逐日買賣超，「🐳 主力」開啟買賣超前 15 名券商的主力進出。</p>%s""" % (
+<div class="card tbl"><table><tr><th>代號</th><th>名稱</th><th>收盤</th><th>漲跌</th><th>殖利率</th><th>本益比</th><th>淨值比</th><th>成交值(百萬)</th><th>分數</th><th>K 線圖</th><th>籌碼</th></tr>%s</table></div><p class="mini">點股票名稱或「📈 K 線」會在新分頁開啟 Yahoo 股市的技術分析頁，可切換日／週／月 K 線；「🏦 法人」開啟三大法人（外資、投信、自營商）逐日買賣超，「🐳 主力」開啟買賣超前 15 名券商的主力進出。點「📋 入選原因與近期公司重大訊息」可展開說明。</p>
+<p class="mini">重大訊息來源：臺灣證券交易所 OpenAPI「上市公司每日重大訊息」，依政府資料開放授權條款使用；本站不判斷消息對股價的影響。</p>%s""" % (
         e(s.get("date", "")), s.get("universe", "-"), note_stale(d, "stocks"), rows, ad_slot(ctx))
     if brief:
         body = ('<div class="card"><h3>📌 %s</h3><p>%s</p><ul>%s</ul><p class="mini">%s</p></div>'

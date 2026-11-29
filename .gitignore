@@ -5,3 +5,4 @@ __pycache__/
 # 依資料來源條款不可在公開 repo 轉散布
 data/latest/fx.json
 data/latest/news.json
+data/latest/etf.json

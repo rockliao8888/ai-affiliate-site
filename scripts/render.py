@@ -193,27 +193,22 @@ def stocks_page(ctx, d, brief):
     return page(ctx, "stocks.html", "AI 量化潛力觀察股", body, "每日台股高殖利率、低本益比量化篩選觀察名單", aff_box(ctx, "stocks", 3))
 
 
+ETF_MIS = "https://mis.twse.com.tw/stock/various-areas/etf-price/indicator-disclosure-etf?lang=zhHant"
+
+
 def etf_page(ctx, d, brief):
-    t = d.get("etf") or {}
-
-    def tbl(rows):
-        return '<div class="card tbl"><table><tr><th>代號</th><th>名稱</th><th>市價</th><th>預估淨值</th><th>折溢價</th><th>K 線圖</th></tr>%s</table></div>' % "".join(
-            "<tr><td>%s</td><td><a href=\"%s\" target=\"_blank\" rel=\"noopener\" title=\"在 Yahoo 股市看 K 線圖\">%s</a></td><td>%.2f</td><td>%.2f</td><td>%s</td>"
-            "<td><a href=\"%s\" target=\"_blank\" rel=\"noopener\">📈 K 線</a></td></tr>" % (
-                e(r["code"]), e(kline_url(r["code"])), e((r["name"] or "")[:22]), r["price"], r["nav"], _pct(r["premium"]),
-                e(kline_url(r["code"]))) for r in rows)
-
-    inflow = "".join("<li><b>%s</b> <a href=\"%s\" target=\"_blank\" rel=\"noopener\">%s</a> <small>受益權單位 +%s · <a href=\"%s\" target=\"_blank\" rel=\"noopener\">📈 K 線</a></small></li>" % (
-        e(r["code"]), e(kline_url(r["code"])), e((r["name"] or "")[:18]), "{:,.0f}".format(r["units_chg"]), e(kline_url(r["code"]))) for r in t.get("inflow", []))
-    body = """<h1>ETF 折溢價排行</h1><p class="sub">更新時間 %s｜共 %s 檔｜資料來源：臺灣證券交易所 ETF 預估淨值</p>%s
-%s<h2>🔺 溢價最高（市價 > 淨值，買貴的風險）</h2>%s%s<h2>🔻 折價最深（市價 < 淨值）</h2>%s
-<h2>💰 今日申購（受益權單位增加）前十</h2><div class="card"><ul>%s</ul></div>
-<p class="mini">點 ETF 名稱或「📈 K 線」會在新分頁開啟 Yahoo 股市的技術分析頁，可切換日／週／月 K 線。</p>
-<p class="note">折溢價 =（市價 − 預估淨值）÷ 預估淨值。溢價過高時買進，日後價格回歸淨值可能產生額外損失。</p>""" % (
-        e(t.get("updated", "")), t.get("count", "-"), note_stale(d, "etf"),
-        ('<div class="card"><h3>🤖 AI 解讀</h3><p>%s</p></div>' % e(brief["etf_note"])) if brief else "",
-        tbl(t.get("top_premium", [])), ad_slot(ctx), tbl(t.get("top_discount", [])), inflow)
-    return page(ctx, "etf.html", "ETF 折溢價排行", body, "台股 ETF 每日折溢價排行、申購熱度", aff_box(ctx, "etf", 3))
+    body = """<h1>ETF 折溢價怎麼看</h1><p class="sub">買 ETF 前，先確認市價有沒有偏離淨值太多</p>
+<div class="card"><h3>📊 查詢即時折溢價（證交所官方）</h3>
+<p>證交所「基本市況報導網站」的 ETF 專區，有每檔 ETF 的前一營業日淨值、盤中即時預估淨值與預估折溢價；預估折溢價超過 3%% 會以紅底標示。</p>
+<a class="btn" href="%s" target="_blank" rel="noopener">前往證交所 ETF 淨值揭露專區 →</a></div>
+<h2>什麼是折溢價？</h2><div class="card"><article>
+<p><b>折溢價 =（市價 − 淨值）÷ 淨值。</b>市價是你在交易所買賣的價格，淨值是 ETF 實際持有資產的價值。</p>
+<ul><li><b>溢價</b>：市價高於淨值，等於花比較多錢買到同樣的資產。等價格回到淨值附近時，可能產生額外損失。</li>
+<li><b>折價</b>：市價低於淨值，常見於市場恐慌或流動性較差的 ETF。</li>
+<li>多數時候折溢價很小，因為發行商有申購、買回機制拉近價差；新上市、熱門題材或連結海外市場的 ETF 較容易出現大幅溢價。</li></ul>
+<p>各 ETF 發行投信的官網也會公布盤中預估淨值，可以兩邊對照。</p></article></div>
+<p class="note">本頁為一般說明，不構成投資建議。</p>""" % e(ETF_MIS)
+    return page(ctx, "etf.html", "ETF 折溢價怎麼看", body, "ETF 折溢價說明與證交所即時查詢連結", aff_box(ctx, "etf", 3))
 
 
 def fx_page(ctx, d):
@@ -603,10 +598,7 @@ def home_page(ctx, d, brief, posts):
         slides.append(_slide("g1", "stocks.html", "AI 每日市場觀察", brief["headline"], brief["summary"][:80] + "…"))
     for p in posts[:2]:
         slides.append(_slide("g3", "blog/%s.html" % p["slug"], p.get("label", "專欄"), p["title"], p["excerpt"][:80]))
-    if t.get("top_premium"):
-        x = t["top_premium"][0]
-        slides.append(_slide("g2", "etf.html", "ETF 溢價警示", "%s %s 溢價 %+.2f%%" % (x["code"], x["name"][:14], x["premium"]),
-                             "買在溢價可能多付錢，看今日完整折溢價排行"))
+    slides.append(_slide("g2", "etf.html", "ETF 小提醒", "買 ETF 前先看折溢價", "市價高於淨值時買進，可能多付錢；看證交所即時查詢"))
     if mv.get("items"):
         x = mv["items"][0]
         slides.append(_slide("", ctx.apple(x["url"]), "本週電影冠軍", x["name"], x.get("summary") or x.get("genre", ""),
@@ -626,9 +618,6 @@ def home_page(ctx, d, brief, posts):
     stock_li = '<ul class="lst">%s</ul>' % "".join(
         "<li>%s <a href=\"%s\" target=\"_blank\" rel=\"noopener\">%s</a> <span style=\"float:right\">殖利率 %.1f%%</span><small>本益比 %.1f · 淨值比 %.2f · <a href=\"%s\" target=\"_blank\" rel=\"noopener\">📈 K 線</a></small></li>"
         % (e(x["code"]), e(kline_url(x["code"])), e(x["name"]), x["yield"], x["pe"], x["pb"], e(kline_url(x["code"]))) for x in s.get("picks", [])[:6])
-    etf_li = '<ul class="lst">%s</ul>' % "".join(
-        '<li>%s <a href="%s" target="_blank" rel="noopener">%s</a> <span style="float:right">%s</span></li>' % (e(x["code"]), e(kline_url(x["code"])), e((x["name"] or "")[:12]), _pct(x["premium"]))
-        for x in t.get("top_premium", [])[:4] + t.get("top_discount", [])[:3])
     fx_li = '<ul class="lst">%s</ul>' % "".join(
         '<li>%s %s <span style="float:right">%s</span></li>' % (e(x["cur"]), e(x["name"]), x["twd_per"]) for x in fx.get("rates", [])[:6]) + \
         '<p class="mini"><a href="https://www.exchangerate-api.com" target="_blank" rel="noopener">Rates By Exchange Rate API</a></p>' 
@@ -641,7 +630,8 @@ def home_page(ctx, d, brief, posts):
     tiles = [
         carousel,
         _tile("📈 AI 潛力觀察股", "stocks.html", stock_li),
-        _tile("⚖️ ETF 折溢價", "etf.html", etf_li),
+        _tile("⚖️ ETF 折溢價", "etf.html", '<p class="mini">買 ETF 前，先確認市價有沒有偏離淨值太多。</p>'
+              '<p><a class="btn" href="%s" target="_blank" rel="noopener">證交所即時折溢價 →</a></p>' % e(ETF_MIS)),
         _aff_tile(affs[0], gcls[0]) if affs else "",
         _tile("🎤 華語熱歌", "music.html", thumbs(m.get("zh", []), lambda x: ctx.apple(x["url"]), lambda x: x.get("artist") or "")),
         _tile("🎧 英文熱歌", "music.html", thumbs(m.get("en", []), lambda x: ctx.apple(x["url"]), lambda x: x.get("artist") or "")),

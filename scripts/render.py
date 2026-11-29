@@ -166,6 +166,12 @@ def kline_url(code):
     return "https://tw.stock.yahoo.com/quote/%s.TW/technical-analysis" % quote(str(code))
 
 
+def chip_urls(code):
+    """Yahoo 股市「法人買賣」（三大法人逐日買賣超）與「主力進出」（買賣超前 15 名券商）頁。"""
+    base = "https://tw.stock.yahoo.com/quote/%s.TW/" % quote(str(code))
+    return base + "institutional-trading", base + "broker-trading"
+
+
 def note_stale(d, key):
     return '<p class="note">⚠️ 今日資料暫時無法取得，顯示上次成功更新的內容。</p>' if d.get("_stale_" + key) else ""
 
@@ -176,15 +182,17 @@ def stocks_page(ctx, d, brief):
     notes = {n["code"]: n["note"] for n in (brief or {}).get("stock_notes", [])}
     rows = "".join(
         "<tr><td>%s</td><td><a href=\"%s\" target=\"_blank\" rel=\"noopener\" title=\"在 Yahoo 股市看 K 線圖\">%s</a></td><td>%.2f</td><td>%s</td><td>%.1f%%</td><td>%.1f</td><td>%.2f</td><td>%s</td><td>%.1f</td>"
-        "<td><a href=\"%s\" target=\"_blank\" rel=\"noopener\">📈 K 線</a></td></tr>%s"
+        "<td><a href=\"%s\" target=\"_blank\" rel=\"noopener\">📈 K 線</a></td>"
+        "<td><a href=\"%s\" target=\"_blank\" rel=\"noopener\">🏦 法人</a> <a href=\"%s\" target=\"_blank\" rel=\"noopener\">🐳 主力</a></td></tr>%s"
         % (e(p["code"]), e(kline_url(p["code"])), e(p["name"]), p["close"], _pct(p["chg_pct"]), p["yield"], p["pe"], p["pb"],
            "{:,}".format(p["value_m"]), p["score"], e(kline_url(p["code"])),
-           ('<tr><td colspan="10" class="mini" style="text-align:left;white-space:normal">🤖 %s</td></tr>' % e(notes[p["code"]]))
+           e(chip_urls(p["code"])[0]), e(chip_urls(p["code"])[1]),
+           ('<tr><td colspan="11" class="mini" style="text-align:left;white-space:normal">🤖 %s</td></tr>' % e(notes[p["code"]]))
            if p["code"] in notes else "")
         for p in s.get("picks", []))
     body = """<h1>AI 量化潛力觀察股</h1><p class="sub">資料日期 %s｜從 %s 檔上市股票中，依「殖利率 ≥4%%、本益比 ≤18、股價淨值比 ≤2、單日成交值 ≥5000 萬」篩選並評分。</p>
 %s<p class="note">此為依公開數據的程式化篩選結果，<b>不是買賣建議</b>。高殖利率可能來自股價下跌或一次性配息，請搭配財報與產業前景自行研究。</p>
-<div class="card tbl"><table><tr><th>代號</th><th>名稱</th><th>收盤</th><th>漲跌</th><th>殖利率</th><th>本益比</th><th>淨值比</th><th>成交值(百萬)</th><th>分數</th><th>K 線圖</th></tr>%s</table></div><p class="mini">點股票名稱或「📈 K 線」會在新分頁開啟 Yahoo 股市的技術分析頁，可切換日／週／月 K 線。</p>%s""" % (
+<div class="card tbl"><table><tr><th>代號</th><th>名稱</th><th>收盤</th><th>漲跌</th><th>殖利率</th><th>本益比</th><th>淨值比</th><th>成交值(百萬)</th><th>分數</th><th>K 線圖</th><th>籌碼</th></tr>%s</table></div><p class="mini">點股票名稱或「📈 K 線」會在新分頁開啟 Yahoo 股市的技術分析頁，可切換日／週／月 K 線；「🏦 法人」開啟三大法人（外資、投信、自營商）逐日買賣超，「🐳 主力」開啟買賣超前 15 名券商的主力進出。</p>%s""" % (
         e(s.get("date", "")), s.get("universe", "-"), note_stale(d, "stocks"), rows, ad_slot(ctx))
     if brief:
         body = ('<div class="card"><h3>📌 %s</h3><p>%s</p><ul>%s</ul><p class="mini">%s</p></div>'

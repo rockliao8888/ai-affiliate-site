@@ -219,6 +219,7 @@ def main():
 
     deals = deals_mod.refresh(site, now_tw(), site.get("deals_search_model") or ai.MODEL, do_network=not args.no_fetch)
     ctx = R.Ctx(site, products, now_tw(), deals)
+    ctx.anime = (config("anime.json") or {}).get("items", [])
     pages = {
         "index.html": R.home_page(ctx, d, brief, posts),
         "stocks.html": R.stocks_page(ctx, d, brief),

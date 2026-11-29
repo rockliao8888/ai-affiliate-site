@@ -230,6 +230,7 @@ def main():
         "movies.html": R.movies_page(ctx, d),
         "top10.html": R.top10_page(ctx, d),
         "deals.html": R.deals_page(ctx),
+        "popular.html": R.popular_page(ctx, d),
         "apps.html": R.apps_page(ctx, d),
         "health.html": R.health_page(ctx, posts),
         "blog/index.html": R.blog_index(ctx, posts),

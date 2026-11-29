@@ -2,7 +2,9 @@
 import csv
 import io
 import os
+import urllib.request
 import xml.etree.ElementTree as ET
+from datetime import datetime, timedelta, timezone
 from urllib.parse import quote, urlencode
 
 from util import http_get, http_json, to_float
@@ -193,6 +195,122 @@ def fetch_drama():
     return {"week": week, "items": out}
 
 
+# ------------------------------------------------- 美食・運動・旅遊排行 ----
+def _find_csv_urls(obj):
+    out = []
+    if isinstance(obj, dict):
+        url = obj.get("resourceDownloadUrl")
+        fmt = str(obj.get("resourceFormat") or obj.get("format") or "")
+        if url and ("csv" in fmt.lower() or str(url).lower().split("?")[0].endswith(".csv")):
+            out.append((str(obj.get("resourceDescription") or ""), url))
+        for v in obj.values():
+            out += _find_csv_urls(v)
+    elif isinstance(obj, list):
+        for v in obj:
+            out += _find_csv_urls(v)
+    return out
+
+
+def _num(v):
+    try:
+        return int(float(str(v).replace(",", "").strip() or 0))
+    except ValueError:
+        return 0
+
+
+def parse_spots_csv(raw):
+    """交通部觀光署「歷年國內主要觀光遊憩據點遊客人數月別統計」：取最新年度，依全年遊客人次排序。"""
+    for enc in ("utf-8-sig", "cp950", "big5"):
+        try:
+            text = raw.decode(enc)
+            break
+        except UnicodeDecodeError:
+            continue
+    rows = list(csv.DictReader(io.StringIO(text)))
+    if not rows:
+        return None
+    cols = list(rows[0].keys())
+    pick = lambda *keys: next((c for c in cols if any(k in c for k in keys)), None)  # noqa: E731
+    c_year, c_name, c_sub = pick("年別", "年"), pick("遊憩區", "據點"), pick("細分")
+    c_city, c_type, c_total = pick("縣市"), pick("類型"), pick("合計", "總計")
+    if not (c_year and c_name and c_total):
+        return None
+    year = max(_num(r[c_year]) for r in rows if _num(r[c_year]))
+    groups = {}
+    for r in rows:
+        if _num(r[c_year]) != year or not (r.get(c_name) or "").strip():
+            continue
+        name = r[c_name].strip()
+        g = groups.setdefault(name, {"whole": None, "parts": 0, "city": (r.get(c_city) or "").strip() if c_city else "",
+                                     "type": (r.get(c_type) or "").strip() if c_type else ""})
+        sub = (r.get(c_sub) or "").strip() if c_sub else ""
+        if sub in ("", "-", "－", name):
+            g["whole"] = max(g["whole"] or 0, _num(r[c_total]))
+        else:
+            g["parts"] += _num(r[c_total])
+    items = [{"name": n, "city": g["city"], "type": g["type"], "visitors": g["whole"] if g["whole"] is not None else g["parts"]}
+             for n, g in groups.items()]
+    items = sorted([x for x in items if x["visitors"] > 0], key=lambda x: -x["visitors"])[:10]
+    for i, x in enumerate(items):
+        x["rank"] = i + 1
+        x["url"] = "https://www.google.com/maps/search/?api=1&query=" + quote("%s %s" % (x["city"], x["name"]))
+    return {"year": year + 1911 if year < 1911 else year, "items": items} if items else None
+
+
+def fetch_travel_spots():
+    """觀光署開放資料（政府資料開放授權條款第 1 版，可商用，需標示出處），免金鑰。"""
+    meta = http_json("https://data.gov.tw/api/v2/rest/dataset/8116")
+    urls = _find_csv_urls(meta)
+    if not urls:
+        raise RuntimeError("dataset 8116 has no CSV resource")
+    best = None
+    for _desc, url in urls[:6]:
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; DailyRankBot/1.0)"})
+        with urllib.request.urlopen(req, timeout=60) as r:
+            got = parse_spots_csv(r.read())
+        if got and (not best or got["year"] > best["year"]):
+            best = got
+    return best
+
+
+def _yt_search(q, days=7, n=10):
+    key = os.environ.get("YOUTUBE_API_KEY")
+    if not key:
+        return []
+    after = (datetime.now(timezone.utc) - timedelta(days=days)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    j = http_json("https://www.googleapis.com/youtube/v3/search?" + urlencode({
+        "part": "id", "type": "video", "q": q, "regionCode": "TW", "relevanceLanguage": "zh-Hant",
+        "order": "viewCount", "publishedAfter": after, "maxResults": n, "safeSearch": "strict", "key": key}))
+    ids = [x["id"]["videoId"] for x in j.get("items", []) if x.get("id", {}).get("videoId")]
+    if not ids:
+        return []
+    v = http_json("https://www.googleapis.com/youtube/v3/videos?" + urlencode(
+        {"part": "snippet,statistics", "id": ",".join(ids), "hl": "zh-TW", "key": key}))
+    out = []
+    for x in sorted(v.get("items", []), key=lambda x: -int(x.get("statistics", {}).get("viewCount") or 0)):
+        sn, th = x.get("snippet", {}), x.get("snippet", {}).get("thumbnails", {})
+        out.append({"rank": len(out) + 1, "name": (sn.get("localized") or {}).get("title") or sn.get("title"),
+                    "artist": sn.get("channelTitle", ""), "views": int(x.get("statistics", {}).get("viewCount") or 0),
+                    "img": (th.get("medium") or th.get("default") or {}).get("url", ""),
+                    "url": "https://www.youtube.com/watch?v=" + x.get("id", "")})
+    return out
+
+
+def fetch_lifestyle_videos():
+    """YouTube：美食、旅遊近 7 天最多觀看的台灣影片，運動為台灣運動類發燒影片（需要 YOUTUBE_API_KEY）。"""
+    if not os.environ.get("YOUTUBE_API_KEY"):
+        return None
+    out = {}
+    for k, fn in (("food", lambda: _yt_search("美食")), ("travel", lambda: _yt_search("旅遊 景點")),
+                  ("sports", lambda: _yt("17"))):
+        try:
+            out[k] = fn()
+        except RuntimeError as ex:
+            print("[fetch] lifestyle %s failed: %s" % (k, ex))
+            out[k] = []
+    return out if any(out.values()) else None
+
+
 ALL = {
     "etf": fetch_etf_premium,
     "stocks": fetch_stock_screen,
@@ -203,4 +321,6 @@ ALL = {
     "apps": fetch_apps_podcasts,
     "youtube": fetch_youtube,
     "drama": fetch_drama,
+    "spots": fetch_travel_spots,
+    "lifestyle": fetch_lifestyle_videos,
 }

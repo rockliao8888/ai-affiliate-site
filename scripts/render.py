@@ -6,7 +6,7 @@ from urllib.parse import quote
 
 NAV = [("index.html", "首頁"), ("stocks.html", "潛力觀察股"), ("etf.html", "ETF 折溢價"),
        ("fx.html", "匯率"), ("music.html", "音樂榜"), ("books.html", "暢銷書"),
-       ("movies.html", "電影榜"), ("top10.html", "10大熱門"), ("deals.html", "優惠活動"), ("apps.html", "App/Podcast"),
+       ("movies.html", "電影榜"), ("top10.html", "10大熱門"), ("popular.html", "美食運動旅遊"), ("deals.html", "優惠活動"), ("apps.html", "App/Podcast"),
        ("health.html", "健康小百科"), ("blog/index.html", "專欄")]
 
 CSS = """
@@ -135,7 +135,7 @@ def page(ctx, path, title, body, desc="", side=""):
 <p><b>聯盟行銷揭露：</b>本站部分連結為聯盟行銷連結，您透過連結購買或申辦時，本站可能獲得佣金，不影響您的價格。</p>
 <p><b>投資免責聲明：</b>本站理財資訊由程式自公開資料彙整並由 AI 輔助撰寫，僅供參考與教育用途，不構成任何投資建議或要約；
 投資有風險，請自行判斷並承擔損益。健康內容僅為一般衛教，不能取代專業醫療診斷。</p>
-<p>資料來源：臺灣證券交易所、Apple Marketing Tools RSS、Netflix Top 10、<a href="https://www.exchangerate-api.com" target="_blank" rel="noopener">Rates By Exchange Rate API</a>。最後更新：%(now)s
+<p>資料來源：臺灣證券交易所、Apple Marketing Tools RSS、Netflix Top 10、YouTube、交通部觀光署（政府資料開放授權條款第 1 版）、<a href="https://www.exchangerate-api.com" target="_blank" rel="noopener">Rates By Exchange Rate API</a>。最後更新：%(now)s
 ｜<a href="%(pre)sabout.html">關於與揭露</a>｜<a href="%(pre)sprivacy.html">隱私權政策</a>｜<a href="%(pre)srss.xml">RSS</a></p></div></footer>
 </body></html>""" % {
         "lang": site.get("lang", "zh-Hant"), "t": e(full_title), "d": e(desc or site["tagline"]),
@@ -455,6 +455,42 @@ def deals_page(ctx):
                 "整理美食、服飾、家電、旅遊、娛樂各類優惠與週年慶活動", aff_box(ctx, "home", 2))
 
 
+# ------------------------------------------------- 美食・運動・旅遊排行 ----
+OGDL = ('資料來源：交通部觀光署「歷年國內主要觀光遊憩據點遊客人數月別統計」，依'
+        '<a href="https://data.gov.tw/license" target="_blank" rel="noopener">政府資料開放授權條款－第 1 版</a>使用。')
+
+
+def _yt_card(title, sub, items, empty):
+    return ('<div class="card"><h3>%s</h3><p class="mini">%s</p>%s</div>'
+            % (title, sub, _top_list(items, lambda x: "%s · %s" % (x.get("artist") or "", _views(x.get("views"))))
+               if items else '<p class="mini">%s</p>' % empty))
+
+
+def popular_page(ctx, d):
+    sp, lf = d.get("spots") or {}, d.get("lifestyle") or {}
+    spots = sp.get("items", [])
+    spot_html = ('<ol class="rank">%s</ol>' % "".join(
+        '<li><b>%d</b><div class="t"><div>%s</div><small>%s · %s · 全年 %s 人次</small>'
+        '<div class="mlinks"><a href="%s" target="_blank" rel="noopener">在 Google 地圖查看 →</a></div></div></li>'
+        % (x["rank"], e(x["name"]), e(x.get("city") or ""), e(x.get("type") or ""), "{:,}".format(x["visitors"]), e(x["url"]))
+        for x in spots)) if spots else '<p class="mini">資料準備中。</p>'
+    no_key = "YouTube 排行設定完成後會自動顯示。"
+    body = ('<style>.mlinks{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;margin-top:2px}</style>'
+            '<h1>美食・運動・旅遊熱門排行</h1><p class="sub">每日自動更新｜點標題前往原平台</p>%s'
+            '<div class="grid">'
+            '<div class="card" id="travel"><h3>✈️ 台灣最熱門景點 Top 10</h3><p class="mini">%s 年全年遊客人次，交通部觀光署統計，每年更新</p>%s<p class="mini">%s</p></div>'
+            '%s%s%s</div>%s'
+            '<p class="note">影片排行來自 YouTube 公開資料（美食、旅遊為近 7 天台灣觀看次數最多的影片，運動為 YouTube 台灣運動類發燒影片），'
+            '僅列標題並連結至 YouTube 觀看。目前沒有可合法商用的餐廳人氣資料，因此美食只提供影片排行。</p>'
+            % ("".join(note_stale(d, k) for k in ("spots", "lifestyle")), e(str(sp.get("year") or "")), spot_html, OGDL,
+               _yt_card("🍜 美食熱門影片", "近 7 天台灣觀看次數最多", lf.get("food", []), no_key),
+               _yt_card("⚽ 運動熱門影片", "YouTube 台灣運動類發燒影片", lf.get("sports", []), no_key),
+               _yt_card("🧳 旅遊熱門影片", "近 7 天台灣觀看次數最多", lf.get("travel", []), no_key),
+               ad_slot(ctx)))
+    return page(ctx, "popular.html", "美食・運動・旅遊熱門排行", body,
+                "台灣最熱門景點遊客人次排行，以及美食、運動、旅遊熱門影片", aff_box(ctx, "home", 2))
+
+
 HOME_CSS = """
 .portal{max-width:1480px}
 .shortcuts{display:grid;grid-template-columns:repeat(auto-fill,minmax(86px,1fr));gap:6px;max-width:1000px;margin:0 auto 22px}
@@ -594,6 +630,10 @@ def home_page(ctx, d, brief, posts):
             '<li><a href="%s" target="_blank" rel="%s">%s</a><small>%s · %s</small></li>'
             % (e(x["url"]), "sponsored nofollow noopener" if x.get("affiliate") else "noopener", e(x["title"]),
                e(x.get("store") or ""), e(_deal_left(ctx, x)[0])) for x in active_deals(ctx)[:6])) if active_deals(ctx) else "",
+        _tile("✈️ 熱門景點", "popular.html#travel", '<ul class="lst">%s</ul>' % "".join(
+            '<li><a href="%s" target="_blank" rel="noopener">%d. %s</a><small>%s · %s 人次</small></li>'
+            % (e(x["url"]), x["rank"], e(x["name"]), e(x.get("city") or ""), "{:,}".format(x["visitors"]))
+            for x in (d.get("spots") or {}).get("items", [])[:6])) if (d.get("spots") or {}).get("items") else "",
         _tile("💱 今日匯率", "fx.html", fx_li),
         _aff_tile(affs[2], gcls[2]) if len(affs) > 2 else "",
         _tile("🎙️ 熱門 Podcast", "apps.html", thumbs(ap.get("podcasts", []), lambda x: ctx.apple(x["url"]), lambda x: x.get("artist") or "")),
@@ -601,7 +641,7 @@ def home_page(ctx, d, brief, posts):
         _tile("✍️ 最新專欄", "blog/index.html", post_li),
         _aff_tile(affs[3], gcls[3]) if len(affs) > 3 else "",
     ]
-    tabs = [("index.html", "探索"), ("stocks.html", "財經"), ("etf.html", "ETF"), ("music.html", "音樂"), ("movies.html", "影音"), ("top10.html", "10大熱門"), ("deals.html", "優惠"),
+    tabs = [("index.html", "探索"), ("stocks.html", "財經"), ("etf.html", "ETF"), ("music.html", "音樂"), ("movies.html", "影音"), ("top10.html", "10大熱門"), ("popular.html", "美食運動旅遊"), ("deals.html", "優惠"),
             ("books.html", "閱讀"), ("health.html", "健康"), ("blog/index.html", "專欄")]
     body = ('<style>%s</style><div class="portal">'
             '%s%s'
@@ -790,6 +830,11 @@ def search_index(ctx, d, posts):
     for k, t, ic, desc, items, sub in top10_sets(d):
         for x in items:
             add(x["name"], x["url"], t, "第 %d 名 · %s" % (x["rank"], sub(x)), w=1)
+    for x in (d.get("spots") or {}).get("items", []):
+        add(x["name"], x["url"], "熱門景點", "%s · 全年 %s 人次" % (x.get("city") or "", "{:,}".format(x["visitors"])), w=1)
+    for k, lab in (("food", "美食影片"), ("sports", "運動影片"), ("travel", "旅遊影片")):
+        for x in (d.get("lifestyle") or {}).get(k, []):
+            add(x["name"], x["url"], lab, x.get("artist") or "")
     for x in ctx.anime:
         if x.get("title") and x.get("links"):
             add(x["title"], "top10.html#anime-%s" % x.get("kind", "jp"), "動漫推薦", "%s · %s" % (x.get("alt") or "", x.get("desc") or ""))

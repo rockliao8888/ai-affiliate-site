@@ -265,6 +265,7 @@ def fetch_travel_spots():
         raise RuntimeError("dataset 8116 has no CSV resource")
     best = None
     for _desc, url in urls[:6]:
+        url = quote(url.strip(), safe=":/?&=%#+,;@~")  # 下載網址可能含中文檔名，需轉成 %XX
         req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; DailyRankBot/1.0)"})
         with urllib.request.urlopen(req, timeout=60) as r:
             got = parse_spots_csv(r.read())

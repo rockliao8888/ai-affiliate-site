@@ -6,6 +6,7 @@
  "lang": "zh-Hant-TW",
  "adsense_client": "",
  "ga4_id": "",
+ "contact_email": "",
  "articles_per_run": 2,
  "_shortcuts說明": "首頁捷徑入口。外部網站的 url 請換成你的聯盟追蹤連結（sponsored: true 會標示為贊助連結）；domain 用來自動抓網站圖示，沒有 domain 就顯示 icon 表情符號。",
  "shortcuts": [
@@ -15,7 +16,6 @@
   {"name": "音樂榜", "url": "music.html", "icon": "🎵"},
   {"name": "暢銷書", "url": "books.html", "icon": "📚"},
   {"name": "電影榜", "url": "movies.html", "icon": "🎬"},
-  {"name": "熱門新聞", "url": "news.html", "icon": "📰"},
   {"name": "健康", "url": "health.html", "icon": "🩺"},
   {"name": "蝦皮購物", "url": "https://shopee.tw/", "domain": "shopee.tw", "sponsored": true},
   {"name": "momo", "url": "https://www.momoshop.com.tw/", "domain": "momoshop.com.tw", "sponsored": true},

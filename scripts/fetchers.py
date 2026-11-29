@@ -13,33 +13,6 @@ APPLE = "https://rss.applemarketingtools.com/api/v2/{cc}/{kind}/{chart}/{n}/{typ
 
 
 # ---------------------------------------------------------------- 理財 ----
-def fetch_etf_premium():
-    """證交所 ETF 即時預估折溢價（每 15 秒更新，收盤後為最終值）。"""
-    raw = http_json("https://mis.twse.com.tw/stock/data/all_etf.txt")
-    rows = []
-    for grp in raw.get("a1", []):
-        for m in grp.get("msgArray", []) or []:
-            prem, price, nav = to_float(m.get("g")), to_float(m.get("e")), to_float(m.get("f"))
-            if prem is None or not price or not nav:
-                continue
-            rows.append({
-                "code": m.get("a"), "name": m.get("b"), "price": price, "nav": nav,
-                "premium": prem, "prev_nav": to_float(m.get("h")),
-                "units": to_float(m.get("c")), "units_chg": to_float(m.get("d")),
-                "time": "%s %s" % (m.get("i", ""), m.get("j", "")),
-            })
-    if not rows:
-        return None
-    rows.sort(key=lambda r: r["premium"], reverse=True)
-    return {
-        "updated": rows[0]["time"],
-        "count": len(rows),
-        "top_premium": rows[:20],
-        "top_discount": sorted(rows, key=lambda r: r["premium"])[:20],
-        "inflow": sorted([r for r in rows if r["units_chg"]], key=lambda r: -(r["units_chg"] or 0))[:10],
-    }
-
-
 def fetch_stock_screen():
     """量化篩選：高殖利率 + 合理本益比 + 低股價淨值比 + 足夠成交值。"""
     val = http_json("https://openapi.twse.com.tw/v1/exchangeReport/BWIBBU_ALL")
@@ -318,7 +291,6 @@ def fetch_lifestyle_videos():
 
 
 ALL = {
-    "etf": fetch_etf_premium,
     "stocks": fetch_stock_screen,
     "fx": fetch_fx,
     "music": fetch_music,

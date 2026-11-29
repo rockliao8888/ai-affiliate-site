@@ -109,6 +109,9 @@ def page(ctx, path, title, body, desc="", side=""):
     if site.get("adsense_client"):
         head_extra += ('<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=%s" '
                        'crossorigin="anonymous"></script>' % e(site["adsense_client"]))
+    if site.get("cf_beacon_token"):  # Cloudflare Web Analytics：不用 cookie、不追蹤個人
+        head_extra += ("<script defer src=\"https://static.cloudflareinsights.com/beacon.min.js\" "
+                       "data-cf-beacon='{\"token\": \"%s\"}'></script>" % e(site["cf_beacon_token"]))
     if site.get("ga4_id"):
         g = e(site["ga4_id"])
         head_extra += ('<script async src="https://www.googletagmanager.com/gtag/js?id=%s"></script><script>'
@@ -713,6 +716,8 @@ def search_page(ctx):
 def privacy_page(ctx):
     site = ctx.site
     extra = []
+    if site.get("cf_beacon_token"):
+        extra.append("<li>Cloudflare Web Analytics：統計各頁瀏覽次數、來源網站、國家與裝置類型等匯總數據。它不使用 Cookie 或瀏覽器儲存，也不會追蹤或辨識個人，詳見 <a href=\"https://www.cloudflare.com/privacypolicy/\" target=\"_blank\" rel=\"noopener\">Cloudflare 隱私權政策</a>。</li>")
     if site.get("ga4_id"):
         extra.append("<li>Google Analytics：統計瀏覽量與點擊，會使用 Cookie。可參考 <a href=\"https://policies.google.com/technologies/partner-sites\" target=\"_blank\" rel=\"noopener\">Google 如何使用合作夥伴網站的資訊</a>。</li>")
     if site.get("adsense_client"):

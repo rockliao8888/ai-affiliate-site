@@ -161,7 +161,7 @@ def _rank_list(items, link_fn, sub_fn, limit=25):
 
 
 def kline_url(code):
-    """Yahoo 股市技術分析頁（含日／週／月 K 線圖）。觀察股皆為上市股票，代號加 .TW。"""
+    """Yahoo 股市技術分析頁（含日／週／月 K 線圖）。代號加 .TW；上櫃的 ETF（例如債券 ETF）Yahoo 會自動導到 .TWO。"""
     return "https://tw.stock.yahoo.com/quote/%s.TW/technical-analysis" % quote(str(code))
 
 
@@ -196,15 +196,18 @@ def etf_page(ctx, d, brief):
     t = d.get("etf") or {}
 
     def tbl(rows):
-        return '<div class="card tbl"><table><tr><th>代號</th><th>名稱</th><th>市價</th><th>預估淨值</th><th>折溢價</th></tr>%s</table></div>' % "".join(
-            "<tr><td>%s</td><td>%s</td><td>%.2f</td><td>%.2f</td><td>%s</td></tr>" % (
-                e(r["code"]), e((r["name"] or "")[:22]), r["price"], r["nav"], _pct(r["premium"])) for r in rows)
+        return '<div class="card tbl"><table><tr><th>代號</th><th>名稱</th><th>市價</th><th>預估淨值</th><th>折溢價</th><th>K 線圖</th></tr>%s</table></div>' % "".join(
+            "<tr><td>%s</td><td><a href=\"%s\" target=\"_blank\" rel=\"noopener\" title=\"在 Yahoo 股市看 K 線圖\">%s</a></td><td>%.2f</td><td>%.2f</td><td>%s</td>"
+            "<td><a href=\"%s\" target=\"_blank\" rel=\"noopener\">📈 K 線</a></td></tr>" % (
+                e(r["code"]), e(kline_url(r["code"])), e((r["name"] or "")[:22]), r["price"], r["nav"], _pct(r["premium"]),
+                e(kline_url(r["code"]))) for r in rows)
 
-    inflow = "".join("<li><b>%s</b> %s <small>受益權單位 +%s</small></li>" % (
-        e(r["code"]), e((r["name"] or "")[:18]), "{:,.0f}".format(r["units_chg"])) for r in t.get("inflow", []))
+    inflow = "".join("<li><b>%s</b> <a href=\"%s\" target=\"_blank\" rel=\"noopener\">%s</a> <small>受益權單位 +%s · <a href=\"%s\" target=\"_blank\" rel=\"noopener\">📈 K 線</a></small></li>" % (
+        e(r["code"]), e(kline_url(r["code"])), e((r["name"] or "")[:18]), "{:,.0f}".format(r["units_chg"]), e(kline_url(r["code"]))) for r in t.get("inflow", []))
     body = """<h1>ETF 折溢價排行</h1><p class="sub">更新時間 %s｜共 %s 檔｜資料來源：臺灣證券交易所 ETF 預估淨值</p>%s
 %s<h2>🔺 溢價最高（市價 > 淨值，買貴的風險）</h2>%s%s<h2>🔻 折價最深（市價 < 淨值）</h2>%s
 <h2>💰 今日申購（受益權單位增加）前十</h2><div class="card"><ul>%s</ul></div>
+<p class="mini">點 ETF 名稱或「📈 K 線」會在新分頁開啟 Yahoo 股市的技術分析頁，可切換日／週／月 K 線。</p>
 <p class="note">折溢價 =（市價 − 預估淨值）÷ 預估淨值。溢價過高時買進，日後價格回歸淨值可能產生額外損失。</p>""" % (
         e(t.get("updated", "")), t.get("count", "-"), note_stale(d, "etf"),
         ('<div class="card"><h3>🤖 AI 解讀</h3><p>%s</p></div>' % e(brief["etf_note"])) if brief else "",
@@ -603,7 +606,7 @@ def home_page(ctx, d, brief, posts):
         "<li>%s <a href=\"%s\" target=\"_blank\" rel=\"noopener\">%s</a> <span style=\"float:right\">殖利率 %.1f%%</span><small>本益比 %.1f · 淨值比 %.2f · <a href=\"%s\" target=\"_blank\" rel=\"noopener\">📈 K 線</a></small></li>"
         % (e(x["code"]), e(kline_url(x["code"])), e(x["name"]), x["yield"], x["pe"], x["pb"], e(kline_url(x["code"]))) for x in s.get("picks", [])[:6])
     etf_li = '<ul class="lst">%s</ul>' % "".join(
-        '<li>%s %s <span style="float:right">%s</span></li>' % (e(x["code"]), e((x["name"] or "")[:12]), _pct(x["premium"]))
+        '<li>%s <a href="%s" target="_blank" rel="noopener">%s</a> <span style="float:right">%s</span></li>' % (e(x["code"]), e(kline_url(x["code"])), e((x["name"] or "")[:12]), _pct(x["premium"]))
         for x in t.get("top_premium", [])[:4] + t.get("top_discount", [])[:3])
     fx_li = '<ul class="lst">%s</ul>' % "".join(
         '<li>%s %s <span style="float:right">%s</span></li>' % (e(x["cur"]), e(x["name"]), x["twd_per"]) for x in fx.get("rates", [])[:6]) + \
@@ -817,7 +820,7 @@ def search_index(ctx, d, posts):
                 continue
             seen.add(x["code"])
             sub = "折溢價 %+.2f%%" % x["premium"] if x.get("premium") is not None else lab
-            add("%s %s" % (x["code"], x.get("name") or ""), "etf.html", "ETF", sub, w=1)
+            add("%s %s" % (x["code"], x.get("name") or ""), kline_url(x["code"]), "ETF（K 線圖）", sub, w=1)
     for x in (d.get("fx") or {}).get("rates", []):
         add("%s %s 匯率" % (x["name"], x["cur"]), "fx.html", "匯率", "1 %s ≈ %s 新台幣" % (x["cur"], x["twd_per"]))
     m = d.get("music") or {}

@@ -479,9 +479,9 @@ def popular_page(ctx, d):
     sp, lf = d.get("spots") or {}, d.get("lifestyle") or {}
     spots = sp.get("items", [])
     spot_html = ('<ol class="rank">%s</ol>' % "".join(
-        '<li><b>%d</b><div class="t"><div>%s</div><small>%s · %s · 全年 %s 人次</small>'
+        '<li><b>%d</b><div class="t"><div>%s</div><small>%s · 全年 %s 人次</small>'
         '<div class="mlinks"><a href="%s" target="_blank" rel="noopener">在 Google 地圖查看 →</a></div></div></li>'
-        % (x["rank"], e(x["name"]), e(x.get("city") or ""), e(x.get("type") or ""), "{:,}".format(x["visitors"]), e(x["url"]))
+        % (x["rank"], e(x["name"]), e(x.get("city") or ""), "{:,}".format(x["visitors"]), e(x["url"]))
         for x in spots)) if spots else '<p class="mini">資料準備中。</p>'
     no_key = "YouTube 排行設定完成後會自動顯示。"
     body = ('<style>.mlinks{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;margin-top:2px}</style>'

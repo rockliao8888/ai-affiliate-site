@@ -39,6 +39,11 @@ def gather(do_fetch):
                 print("[fetch] %-7s ok" % key if val else "[fetch] %-7s empty" % key)
             except Exception as ex:  # noqa: BLE001
                 print("[fetch] %-7s FAILED: %s" % (key, ex))
+        if val and key == "stocks":
+            old = load_json(path) or {}
+            if str(val.get("date", "")) < str(old.get("date", "")):
+                print("[fetch] stocks 取得的資料 %s 比快照 %s 舊，保留快照" % (val.get("date"), old.get("date")))
+                val = None
         if val:
             save_json(path, val)
         else:

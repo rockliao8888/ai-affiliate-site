@@ -16,7 +16,14 @@ APPLE = "https://rss.applemarketingtools.com/api/v2/{cc}/{kind}/{chart}/{n}/{typ
 def fetch_stock_screen():
     """量化篩選：高殖利率 + 合理本益比 + 低股價淨值比 + 足夠成交值。"""
     val = http_json("https://openapi.twse.com.tw/v1/exchangeReport/BWIBBU_ALL")
-    day = {d["Code"]: d for d in http_json("https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL")}
+    day_rows = http_json("https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL")
+    day = {d["Code"]: d for d in day_rows}
+    # 兩份資料證交所更新時間不同；日期對不上時不要混用（收盤價和殖利率會是不同天的），改用上次快照
+    vdate = roc_to_iso((val[0] if val else {}).get("Date", ""))
+    ddate = roc_to_iso((day_rows[0] if day_rows else {}).get("Date", ""))
+    if vdate and ddate and vdate != ddate:
+        print("[stocks] 本益比資料 %s 與收盤資料 %s 日期不同，等下次更新" % (vdate, ddate))
+        return None
     picks = []
     for v in val:
         code = v.get("Code", "")
@@ -41,8 +48,9 @@ def fetch_stock_screen():
     picks.sort(key=lambda r: -r["score"])
     if not picks:
         return None
-    date = val[0].get("Date", "")
-    return {"date": roc_to_iso(date), "picks": picks[:20], "universe": len(val)}
+    from util import now_tw
+    return {"date": vdate, "picks": picks[:20], "universe": len(val),
+            "fetched_at": now_tw().strftime("%Y-%m-%d %H:%M")}
 
 
 def fetch_fx():

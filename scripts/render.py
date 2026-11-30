@@ -242,11 +242,11 @@ def stocks_page(ctx, d, brief):
            e(chip_urls(p["code"])[0]), e(chip_urls(p["code"])[1]),
            stock_detail_row(p, notes, news))
         for p in s.get("picks", []))
-    body = """<h1>AI 量化潛力觀察股</h1><p class="sub">資料日期 %s｜從 %s 檔上市股票中，依「殖利率 ≥4%%、本益比 ≤18、股價淨值比 ≤2、單日成交值 ≥5000 萬」篩選並評分。</p>
+    body = """<h1>AI 量化潛力觀察股</h1><p class="sub">資料日期 %s（收盤後更新%s）｜從 %s 檔上市股票中，依「殖利率 ≥4%%、本益比 ≤18、股價淨值比 ≤2、單日成交值 ≥5000 萬」篩選並評分。</p>
 %s<p class="note">此為依公開數據的程式化篩選結果，<b>不是買賣建議</b>。高殖利率可能來自股價下跌或一次性配息，請搭配財報與產業前景自行研究。</p>
 <div class="card tbl"><table><tr><th>代號</th><th>名稱</th><th>收盤</th><th>漲跌</th><th>殖利率</th><th>本益比</th><th>淨值比</th><th>成交值(百萬)</th><th>分數</th><th>K 線圖</th><th>籌碼</th></tr>%s</table></div><p class="mini">點股票名稱或「📈 K 線」會在新分頁開啟 Yahoo 股市的技術分析頁，可切換日／週／月 K 線；「🏦 法人」開啟三大法人（外資、投信、自營商）逐日買賣超，「🐳 主力」開啟買賣超前 15 名券商的主力進出。點「📋 入選原因與近期公司重大訊息」可展開說明。</p>
 <p class="mini">重大訊息來源：臺灣證券交易所 OpenAPI「上市公司每日重大訊息」，依政府資料開放授權條款使用；本站不判斷消息對股價的影響。</p>%s""" % (
-        e(s.get("date", "")), s.get("universe", "-"), note_stale(d, "stocks"), rows, ad_slot(ctx))
+        e(s.get("date", "")), ("，本站更新於 " + e(s["fetched_at"])) if s.get("fetched_at") else "", s.get("universe", "-"), note_stale(d, "stocks"), rows, ad_slot(ctx))
     if brief:
         body = ('<div class="card"><h3>📌 %s</h3><p>%s</p><ul>%s</ul><p class="mini">%s</p></div>'
                 % (e(brief["headline"]), e(brief["summary"]), "".join("<li>%s</li>" % e(b) for b in brief["bullets"]),

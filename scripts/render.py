@@ -1,5 +1,6 @@
 """HTML 版型與各頁面產生（純字串模板，無外部相依）。"""
 import hashlib
+import json
 import re
 from html import escape as e
 from urllib.parse import quote
@@ -112,6 +113,19 @@ def ad_slot(ctx):
             '<script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></div>' % e(cid))
 
 
+def site_brand(site):
+    en = site.get("brand_en")
+    return "%s %s" % (site["name"], en) if en else site["name"]
+
+
+def page_url(site, path):
+    """正式網址：index.html 一律寫成資料夾網址（/、/blog/），避免首頁被當成兩個網址。"""
+    base = site["base_url"].rstrip("/") + "/"
+    if path == "index.html" or path.endswith("/index.html"):
+        path = path[:-len("index.html")]
+    return base + path
+
+
 def page(ctx, path, title, body, desc="", side=""):
     depth = path.count("/")
     pre = "../" * depth
@@ -129,13 +143,22 @@ def page(ctx, path, title, body, desc="", side=""):
         head_extra += ('<script async src="https://www.googletagmanager.com/gtag/js?id=%s"></script><script>'
                        'window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}'
                        'gtag("js",new Date());gtag("config","%s");</script>' % (g, g))
-    full_title = "%s｜%s" % (title, site["name"]) if title != site["name"] else title
-    canonical = site["base_url"].rstrip("/") + "/" + path
+    brand = site_brand(site)  # 例如「每日榜單研究所 Yours News」，讓搜尋網站英文名稱也找得到
+    full_title = "%s｜%s" % (title, brand) if title != site["name"] else "%s｜%s" % (brand, site["tagline"])
+    canonical = page_url(site, path)
+    if path == "index.html":  # 首頁：告訴 Google 網站名稱與站內搜尋
+        head_extra += '<script type="application/ld+json">%s</script>' % json.dumps({
+            "@context": "https://schema.org", "@type": "WebSite", "name": site["name"],
+            "alternateName": [x for x in (site.get("brand_en"), site.get("custom_domain")) if x],
+            "url": canonical, "inLanguage": site.get("lang", "zh-Hant-TW"),
+            "potentialAction": {"@type": "SearchAction", "target": canonical + "search.html?q={search_term_string}",
+                                "query-input": "required name=search_term_string"}}, ensure_ascii=False).replace("</", "<\\/")
     content = ('<div class="layout"><div>%s</div><aside>%s</aside></div>' % (body, side)) if side else body
     return """<!doctype html><html lang="%(lang)s"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>%(t)s</title>
 <meta name="description" content="%(d)s"><link rel="canonical" href="%(c)s">
 <meta property="og:title" content="%(t)s"><meta property="og:description" content="%(d)s"><meta property="og:type" content="website">
+<meta property="og:url" content="%(c)s"><meta property="og:site_name" content="%(brand)s"><meta name="application-name" content="%(brand)s">
 <link rel="alternate" type="application/rss+xml" title="RSS" href="%(pre)srss.xml">
 <link rel="stylesheet" href="%(pre)sassets/style.css">%(he)s</head><body>
 <header><div class="wrap"><div class="top"><a class="logo" href="%(pre)sindex.html">📊 <span>%(name)s</span></a>
@@ -149,7 +172,7 @@ def page(ctx, path, title, body, desc="", side=""):
 ｜<a href="%(pre)sabout.html">關於與揭露</a>｜<a href="%(pre)sprivacy.html">隱私權政策</a>｜<a href="%(pre)srss.xml">RSS</a></p></div></footer>
 </body></html>""" % {
         "lang": site.get("lang", "zh-Hant"), "t": e(full_title), "d": e(desc or site["tagline"]),
-        "c": e(canonical), "pre": pre, "he": head_extra, "name": e(site["name"]), "tag": e(site["tagline"]),
+        "c": e(canonical), "pre": pre, "he": head_extra, "name": e(site["name"]), "tag": e(site["tagline"]), "brand": e(brand),
         "nav": nav, "content": content, "now": ctx.now.strftime("%Y-%m-%d %H:%M"),
     }
 

@@ -190,13 +190,13 @@ def write_feeds(ctx, posts):
     urls = [h for h, _ in R.NAV] + ["about.html", "privacy.html"] + ["blog/%s.html" % p["slug"] for p in posts]
     write_text(os.path.join(PUBLIC_DIR, "sitemap.xml"),
                '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">%s</urlset>'
-               % "".join("<url><loc>%s/%s</loc><lastmod>%s</lastmod></url>" % (base, u, ctx.now.strftime("%Y-%m-%d")) for u in urls))
+               % "".join("<url><loc>%s</loc><lastmod>%s</lastmod></url>" % (e(R.page_url(ctx.site, u)), ctx.now.strftime("%Y-%m-%d")) for u in urls))
     write_text(os.path.join(PUBLIC_DIR, "robots.txt"), "User-agent: *\nAllow: /\nSitemap: %s/sitemap.xml\n" % base)
     items = "".join("<item><title>%s</title><link>%s/blog/%s.html</link><guid>%s/blog/%s.html</guid><description>%s</description><pubDate>%s</pubDate></item>"
                     % (e(p["title"]), base, p["slug"], base, p["slug"], e(p["excerpt"]), e(p["date"])) for p in posts[:30])
     write_text(os.path.join(PUBLIC_DIR, "rss.xml"),
                '<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>%s</title><link>%s</link><description>%s</description>%s</channel></rss>'
-               % (e(ctx.site["name"]), base, e(ctx.site["tagline"]), items))
+               % (e(R.site_brand(ctx.site)), base + "/", e(ctx.site["tagline"]), items))
 
 
 def main():

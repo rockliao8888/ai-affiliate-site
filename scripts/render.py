@@ -42,7 +42,8 @@ th:first-child,td:first-child,th:nth-child(2),td:nth-child(2){text-align:left}th
 .tag{font-size:12px;color:var(--mute);border:1px solid var(--line);padding:1px 8px;border-radius:999px}
 .note{background:var(--warn);border-radius:10px;padding:10px 14px;font-size:13px;color:var(--mute);margin:16px 0}
 .ad{min-height:90px;margin:16px 0}.mini{font-size:13px;color:var(--mute)}
-footer{border-top:1px solid var(--line);padding:24px 0;color:var(--mute);font-size:13px;background:var(--card)}
+.visits{position:fixed;right:10px;bottom:10px;z-index:50;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:3px 10px;font-size:12px;color:var(--mute);box-shadow:0 1px 4px rgba(0,0,0,.08);pointer-events:auto}.visits b{color:var(--ink)}
+footer{border-top:1px solid var(--line);padding:24px 0 48px;color:var(--mute);font-size:13px;background:var(--card)}
 article p{margin:0 0 14px}article ul{padding-left:20px}.tabs a{margin-right:12px}
 .hotchips{max-width:760px;margin:-10px auto 16px;font-size:13px;color:var(--mute);display:flex;flex-wrap:wrap;gap:6px;justify-content:center;align-items:center}
 .hotchips a{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:2px 10px;color:var(--ink)}
@@ -62,6 +63,7 @@ class Ctx(object):
         self.deals = deals or []
         self.anime = []
         self.health_links = []
+        self.visits = None
         self.aff = site.get("affiliate", {})
 
     # ---- 聯盟連結 ----
@@ -169,13 +171,22 @@ def page(ctx, path, title, body, desc="", side=""):
 <p><b>投資免責聲明：</b>本站理財資訊由程式自公開資料彙整並由 AI 輔助撰寫，僅供參考與教育用途，不構成任何投資建議或要約；
 投資有風險，請自行判斷並承擔損益。健康內容僅為一般衛教，不能取代專業醫療診斷。</p>
 <p>資料來源：臺灣證券交易所、Apple Marketing Tools RSS、中文維基百科（CC BY-SA 4.0）、Netflix Top 10、YouTube、交通部觀光署（政府資料開放授權條款第 1 版）、<a href="https://www.exchangerate-api.com" target="_blank" rel="noopener">Rates By Exchange Rate API</a>。最後更新：%(now)s
-｜© %(brand)s｜<a href="%(pre)sabout.html">關於與揭露</a>｜<a href="%(pre)sprivacy.html">隱私權政策</a>｜<a href="%(pre)srss.xml">RSS</a></p></div></footer>
+｜© %(brand)s｜<a href="%(pre)sabout.html">關於與揭露</a>｜<a href="%(pre)sprivacy.html">隱私權政策</a>｜<a href="%(pre)srss.xml">RSS</a></p></div></footer>%(visits)s
 </body></html>""" % {
         "lang": site.get("lang", "zh-Hant"), "t": e(full_title), "d": e(desc or site["tagline"]),
         "c": e(canonical), "pre": pre, "he": head_extra, "name": e(site["name"]), "tag": e(site["tagline"]), "brand": e(brand),
         "en_logo": (' <small style="font-weight:700;color:var(--mute)">%s</small>' % e(site["brand_en"])) if site.get("brand_en") else "",
-        "nav": nav, "content": content, "now": ctx.now.strftime("%Y-%m-%d %H:%M"),
+        "nav": nav, "content": content, "now": ctx.now.strftime("%Y-%m-%d %H:%M"), "visits": visits_badge(ctx.visits),
     }
+
+
+def visits_badge(v):
+    """畫面右下角的累計瀏覽人次。數字在每次網站更新時重新計算，不是即時的。"""
+    if not v or not v.get("total"):
+        return ""
+    tip = "自 %s 起累計，%s 更新。資料來源：Cloudflare Web Analytics，只統計次數，不含任何訪客個人資料。" % (
+        v.get("since", ""), v.get("updated", ""))
+    return '<div class="visits" title="%s">👀 累計瀏覽 <b>%s</b> 人次</div>' % (e(tip), "{:,}".format(int(v["total"])))
 
 
 def _pct(v):
@@ -1050,7 +1061,7 @@ def privacy_page(ctx):
     site = ctx.site
     extra = []
     if site.get("cf_beacon_token"):
-        extra.append("<li>Cloudflare Web Analytics：統計各頁瀏覽次數、來源網站、國家與裝置類型等匯總數據。它不使用 Cookie 或瀏覽器儲存，也不會追蹤或辨識個人，詳見 <a href=\"https://www.cloudflare.com/privacypolicy/\" target=\"_blank\" rel=\"noopener\">Cloudflare 隱私權政策</a>。</li>")
+        extra.append("<li>Cloudflare Web Analytics：統計各頁瀏覽次數、來源網站、國家與裝置類型等匯總數據。它不使用 Cookie 或瀏覽器儲存，也不會追蹤或辨識個人，詳見 <a href=\"https://www.cloudflare.com/privacypolicy/\" target=\"_blank\" rel=\"noopener\">Cloudflare 隱私權政策</a>。畫面右下角的「累計瀏覽人次」就是用這份匯總數字加總而來。</li>")
     if site.get("ga4_id"):
         extra.append("<li>Google Analytics：統計瀏覽量與點擊，會使用 Cookie。可參考 <a href=\"https://policies.google.com/technologies/partner-sites\" target=\"_blank\" rel=\"noopener\">Google 如何使用合作夥伴網站的資訊</a>。</li>")
     if site.get("adsense_client"):

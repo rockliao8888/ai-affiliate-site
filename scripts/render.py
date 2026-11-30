@@ -204,6 +204,38 @@ def chip_urls(code):
     return base + "institutional-trading", base + "broker-trading"
 
 
+def close_badge(date, now):
+    """盤面數值標註：資料日期是今天 → 已更新；否則 → 昨日收盤價。週末時週五的資料就是最新收盤。
+    頁面是靜態產生的，另附一小段 JS 在瀏覽器端依當下台灣日期重新判斷，跨日也不會標錯。"""
+    from datetime import date as _d, timedelta as _td
+    try:
+        dd = _d.fromisoformat(str(date))
+    except ValueError:
+        return ""
+    today = now.date()
+    last_trading = today
+    while last_trading.weekday() >= 5:
+        last_trading -= _td(days=1)
+    md = "%d/%d" % (dd.month, dd.day)
+    if dd == today:
+        txt, cls = "✅ 已更新（今日收盤價）", "upd"
+    elif dd == last_trading and today.weekday() >= 5:
+        txt, cls = "✅ 已更新（最新收盤價 %s）" % md, "upd"
+    else:
+        txt, cls = "⏳ 昨日收盤價（%s）" % md, "old"
+    return ('<span class="cbadge %s" data-date="%s" style="display:inline-block;padding:1px 8px;border-radius:10px;font-size:.85em;'
+            'font-weight:600;background:%s;color:#fff">%s</span>' % (cls, e(str(date)), "#2e7d32" if cls == "upd" else "#e08600", e(txt)))
+
+
+CLOSE_BADGE_JS = ("<script>(function(){var n=new Date(Date.now()+288e5),t=new Date(Date.UTC(n.getUTCFullYear(),n.getUTCMonth(),n.getUTCDate())),"
+                  "l=new Date(t);while(l.getUTCDay()%6===0)l.setUTCDate(l.getUTCDate()-1);"
+                  "document.querySelectorAll('.cbadge[data-date]').forEach(function(b){var p=b.dataset.date.split('-');if(p.length<3)return;"
+                  "var d=new Date(Date.UTC(+p[0],p[1]-1,+p[2])),md=(+p[1])+'/'+(+p[2]),up=true,x;"
+                  "if(+d===+t)x='\\u2705 已更新（今日收盤價）';else if(+d===+l&&t.getUTCDay()%6===0)x='\\u2705 已更新（最新收盤價 '+md+'）';"
+                  "else{x='\\u23f3 昨日收盤價（'+md+'）';up=false}"
+                  "b.textContent=x;b.style.background=up?'#2e7d32':'#e08600'})})()</script>")
+
+
 def pick_reason(p):
     """入選原因：只描述量化篩選條件，不做買賣判斷。"""
     return ("殖利率 %.1f%%（門檻 ≥4%%）、本益比 %.1f（門檻 5～18）、股價淨值比 %.2f（門檻 ≤2）、單日成交值 %s 百萬元（門檻 ≥50）"
@@ -242,11 +274,11 @@ def stocks_page(ctx, d, brief):
            e(chip_urls(p["code"])[0]), e(chip_urls(p["code"])[1]),
            stock_detail_row(p, notes, news))
         for p in s.get("picks", []))
-    body = """<h1>AI 量化潛力觀察股</h1><p class="sub">資料日期 %s（證交所開放資料通常於收盤當晚或隔日早上更新%s）｜從 %s 檔上市股票中，依「殖利率 ≥4%%、本益比 ≤18、股價淨值比 ≤2、單日成交值 ≥5000 萬」篩選並評分。</p>
+    body = """<h1>AI 量化潛力觀察股</h1><p class="sub">%s 資料日期 %s（證交所開放資料通常於收盤當晚或隔日早上更新%s）｜從 %s 檔上市股票中，依「殖利率 ≥4%%、本益比 ≤18、股價淨值比 ≤2、單日成交值 ≥5000 萬」篩選並評分。</p>
 %s<p class="note">此為依公開數據的程式化篩選結果，<b>不是買賣建議</b>。高殖利率可能來自股價下跌或一次性配息，請搭配財報與產業前景自行研究。</p>
-<div class="card tbl"><table><tr><th>代號</th><th>名稱</th><th>收盤</th><th>漲跌</th><th>殖利率</th><th>本益比</th><th>淨值比</th><th>成交值(百萬)</th><th>分數</th><th>K 線圖</th><th>籌碼</th></tr>%s</table></div><p class="mini">點股票名稱或「📈 K 線」會在新分頁開啟 Yahoo 股市的技術分析頁，可切換日／週／月 K 線；「🏦 法人」開啟三大法人（外資、投信、自營商）逐日買賣超，「🐳 主力」開啟買賣超前 15 名券商的主力進出。點「📋 入選原因與近期公司重大訊息」可展開說明。</p>
+<div class="card tbl"><table><tr><th>代號</th><th>名稱</th><th>收盤<br><small>%s</small></th><th>漲跌</th><th>殖利率</th><th>本益比</th><th>淨值比</th><th>成交值(百萬)</th><th>分數</th><th>K 線圖</th><th>籌碼</th></tr>%s</table></div><p class="mini">點股票名稱或「📈 K 線」會在新分頁開啟 Yahoo 股市的技術分析頁，可切換日／週／月 K 線；「🏦 法人」開啟三大法人（外資、投信、自營商）逐日買賣超，「🐳 主力」開啟買賣超前 15 名券商的主力進出。點「📋 入選原因與近期公司重大訊息」可展開說明。</p>
 <p class="mini">重大訊息來源：臺灣證券交易所 OpenAPI「上市公司每日重大訊息」，依政府資料開放授權條款使用；本站不判斷消息對股價的影響。</p>%s""" % (
-        e(s.get("date", "")), ("，本站更新於 " + e(s["fetched_at"])) if s.get("fetched_at") else "", s.get("universe", "-"), note_stale(d, "stocks"), rows, ad_slot(ctx))
+        close_badge(s.get("date", ""), ctx.now), e(s.get("date", "")), ("，本站更新於 " + e(s["fetched_at"])) if s.get("fetched_at") else "", s.get("universe", "-"), note_stale(d, "stocks"), close_badge(s.get("date", ""), ctx.now), rows, ad_slot(ctx) + CLOSE_BADGE_JS)
     if brief:
         body = ('<div class="card"><h3>📌 %s</h3><p>%s</p><ul>%s</ul><p class="mini">%s</p></div>'
                 % (e(brief["headline"]), e(brief["summary"]), "".join("<li>%s</li>" % e(b) for b in brief["bullets"]),
@@ -730,7 +762,8 @@ def home_page(ctx, d, brief, posts):
             '<li>%s<div><a href="%s" target="_blank" rel="sponsored nofollow noopener">%d. %s</a><small>%s</small></div></li>'
             % ('<img loading="lazy" alt="" src="%s">' % e(x["img"]) if x.get("img") else "", e(link(x) or "#"), x["rank"], e(x["name"]), e(sub(x))) for x in items[:k])
 
-    stock_li = '<ul class="lst">%s</ul>' % "".join(
+    stock_li = ('<p class="mini" style="margin:0 0 4px">%s</p>' % close_badge(s.get("date", ""), ctx.now) if s.get("date") else "") + \
+        '<ul class="lst">%s</ul>' % "".join(
         "<li>%s <a href=\"%s\" target=\"_blank\" rel=\"noopener\">%s</a> <span style=\"float:right\">殖利率 %.1f%%</span><small>本益比 %.1f · 淨值比 %.2f · <a href=\"%s\" target=\"_blank\" rel=\"noopener\">📈 K 線</a></small></li>"
         % (e(x["code"]), e(kline_url(x["code"])), e(x["name"]), x["yield"], x["pe"], x["pb"], e(kline_url(x["code"]))) for x in s.get("picks", [])[:6])
     fx_li = '<ul class="lst">%s</ul>' % "".join(
@@ -746,7 +779,7 @@ def home_page(ctx, d, brief, posts):
         carousel,
         _tile("🔥 熱門話題", "trends.html", hot_list(tr.get("hot", []), 10)) if tr.get("hot") else "",
         _tile("💡 你知道嗎？冷知識", "trends.html", faq_list(tr.get("faq", []), 4)) if tr.get("faq") else "",
-        _tile("📈 AI 潛力觀察股", "stocks.html", stock_li),
+        _tile("📈 AI 潛力觀察股", "stocks.html", stock_li + CLOSE_BADGE_JS),
         _tile("⚖️ ETF 折溢價", "etf.html", '<p class="mini">買 ETF 前，先確認市價有沒有偏離淨值太多。</p>'
               '<p><a class="btn" href="%s" target="_blank" rel="noopener">證交所即時折溢價 →</a></p>' % e(ETF_MIS)),
         _aff_tile(affs[0], gcls[0]) if affs else "",

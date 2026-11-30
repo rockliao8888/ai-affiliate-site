@@ -584,17 +584,18 @@ WIKI_CC = ('<p class="cc">熱門話題與冷知識取自<a href="https://zh.wiki
 
 
 def _sq(q, pre=""):
-    return "%ssearch.html?q=%s" % (pre, quote(q or ""))
+    """熱門話題直接開 Google 搜尋（新分頁），不經站內搜尋頁。"""
+    return "https://www.google.com/search?q=" + quote(q or "")
 
 
 def hot_list(hot, k=10, pre="", cols=1):
-    """熱門話題榜：方框數字＋「新上榜」標記；點關鍵字到站內搜尋。cols=2 時分兩欄、由上往下排。"""
+    """熱門話題榜：方框數字＋「新上榜」標記；點關鍵字直接開 Google 搜尋。cols=2 時分兩欄、由上往下排。"""
     items = hot[:k]
     if not items:
         return '<p class="mini">熱門話題更新中</p>'
     rows = (len(items) + cols - 1) // cols
     return ('<ol class="hot" style="grid-template-columns:repeat(%d,minmax(0,1fr));grid-template-rows:repeat(%d,auto);grid-auto-flow:column">%s</ol>'
-            % (cols, rows, "".join('<li><a href="%s" title="%s"><b>%d</b>%s</a>%s</li>'
+            % (cols, rows, "".join('<li><a href="%s" target="_blank" rel="noopener" title="%s"><b>%d</b>%s</a>%s</li>'
                                    % (e(_sq(h["q"], pre)), e(h.get("desc") or ""), h["rank"], e(h["q"]),
                                       '<span class="rise" title="今天新上榜">↗</span>' if h.get("rising") else "") for h in items)))
 
@@ -609,9 +610,9 @@ def trends_page(ctx, d):
     hot = tr.get("hot", [])
     rows = "".join(
         '<tr><td>%d</td><td><a href="%s" target="_blank" rel="noopener">%s</a>%s<div class="mini" style="white-space:normal">%s</div></td>'
-        '<td>%s</td><td><a href="%s">站內搜尋</a></td></tr>'
-        % (h["rank"], e(h["url"]), e(h["q"]), ' <span class="rise">↗ 新上榜</span>' if h.get("rising") else "", e(h.get("desc") or ""),
-           "{:,}".format(h.get("views") or 0), e(_sq(h["q"]))) for h in hot)
+        '<td>%s</td><td><a href="%s" target="_blank" rel="noopener">維基百科</a></td></tr>'
+        % (h["rank"], e(_sq(h["q"])), e(h["q"]), ' <span class="rise">↗ 新上榜</span>' if h.get("rising") else "", e(h.get("desc") or ""),
+           "{:,}".format(h.get("views") or 0), e(h["url"])) for h in hot)
     otd = "".join('<li><b style="color:var(--brand)">%s 年</b>　<a href="%s" target="_blank" rel="noopener">%s</a></li>'
                   % (e(str(x.get("year") or "")), e(x["url"]), e(x["text"])) for x in tr.get("onthisday", []))
     body = ('<h1>熱門話題排行</h1><p class="sub">大家今天在查什麼？中文維基百科 %s 單日閱讀次數排行，每天自動更新</p>%s'
@@ -702,7 +703,7 @@ def home_page(ctx, d, brief, posts):
     fx = d.get("fx") or {}
     tr = d.get("trends") or {}
     chips = ('<div class="hotchips">🔥 熱門話題：%s<a href="trends.html">更多 →</a></div>' % "".join(
-        '<a href="%s">%s</a>' % (e(_sq(h["q"])), e(h["q"] if len(h["q"]) <= 14 else h["q"][:13] + "…")) for h in tr.get("hot", [])[:6])) if tr.get("hot") else ""
+        '<a href="%s" target="_blank" rel="noopener">%s</a>' % (e(_sq(h["q"])), e(h["q"] if len(h["q"]) <= 14 else h["q"][:13] + "…")) for h in tr.get("hot", [])[:6])) if tr.get("hot") else ""
 
     # ---- 輪播大圖 ----
     slides = []

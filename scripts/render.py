@@ -148,8 +148,8 @@ def page(ctx, path, title, body, desc="", side=""):
     canonical = page_url(site, path)
     if path == "index.html":  # 首頁：告訴 Google 網站名稱與站內搜尋
         head_extra += '<script type="application/ld+json">%s</script>' % json.dumps({
-            "@context": "https://schema.org", "@type": "WebSite", "name": site["name"],
-            "alternateName": [x for x in (site.get("brand_en"), site.get("custom_domain")) if x],
+            "@context": "https://schema.org", "@type": "WebSite", "name": brand,
+            "alternateName": [x for x in (site["name"], site.get("brand_en"), site.get("brand_alt"), site.get("custom_domain")) if x],
             "url": canonical, "inLanguage": site.get("lang", "zh-Hant-TW"),
             "potentialAction": {"@type": "SearchAction", "target": canonical + "search.html?q={search_term_string}",
                                 "query-input": "required name=search_term_string"}}, ensure_ascii=False).replace("</", "<\\/")
@@ -161,7 +161,7 @@ def page(ctx, path, title, body, desc="", side=""):
 <meta property="og:url" content="%(c)s"><meta property="og:site_name" content="%(brand)s"><meta name="application-name" content="%(brand)s">
 <link rel="alternate" type="application/rss+xml" title="RSS" href="%(pre)srss.xml">
 <link rel="stylesheet" href="%(pre)sassets/style.css">%(he)s</head><body>
-<header><div class="wrap"><div class="top"><a class="logo" href="%(pre)sindex.html">📊 <span>%(name)s</span></a>
+<header><div class="wrap"><div class="top"><a class="logo" href="%(pre)sindex.html">📊 <span>%(name)s</span>%(en_logo)s</a>
 <span class="mini">%(tag)s</span><a class="hs" href="%(pre)ssearch.html" aria-label="搜尋">🔍 搜尋</a></div><nav>%(nav)s</nav></div></header>
 <main class="wrap">%(content)s</main>
 <footer><div class="wrap">
@@ -169,10 +169,11 @@ def page(ctx, path, title, body, desc="", side=""):
 <p><b>投資免責聲明：</b>本站理財資訊由程式自公開資料彙整並由 AI 輔助撰寫，僅供參考與教育用途，不構成任何投資建議或要約；
 投資有風險，請自行判斷並承擔損益。健康內容僅為一般衛教，不能取代專業醫療診斷。</p>
 <p>資料來源：臺灣證券交易所、Apple Marketing Tools RSS、中文維基百科（CC BY-SA 4.0）、Netflix Top 10、YouTube、交通部觀光署（政府資料開放授權條款第 1 版）、<a href="https://www.exchangerate-api.com" target="_blank" rel="noopener">Rates By Exchange Rate API</a>。最後更新：%(now)s
-｜<a href="%(pre)sabout.html">關於與揭露</a>｜<a href="%(pre)sprivacy.html">隱私權政策</a>｜<a href="%(pre)srss.xml">RSS</a></p></div></footer>
+｜© %(brand)s｜<a href="%(pre)sabout.html">關於與揭露</a>｜<a href="%(pre)sprivacy.html">隱私權政策</a>｜<a href="%(pre)srss.xml">RSS</a></p></div></footer>
 </body></html>""" % {
         "lang": site.get("lang", "zh-Hant"), "t": e(full_title), "d": e(desc or site["tagline"]),
         "c": e(canonical), "pre": pre, "he": head_extra, "name": e(site["name"]), "tag": e(site["tagline"]), "brand": e(brand),
+        "en_logo": (' <small style="font-weight:700;color:var(--mute)">%s</small>' % e(site["brand_en"])) if site.get("brand_en") else "",
         "nav": nav, "content": content, "now": ctx.now.strftime("%Y-%m-%d %H:%M"),
     }
 

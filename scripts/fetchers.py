@@ -465,6 +465,53 @@ def fetch_wiki_trends():
     return {"date": (mr.get("date") or "")[:10], "hot": hot, "faq": faq[:30], "onthisday": otd}
 
 
+# ------------------------------------------------------------ 瀏覽人次 ----
+VISITS_Q = """query($acct: string!, $f: AccountRumPageloadEventsAdaptiveGroupsFilter_InputObject!) {
+  viewer { accounts(filter: {accountTag: $acct}) {
+    days: rumPageloadEventsAdaptiveGroups(limit: 20, filter: $f, orderBy: [date_ASC]) { count dimensions { date } }
+  } } }"""
+
+
+def fetch_visits():
+    """累計瀏覽人次：讀 Cloudflare Web Analytics 的每日瀏覽次數（只有匯總數字，不含任何訪客個人資料）。
+    Cloudflare 只保留近期資料，所以每天的數字存進快照，超過 10 天的併入 base，累計 = base + 近幾天加總。
+    沒設定 CF_API_TOKEN / CF_ACCOUNT_ID 時回傳 None（網站就不顯示計數）。"""
+    tok, acct = os.environ.get("CF_API_TOKEN"), os.environ.get("CF_ACCOUNT_ID")
+    if not (tok and acct):
+        return None
+    import report
+    from util import DATA_DIR, config, load_json, now_tw
+    site = config("site.json")
+    host = site.get("custom_domain") or site["base_url"].split("//")[-1].split("/")[0]
+    tag = os.environ.get("CF_SITE_TAG") or report.find_site_tag(tok, acct, host)
+    if not tag:
+        raise RuntimeError("找不到 %s 的 Web Analytics 網站" % host)
+    now = datetime.now(timezone.utc)
+    f = {"siteTag": tag, "datetime_geq": (now - timedelta(days=8)).strftime("%Y-%m-%dT00:00:00Z"),
+         "datetime_lt": now.strftime("%Y-%m-%dT%H:%M:%SZ")}
+    j = report._req(report.CF_GQL, {"query": VISITS_Q, "variables": {"acct": acct, "f": f}},
+                    headers={"Authorization": "Bearer " + tok})
+    if j.get("errors"):
+        raise RuntimeError("; ".join(x.get("message", "") for x in j["errors"]))
+    rows = j["data"]["viewer"]["accounts"][0].get("days") or []
+    return merge_visits(load_json(os.path.join(DATA_DIR, "latest", "visits.json")) or {},
+                        [(x["dimensions"]["date"], int(x.get("count") or 0)) for x in rows],
+                        now.date(), now_tw().strftime("%Y-%m-%d %H:%M"))
+
+
+def merge_visits(old, rows, today, stamp, keep_days=10):
+    days = dict(old.get("days") or {})
+    base = int(old.get("base") or 0)
+    for d, c in rows:
+        days[d] = max(int(days.get(d) or 0), c)  # 取樣數字偶爾會小幅變動，只增不減
+    cut = (today - timedelta(days=keep_days)).isoformat()
+    for d in sorted(days):
+        if d < cut:
+            base += days.pop(d)
+    since = old.get("since") or (min(days) if days else today.isoformat())
+    return {"total": base + sum(days.values()), "base": base, "days": days, "since": since, "updated": stamp}
+
+
 ALL = {
     "trends": fetch_wiki_trends,
     "stocks": fetch_stock_screen,
@@ -478,4 +525,5 @@ ALL = {
     "drama": fetch_drama,
     "spots": fetch_travel_spots,
     "lifestyle": fetch_lifestyle_videos,
+    "visits": fetch_visits,
 }

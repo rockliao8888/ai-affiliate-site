@@ -224,6 +224,7 @@ def main():
 
     deals = deals_mod.refresh(site, now_tw(), site.get("deals_search_model") or ai.MODEL, do_network=not args.no_fetch)
     ctx = R.Ctx(site, products, now_tw(), deals)
+    ctx.visits = d.get("visits")
     ctx.anime = (config("anime.json") or {}).get("items", [])
     ctx.health_links = deals_mod.health_links(now_tw(), do_network=not args.no_fetch)
     pages = {

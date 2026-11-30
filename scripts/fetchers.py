@@ -17,12 +17,21 @@ def fetch_stock_screen():
     """量化篩選：高殖利率 + 合理本益比 + 低股價淨值比 + 足夠成交值。"""
     val = http_json("https://openapi.twse.com.tw/v1/exchangeReport/BWIBBU_ALL")
     day_rows = http_json("https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL")
-    day = {d["Code"]: d for d in day_rows}
-    # 兩份資料證交所更新時間不同；日期對不上時不要混用（收盤價和殖利率會是不同天的），改用上次快照
     vdate = roc_to_iso((val[0] if val else {}).get("Date", ""))
     ddate = roc_to_iso((day_rows[0] if day_rows else {}).get("Date", ""))
-    if vdate and ddate and vdate != ddate:
-        print("[stocks] 本益比資料 %s 與收盤資料 %s 日期不同，等下次更新" % (vdate, ddate))
+    base = {d["Code"]: d for d in day_rows} if ddate == vdate else {}  # 與本益比同一天的收盤價，換算用
+    # OpenAPI 常常隔天才更新；證交所官網的盤後資料當天下午就有，收盤價優先用官網的
+    try:
+        ndate, new_rows = twse_day_all()
+    except Exception as ex:  # noqa: BLE001
+        print("[stocks] 官網盤後資料取得失敗：%s" % ex)
+        ndate, new_rows = "", {}
+    if ndate and ndate > ddate:
+        pdate, day = ndate, new_rows
+    else:
+        pdate, day = ddate, {d["Code"]: d for d in day_rows}
+    if pdate != vdate and not base:
+        print("[stocks] 本益比資料 %s 與收盤資料 %s 日期不同且無法換算，等下次更新" % (vdate, pdate))
         return None
     picks = []
     for v in val:
@@ -35,6 +44,13 @@ def fetch_stock_screen():
             continue
         close, chg = to_float(d.get("ClosingPrice")), to_float(d.get("Change"), 0)
         tv = to_float(d.get("TradeValue"), 0)
+        if close and pdate != vdate:
+            # 每股盈餘、股利、淨值不變，用「今日收盤 ÷ 本益比當天收盤」把三個比率換算到今日收盤價
+            close_v = to_float((base.get(code) or {}).get("ClosingPrice"))
+            if not close_v:
+                continue
+            ratio = close / close_v
+            pe, dy, pb = round(pe * ratio, 2), round(dy / ratio, 2), round(pb * ratio, 2)
                 # 本益比 <5 或殖利率 >12% 多半是一次性業外收益或股價崩跌，排除以免誤導
         if not close or tv < 5e7 or not (5 <= pe <= 18) or not (4 <= dy <= 12) or pb > 2:
             continue
@@ -49,8 +65,35 @@ def fetch_stock_screen():
     if not picks:
         return None
     from util import now_tw
-    return {"date": vdate, "picks": picks[:20], "universe": len(val),
+    return {"date": pdate, "val_date": vdate, "picks": picks[:20], "universe": len(val),
             "fetched_at": now_tw().strftime("%Y-%m-%d %H:%M")}
+
+
+def twse_day_all():
+    """證交所官網「每日收盤行情（全部）」，收盤後當天就有資料（OpenAPI 同一份資料常常隔天才更新）。
+    回傳 (ISO 日期, {代號: {ClosingPrice, Change, TradeValue}})，欄位名稱比照 OpenAPI。"""
+    j = http_json("https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY_ALL?response=json")
+    if isinstance(j, dict) and j.get("stat") not in (None, "OK"):
+        return "", {}
+    fields = [str(f).strip() for f in (j.get("fields") or [])] if isinstance(j, dict) else []
+    rows = (j.get("data") or []) if isinstance(j, dict) else j
+    top = str(j.get("date") or "") if isinstance(j, dict) else ""
+    date = "%s-%s-%s" % (top[:4], top[4:6], top[6:8]) if len(top) == 8 and top.isdigit() else ""
+    out = {}
+    for r in rows:
+        r = dict(zip(fields, r)) if isinstance(r, list) else {str(k).strip(): v for k, v in r.items()}
+        code = str(r.get("證券代號") or r.get("Code") or "").strip()
+        if not code:
+            continue
+        if r.get("日期"):
+            date = roc_to_iso(str(r["日期"]).strip())
+        chg = str(r.get("漲跌價差") if r.get("漲跌價差") is not None else r.get("Change", "")).strip()
+        sign = str(r.get("漲跌(+/-)") or "")  # 舊格式把正負號放在另一欄（可能含 HTML）
+        if "-" in sign and not chg.startswith("-"):
+            chg = "-" + chg
+        out[code] = {"ClosingPrice": r.get("收盤價", r.get("ClosingPrice")), "Change": chg,
+                     "TradeValue": r.get("成交金額", r.get("TradeValue"))}
+    return (date if out else ""), out
 
 
 def fetch_fx():

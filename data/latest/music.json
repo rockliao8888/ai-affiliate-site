@@ -58,22 +58,6 @@
   },
   {
    "rank": 8,
-   "name": "七里香",
-   "artist": "周杰倫",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/29/c1/2d/29c12de6-54b4-f549-9d9f-07d8a04221ea/JAY.jpg/100x111bb.jpg",
-   "url": "https://music.apple.com/tw/album/%E4%B8%83%E9%87%8C%E9%A6%99/536114662?i=536115195",
-   "genre": "華語流行樂"
-  },
-  {
-   "rank": 9,
-   "name": "晴天",
-   "artist": "周杰倫",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/45/8a/e4/458ae484-dc8b-5683-ce04-8d2948346462/JAY.jpg/100x109bb.jpg",
-   "url": "https://music.apple.com/tw/album/%E6%99%B4%E5%A4%A9/535824731?i=535824738",
-   "genre": "華語流行樂"
-  },
-  {
-   "rank": 10,
    "name": "Good Goodbye",
    "artist": "HWASA",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7c/bd/f4/7cbdf4a9-50e6-ec52-7e54-644c80e6b86d/cover_KM0023526_1.jpg/200x200bb.jpg",
@@ -81,31 +65,23 @@
    "genre": "韓國流行樂"
   },
   {
-   "rank": 11,
-   "name": "我不難過",
-   "artist": "孫燕姿",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/24/fc/1d/24fc1d3e-b37f-968f-3d21-880edc8f8d79/mzi.ybwydvjn.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/%E6%88%91%E4%B8%8D%E9%9B%A3%E9%81%8E/255920420?i=255921025",
+   "rank": 9,
+   "name": "七里香",
+   "artist": "周杰倫",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/29/c1/2d/29c12de6-54b4-f549-9d9f-07d8a04221ea/JAY.jpg/100x111bb.jpg",
+   "url": "https://music.apple.com/tw/album/%E4%B8%83%E9%87%8C%E9%A6%99/536114662?i=536115195",
    "genre": "華語流行樂"
   },
   {
-   "rank": 12,
-   "name": "BAD",
-   "artist": "ATEEZ",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/15/5e/a0/155ea070-3f0d-84ae-7883-128ecd9ed5bf/196874257944.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/bad/6770401924?i=6770401926",
-   "genre": "韓國流行樂"
+   "rank": 10,
+   "name": "晴天",
+   "artist": "周杰倫",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/45/8a/e4/458ae484-dc8b-5683-ce04-8d2948346462/JAY.jpg/100x109bb.jpg",
+   "url": "https://music.apple.com/tw/album/%E6%99%B4%E5%A4%A9/535824731?i=535824738",
+   "genre": "華語流行樂"
   },
   {
-   "rank": 13,
-   "name": "Hong Kong (feat. 王菲季候風)",
-   "artist": "The Weeknd",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0b/b2/81/0bb281a4-14af-a403-4af4-c39aa3f0d872/ticket.kusbehtm.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/hong-kong-feat-%E7%8E%8B%E8%8F%B2%E5%AD%A3%E5%80%99%E9%A2%A8/6829122413?i=6829122414",
-   "genre": "R&B/靈魂樂"
-  },
-  {
-   "rank": 14,
+   "rank": 11,
    "name": "不情之請",
    "artist": "張惠妹",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5c/4a/2e/5c4a2ec2-520f-a6b4-dc4f-cad6be6ff33c/26UM1IM47798.rgb.jpg/200x200bb.jpg",
@@ -113,15 +89,31 @@
    "genre": "華語流行樂"
   },
   {
-   "rank": 15,
-   "name": "FAKE LOVE",
-   "artist": "防彈少年團",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/02/c5/18/02c518f5-ac06-3321-622e-08d9429fd968/192562556672_Cover.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/fake-love/1598660934?i=1598660938",
+   "rank": 12,
+   "name": "我不難過",
+   "artist": "孫燕姿",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/24/fc/1d/24fc1d3e-b37f-968f-3d21-880edc8f8d79/mzi.ybwydvjn.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/%E6%88%91%E4%B8%8D%E9%9B%A3%E9%81%8E/255920420?i=255921025",
+   "genre": "華語流行樂"
+  },
+  {
+   "rank": 13,
+   "name": "BAD",
+   "artist": "ATEEZ",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/15/5e/a0/155ea070-3f0d-84ae-7883-128ecd9ed5bf/196874257944.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/bad/6770401924?i=6770401926",
    "genre": "韓國流行樂"
   },
   {
-   "rank": 16,
+   "rank": 14,
+   "name": "Hong Kong (feat. 王菲季候風)",
+   "artist": "The Weeknd",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0b/b2/81/0bb281a4-14af-a403-4af4-c39aa3f0d872/ticket.kusbehtm.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/hong-kong-feat-%E7%8E%8B%E8%8F%B2%E5%AD%A3%E5%80%99%E9%A2%A8/6829122413?i=6829122414",
+   "genre": "R&B/靈魂樂"
+  },
+  {
+   "rank": 15,
    "name": "NORMAL",
    "artist": "防彈少年團",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/83/cb/bc/83cbbc49-cfad-aeaf-3292-0dd428290d81/198704942365_Cover.jpg/200x200bb.jpg",
@@ -129,12 +121,20 @@
    "genre": "流行樂"
   },
   {
+   "rank": 16,
+   "name": "FAKE LOVE",
+   "artist": "防彈少年團",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/02/c5/18/02c518f5-ac06-3321-622e-08d9429fd968/192562556672_Cover.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/fake-love/1598660934?i=1598660938",
+   "genre": "韓國流行樂"
+  },
+  {
    "rank": 17,
-   "name": "稻香",
-   "artist": "周杰倫",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/1b/63/9e/1b639e5b-f8ca-a6e1-8612-6396bc9ff0eb/4711448407424.jpg/100x134bb.jpg",
-   "url": "https://music.apple.com/tw/album/%E7%A8%BB%E9%A6%99/1624000713?i=1624001324",
-   "genre": "華語流行樂"
+   "name": "Dynamite",
+   "artist": "防彈少年團",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/22/f3/8f/22f38fb9-1690-326a-d891-7aa946c2b06f/195497623273_Cover.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/dynamite/1596532185?i=1596532400",
+   "genre": "韓國流行樂"
   },
   {
    "rank": 18,
@@ -146,19 +146,19 @@
   },
   {
    "rank": 19,
-   "name": "Dynamite",
-   "artist": "防彈少年團",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/22/f3/8f/22f38fb9-1690-326a-d891-7aa946c2b06f/195497623273_Cover.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/dynamite/1596532185?i=1596532400",
-   "genre": "韓國流行樂"
+   "name": "稻香",
+   "artist": "周杰倫",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/1b/63/9e/1b639e5b-f8ca-a6e1-8612-6396bc9ff0eb/4711448407424.jpg/100x134bb.jpg",
+   "url": "https://music.apple.com/tw/album/%E7%A8%BB%E9%A6%99/1624000713?i=1624001324",
+   "genre": "華語流行樂"
   },
   {
    "rank": 20,
-   "name": "海嶼你",
-   "artist": "馬也_Crabbit & Cole先生",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/45/7d/82/457d82fa-8193-6c46-f01f-28d7adf4cd48/150006421.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/%E6%B5%B7%E5%B6%BC%E4%BD%A0/1692508526?i=1692508528",
-   "genre": "華語流行樂"
+   "name": "GiiiRIP",
+   "artist": "BIGBANG",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/13/29/40/132940f6-6b2d-7625-46be-2f22590c0bb3/8809519881573_cover.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/giiirip/6834436962?i=6834436963",
+   "genre": "韓國流行樂"
   },
   {
    "rank": 21,
@@ -170,19 +170,19 @@
   },
   {
    "rank": 22,
+   "name": "海嶼你",
+   "artist": "馬也_Crabbit & Cole先生",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/45/7d/82/457d82fa-8193-6c46-f01f-28d7adf4cd48/150006421.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/%E6%B5%B7%E5%B6%BC%E4%BD%A0/1692508526?i=1692508528",
+   "genre": "華語流行樂"
+  },
+  {
+   "rank": 23,
    "name": "如果雨之後",
    "artist": "周興哲",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e9/7f/5c/e97f5cd3-b170-62d8-5695-57054dcafe54/886446853208.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/tw/album/%E5%A6%82%E6%9E%9C%E9%9B%A8%E4%B9%8B%E5%BE%8C/1321295182?i=1321295662",
    "genre": "華語流行樂"
-  },
-  {
-   "rank": 23,
-   "name": "GiiiRIP",
-   "artist": "BIGBANG",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/13/29/40/132940f6-6b2d-7625-46be-2f22590c0bb3/8809519881573_cover.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/giiirip/6834436962?i=6834436963",
-   "genre": "韓國流行樂"
   },
   {
    "rank": 24,
@@ -194,11 +194,11 @@
   },
   {
    "rank": 25,
-   "name": "愛情轉移",
-   "artist": "陳奕迅",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/27/cb/d6/27cbd6b4-c991-cd95-49e3-b6019462ff97/00602517338845.rgb.jpg/100x91bb.jpg",
-   "url": "https://music.apple.com/tw/album/%E6%84%9B%E6%83%85%E8%BD%89%E7%A7%BB/1443352354?i=1443352465",
-   "genre": "華語流行樂"
+   "name": "Hooligan",
+   "artist": "防彈少年團",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/83/cb/bc/83cbbc49-cfad-aeaf-3292-0dd428290d81/198704942365_Cover.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/hooligan/1868862375?i=1868862377",
+   "genre": "流行樂"
   }
  ],
  "en": [
@@ -260,19 +260,19 @@
   },
   {
    "rank": 8,
-   "name": "Last Thing You Need",
-   "artist": "Morgan Wallen",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/last-thing-you-need/6812476961?i=6812477290",
-   "genre": "Country"
-  },
-  {
-   "rank": 9,
    "name": "It's the Most Wonderful Time of the Year",
    "artist": "Andy Williams",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d9/84/16/d98416a4-d960-4602-8f2c-4f03165d434d/mzi.hohpjzfa.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/us/album/its-the-most-wonderful-time-of-the-year/171434474?i=171434594",
    "genre": "Music"
+  },
+  {
+   "rank": 9,
+   "name": "Last Thing You Need",
+   "artist": "Morgan Wallen",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/last-thing-you-need/6812476961?i=6812477290",
+   "genre": "Country"
   },
   {
    "rank": 10,
@@ -284,26 +284,26 @@
   },
   {
    "rank": 11,
-   "name": "Been By Now",
-   "artist": "Morgan Wallen",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9f/8d/52/9f8d52a0-b6d9-d038-327b-4fe58bedce67/26UMGIM94572.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/been-by-now/6792676858?i=6792676860",
-   "genre": "Country"
-  },
-  {
-   "rank": 12,
-   "name": "Like It's Christmas",
-   "artist": "Jonas Brothers",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/27/9d/df/279ddfe1-74db-1929-b48e-8faade18e3a1/19UMGIM98457.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/like-its-christmas/1485796557?i=1485796558",
+   "name": "Last Christmas (Single Version)",
+   "artist": "Wham!",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/last-christmas-single-version/202117886?i=202117984",
    "genre": "Holiday"
   },
   {
-   "rank": 13,
+   "rank": 12,
    "name": "Rockin' Around the Christmas Tree (Single)",
    "artist": "Brenda Lee",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d4/ea/6b/d4ea6b89-f9ac-f476-270d-66931315bc4c/06UMGIM02727.rgb.jpg/100x99bb.jpg",
    "url": "https://music.apple.com/us/album/rockin-around-the-christmas-tree-single/1444032014?i=1444032015",
+   "genre": "Holiday"
+  },
+  {
+   "rank": 13,
+   "name": "Like It's Christmas",
+   "artist": "Jonas Brothers",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/27/9d/df/279ddfe1-74db-1929-b48e-8faade18e3a1/19UMGIM98457.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/like-its-christmas/1485796557?i=1485796558",
    "genre": "Holiday"
   },
   {
@@ -316,10 +316,10 @@
   },
   {
    "rank": 15,
-   "name": "Last Christmas (Single Version)",
-   "artist": "Wham!",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/last-christmas-single-version/202117886?i=202117984",
+   "name": "Santa Tell Me",
+   "artist": "Ariana Grande",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/60/c8/2b/60c82b22-cd58-cdcd-5b51-6fad7a8b7055/14UMGIM55455.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/santa-tell-me/1444319981?i=1444319982",
    "genre": "Holiday"
   },
   {
@@ -332,11 +332,11 @@
   },
   {
    "rank": 17,
-   "name": "Santa Tell Me",
-   "artist": "Ariana Grande",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/60/c8/2b/60c82b22-cd58-cdcd-5b51-6fad7a8b7055/14UMGIM55455.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/santa-tell-me/1444319981?i=1444319982",
-   "genre": "Holiday"
+   "name": "Been By Now",
+   "artist": "Morgan Wallen",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9f/8d/52/9f8d52a0-b6d9-d038-327b-4fe58bedce67/26UMGIM94572.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/been-by-now/6792676858?i=6792676860",
+   "genre": "Country"
   },
   {
    "rank": 18,
@@ -388,19 +388,19 @@
   },
   {
    "rank": 24,
+   "name": "stupid song",
+   "artist": "Olivia Rodrigo",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/1b/f9/1d1bf9b1-44c6-9a6c-6ffb-c158488c06ce/26UMGIM39303.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/stupid-song/1889992111?i=1889992115",
+   "genre": "Pop"
+  },
+  {
+   "rank": 25,
    "name": "Best I Ever Had",
    "artist": "Drake",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7e/b0/35/7eb0353b-8f25-32dd-5f5e-71d9ed700247/00602577524004.rgb.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/us/album/best-i-ever-had/1452017773?i=1452017954",
    "genre": "Hip-Hop/Rap"
-  },
-  {
-   "rank": 25,
-   "name": "Officially Christmas",
-   "artist": "Dan + Shay",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/3a/bd/73/3abd7307-f07d-4ac9-0100-d35bf05f061c/054391911902.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/officially-christmas/1591112849?i=1591113017",
-   "genre": "Holiday"
   }
  ]
 }

@@ -35,14 +35,6 @@
   },
   {
    "rank": 5,
-   "name": "論語",
-   "artist": "孔子",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/dc/b2/db/dcb2dbee-ad4b-0e16-5bcc-26e1d3ec7ca3/coverArt.0c0b73.jpg/100x148bb.png",
-   "url": "https://books.apple.com/tw/book/%E8%AB%96%E8%AA%9E/id881907797",
-   "genre": "哲學"
-  },
-  {
-   "rank": 6,
    "name": "唐诗三百首",
    "artist": "蘅塘退士",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/e4/f2/36/e4f23662-a9a1-41fd-e7cc-d3a71f9164b2/coverArt.25e98f.jpg/100x148bb.png",
@@ -50,23 +42,7 @@
    "genre": "詩歌"
   },
   {
-   "rank": 7,
-   "name": "易經",
-   "artist": "無名氏",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/d7/6c/69/d76c69bb-0cd1-da61-b60f-72b584c1e272/coverArt.bcbc69.jpg/100x148bb.png",
-   "url": "https://books.apple.com/tw/book/%E6%98%93%E7%B6%93/id883132621",
-   "genre": "宗教與靈修"
-  },
-  {
-   "rank": 8,
-   "name": "世說新語",
-   "artist": "劉義慶",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/70/2a/47/702a47c7-6946-489a-4821-9950d2d99c53/coverArt.459199.jpg/100x148bb.png",
-   "url": "https://books.apple.com/tw/book/%E4%B8%96%E8%AA%AA%E6%96%B0%E8%AA%9E/id881459397",
-   "genre": "小說與文學"
-  },
-  {
-   "rank": 9,
+   "rank": 6,
    "name": "西游记",
    "artist": "吳承恩",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication6/v4/66/cf/26/66cf2672-83b0-fa17-eaa5-ebdfbb36f757/50171.jpg/100x154bb.png",
@@ -74,7 +50,15 @@
    "genre": "童話、神話與寓言"
   },
   {
-   "rank": 10,
+   "rank": 7,
+   "name": "論語",
+   "artist": "孔子",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/dc/b2/db/dcb2dbee-ad4b-0e16-5bcc-26e1d3ec7ca3/coverArt.0c0b73.jpg/100x148bb.png",
+   "url": "https://books.apple.com/tw/book/%E8%AB%96%E8%AA%9E/id881907797",
+   "genre": "哲學"
+  },
+  {
+   "rank": 8,
    "name": "三国演义",
    "artist": "羅貫中",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication42/v4/36/65/41/3665419e-2811-4ab4-61da-db05cbd642c4/mzm.xttpmapb.jpg/100x154bb.png",
@@ -82,7 +66,31 @@
    "genre": "歷史創作"
   },
   {
+   "rank": 9,
+   "name": "茶經",
+   "artist": "陸羽",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/28/e2/a8/28e2a8a5-4298-7e74-2858-cd912ad10d16/coverArt.bbc1b9.jpg/100x148bb.png",
+   "url": "https://books.apple.com/tw/book/%E8%8C%B6%E7%B6%93/id882740034",
+   "genre": "亞洲史"
+  },
+  {
+   "rank": 10,
+   "name": "易經",
+   "artist": "無名氏",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/d7/6c/69/d76c69bb-0cd1-da61-b60f-72b584c1e272/coverArt.bcbc69.jpg/100x148bb.png",
+   "url": "https://books.apple.com/tw/book/%E6%98%93%E7%B6%93/id883132621",
+   "genre": "宗教與靈修"
+  },
+  {
    "rank": 11,
+   "name": "世說新語",
+   "artist": "劉義慶",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/70/2a/47/702a47c7-6946-489a-4821-9950d2d99c53/coverArt.459199.jpg/100x148bb.png",
+   "url": "https://books.apple.com/tw/book/%E4%B8%96%E8%AA%AA%E6%96%B0%E8%AA%9E/id881459397",
+   "genre": "小說與文學"
+  },
+  {
+   "rank": 12,
    "name": "狂人日記",
    "artist": "魯迅",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/c7/2d/fe/c72dfe73-f378-921b-23dd-372fdf65c0d2/coverArt.458c76.jpg/100x148bb.png",
@@ -90,7 +98,7 @@
    "genre": "文學小說"
   },
   {
-   "rank": 12,
+   "rank": 13,
    "name": "金剛般若波羅蜜經",
    "artist": "黃崑山",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/c1/8e/ba/c18eba65-145b-4316-9767-9f26b8ddf0a3/coverArt.73b48e.jpg/100x148bb.png",
@@ -98,20 +106,12 @@
    "genre": "佛教"
   },
   {
-   "rank": 13,
+   "rank": 14,
    "name": "道德經",
    "artist": "老子",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/e2/a1/98/e2a1986f-e6b3-80d6-d032-1565e6a57849/coverArt.aa427f.jpg/100x148bb.png",
    "url": "https://books.apple.com/tw/book/%E9%81%93%E5%BE%B7%E7%B6%93/id880958138",
    "genre": "哲學"
-  },
-  {
-   "rank": 14,
-   "name": "茶經",
-   "artist": "陸羽",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/28/e2/a8/28e2a8a5-4298-7e74-2858-cd912ad10d16/coverArt.bbc1b9.jpg/100x148bb.png",
-   "url": "https://books.apple.com/tw/book/%E8%8C%B6%E7%B6%93/id882740034",
-   "genre": "亞洲史"
   },
   {
    "rank": 15,
@@ -147,6 +147,22 @@
   },
   {
    "rank": 19,
+   "name": "補紅樓夢",
+   "artist": "嫏嬛山樵",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/0e/36/19/0e36193c-d7e1-dac9-697d-2542fe5f66e3/coverArt.6ba21c.jpg/100x148bb.png",
+   "url": "https://books.apple.com/tw/book/%E8%A3%9C%E7%B4%85%E6%A8%93%E5%A4%A2/id881477896",
+   "genre": "文學小說"
+  },
+  {
+   "rank": 20,
+   "name": "后西游记",
+   "artist": "雪花飘",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication62/v4/a8/5e/57/a85e57fe-dc70-3d26-06ad-0231b00953c5/mzm.xgfcfybr.jpg/100x154bb.png",
+   "url": "https://books.apple.com/tw/book/%E5%90%8E%E8%A5%BF%E6%B8%B8%E8%AE%B0/id895767352",
+   "genre": "奇幻"
+  },
+  {
+   "rank": 21,
    "name": "浮生六記",
    "artist": "沈複",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/3c/30/33/3c30337b-a526-2720-9af8-ecf5abd1b324/coverArt.b2cff3.jpg/100x148bb.png",
@@ -154,7 +170,7 @@
    "genre": "小說與文學"
   },
   {
-   "rank": 20,
+   "rank": 22,
    "name": "The Tale of Peter Rabbit",
    "artist": "Beatrix Potter",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication3/v4/cf/eb/91/cfeb91b0-8e39-6f13-482d-beee426d1a7c/cover.png/100x150bb.png",
@@ -162,7 +178,7 @@
    "genre": "小說與文學"
   },
   {
-   "rank": 21,
+   "rank": 23,
    "name": "王阳明全集",
    "artist": "王阳明",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication62/v4/31/15/1f/31151f19-f5c1-4695-def4-3eece7b97bbc/mzm.bttdzpho.jpg/100x154bb.png",
@@ -170,28 +186,12 @@
    "genre": "哲學"
   },
   {
-   "rank": 22,
+   "rank": 24,
    "name": "Hamlet",
    "artist": "威廉‧莎士比亞",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/80/7f/fe/807ffea3-3d9b-4e7c-02a4-6fed7e6348eb/cover.png/100x150bb.png",
    "url": "https://books.apple.com/tw/book/hamlet/id916363037",
    "genre": "劇場"
-  },
-  {
-   "rank": 23,
-   "name": "詩經",
-   "artist": "無名氏",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/e6/b5/9a/e6b59a36-3efa-0e14-e20c-48e23195b601/coverArt.9d709b.jpg/100x148bb.png",
-   "url": "https://books.apple.com/tw/book/%E8%A9%A9%E7%B6%93/id883570175",
-   "genre": "詩歌"
-  },
-  {
-   "rank": 24,
-   "name": "封神演義",
-   "artist": "陸西星",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/41/1e/fb/411efbd1-69cd-cc17-619d-ac85222b1deb/coverArt.1076fa.jpg/100x148bb.png",
-   "url": "https://books.apple.com/tw/book/%E5%B0%81%E7%A5%9E%E6%BC%94%E7%BE%A9/id881458782",
-   "genre": "社會科學"
   }
  ]
 }

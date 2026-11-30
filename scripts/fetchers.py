@@ -164,7 +164,8 @@ def fetch_drama():
             season = ""
         out.append({"rank": int(r["weekly_rank"]), "name": title, "season": season,
                     "weeks": int(r.get("cumulative_weeks_in_top_10") or 1), "img": "",
-                    "url": "https://www.netflix.com/search?q=" + quote(title)})
+                    # netflix.com/search 需登入，改用 Google 搜尋，第一筆通常是 Netflix 公開影片頁
+                    "url": "https://www.google.com/search?q=" + quote(title + " Netflix")})
     return {"week": week, "items": out}
 
 

@@ -420,6 +420,8 @@ def _views(n):
 def top10_sets(d):
     """回傳 [(key, 標題, 圖示, 說明, items, 副標函式)]，沒有資料的榜單不列出。"""
     yt, dr = d.get("youtube") or {}, d.get("drama") or {}
+    dr = dict(dr, items=[dict(x, url="https://www.google.com/search?q=" + quote((x.get("name") or "") + " Netflix"))
+                         for x in dr.get("items", [])])  # 舊資料的 netflix.com/search 連結需登入
     sets = [
         ("yt", "YouTube 熱門影片", "▶️", "YouTube 台灣發燒影片，依觀看熱度排序", yt.get("videos", []),
          lambda x: "%s · %s" % (x.get("artist") or "", _views(x.get("views")))),

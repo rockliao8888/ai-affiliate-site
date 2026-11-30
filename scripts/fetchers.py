@@ -307,6 +307,7 @@ def fetch_mops_news():
     old = load_json(os.path.join(DATA_DIR, "latest", "mops.json")) or {}
     hist = old.get("by_code", {})
     for r in rows if isinstance(rows, list) else []:
+        r = {str(k).strip(): v for k, v in r.items()}  # 欄位名稱可能帶空白，例如「主旨 」
         code = str(r.get("公司代號") or "").strip()
         title = " ".join(str(r.get("主旨") or "").split())
         if not code or not title:

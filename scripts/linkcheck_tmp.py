@@ -1,18 +1,16 @@
-import re, ssl, urllib.request
-URLS = """https://mis.twse.com.tw/stock/various-areas/etf-price/indicator-disclosure-etf?lang=zhHant
-https://tw.stock.yahoo.com/quote/2330.TW/broker-trading
-""".split()
-for u in URLS:
-    try:
-        req = urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0 (compatible; DailyRankBot/1.0; +https://www.yours-news.com/about.html)"})
-        with urllib.request.urlopen(req, timeout=25) as r:
-            body = r.read(200000)
-            final, code = r.geturl(), r.status
-        enc = "utf-8"
-        m = re.search(rb'charset=["\']?([\w-]+)', body[:3000], re.I)
-        if m: enc = m.group(1).decode()
-        t = re.search(rb"<title[^>]*>(.*?)</title>", body, re.I | re.S)
-        title = t.group(1).decode(enc, "replace").strip()[:80] if t else "-"
-        print("[link] %s | %s | %s | %s" % (code, u, final, " ".join(title.split())))
-    except Exception as ex:
-        print("[link] ERR | %s | %s" % (u, str(ex)[:120]))
+import json, urllib.request
+u = "https://openapi.twse.com.tw/v1/opendata/t187ap04_L"
+req = urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0 (compatible; DailyRankBot/1.0)", "Accept": "application/json"})
+with urllib.request.urlopen(req, timeout=30) as r:
+    raw = r.read()
+    print("[link] status", r.status, "bytes", len(raw), "ctype", r.headers.get("Content-Type"))
+txt = raw.decode("utf-8-sig", "replace")
+print("[link] head", txt[:300].replace("\n", " "))
+try:
+    j = json.loads(txt)
+    print("[link] type", type(j).__name__, "len", len(j) if hasattr(j, "__len__") else "-")
+    if isinstance(j, list) and j:
+        print("[link] keys", list(j[0].keys()))
+        print("[link] row0", json.dumps(j[0], ensure_ascii=False)[:400])
+except Exception as ex:
+    print("[link] json error", ex)

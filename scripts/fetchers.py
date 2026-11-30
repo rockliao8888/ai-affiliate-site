@@ -315,7 +315,105 @@ def fetch_mops_news():
     return {"by_code": hist} if hist else None
 
 
+# ---------------------------------------------------------- 熱門話題 ----
+WIKI = "https://zh.wikipedia.org"
+WIKI_SKIP = ("Wikipedia:", "Special:", "特殊:", "File:", "Template:", "Help:", "Portal:", "Category:", "維基百科:", "维基百科:", "Talk:")
+WIKI_BLOCK = ("色情", "性交", "AV女優", "成人影片")
+
+
+def _wiki_get(url):
+    """維基媒體 API：要求繁體（臺灣）字詞轉換。"""
+    req = urllib.request.Request(url, headers={"User-Agent": "DailyRankSite/1.0 (static site generator)",
+                                               "Accept-Language": "zh-tw", "Api-User-Agent": "DailyRankSite/1.0"})
+    with urllib.request.urlopen(req, timeout=25) as r:
+        return r.read().decode("utf-8")
+
+
+def _strip(html):
+    import re
+    from html import unescape
+    return " ".join(unescape(re.sub(r"<[^>]+>", "", html or "")).split())
+
+
+def _wiki_url(title):
+    return "%s/zh-tw/%s" % (WIKI, quote((title or "").replace(" ", "_")))
+
+
+def _wiki_feed(day):
+    import json
+    return json.loads(_wiki_get("%s/api/rest_v1/feed/featured/%s" % (WIKI, day.strftime("%Y/%m/%d"))))
+
+
+def _wiki_dyk():
+    """中文維基百科首頁「你知道嗎？」：每則是一個冷知識提問，連到解答條目。"""
+    import json
+    import re
+    h = json.loads(_wiki_get(WIKI + "/w/api.php?action=parse&page=Wikipedia:%E9%A6%96%E9%A1%B5&prop=text"
+                             "&format=json&formatversion=2&variant=zh-tw"))["parse"]["text"]
+    i = h.find("你知道嗎")
+    if i < 0:
+        return []
+    seg = h[i:h.find("</ul>", i)]
+    out = []
+    for li in re.findall(r"<li[^>]*>(.*?)</li>", seg, re.S):
+        q = _strip(li).replace("（圖）", "").strip()
+        if len(q) < 8 or not q.endswith("？"):
+            continue  # 略過「候選／存檔」等連結
+        m = re.search(r'<b>\s*<a href="/(?:wiki|zh-tw|zh-hant)/([^"#?]+)', li) or re.search(r'<a href="/(?:wiki|zh-tw|zh-hant)/([^"#?]+)', li)
+        out.append({"q": q, "url": "%s/zh-tw/%s" % (WIKI, m.group(1)) if m else WIKI})
+    return out
+
+
+def fetch_wiki_trends():
+    """熱門話題：中文維基百科每日最多人閱讀的條目、首頁「你知道嗎？」與「歷史上的今天」（CC BY-SA 4.0）。"""
+    from util import DATA_DIR, load_json
+    old = load_json(os.path.join(DATA_DIR, "latest", "trends.json")) or {}
+    today = datetime.now(timezone.utc)
+    feed = _wiki_feed(today)
+    mr = feed.get("mostread") or {}
+    if not mr.get("articles"):  # 當天的閱讀榜還沒產生時，改用前一天
+        feed = _wiki_feed(today - timedelta(days=1))
+        mr = feed.get("mostread") or {}
+    try:
+        # 某天 feed 的閱讀榜是前一天的資料，所以用閱讀榜日期去抓，就能拿到再前一天的榜單做比較
+        prev = _wiki_feed(datetime.strptime(mr["date"][:10], "%Y-%m-%d"))
+        prev_titles = {a["titles"].get("canonical") for a in (prev.get("mostread") or {}).get("articles", [])}
+    except Exception:  # noqa: BLE001
+        prev_titles = set()
+    hot = []
+    for a in mr.get("articles", []):
+        t = a.get("titles") or {}
+        name = t.get("normalized") or _strip(t.get("display")) or ""
+        if not name or name.startswith(WIKI_SKIP) or any(b in name for b in WIKI_BLOCK) or a.get("type") == "disambiguation":
+            continue
+        hot.append({"rank": len(hot) + 1, "q": name, "views": a.get("views") or 0, "desc": a.get("description") or "",
+                    "url": _wiki_url(t.get("canonical") or name), "rising": bool(prev_titles) and t.get("canonical") not in prev_titles})
+        if len(hot) >= 20:
+            break
+    try:
+        dyk = _wiki_dyk()
+    except Exception as ex:  # noqa: BLE001
+        print("[fetch] wiki dyk failed:", ex)
+        dyk = []
+    seen, faq = set(), []
+    for x in dyk + old.get("faq", []):  # 新的在前，保留最近 30 則
+        if x.get("q") and x["q"] not in seen:
+            seen.add(x["q"])
+            faq.append(x)
+    otd = []
+    for x in (feed.get("onthisday") or [])[:8]:
+        pages = [((pg.get("titles") or {}).get("canonical"), (pg.get("titles") or {}).get("normalized") or "") for pg in x.get("pages") or []]
+        txt = x.get("text") or ""  # 優先連到內文最先提到的條目（通常是事件主角）
+        pages = [c for c, n in sorted([p for p in pages if p[0] and p[1] and p[1] in txt], key=lambda p: txt.find(p[1]))]             or [c for c, n in pages if c and not c.endswith("年")]
+        if x.get("text"):
+            otd.append({"year": x.get("year"), "text": x["text"].replace("（圖）", ""), "url": _wiki_url(pages[0]) if pages else WIKI})
+    if not (hot or faq):
+        return None
+    return {"date": (mr.get("date") or "")[:10], "hot": hot, "faq": faq[:30], "onthisday": otd}
+
+
 ALL = {
+    "trends": fetch_wiki_trends,
     "stocks": fetch_stock_screen,
     "mops": fetch_mops_news,
     "fx": fetch_fx,

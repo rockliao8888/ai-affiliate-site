@@ -4,7 +4,7 @@ import re
 from html import escape as e
 from urllib.parse import quote
 
-NAV = [("index.html", "首頁"), ("stocks.html", "潛力觀察股"), ("etf.html", "ETF 折溢價"),
+NAV = [("index.html", "首頁"), ("trends.html", "熱門話題"), ("stocks.html", "潛力觀察股"), ("etf.html", "ETF 折溢價"),
        ("fx.html", "匯率"), ("music.html", "音樂榜"), ("books.html", "暢銷書"),
        ("movies.html", "電影榜"), ("top10.html", "10大熱門"), ("popular.html", "美食運動旅遊"), ("deals.html", "優惠活動"), ("apps.html", "App/Podcast"),
        ("health.html", "健康小百科"), ("blog/index.html", "專欄")]
@@ -43,6 +43,15 @@ th:first-child,td:first-child,th:nth-child(2),td:nth-child(2){text-align:left}th
 .ad{min-height:90px;margin:16px 0}.mini{font-size:13px;color:var(--mute)}
 footer{border-top:1px solid var(--line);padding:24px 0;color:var(--mute);font-size:13px;background:var(--card)}
 article p{margin:0 0 14px}article ul{padding-left:20px}.tabs a{margin-right:12px}
+.hotchips{max-width:760px;margin:-10px auto 16px;font-size:13px;color:var(--mute);display:flex;flex-wrap:wrap;gap:6px;justify-content:center;align-items:center}
+.hotchips a{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:2px 10px;color:var(--ink)}
+.hot{list-style:none;padding:0;margin:0;display:grid;gap:2px 18px}
+.hot li{padding:4px 0;font-size:15px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.hot a{color:var(--ink)}
+.hot b{display:inline-flex;width:22px;height:22px;border:2px solid var(--ink);border-radius:6px;align-items:center;justify-content:center;font-size:12px;margin-right:10px;vertical-align:1px}
+.rise{color:#7c3aed;font-weight:700;margin-left:6px}@media (prefers-color-scheme:dark){.rise{color:#a78bfa}}
+.faq a{display:flex;gap:8px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:8px 14px;margin:0 0 8px;color:var(--ink);font-size:14px;line-height:1.5}
+.faq a:hover{border-color:var(--brand);text-decoration:none}
+.cc{font-size:12px;color:var(--mute)}
 """
 
 
@@ -136,7 +145,7 @@ def page(ctx, path, title, body, desc="", side=""):
 <p><b>聯盟行銷揭露：</b>本站部分連結為聯盟行銷連結，您透過連結購買或申辦時，本站可能獲得佣金，不影響您的價格。</p>
 <p><b>投資免責聲明：</b>本站理財資訊由程式自公開資料彙整並由 AI 輔助撰寫，僅供參考與教育用途，不構成任何投資建議或要約；
 投資有風險，請自行判斷並承擔損益。健康內容僅為一般衛教，不能取代專業醫療診斷。</p>
-<p>資料來源：臺灣證券交易所、Apple Marketing Tools RSS、Netflix Top 10、YouTube、交通部觀光署（政府資料開放授權條款第 1 版）、<a href="https://www.exchangerate-api.com" target="_blank" rel="noopener">Rates By Exchange Rate API</a>。最後更新：%(now)s
+<p>資料來源：臺灣證券交易所、Apple Marketing Tools RSS、中文維基百科（CC BY-SA 4.0）、Netflix Top 10、YouTube、交通部觀光署（政府資料開放授權條款第 1 版）、<a href="https://www.exchangerate-api.com" target="_blank" rel="noopener">Rates By Exchange Rate API</a>。最後更新：%(now)s
 ｜<a href="%(pre)sabout.html">關於與揭露</a>｜<a href="%(pre)sprivacy.html">隱私權政策</a>｜<a href="%(pre)srss.xml">RSS</a></p></div></footer>
 </body></html>""" % {
         "lang": site.get("lang", "zh-Hant"), "t": e(full_title), "d": e(desc or site["tagline"]),
@@ -545,6 +554,54 @@ def popular_page(ctx, d):
                 "台灣最熱門景點遊客人次排行，以及美食、運動、旅遊熱門影片", aff_box(ctx, "home", 2))
 
 
+# ------------------------------------------------------------------ 熱門話題 ----
+WIKI_CC = ('<p class="cc">熱門話題與冷知識取自<a href="https://zh.wikipedia.org/" target="_blank" rel="noopener">中文維基百科</a>'
+           '（每日閱讀排行、首頁「你知道嗎？」與「歷史上的今天」），文字依 '
+           '<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh_TW" target="_blank" rel="noopener">CC BY-SA 4.0</a> 授權使用。</p>')
+
+
+def _sq(q, pre=""):
+    return "%ssearch.html?q=%s" % (pre, quote(q or ""))
+
+
+def hot_list(hot, k=10, pre="", cols=1):
+    """熱門話題榜：方框數字＋「新上榜」標記；點關鍵字到站內搜尋。cols=2 時分兩欄、由上往下排。"""
+    items = hot[:k]
+    if not items:
+        return '<p class="mini">熱門話題更新中</p>'
+    rows = (len(items) + cols - 1) // cols
+    return ('<ol class="hot" style="grid-template-columns:repeat(%d,minmax(0,1fr));grid-template-rows:repeat(%d,auto);grid-auto-flow:column">%s</ol>'
+            % (cols, rows, "".join('<li><a href="%s" title="%s"><b>%d</b>%s</a>%s</li>'
+                                   % (e(_sq(h["q"], pre)), e(h.get("desc") or ""), h["rank"], e(h["q"]),
+                                      '<span class="rise" title="今天新上榜">↗</span>' if h.get("rising") else "") for h in items)))
+
+
+def faq_list(faq, k=6):
+    return '<div class="faq">%s</div>' % "".join(
+        '<a href="%s" target="_blank" rel="noopener"><span>🔍</span><span>%s</span></a>' % (e(x["url"]), e(x["q"])) for x in faq[:k])
+
+
+def trends_page(ctx, d):
+    tr = d.get("trends") or {}
+    hot = tr.get("hot", [])
+    rows = "".join(
+        '<tr><td>%d</td><td><a href="%s" target="_blank" rel="noopener">%s</a>%s<div class="mini" style="white-space:normal">%s</div></td>'
+        '<td>%s</td><td><a href="%s">站內搜尋</a></td></tr>'
+        % (h["rank"], e(h["url"]), e(h["q"]), ' <span class="rise">↗ 新上榜</span>' if h.get("rising") else "", e(h.get("desc") or ""),
+           "{:,}".format(h.get("views") or 0), e(_sq(h["q"]))) for h in hot)
+    otd = "".join('<li><b style="color:var(--brand)">%s 年</b>　<a href="%s" target="_blank" rel="noopener">%s</a></li>'
+                  % (e(str(x.get("year") or "")), e(x["url"]), e(x["text"])) for x in tr.get("onthisday", []))
+    body = ('<h1>熱門話題排行</h1><p class="sub">大家今天在查什麼？中文維基百科 %s 單日閱讀次數排行，每天自動更新</p>%s'
+            '<div class="card" style="margin-bottom:16px">%s</div>'
+            '<div class="card tbl"><table><tr><th>#</th><th>話題</th><th>單日閱讀</th><th></th></tr>%s</table></div>'
+            '<h2>💡 你知道嗎？冷知識</h2><p class="sub">點問題看維基百科上的答案</p>%s'
+            '%s%s'
+            % (e(tr.get("date") or ""), note_stale(d, "trends"), hot_list(hot, 20, cols=2), rows or '<tr><td colspan="4">資料更新中</td></tr>',
+               faq_list(tr.get("faq", []), 30),
+               ('<h2>📅 歷史上的今天</h2><div class="card"><ul class="lst">%s</ul></div>' % otd) if otd else "", WIKI_CC))
+    return page(ctx, "trends.html", "今日熱門話題排行", body, "大家今天在查什麼？每日熱門話題排行、你知道嗎冷知識與歷史上的今天", aff_box(ctx, "trends", 2))
+
+
 HOME_CSS = """
 .portal{max-width:1480px}
 .shortcuts{display:grid;grid-template-columns:repeat(auto-fill,minmax(86px,1fr));gap:6px;max-width:1000px;margin:0 auto 22px}
@@ -620,6 +677,9 @@ def _aff_tile(p, cls):
 def home_page(ctx, d, brief, posts):
     s, t, m, b, mv, ap = (d.get(k) or {} for k in ("stocks", "etf", "music", "books", "movies", "apps"))
     fx = d.get("fx") or {}
+    tr = d.get("trends") or {}
+    chips = ('<div class="hotchips">🔥 熱門話題：%s<a href="trends.html">更多 →</a></div>' % "".join(
+        '<a href="%s">%s</a>' % (e(_sq(h["q"])), e(h["q"] if len(h["q"]) <= 14 else h["q"][:13] + "…")) for h in tr.get("hot", [])[:6])) if tr.get("hot") else ""
 
     # ---- 輪播大圖 ----
     slides = []
@@ -658,6 +718,8 @@ def home_page(ctx, d, brief, posts):
 
     tiles = [
         carousel,
+        _tile("🔥 熱門話題", "trends.html", hot_list(tr.get("hot", []), 10)) if tr.get("hot") else "",
+        _tile("💡 你知道嗎？冷知識", "trends.html", faq_list(tr.get("faq", []), 4)) if tr.get("faq") else "",
         _tile("📈 AI 潛力觀察股", "stocks.html", stock_li),
         _tile("⚖️ ETF 折溢價", "etf.html", '<p class="mini">買 ETF 前，先確認市價有沒有偏離淨值太多。</p>'
               '<p><a class="btn" href="%s" target="_blank" rel="noopener">證交所即時折溢價 →</a></p>' % e(ETF_MIS)),
@@ -690,12 +752,12 @@ def home_page(ctx, d, brief, posts):
         _tile("✍️ 最新專欄", "blog/index.html", post_li),
         _aff_tile(affs[3], gcls[3]) if len(affs) > 3 else "",
     ]
-    tabs = [("index.html", "探索"), ("stocks.html", "財經"), ("etf.html", "ETF"), ("music.html", "音樂"), ("movies.html", "影音"), ("top10.html", "10大熱門"), ("popular.html", "美食運動旅遊"), ("deals.html", "優惠"),
+    tabs = [("index.html", "探索"), ("trends.html", "熱門話題"), ("stocks.html", "財經"), ("etf.html", "ETF"), ("music.html", "音樂"), ("movies.html", "影音"), ("top10.html", "10大熱門"), ("popular.html", "美食運動旅遊"), ("deals.html", "優惠"),
             ("books.html", "閱讀"), ("health.html", "健康"), ("blog/index.html", "專欄")]
     body = ('<style>%s</style><div class="portal">'
             '%s%s'
             '<div class="panel"><div class="ptabs">%s</div><div class="pgrid">%s</div></div>%s</div><script>%s</script>'
-            % (HOME_CSS + SEARCH_CSS, search_bar(), _shortcuts(ctx), "".join('<a href="%s"%s>%s</a>' % (h, ' class="on"' if h == "index.html" else "", x) for h, x in tabs),
+            % (HOME_CSS + SEARCH_CSS, search_bar() + chips, _shortcuts(ctx), "".join('<a href="%s"%s>%s</a>' % (h, ' class="on"' if h == "index.html" else "", x) for h, x in tabs),
                "".join(tiles), ad_slot(ctx), WX_JS + SEARCH_BAR_JS))
     return page(ctx, "index.html", ctx.site["name"], body, ctx.site["tagline"]).replace('<main class="wrap">', '<main class="wrap portal">', 1)
 
@@ -892,15 +954,24 @@ def search_index(ctx, d, posts):
     for x in active_deals(ctx):
         add(x["title"], x["url"], "優惠活動", "%s · %s · %s" % (x.get("store") or "", dict((k, t) for k, t, _ in DEAL_CATS).get(x.get("cat"), ""), x.get("desc") or ""),
             w=2, sp=bool(x.get("affiliate")))
+    tr = d.get("trends") or {}
+    for x in tr.get("hot", []):
+        add(x["q"], x["url"], "熱門話題（維基百科）", "%s · 單日 %s 次閱讀" % (x.get("desc") or "", "{:,}".format(x.get("views") or 0)))
+    for x in tr.get("faq", []):
+        add(x["q"], x["url"], "冷知識（維基百科）")
     for p in ctx.products:
         add(p["name"], p["url"], "推薦商品", p.get("desc", ""), sp=True)
     return idx
 
 
-def search_page(ctx):
-    body = ('<style>%s</style><h1>搜尋</h1>%s<p class="sub" id="shd"></p><div class="sres" id="sres"></div>'
+def search_page(ctx, d=None):
+    tr = (d or {}).get("trends") or {}
+    more = ('<div class="grid" style="margin-top:28px"><div class="card"><h3>🔥 熱門話題</h3>%s</div>'
+            '<div class="card"><h3>💡 你知道嗎？冷知識</h3>%s</div></div>%s'
+            % (hot_list(tr.get("hot", []), 10), faq_list(tr.get("faq", []), 6), WIKI_CC)) if tr else ""
+    body = ('<style>%s</style><h1>搜尋</h1>%s<p class="sub" id="shd"></p><div class="sres" id="sres"></div>%s'
             '<noscript><p class="note">搜尋功能需要開啟 JavaScript。</p></noscript><script>%s%s</script>'
-            % (SEARCH_CSS, search_bar(), SEARCH_BAR_JS, SEARCH_PAGE_JS))
+            % (SEARCH_CSS, search_bar(), more, SEARCH_BAR_JS, SEARCH_PAGE_JS))
     html = page(ctx, "search.html", "搜尋", body, "搜尋本站文章、排行榜與影音")
     return html.replace("<head><meta charset=\"utf-8\">", "<head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex,follow\">", 1)
 

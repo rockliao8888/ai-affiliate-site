@@ -2,12 +2,13 @@
 import csv
 import io
 import os
+import re
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from urllib.parse import quote, urlencode
 
-from util import http_get, http_json, to_float
+from util import http_get, http_json, to_float, tv_movie_url
 
 APPLE = "https://rss.applemarketingtools.com/api/v2/{cc}/{kind}/{chart}/{n}/{typ}.json"
 
@@ -164,7 +165,9 @@ def fetch_movies():
             "rank": i + 1, "name": e.get("im:name", {}).get("label"),
             "genre": e.get("category", {}).get("attributes", {}).get("label", ""),
             "img": imgs[-1]["label"] if imgs else "",
-            "url": e.get("id", {}).get("label"),
+            # 直接連 Apple TV 網頁版：舊的 itunes.apple.com 連結在裝了 iTunes／Apple TV App 的 Windows 電腦上
+            # 會被交給 App 開啟，顯示「台灣商店目前沒有你要求的項目」。tv.apple.com 在瀏覽器裡就能看介紹與租借。
+            "url": tv_movie_url(e.get("id", {}).get("label"), e.get("id", {}).get("attributes", {}).get("im:id")),
             "summary": (e.get("summary", {}).get("label") or "")[:120],
         })
     return {"items": out} if out else None

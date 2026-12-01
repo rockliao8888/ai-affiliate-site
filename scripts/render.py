@@ -5,6 +5,8 @@ import re
 from html import escape as e
 from urllib.parse import quote
 
+from util import tv_movie_url
+
 NAV = [("index.html", "首頁"), ("trends.html", "熱門話題"), ("stocks.html", "潛力觀察股"), ("etf.html", "ETF 折溢價"),
        ("fx.html", "匯率"), ("music.html", "音樂榜"), ("books.html", "暢銷書"),
        ("movies.html", "電影榜"), ("top10.html", "10大熱門"), ("popular.html", "美食運動旅遊"), ("deals.html", "優惠活動"), ("apps.html", "App/Podcast"),
@@ -367,7 +369,7 @@ def movies_page(ctx, d):
         lis.append('<li><b>%d</b>%s<div class="t"><div>%s</div><small>%s</small>'
                    '<div class="mlinks"><a href="%s" target="_blank" rel="noopener">▶ 看預告片</a>'
                    '<a href="%s" target="_blank" rel="sponsored nofollow noopener">Apple TV 租借／購買 →</a></div></div></li>'
-                   % (x["rank"], img, e(x["name"] or ""), e(x.get("genre") or ""), e(yt), e(ctx.apple(x["url"]) or "#")))
+                   % (x["rank"], img, e(x["name"] or ""), e(x.get("genre") or ""), e(yt), e(ctx.apple(tv_movie_url(x["url"])) or "#")))
     body = ('<style>.mlinks{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;margin-top:2px}</style>'
             '<h1>熱門電影排行</h1><p class="sub">Apple TV（iTunes）台灣電影銷售排行，每日更新</p>%s'
             '<p class="note">這是付費電影的排行榜：「看預告片」會在 YouTube 搜尋該片預告；完整電影需在 Apple TV 租借或購買後觀看'
@@ -770,7 +772,7 @@ def home_page(ctx, d, brief, posts):
     slides.append(_slide("g2", "etf.html", "ETF 小提醒", "買 ETF 前先看折溢價", "市價高於淨值時買進，可能多付錢；看證交所即時查詢"))
     if mv.get("items"):
         x = mv["items"][0]
-        slides.append(_slide("", ctx.apple(x["url"]), "本週電影冠軍", x["name"], x.get("summary") or x.get("genre", ""),
+        slides.append(_slide("", ctx.apple(tv_movie_url(x["url"])), "本週電影冠軍", x["name"], x.get("summary") or x.get("genre", ""),
                              re.sub(r"/\d+x\d+bb\.", "/600x900bb.", x.get("img", "")), True))
     if m.get("zh"):
         x = m["zh"][0]
@@ -807,7 +809,7 @@ def home_page(ctx, d, brief, posts):
         _aff_tile(affs[0], gcls[0]) if affs else "",
         _tile("🎤 華語熱歌", "music.html", thumbs(m.get("zh", []), lambda x: ctx.apple(x["url"]), lambda x: x.get("artist") or "")),
         _tile("🎧 英文熱歌", "music.html", thumbs(m.get("en", []), lambda x: ctx.apple(x["url"]), lambda x: x.get("artist") or "")),
-        _tile("🎬 熱門電影", "movies.html", thumbs(mv.get("items", []), lambda x: ctx.apple(x["url"]), lambda x: (x.get("genre") or "") + " · Apple TV 租借／購買")),
+        _tile("🎬 熱門電影", "movies.html", thumbs(mv.get("items", []), lambda x: ctx.apple(tv_movie_url(x["url"])), lambda x: (x.get("genre") or "") + " · Apple TV 租借／購買")),
     ] + [
         _tile("%s %s" % (ic, t), "top10.html#" + k, '<ul class="lst thumbs">%s</ul>' % "".join(
             '<li>%s<div><a href="%s" target="_blank" rel="noopener">%d. %s</a><small>%s</small></div></li>'
@@ -1013,7 +1015,7 @@ def search_index(ctx, d, posts):
     for x in (d.get("books") or {}).get("items", []):
         add(x["name"], ctx.book(x["name"]) or ctx.apple(x.get("url")), "暢銷書", "第 %d 名 · %s" % (x["rank"], x.get("artist") or ""))
     for x in (d.get("movies") or {}).get("items", []):
-        add(x["name"], ctx.apple(x.get("url")), "電影", "第 %d 名 · %s" % (x["rank"], x.get("genre") or ""))
+        add(x["name"], ctx.apple(tv_movie_url(x.get("url"))), "電影", "第 %d 名 · %s" % (x["rank"], x.get("genre") or ""))
     a = d.get("apps") or {}
     for x in a.get("apps", []):
         add(x["name"], ctx.apple(x.get("url")), "App", "免費榜第 %d 名 · %s" % (x["rank"], x.get("genre") or ""))

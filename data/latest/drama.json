@@ -1,85 +1,85 @@
 {
- "week": "2026-11-22",
+ "week": "2026-11-29",
  "items": [
   {
    "rank": 1,
-   "name": "Miracles of the ER",
-   "season": "Miracles of the ER: Season 1",
-   "weeks": 2,
-   "img": "",
-   "url": "https://www.google.com/search?q=Miracles%20of%20the%20ER%20Netflix"
-  },
-  {
-   "rank": 2,
-   "name": "Doctor X: Mafia in White",
-   "season": "Doctor X: Mafia in White: Limited Series",
-   "weeks": 7,
-   "img": "",
-   "url": "https://www.google.com/search?q=Doctor%20X%3A%20Mafia%20in%20White%20Netflix"
-  },
-  {
-   "rank": 3,
-   "name": "Sunshine Through the Rain",
-   "season": "Sunshine Through the Rain: Season 1",
-   "weeks": 3,
-   "img": "",
-   "url": "https://www.google.com/search?q=Sunshine%20Through%20the%20Rain%20Netflix"
-  },
-  {
-   "rank": 4,
-   "name": "Where the Mask Ends",
-   "season": "Where the Mask Ends: Season 1",
-   "weeks": 6,
-   "img": "",
-   "url": "https://www.google.com/search?q=Where%20the%20Mask%20Ends%20Netflix"
-  },
-  {
-   "rank": 5,
-   "name": "The Devil's Plan",
-   "season": "The Devil's Plan: Season 3",
-   "weeks": 2,
-   "img": "",
-   "url": "https://www.google.com/search?q=The%20Devil%27s%20Plan%20Netflix"
-  },
-  {
-   "rank": 6,
    "name": "The Blue Road",
    "season": "The Blue Road: Limited Series",
-   "weeks": 1,
+   "weeks": 2,
    "img": "",
    "url": "https://www.google.com/search?q=The%20Blue%20Road%20Netflix"
   },
   {
-   "rank": 7,
-   "name": "Dead-End Job",
-   "season": "Dead-End Job: Limited Series",
+   "rank": 2,
+   "name": "River of No Return",
+   "season": "River of No Return: Season 1",
+   "weeks": 1,
+   "img": "",
+   "url": "https://www.google.com/search?q=River%20of%20No%20Return%20Netflix"
+  },
+  {
+   "rank": 3,
+   "name": "Miracles of the ER",
+   "season": "Miracles of the ER: Season 1",
+   "weeks": 3,
+   "img": "",
+   "url": "https://www.google.com/search?q=Miracles%20of%20the%20ER%20Netflix"
+  },
+  {
+   "rank": 4,
+   "name": "Sunshine Through the Rain",
+   "season": "Sunshine Through the Rain: Season 1",
    "weeks": 4,
    "img": "",
-   "url": "https://www.google.com/search?q=Dead-End%20Job%20Netflix"
+   "url": "https://www.google.com/search?q=Sunshine%20Through%20the%20Rain%20Netflix"
+  },
+  {
+   "rank": 5,
+   "name": "Doctor X: Mafia in White",
+   "season": "Doctor X: Mafia in White: Limited Series",
+   "weeks": 8,
+   "img": "",
+   "url": "https://www.google.com/search?q=Doctor%20X%3A%20Mafia%20in%20White%20Netflix"
+  },
+  {
+   "rank": 6,
+   "name": "100 Days of Deception",
+   "season": "100 Days of Deception: Limited Series",
+   "weeks": 7,
+   "img": "",
+   "url": "https://www.google.com/search?q=100%20Days%20of%20Deception%20Netflix"
+  },
+  {
+   "rank": 7,
+   "name": "Where the Mask Ends",
+   "season": "Where the Mask Ends: Season 1",
+   "weeks": 7,
+   "img": "",
+   "url": "https://www.google.com/search?q=Where%20the%20Mask%20Ends%20Netflix"
   },
   {
    "rank": 8,
-   "name": "100 Days of Deception",
-   "season": "100 Days of Deception: Limited Series",
-   "weeks": 6,
+   "name": "The Devil's Plan",
+   "season": "The Devil's Plan: Season 3",
+   "weeks": 3,
    "img": "",
-   "url": "https://www.google.com/search?q=100%20Days%20of%20Deception%20Netflix"
+   "url": "https://www.google.com/search?q=The%20Devil%27s%20Plan%20Netflix"
   },
   {
    "rank": 9,
    "name": "The Apothecary Diaries",
    "season": "The Apothecary Diaries: Season 3",
-   "weeks": 7,
+   "weeks": 8,
    "img": "",
    "url": "https://www.google.com/search?q=The%20Apothecary%20Diaries%20Netflix"
   },
   {
    "rank": 10,
-   "name": "Tomb Raider King",
-   "season": "Tomb Raider King: Season 1",
+   "name": "Fool Night",
+   "season": "Fool Night: Season 1",
    "weeks": 1,
    "img": "",
-   "url": "https://www.google.com/search?q=Tomb%20Raider%20King%20Netflix"
+   "url": "https://www.google.com/search?q=Fool%20Night%20Netflix"
   }
  ]
 }

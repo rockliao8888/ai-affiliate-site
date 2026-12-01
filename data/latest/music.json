@@ -212,18 +212,18 @@
   },
   {
    "rank": 2,
-   "name": "Jingle Bell Rock",
-   "artist": "Bobby Helms",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e8/18/6b/e8186bf9-5696-e721-b273-a5f173caf8c1/18UMGIM07062.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/jingle-bell-rock/1358462130?i=1358462132",
-   "genre": "Holiday"
-  },
-  {
-   "rank": 3,
    "name": "Underneath the Tree",
    "artist": "Kelly Clarkson",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/ee/40/2d/ee402d50-4a55-bcbe-b71c-6690784d4d37/886444201209.jpg/100x99bb.jpg",
    "url": "https://music.apple.com/us/album/underneath-the-tree/720861443?i=720861445",
+   "genre": "Holiday"
+  },
+  {
+   "rank": 3,
+   "name": "Jingle Bell Rock",
+   "artist": "Bobby Helms",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e8/18/6b/e8186bf9-5696-e721-b273-a5f173caf8c1/18UMGIM07062.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/jingle-bell-rock/1358462130?i=1358462132",
    "genre": "Holiday"
   },
   {
@@ -340,14 +340,6 @@
   },
   {
    "rank": 18,
-   "name": "the cure",
-   "artist": "Olivia Rodrigo",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/1b/f9/1d1bf9b1-44c6-9a6c-6ffb-c158488c06ce/26UMGIM39303.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/the-cure/1889992111?i=1889992123",
-   "genre": "Pop"
-  },
-  {
-   "rank": 19,
    "name": "stupid song",
    "artist": "Olivia Rodrigo",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/1b/f9/1d1bf9b1-44c6-9a6c-6ffb-c158488c06ce/26UMGIM39303.rgb.jpg/200x200bb.jpg",
@@ -355,15 +347,7 @@
    "genre": "Pop"
   },
   {
-   "rank": 20,
-   "name": "WAIT FOR U (feat. Drake & Tems)",
-   "artist": "Future",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/65/f2/06/65f2067b-a8ea-239c-c219-8e0f0282dcea/196589073693.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/wait-for-u-feat-drake-tems/1621119097?i=1621119447",
-   "genre": "Hip-Hop/Rap"
-  },
-  {
-   "rank": 21,
+   "rank": 19,
    "name": "Rockin' Around the Christmas Tree (Single)",
    "artist": "Brenda Lee",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d4/ea/6b/d4ea6b89-f9ac-f476-270d-66931315bc4c/06UMGIM02727.rgb.jpg/100x99bb.jpg",
@@ -371,12 +355,28 @@
    "genre": "Holiday"
   },
   {
-   "rank": 22,
+   "rank": 20,
    "name": "Santa Tell Me",
    "artist": "Ariana Grande",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/60/c8/2b/60c82b22-cd58-cdcd-5b51-6fad7a8b7055/14UMGIM55455.rgb.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/us/album/santa-tell-me/1444319981?i=1444319982",
    "genre": "Holiday"
+  },
+  {
+   "rank": 21,
+   "name": "the cure",
+   "artist": "Olivia Rodrigo",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/1b/f9/1d1bf9b1-44c6-9a6c-6ffb-c158488c06ce/26UMGIM39303.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/the-cure/1889992111?i=1889992123",
+   "genre": "Pop"
+  },
+  {
+   "rank": 22,
+   "name": "WAIT FOR U (feat. Drake & Tems)",
+   "artist": "Future",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/65/f2/06/65f2067b-a8ea-239c-c219-8e0f0282dcea/196589073693.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/wait-for-u-feat-drake-tems/1621119097?i=1621119447",
+   "genre": "Hip-Hop/Rap"
   },
   {
    "rank": 23,
@@ -388,19 +388,19 @@
   },
   {
    "rank": 24,
-   "name": "LIKE ME (feat. 42 Dugg & Lil Baby)",
-   "artist": "Future",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/c1/27/d1/c127d12a-d259-dbd9-7d02-75056e376fb6/196589131805.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/like-me-feat-42-dugg-lil-baby/1621803882?i=1621803969",
-   "genre": "Hip-Hop/Rap"
+   "name": "It's Beginning To Look a Lot Like Christmas",
+   "artist": "Michael Bublé",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/37/2d/6e/372d6e16-7a32-91f0-1a03-0f2d9dbe389e/093624942788.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/its-beginning-to-look-a-lot-like-christmas/669854820?i=669854831",
+   "genre": "Holiday"
   },
   {
    "rank": 25,
-   "name": "Stop The Wedding!",
-   "artist": "Ashe",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b7/55/7a/b7557aef-bb0a-cc57-25bf-979eee194f16/075679571403.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/stop-the-wedding/6795697684?i=6795697687",
-   "genre": "Pop"
+   "name": "Be Her",
+   "artist": "Ella Langley",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a1/ba/64/a1ba6484-f462-1b88-ddff-d4c014d5f265/196874018361.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/be-her/1869436835?i=1869436845",
+   "genre": "Country"
   }
  ]
 }

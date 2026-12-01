@@ -228,6 +228,14 @@
   },
   {
    "rank": 4,
+   "name": "好味小姐開束縛我還你原形",
+   "artist": "好味小姐",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts124/v4/84/4a/ef/844aefba-e78b-0094-b833-cff2d909e0df/mza_11212217927980159612.jpeg/200x200bb.png",
+   "url": "https://podcasts.apple.com/tw/podcast/%E5%A5%BD%E5%91%B3%E5%B0%8F%E5%A7%90%E9%96%8B%E6%9D%9F%E7%B8%9B%E6%88%91%E9%82%84%E4%BD%A0%E5%8E%9F%E5%BD%A2/id1522773953",
+   "genre": "社會與文化"
+  },
+  {
+   "rank": 5,
    "name": "游庭皓的財經皓角",
    "artist": "游庭皓的財經皓角",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts114/v4/7b/2e/cb/7b2ecb25-3220-c23b-0697-019030c70e22/mza_14488366477964175379.jpg/200x200bb.png",
@@ -235,20 +243,12 @@
    "genre": "商業"
   },
   {
-   "rank": 5,
+   "rank": 6,
    "name": "Gooaye 股癌",
    "artist": "謝孟恭",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/04/b5/eb/04b5ebdf-7072-21fc-5876-e5feb5ba3dac/mza_7653733142335128691.jpeg/200x200bb.png",
    "url": "https://podcasts.apple.com/tw/podcast/gooaye-%E8%82%A1%E7%99%8C/id1500839292",
    "genre": "商業"
-  },
-  {
-   "rank": 6,
-   "name": "好味小姐開束縛我還你原形",
-   "artist": "好味小姐",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts124/v4/84/4a/ef/844aefba-e78b-0094-b833-cff2d909e0df/mza_11212217927980159612.jpeg/200x200bb.png",
-   "url": "https://podcasts.apple.com/tw/podcast/%E5%A5%BD%E5%91%B3%E5%B0%8F%E5%A7%90%E9%96%8B%E6%9D%9F%E7%B8%9B%E6%88%91%E9%82%84%E4%BD%A0%E5%8E%9F%E5%BD%A2/id1522773953",
-   "genre": "社會與文化"
   },
   {
    "rank": 7,
@@ -356,14 +356,6 @@
   },
   {
    "rank": 20,
-   "name": "水獺媽媽巧巧話｜聽巧慧說故事學台語！",
-   "artist": "蘇巧慧",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/cd/fa/39/cdfa39fc-d8aa-ce4e-3775-017eff265c12/mza_6463128021884643891.jpg/200x200bb.png",
-   "url": "https://podcasts.apple.com/tw/podcast/%E6%B0%B4%E7%8D%BA%E5%AA%BD%E5%AA%BD%E5%B7%A7%E5%B7%A7%E8%A9%B1-%E8%81%BD%E5%B7%A7%E6%85%A7%E8%AA%AA%E6%95%85%E4%BA%8B%E5%AD%B8%E5%8F%B0%E8%AA%9E/id1525687063",
-   "genre": "兒童與家庭"
-  },
-  {
-   "rank": 21,
    "name": "跳脫Do式圈",
    "artist": "The DoDo Men - 嘟嘟人",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/23/b5/b2/23b5b2c9-9bdb-b8aa-1ac4-e9900cb3ca0f/mza_5213694531270045165.jpeg/200x200bb.png",
@@ -371,12 +363,20 @@
    "genre": "社會與文化"
   },
   {
-   "rank": 22,
+   "rank": 21,
    "name": "童話裡都是騙人的",
    "artist": "Nana&Eddie",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/76/4e/0a/764e0a14-c70b-ab11-0d37-45d004472742/mza_11709625062756642539.png/200x200bb.png",
    "url": "https://podcasts.apple.com/tw/podcast/%E7%AB%A5%E8%A9%B1%E8%A3%A1%E9%83%BD%E6%98%AF%E9%A8%99%E4%BA%BA%E7%9A%84/id1519263839",
    "genre": "社會與文化"
+  },
+  {
+   "rank": 22,
+   "name": "水獺媽媽巧巧話｜聽巧慧說故事學台語！",
+   "artist": "蘇巧慧",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/cd/fa/39/cdfa39fc-d8aa-ce4e-3775-017eff265c12/mza_6463128021884643891.jpg/200x200bb.png",
+   "url": "https://podcasts.apple.com/tw/podcast/%E6%B0%B4%E7%8D%BA%E5%AA%BD%E5%AA%BD%E5%B7%A7%E5%B7%A7%E8%A9%B1-%E8%81%BD%E5%B7%A7%E6%85%A7%E8%AA%AA%E6%95%85%E4%BA%8B%E5%AD%B8%E5%8F%B0%E8%AA%9E/id1525687063",
+   "genre": "兒童與家庭"
   },
   {
    "rank": 23,

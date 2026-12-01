@@ -50,19 +50,19 @@
   },
   {
    "rank": 7,
-   "name": "Good Goodbye",
-   "artist": "HWASA",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7c/bd/f4/7cbdf4a9-50e6-ec52-7e54-644c80e6b86d/cover_KM0023526_1.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/good-goodbye/1843518967?i=1843518968",
-   "genre": "韓國流行樂"
-  },
-  {
-   "rank": 8,
    "name": "不該 (with 張惠妹)",
    "artist": "周杰倫",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/58/28/f4/5828f491-62ab-61b6-25b4-23838e4f1dcf/dj.sxbqzong.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/tw/album/%E4%B8%8D%E8%A9%B2-with-%E5%BC%B5%E6%83%A0%E5%A6%B9/1118757859?i=1118757873",
    "genre": "華語流行樂"
+  },
+  {
+   "rank": 8,
+   "name": "Good Goodbye",
+   "artist": "HWASA",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7c/bd/f4/7cbdf4a9-50e6-ec52-7e54-644c80e6b86d/cover_KM0023526_1.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/good-goodbye/1843518967?i=1843518968",
+   "genre": "韓國流行樂"
   },
   {
    "rank": 9,
@@ -90,14 +90,6 @@
   },
   {
    "rank": 12,
-   "name": "我不難過",
-   "artist": "孫燕姿",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/24/fc/1d/24fc1d3e-b37f-968f-3d21-880edc8f8d79/mzi.ybwydvjn.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/%E6%88%91%E4%B8%8D%E9%9B%A3%E9%81%8E/255920420?i=255921025",
-   "genre": "華語流行樂"
-  },
-  {
-   "rank": 13,
    "name": "太陽與地球",
    "artist": "盧廣仲",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ee/85/8f/ee858f39-7c88-5390-4061-6f2de8c43279/4711508138732.jpg/200x200bb.jpg",
@@ -105,20 +97,28 @@
    "genre": "華語流行樂"
   },
   {
-   "rank": 14,
-   "name": "BAD",
-   "artist": "ATEEZ",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/15/5e/a0/155ea070-3f0d-84ae-7883-128ecd9ed5bf/196874257944.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/bad/6770401924?i=6770401926",
-   "genre": "韓國流行樂"
+   "rank": 13,
+   "name": "我不難過",
+   "artist": "孫燕姿",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/24/fc/1d/24fc1d3e-b37f-968f-3d21-880edc8f8d79/mzi.ybwydvjn.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/%E6%88%91%E4%B8%8D%E9%9B%A3%E9%81%8E/255920420?i=255921025",
+   "genre": "華語流行樂"
   },
   {
-   "rank": 15,
+   "rank": 14,
    "name": "聽見下雨的聲音",
    "artist": "周杰倫",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/16/db/ff/16dbff09-0750-29b0-07b7-3fa44f8a556e/dj.nzqvfsza.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/tw/album/%E8%81%BD%E8%A6%8B%E4%B8%8B%E9%9B%A8%E7%9A%84%E8%81%B2%E9%9F%B3/944321428?i=944321451",
    "genre": "華語流行樂"
+  },
+  {
+   "rank": 15,
+   "name": "BAD",
+   "artist": "ATEEZ",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/15/5e/a0/155ea070-3f0d-84ae-7883-128ecd9ed5bf/196874257944.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/bad/6770401924?i=6770401926",
+   "genre": "韓國流行樂"
   },
   {
    "rank": 16,
@@ -146,19 +146,19 @@
   },
   {
    "rank": 19,
-   "name": "Hong Kong (feat. 王菲季候風)",
-   "artist": "The Weeknd",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0b/b2/81/0bb281a4-14af-a403-4af4-c39aa3f0d872/ticket.kusbehtm.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/hong-kong-feat-%E7%8E%8B%E8%8F%B2%E5%AD%A3%E5%80%99%E9%A2%A8/6829122413?i=6829122414",
-   "genre": "R&B/靈魂樂"
-  },
-  {
-   "rank": 20,
    "name": "海嶼你",
    "artist": "馬也_Crabbit & Cole先生",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/45/7d/82/457d82fa-8193-6c46-f01f-28d7adf4cd48/150006421.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/tw/album/%E6%B5%B7%E5%B6%BC%E4%BD%A0/1692508526?i=1692508528",
    "genre": "華語流行樂"
+  },
+  {
+   "rank": 20,
+   "name": "Hong Kong (feat. 王菲季候風)",
+   "artist": "The Weeknd",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0b/b2/81/0bb281a4-14af-a403-4af4-c39aa3f0d872/ticket.kusbehtm.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/hong-kong-feat-%E7%8E%8B%E8%8F%B2%E5%AD%A3%E5%80%99%E9%A2%A8/6829122413?i=6829122414",
+   "genre": "R&B/靈魂樂"
   },
   {
    "rank": 21,
@@ -170,14 +170,6 @@
   },
   {
    "rank": 22,
-   "name": "Dynamite",
-   "artist": "防彈少年團",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/22/f3/8f/22f38fb9-1690-326a-d891-7aa946c2b06f/195497623273_Cover.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/dynamite/1596532185?i=1596532400",
-   "genre": "韓國流行樂"
-  },
-  {
-   "rank": 23,
    "name": "In My Head",
    "artist": "TAEYEON",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/92/56/b1/9256b135-a929-bfc4-607a-b37dd3ea74cc/888735957604.png/200x200bb.jpg",
@@ -185,20 +177,28 @@
    "genre": "韓國流行樂"
   },
   {
-   "rank": 24,
-   "name": "不情之請",
-   "artist": "張惠妹",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5c/4a/2e/5c4a2ec2-520f-a6b4-dc4f-cad6be6ff33c/26UM1IM47798.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/%E4%B8%8D%E6%83%85%E4%B9%8B%E8%AB%8B/6837211876?i=6837211884",
-   "genre": "華語流行樂"
+   "rank": 23,
+   "name": "Dynamite",
+   "artist": "防彈少年團",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/22/f3/8f/22f38fb9-1690-326a-d891-7aa946c2b06f/195497623273_Cover.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/dynamite/1596532185?i=1596532400",
+   "genre": "韓國流行樂"
   },
   {
-   "rank": 25,
+   "rank": 24,
    "name": "愛情轉移",
    "artist": "陳奕迅",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/27/cb/d6/27cbd6b4-c991-cd95-49e3-b6019462ff97/00602517338845.rgb.jpg/100x91bb.jpg",
    "url": "https://music.apple.com/tw/album/%E6%84%9B%E6%83%85%E8%BD%89%E7%A7%BB/1443352354?i=1443352465",
    "genre": "華語流行樂"
+  },
+  {
+   "rank": 25,
+   "name": "No Rules",
+   "artist": "TAEYEON",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/92/56/b1/9256b135-a929-bfc4-607a-b37dd3ea74cc/888735957604.png/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/no-rules/6835781570?i=6835781904",
+   "genre": "韓國流行樂"
   }
  ],
  "en": [

@@ -59,6 +59,14 @@
   },
   {
    "rank": 8,
+   "name": "金剛般若波羅蜜經",
+   "artist": "黃崑山",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/c1/8e/ba/c18eba65-145b-4316-9767-9f26b8ddf0a3/coverArt.73b48e.jpg/100x148bb.png",
+   "url": "https://books.apple.com/tw/book/%E9%87%91%E5%89%9B%E8%88%AC%E8%8B%A5%E6%B3%A2%E7%BE%85%E8%9C%9C%E7%B6%93/id878640645",
+   "genre": "佛教"
+  },
+  {
+   "rank": 9,
    "name": "世說新語",
    "artist": "劉義慶",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/70/2a/47/702a47c7-6946-489a-4821-9950d2d99c53/coverArt.459199.jpg/100x148bb.png",
@@ -66,7 +74,7 @@
    "genre": "小說與文學"
   },
   {
-   "rank": 9,
+   "rank": 10,
    "name": "Pride and Prejudice",
    "artist": "Jane Austen",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/c2/d3/13/c2d3135e-89c9-d032-12e3-46be81d32f50/BKS-WW-ABC-Pride_and_Prejudice-Jane_Austen.png/100x156bb.png",
@@ -74,20 +82,12 @@
    "genre": "小說與文學"
   },
   {
-   "rank": 10,
+   "rank": 11,
    "name": "三国演义",
    "artist": "羅貫中",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication42/v4/36/65/41/3665419e-2811-4ab4-61da-db05cbd642c4/mzm.xttpmapb.jpg/100x154bb.png",
    "url": "https://books.apple.com/tw/book/%E4%B8%89%E5%9B%BD%E6%BC%94%E4%B9%89/id893482961",
    "genre": "歷史創作"
-  },
-  {
-   "rank": 11,
-   "name": "金剛般若波羅蜜經",
-   "artist": "黃崑山",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/c1/8e/ba/c18eba65-145b-4316-9767-9f26b8ddf0a3/coverArt.73b48e.jpg/100x148bb.png",
-   "url": "https://books.apple.com/tw/book/%E9%87%91%E5%89%9B%E8%88%AC%E8%8B%A5%E6%B3%A2%E7%BE%85%E8%9C%9C%E7%B6%93/id878640645",
-   "genre": "佛教"
   },
   {
    "rank": 12,
@@ -115,6 +115,14 @@
   },
   {
    "rank": 15,
+   "name": "西游记",
+   "artist": "吳承恩",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication6/v4/66/cf/26/66cf2672-83b0-fa17-eaa5-ebdfbb36f757/50171.jpg/100x154bb.png",
+   "url": "https://books.apple.com/tw/book/%E8%A5%BF%E6%B8%B8%E8%AE%B0/id895412916",
+   "genre": "童話、神話與寓言"
+  },
+  {
+   "rank": 16,
    "name": "野草",
    "artist": "魯迅",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/32/b3/3f/32b33f04-dcff-e844-dc09-6bddd50284ef/coverArt.e504f9.jpg/100x148bb.png",
@@ -122,7 +130,15 @@
    "genre": "小說與文學"
   },
   {
-   "rank": 16,
+   "rank": 17,
+   "name": "六祖壇經",
+   "artist": "慧能",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/1a/5a/73/1a5a738a-3398-6a3e-53ab-097eca862400/coverArt.4cc34a.jpg/100x148bb.png",
+   "url": "https://books.apple.com/tw/book/%E5%85%AD%E7%A5%96%E5%A3%87%E7%B6%93/id878187928",
+   "genre": "佛教"
+  },
+  {
+   "rank": 18,
    "name": "茶經",
    "artist": "陸羽",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/28/e2/a8/28e2a8a5-4298-7e74-2858-cd912ad10d16/coverArt.bbc1b9.jpg/100x148bb.png",
@@ -130,7 +146,7 @@
    "genre": "亞洲史"
   },
   {
-   "rank": 17,
+   "rank": 19,
    "name": "詩經",
    "artist": "無名氏",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/e6/b5/9a/e6b59a36-3efa-0e14-e20c-48e23195b601/coverArt.9d709b.jpg/100x148bb.png",
@@ -138,7 +154,7 @@
    "genre": "詩歌"
   },
   {
-   "rank": 18,
+   "rank": 20,
    "name": "狂人日记",
    "artist": "魯迅",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication3/v4/ce/f4/e0/cef4e0b2-9fca-a50b-bd62-5d7184d50db8/50271.jpg/100x154bb.png",
@@ -146,7 +162,7 @@
    "genre": "文學小說"
   },
   {
-   "rank": 19,
+   "rank": 21,
    "name": "傳習錄",
    "artist": "王陽明",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/c2/2f/76/c22f76a9-6af5-5735-0154-ecc19a3d4c20/coverArt.dcafd5.jpg/100x148bb.png",
@@ -154,7 +170,7 @@
    "genre": "哲學"
   },
   {
-   "rank": 20,
+   "rank": 22,
    "name": "辛棄疾詞選",
    "artist": "辛棄疾",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/45/d5/28/45d52872-57ac-cc69-ba2c-f24c98f84f79/coverArt.d8a94e.jpg/100x148bb.png",
@@ -162,7 +178,7 @@
    "genre": "小說與文學"
   },
   {
-   "rank": 21,
+   "rank": 23,
    "name": "徬徨",
    "artist": "魯迅",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/b7/7a/34/b77a34bd-d520-8971-5339-d743fd7f1c86/coverArt.45c72c.jpg/100x148bb.png",
@@ -170,28 +186,12 @@
    "genre": "小說與文學"
   },
   {
-   "rank": 22,
+   "rank": 24,
    "name": "史记",
    "artist": "司馬遷",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication6/v4/89/43/d9/8943d998-73a9-2dce-7c21-90cd891a9c6d/50140.jpg/100x154bb.png",
    "url": "https://books.apple.com/tw/book/%E5%8F%B2%E8%AE%B0/id895043956",
    "genre": "亞洲史"
-  },
-  {
-   "rank": 23,
-   "name": "iPhone 使用手冊(iOS 8.1 適用)",
-   "artist": "Apple Inc.",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/7b/4a/14/7b4a14d0-ff40-051f-dac2-802130c1f1a8/ePubCoveriPhone.png/100x145bb.png",
-   "url": "https://books.apple.com/tw/book/iphone-%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8A-ios-8-1-%E9%81%A9%E7%94%A8/id931104809",
-   "genre": "電腦"
-  },
-  {
-   "rank": 24,
-   "name": "Little Women",
-   "artist": "Louisa May Alcott",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication123/v4/49/fa/eb/49faebf7-204a-8c61-af4d-1c00f2145330/PD_Little_Women-Adj.jpg/100x156bb.png",
-   "url": "https://books.apple.com/tw/book/little-women/id392614050",
-   "genre": "古典名著"
   }
  ]
 }

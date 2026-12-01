@@ -90,19 +90,19 @@
   },
   {
    "rank": 12,
-   "name": "電影版孤獨的美食家",
-   "genre": "劇情片",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/aa/c3/ef/aac3efbd-f052-8150-744e-3ff85445ab83/the_solitary_gourmet_poster_p3.lsr/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id1847787097",
-   "summary": "從事進口雜貨銷售的井之頭五郎，是個喜歡在工作之餘到處品嚐美饌的老饕。這回，他接到前女友的女兒——千秋的委託，前往法國拜訪千秋的祖父一郎，並要幫助一郎找出童年時曾喝過的湯頭食譜。儘管線索稀少，他依舊踏上尋找「究極湯頭」的旅程，走遍法國、長崎、"
-  },
-  {
-   "rank": 13,
    "name": "正經好人",
    "genre": "喜劇",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/60/af/a1/60afa101-8c29-e863-9f83-08b731cf805f/ASeriousMan_2000x3000_tw_zh-t_keyart_APP_LSR_DIGITAL_sprk.jpg/115x170bb.png",
    "url": "https://tv.apple.com/tw/movie/id6795616397",
    "summary": "奧斯卡金獎導演喬爾與伊森·科恩又一喜劇新作，這部充滿黑色幽默的電影講述一個平凡男人一心想成為一個正經好人的探索過程。物理系教授賴瑞·高尼克（麥可·斯圖巴飾）面臨難以置信的人生遭遇：妻子與他最好的朋友發生婚外情要離開他、他那個遊手好閒的哥哥霸"
+  },
+  {
+   "rank": 13,
+   "name": "電影版孤獨的美食家",
+   "genre": "劇情片",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/aa/c3/ef/aac3efbd-f052-8150-744e-3ff85445ab83/the_solitary_gourmet_poster_p3.lsr/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id1847787097",
+   "summary": "從事進口雜貨銷售的井之頭五郎，是個喜歡在工作之餘到處品嚐美饌的老饕。這回，他接到前女友的女兒——千秋的委託，前往法國拜訪千秋的祖父一郎，並要幫助一郎找出童年時曾喝過的湯頭食譜。儘管線索稀少，他依舊踏上尋找「究極湯頭」的旅程，走遍法國、長崎、"
   },
   {
    "rank": 14,
@@ -122,19 +122,19 @@
   },
   {
    "rank": 16,
-   "name": "新手人生 Beginners (2010)",
-   "genre": "喜劇",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video1/v4/24/fa/69/24fa69be-b609-1e8c-ceab-ca45d26da166/08B15_MLPA_Beginners1400x2100.jpg/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id781946055",
-   "summary": "金球獎提名人伊旺麥奎格、奧斯卡獎提名人克里斯多夫普拉瑪與梅蘭妮蘿倫，主演勵志喜劇《新手人生》，描述人生的歡喜無常。平面設計師奧利佛（麥奎格飾）的父親（普拉莫飾）去世後不久，奧利佛遇見自由奔放的安娜（蘿倫飾），才發現他是長久戀愛的新手。回憶父"
-  },
-  {
-   "rank": 17,
    "name": "末日之戰",
    "genre": "劇情片",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/2f/87/40/2f874009-c4e9-1057-4291-087cc0eb1b27/a7f51d89-e555-40e5-a03a-36043ba17c39_WorldWarZ_TW_2000x3000.jpg/115x170bb.png",
    "url": "https://tv.apple.com/tw/movie/id688781884",
    "summary": "這部懸疑片超殺！”滾石的彼得崔佛斯大力稱讚這部劇情緊湊、令人血脈賁張，描述人類潛在的末日浩劫。前聯合國人員傑瑞藍恩（布萊德彼特飾）臨危受命，協助阻擋蔓延全世界肆虐的流行病，世界各地的人口無一倖免。藍恩對抗怪病保護家人，同時尋找方法阻擋疫情爆"
+  },
+  {
+   "rank": 17,
+   "name": "新手人生 Beginners (2010)",
+   "genre": "喜劇",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video1/v4/24/fa/69/24fa69be-b609-1e8c-ceab-ca45d26da166/08B15_MLPA_Beginners1400x2100.jpg/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id781946055",
+   "summary": "金球獎提名人伊旺麥奎格、奧斯卡獎提名人克里斯多夫普拉瑪與梅蘭妮蘿倫，主演勵志喜劇《新手人生》，描述人生的歡喜無常。平面設計師奧利佛（麥奎格飾）的父親（普拉莫飾）去世後不久，奧利佛遇見自由奔放的安娜（蘿倫飾），才發現他是長久戀愛的新手。回憶父"
   },
   {
    "rank": 18,
@@ -162,6 +162,14 @@
   },
   {
    "rank": 21,
+   "name": "缺席的男人",
+   "genre": "劇情片",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/23/0d/41/230d419c-b047-d743-9406-99adcb8b707e/TheManWhoWasntThere_2000x3000_tw_zh-t_keyart_APP_LSR_DIGITAL_sprk.jpg/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id6783933406",
+   "summary": "柯恩兄弟帶著黑暗、扭曲又前所未有的黑色電影回來了。故事發生在1949年的加州小鎮，描寫看似平凡的理髮師利用勒索與報復來跳脫他極其無趣的人生。但是在經典黑色電影的傳統裡，常有意料之外的轉折，劇情也不如表面上這麼簡單。隨著理髮師的陰謀逐漸明朗，"
+  },
+  {
+   "rank": 22,
    "name": "超時空甩尾",
    "genre": "日本動漫",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/1e/76/82/1e768205-a198-0b9c-eee6-e6188664c2a7/redline_poster_p3.lsr/115x170bb.png",
@@ -169,7 +177,7 @@
    "summary": "在傳統四輪車被空氣動力車取代的未來世界，有著五年舉辦一次的賽車比賽，這個名為『REDLINE』的賽事，旨在選出宇宙最快賽車手，參賽者除了要有高超的駕駛技巧外，大會是允許所有參賽者使用武器裝備攻擊或干擾他人，也因此比賽過程中險象環生，不僅要心"
   },
   {
-   "rank": 22,
+   "rank": 23,
    "name": "來自深淵：深沉靈魂的黎明",
    "genre": "日本動漫",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video124/v4/33/14/bc/3314bce7-5cb9-1900-5407-d7d363a574e7/pr_source.lsr/115x170bb.png",
@@ -177,20 +185,12 @@
    "summary": "探窟家少女莉可為了找尋身為最偉大白笛探窟家的母親萊薩，與喪失記憶的機器人少年雷古深入世界上殘存的深淵大洞「阿比斯」，一路上遇到各種神祕生物與危險，甚至結伴了生骸娜娜奇同行。\n然而在深淵底層遇到了傳說中的白笛之一「黎明卿」及其女兒，卻莫名其妙"
   },
   {
-   "rank": 23,
+   "rank": 24,
    "name": "怪獸與鄧不利多的秘密",
    "genre": "科幻與奇幻片",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/e0/c4/77/e0c47766-224f-3e95-830c-2f5301ebf7ba/FB3_SecretsOfDumbledore_2026_V_DD_KA_TT_2000x3000_300dpi_TW.jpg/115x170bb.png",
    "url": "https://tv.apple.com/tw/movie/id1613754352",
    "summary": "阿不思·鄧不利多教授 (裘德洛飾演) 知道法力強大的黑巫師蓋勒·葛林戴華德 (邁茲米克森飾演) 計畫佔領魔法世界。在無法獨力阻止的情況之下，他委託魔法動物學家紐特·斯卡曼德 (艾迪瑞德曼飾演) 帶領一隊強悍的巫師、女巫和一名勇敢的麻瓜烘焙師"
-  },
-  {
-   "rank": 24,
-   "name": "缺席的男人",
-   "genre": "劇情片",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/23/0d/41/230d419c-b047-d743-9406-99adcb8b707e/TheManWhoWasntThere_2000x3000_tw_zh-t_keyart_APP_LSR_DIGITAL_sprk.jpg/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id6783933406",
-   "summary": "柯恩兄弟帶著黑暗、扭曲又前所未有的黑色電影回來了。故事發生在1949年的加州小鎮，描寫看似平凡的理髮師利用勒索與報復來跳脫他極其無趣的人生。但是在經典黑色電影的傳統裡，常有意料之外的轉折，劇情也不如表面上這麼簡單。隨著理髮師的陰謀逐漸明朗，"
   },
   {
    "rank": 25,

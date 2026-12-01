@@ -1,4 +1,5 @@
 """共用工具：HTTP 抓取、JSON 存取、時間（純標準函式庫，相容 Python 3.6+）。"""
+import re
 import json
 import os
 import time
@@ -69,3 +70,11 @@ def to_float(v, default=None):
 
 def config(name):
     return load_json(os.path.join(CONFIG_DIR, name), {})
+
+
+def tv_movie_url(url, mid=None):
+    """把 iTunes 電影連結轉成 Apple TV 網頁版 https://tv.apple.com/tw/movie/id<數字>。"""
+    if not mid:
+        m = re.search(r"/id(\d+)", url or "")
+        mid = m.group(1) if m else None
+    return "https://tv.apple.com/tw/movie/id%s" % mid if mid else url

@@ -122,6 +122,30 @@ def site_brand(site):
     return "%s %s" % (site["name"], en) if en else site["name"]
 
 
+TRANSLATE_JS = """<div id="tlbar" hidden></div><script>
+(function(){try{
+var h=location.hostname;if(!h||/translate\\.goog$/.test(h))return;
+var L=(navigator.languages&&navigator.languages[0])||navigator.language||"";var l=L.toLowerCase();
+if(!l||/^zh-(tw|hk|mo|hant)/.test(l)||l==="zh")return;
+try{if(localStorage.getItem("tlbar-off"))return}catch(e){}
+var tl=/^zh/.test(l)?"zh-CN":l.split("-")[0];
+var T={en:["This site is in Traditional Chinese.","Translate to English"],ja:["このサイトは繁体字中国語です。","日本語に翻訳"],ko:["이 사이트는 번체 중국어로 되어 있습니다.","한국어로 번역"],
+vi:["Trang web này bằng tiếng Trung phồn thể.","Dịch sang tiếng Việt"],th:["เว็บไซต์นี้เป็นภาษาจีนตัวเต็ม","แปลเป็นภาษาไทย"],id:["Situs ini berbahasa Mandarin Tradisional.","Terjemahkan ke Bahasa Indonesia"],
+ms:["Laman ini dalam bahasa Cina Tradisional.","Terjemah ke Bahasa Melayu"],tl:["Ang site na ito ay nasa Traditional Chinese.","Isalin sa Filipino"],fil:["Ang site na ito ay nasa Traditional Chinese.","Isalin sa Filipino"],
+es:["Este sitio está en chino tradicional.","Traducir al español"],fr:["Ce site est en chinois traditionnel.","Traduire en français"],de:["Diese Website ist auf traditionellem Chinesisch.","Auf Deutsch übersetzen"],
+pt:["Este site está em chinês tradicional.","Traduzir para português"],it:["Questo sito è in cinese tradizionale.","Traduci in italiano"],ru:["Этот сайт на традиционном китайском.","Перевести на русский"],
+ar:["هذا الموقع باللغة الصينية التقليدية.","ترجمة إلى العربية"],hi:["यह साइट पारंपरिक चीनी में है।","हिंदी में अनुवाद करें"],tr:["Bu site Geleneksel Çince'dir.","Türkçeye çevir"],
+nl:["Deze site is in traditioneel Chinees.","Vertalen naar Nederlands"],pl:["Ta strona jest po chińsku (tradycyjnym).","Przetłumacz na polski"],"zh-CN":["本站为繁体中文。","切换为简体中文"]};
+var t=T[tl]||[T.en[0],"Translate ("+L+")"];var key=T[tl]?tl:"en";
+var u="https://"+h.replace(/-/g,"--").replace(/\\./g,"-")+".translate.goog"+location.pathname+"?_x_tr_sl=zh-TW&_x_tr_tl="+encodeURIComponent(T[tl]?tl:tl)+"&_x_tr_hl="+encodeURIComponent(tl)+"&_x_tr_pto=wapp";
+var b=document.getElementById("tlbar");b.innerHTML='<span>🌐 '+t[0]+'</span><a href="'+u+'" rel="nofollow">'+t[1]+' →</a><small>Google Translate</small><button type="button" aria-label="close">✕</button>';
+b.hidden=false;b.querySelector("button").onclick=function(){b.hidden=true;try{localStorage.setItem("tlbar-off","1")}catch(e){}};
+}catch(e){}})();
+</script>"""
+
+TRANSLATE_CSS = "#tlbar{position:fixed;left:50%;transform:translateX(-50%);bottom:48px;z-index:60;display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;max-width:calc(100% - 24px);background:#111827;color:#fff;padding:10px 14px;border-radius:12px;box-shadow:0 4px 18px rgba(0,0,0,.3);font-size:14px}#tlbar[hidden]{display:none}#tlbar a{color:#fff;background:#0f766e;padding:4px 12px;border-radius:999px;font-weight:600}#tlbar small{opacity:.6;font-size:11px}#tlbar button{background:none;border:0;color:#fff;font-size:16px;cursor:pointer;padding:0 2px}"
+
+
 def page_url(site, path):
     """正式網址：index.html 一律寫成資料夾網址（/、/blog/），避免首頁被當成兩個網址。"""
     base = site["base_url"].rstrip("/") + "/"
@@ -173,12 +197,12 @@ def page(ctx, path, title, body, desc="", side="", top=""):
 <p><b>投資免責聲明：</b>本站理財資訊由程式自公開資料彙整並由 AI 輔助撰寫，僅供參考與教育用途，不構成任何投資建議或要約；
 投資有風險，請自行判斷並承擔損益。健康內容僅為一般衛教，不能取代專業醫療診斷。</p>
 <p>資料來源：臺灣證券交易所、Apple Marketing Tools RSS、中文維基百科（CC BY-SA 4.0）、Netflix Top 10、YouTube、交通部觀光署（政府資料開放授權條款第 1 版）、<a href="https://www.exchangerate-api.com" target="_blank" rel="noopener">Rates By Exchange Rate API</a>。最後更新：%(now)s
-｜© %(brand)s｜<a href="%(pre)sabout.html">關於與揭露</a>｜<a href="%(pre)sprivacy.html">隱私權政策</a>｜<a href="%(pre)srss.xml">RSS</a></p></div></footer>%(visits)s
+｜© %(brand)s｜<a href="%(pre)sabout.html">關於與揭露</a>｜<a href="%(pre)sprivacy.html">隱私權政策</a>｜<a href="%(pre)srss.xml">RSS</a></p></div></footer>%(visits)s%(tl)s
 </body></html>""" % {
         "lang": site.get("lang", "zh-Hant"), "t": e(full_title), "d": e(desc or site["tagline"]),
         "c": e(canonical), "pre": pre, "he": head_extra, "name": e(site["name"]), "tag": e(site["tagline"]), "brand": e(brand),
         "en_logo": (' <small style="font-weight:700;color:var(--mute)">%s</small>' % e(site["brand_en"])) if site.get("brand_en") else "",
-        "nav": nav, "content": content, "top": top, "now": ctx.now.strftime("%Y-%m-%d %H:%M"), "visits": visits_badge(ctx.visits),
+        "nav": nav, "content": content, "top": top, "tl": "<style>%s</style>%s" % (TRANSLATE_CSS, TRANSLATE_JS), "now": ctx.now.strftime("%Y-%m-%d %H:%M"), "visits": visits_badge(ctx.visits),
     }
 
 
@@ -1118,5 +1142,6 @@ def privacy_page(ctx):
 <li>語音搜尋使用瀏覽器內建的語音辨識，部分瀏覽器（例如 Chrome）會把語音送到其供應商的伺服器辨識。</li>
 <li>選擇圖片後，只有在您按下「用 Google 智慧鏡頭搜尋」時，圖片才會傳送給 Google；文字檔只在您的瀏覽器內讀取。</li></ul>
 <h2>第三方內容</h2><p>本站的排行榜使用 YouTube API 服務、Apple、Netflix 等平台的公開資料，點擊連結會前往這些平台，並適用其隱私權政策。使用 YouTube 相關內容即表示您同意 <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">YouTube 服務條款</a>，Google 對資料的處理請見 <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 隱私權政策</a>。</p>
+<h2>外語翻譯</h2><p>瀏覽器語言不是中文的訪客，畫面下方會出現翻譯提示。只有在您點選後，才會透過 Google 翻譯開啟本站的翻譯版本，此時頁面內容會經由 Google 翻譯處理，適用 <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 隱私權政策</a>；不點選則不會傳送任何資料。按 ✕ 關閉後，本站只會在您的瀏覽器記住「不再顯示」，不會收集任何個人資料。</p>
 <h2>聯絡我們</h2>%(contact)s</article></div>""" % {"d": ctx.now.strftime("%Y-%m-%d"), "name": e(site["name"]), "extra": "".join(extra), "contact": contact}
     return page(ctx, "privacy.html", "隱私權政策", body, "每日榜單研究所的隱私權政策")

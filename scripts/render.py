@@ -708,7 +708,7 @@ HOME_CSS = """
 .car{position:relative;min-height:380px}.slide{position:absolute;inset:0;opacity:0;transition:opacity .6s}.slide.on{opacity:1;z-index:1}
 .car .nav{position:absolute;top:50%;z-index:2;border:0;background:rgba(0,0,0,.45);color:#fff;width:34px;height:48px;cursor:pointer;font-size:18px}
 .car .prev{left:0;border-radius:0 8px 8px 0}.car .next{right:0;border-radius:8px 0 0 8px}
-.dots{position:absolute;bottom:10px;right:16px;z-index:2;display:flex;gap:5px}.dots b{width:7px;height:7px;border-radius:9px;background:rgba(255,255,255,.5);cursor:pointer}.dots b.on{width:20px;background:#fff}
+.cgrp{position:absolute;top:10px;left:10px;right:10px;z-index:2;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}.cgrp::-webkit-scrollbar{display:none}.cgrp b{flex:none;font-size:12px;font-weight:500;padding:3px 10px;border-radius:999px;background:rgba(0,0,0,.45);color:#fff;cursor:pointer;white-space:nowrap}.cgrp b.on{background:#fff;color:#111}.ccnt{position:absolute;bottom:12px;right:16px;z-index:2;font-size:12px;color:#fff;background:rgba(0,0,0,.45);padding:2px 9px;border-radius:999px}.car .ov{padding-top:52px}.car .rk{font-size:13px;opacity:.9}.car .cta{align-self:flex-start;margin-top:8px;font-size:13px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.5);padding:3px 10px;border-radius:999px}
 .lst{list-style:none;margin:0;padding:0}.lst li{padding:7px 0;border-bottom:1px solid var(--line);font-size:14px;line-height:1.5}
 .lst li:last-child{border:0}.lst small{color:var(--mute);display:block;font-size:12px}
 .thumbs li{display:flex;gap:10px;align-items:center}.thumbs img{width:44px;height:44px;border-radius:8px;object-fit:cover;flex:none}
@@ -719,11 +719,15 @@ HOME_CSS = """
 """
 
 WX_JS = """
-(function(){var s=document.querySelectorAll(".slide"),d=document.querySelectorAll(".dots b"),i=0,t;if(!s.length)return;
-function go(n){s[i].classList.remove("on");d[i].classList.remove("on");i=(n+s.length)%s.length;s[i].classList.add("on");d[i].classList.add("on")}
-function auto(){clearInterval(t);t=setInterval(function(){go(i+1)},6000)}
-document.querySelector(".prev").onclick=function(){go(i-1);auto()};document.querySelector(".next").onclick=function(){go(i+1);auto()};
-d.forEach(function(b,k){b.onclick=function(){go(k);auto()}});auto()})();
+(function(){var c=document.querySelector(".car");if(!c)return;var s=c.querySelectorAll(".slide"),g=c.querySelectorAll(".cgrp b"),n=c.querySelector(".ccnt"),i=0,t,hold=false;if(!s.length)return;
+function img(k){var m=s[(k+s.length)%s.length].querySelector("img[data-src]");if(m){m.src=m.getAttribute("data-src");m.removeAttribute("data-src")}}
+function go(k){s[i].classList.remove("on");i=(k+s.length)%s.length;var x=s[i];x.classList.add("on");img(i);img(i+1);
+var gi=+x.getAttribute("data-g");g.forEach(function(b,j){b.classList.toggle("on",j===gi)});var a=g[gi];if(a&&a.scrollIntoView&&c.getBoundingClientRect().top<innerHeight)a.parentNode.scrollLeft=a.offsetLeft-20;
+if(n)n.textContent=x.getAttribute("data-n")||""}
+function auto(){clearInterval(t);t=setInterval(function(){if(!hold&&!document.hidden)go(i+1)},5000)}
+c.querySelector(".prev").onclick=function(e){e.preventDefault();go(i-1);auto()};c.querySelector(".next").onclick=function(e){e.preventDefault();go(i+1);auto()};
+g.forEach(function(b,j){b.onclick=function(){for(var k=0;k<s.length;k++)if(+s[k].getAttribute("data-g")===j){go(k);break}auto()}});
+c.addEventListener("mouseenter",function(){hold=true});c.addEventListener("mouseleave",function(){hold=false});go(0);auto()})();
 """
 
 
@@ -738,11 +742,13 @@ def _shortcuts(ctx):
     return '<div class="shortcuts">%s</div>' % "".join(out)
 
 
-def _slide(cls, href, tag, title, sub, img=None, ext=False):
+def _slide(cls, href, tag, title, sub, img=None, ext=False, grp=0, num="", cta="", lazy=False, rk=""):
     tgt = ' target="_blank" rel="noopener"' if ext else ""
-    bg = '<img class="bgimg" alt="" src="%s">' % e(img) if img else ""
-    return ('<a class="slide %s" href="%s"%s>%s<div class="ov"><span class="tag" style="color:#fff;border-color:rgba(255,255,255,.5)">%s</span>'
-            '<h2>%s</h2><small>%s</small></div></a>' % (cls, e(href), tgt, bg, e(tag), e(title), e(sub)))
+    bg = ('<img class="bgimg" alt="" %s="%s">' % ("data-src" if lazy else "src", e(img))) if img else ""
+    return ('<a class="slide %s" data-g="%d" data-n="%s" href="%s"%s>%s<div class="ov"><span class="tag" style="color:#fff;border-color:rgba(255,255,255,.5)">%s</span>'
+            '%s<h2>%s</h2><small>%s</small>%s</div></a>'
+            % (cls, grp, e(num), e(href), tgt, bg, e(tag), ('<span class="rk">%s</span>' % e(rk)) if rk else "", e(title), e(sub),
+               ('<span class="cta">%s →</span>' % e(cta)) if cta else ""))
 
 
 def _tile(title, href, inner, cls=""):
@@ -763,23 +769,52 @@ def home_page(ctx, d, brief, posts):
     chips = ('<div class="hotchips">🔥 熱門話題：%s<a href="trends.html">更多 →</a></div>' % "".join(
         '<a href="%s" target="_blank" rel="noopener">%s</a>' % (e(_sq(h["q"])), e(h["q"] if len(h["q"]) <= 14 else h["q"][:13] + "…")) for h in tr.get("hot", [])[:6])) if tr.get("hot") else ""
 
-    # ---- 輪播大圖 ----
-    slides = []
-    if brief:
-        slides.append(_slide("g1", "stocks.html", "AI 每日市場觀察", brief["headline"], brief["summary"][:80] + "…"))
-    for p in posts[:2]:
-        slides.append(_slide("g3", "blog/%s.html" % p["slug"], p.get("label", "專欄"), p["title"], p["excerpt"][:80]))
-    slides.append(_slide("g2", "etf.html", "ETF 小提醒", "買 ETF 前先看折溢價", "市價高於淨值時買進，可能多付錢；看證交所即時查詢"))
-    if mv.get("items"):
-        x = mv["items"][0]
-        slides.append(_slide("", ctx.apple(tv_movie_url(x["url"])), "本週電影冠軍", x["name"], x.get("summary") or x.get("genre", ""),
-                             re.sub(r"/\d+x\d+bb\.", "/600x900bb.", x.get("img", "")), True))
-    if m.get("zh"):
-        x = m["zh"][0]
-        slides.append(_slide("", ctx.apple(x["url"]), "華語熱歌第一名", x["name"], x.get("artist") or "", x["img"].replace("200x200", "600x600"), True))
-    carousel = ('<div class="tile span2 car">%s<button class="nav prev" aria-label="上一則">‹</button><button class="nav next" aria-label="下一則">›</button>'
-                '<div class="dots">%s</div></div>' % ("".join(slides), "".join("<b></b>" for _ in slides))) if slides else ""
-    carousel = carousel.replace('class="slide ', 'class="slide on ', 1).replace("<b></b>", '<b class="on"></b>', 1)
+    # ---- 輪播大圖：各類熱門影音依序輪播，每一類從第 1 名播到最後一名，再換下一類 ----
+    yt, ls, dr = (d.get(k) or {} for k in ("youtube", "lifestyle", "drama"))
+
+    def ytimg(u):  # YouTube 縮圖換成較大的 hqdefault（480x360，每支影片都有）
+        return (u or "").replace("/mqdefault.jpg", "/hqdefault.jpg")
+
+    def views(x):
+        v = x.get("views") or 0
+        return ("觀看 %s 萬次" % "{:,.0f}".format(v / 10000)) if v >= 10000 else ("觀看 {:,} 次".format(v) if v else "")
+
+    groups = [  # (分類名稱, 項目, 連結, 圖片, 副標, 按鈕文字)
+        ("YouTube 發燒影片", yt.get("videos", []), lambda x: x["url"], lambda x: ytimg(x.get("img")),
+         lambda x: " · ".join(y for y in (x.get("artist"), views(x)) if y), "在 YouTube 觀看"),
+        ("熱門音樂影片", yt.get("music", []), lambda x: x["url"], lambda x: ytimg(x.get("img")),
+         lambda x: " · ".join(y for y in (x.get("artist"), views(x)) if y), "在 YouTube 觀看"),
+        ("美食影片", ls.get("food", []), lambda x: x["url"], lambda x: ytimg(x.get("img")),
+         lambda x: " · ".join(y for y in (x.get("artist"), views(x)) if y), "在 YouTube 觀看"),
+        ("運動影片", ls.get("sports", []), lambda x: x["url"], lambda x: ytimg(x.get("img")),
+         lambda x: " · ".join(y for y in (x.get("artist"), views(x)) if y), "在 YouTube 觀看"),
+        ("旅遊影片", ls.get("travel", []), lambda x: x["url"], lambda x: ytimg(x.get("img")),
+         lambda x: " · ".join(y for y in (x.get("artist"), views(x)) if y), "在 YouTube 觀看"),
+        ("熱門電影", mv.get("items", []), lambda x: ctx.apple(tv_movie_url(x["url"])),
+         lambda x: re.sub(r"/\d+x\d+bb\.", "/600x900bb.", x.get("img", "")),
+         lambda x: (x.get("genre") or "") + " · 付費租借／購買", "Apple TV 租借／購買"),
+        ("華語熱歌", m.get("zh", []), lambda x: ctx.apple(x["url"]), lambda x: (x.get("img") or "").replace("200x200", "600x600"),
+         lambda x: x.get("artist") or "", "Apple Music 收聽"),
+        ("Netflix 追劇", dr.get("items", []), lambda x: x["url"], lambda x: "",
+         lambda x: "%s · 上榜第 %s 週" % (x.get("season") or "", x.get("weeks") or 1), "搜尋這部劇"),
+    ]
+    slides, gnames, grads = [], [], ["g1", "g3", "g2", "g5", "g4"]
+    for name, items, link, pic, sub, cta in groups:
+        items = [x for x in items if x.get("name") and x.get("url")][:10]
+        if not items:
+            continue
+        gi = len(gnames)
+        gnames.append(name)
+        for x in items:
+            slides.append(_slide(grads[x["rank"] % len(grads)], link(x) or "#", name, x["name"], sub(x), pic(x) or None, True,
+                                 gi, "%s %d / %d" % (name, x["rank"], len(items)), cta, lazy=bool(slides), rk="第 %d 名" % x["rank"]))
+    if not slides:  # 影音資料都抓不到時，退回網站內容
+        slides.append(_slide("g2", "etf.html", "ETF 小提醒", "買 ETF 前先看折溢價", "市價高於淨值時買進，可能多付錢；看證交所即時查詢"))
+        gnames.append("精選")
+    carousel = ('<div class="tile span2 car">%s<div class="cgrp">%s</div><button class="nav prev" aria-label="上一則">‹</button>'
+                '<button class="nav next" aria-label="下一則">›</button><div class="ccnt"></div></div>'
+                % ("".join(slides), "".join("<b>%s</b>" % e(n) for n in gnames)))
+    carousel = carousel.replace('class="slide ', 'class="slide on ', 1)
 
     def thumbs(items, link, sub, k=5):
         return '<ul class="lst thumbs">%s</ul>' % "".join(

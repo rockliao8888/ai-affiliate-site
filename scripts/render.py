@@ -130,7 +130,7 @@ def page_url(site, path):
     return base + path
 
 
-def page(ctx, path, title, body, desc="", side=""):
+def page(ctx, path, title, body, desc="", side="", top=""):
     depth = path.count("/")
     pre = "../" * depth
     site = ctx.site
@@ -164,7 +164,7 @@ def page(ctx, path, title, body, desc="", side=""):
 <meta property="og:title" content="%(t)s"><meta property="og:description" content="%(d)s"><meta property="og:type" content="website">
 <meta property="og:url" content="%(c)s"><meta property="og:site_name" content="%(brand)s"><meta name="application-name" content="%(brand)s">
 <link rel="alternate" type="application/rss+xml" title="RSS" href="%(pre)srss.xml">
-<link rel="stylesheet" href="%(pre)sassets/style.css">%(he)s</head><body>
+<link rel="stylesheet" href="%(pre)sassets/style.css">%(he)s</head><body>%(top)s
 <header><div class="wrap"><div class="top"><a class="logo" href="%(pre)sindex.html">📊 <span>%(name)s</span>%(en_logo)s</a>
 <span class="mini">%(tag)s</span><a class="hs" href="%(pre)ssearch.html" aria-label="搜尋">🔍 搜尋</a></div><nav>%(nav)s</nav></div></header>
 <main class="wrap">%(content)s</main>
@@ -178,7 +178,7 @@ def page(ctx, path, title, body, desc="", side=""):
         "lang": site.get("lang", "zh-Hant"), "t": e(full_title), "d": e(desc or site["tagline"]),
         "c": e(canonical), "pre": pre, "he": head_extra, "name": e(site["name"]), "tag": e(site["tagline"]), "brand": e(brand),
         "en_logo": (' <small style="font-weight:700;color:var(--mute)">%s</small>' % e(site["brand_en"])) if site.get("brand_en") else "",
-        "nav": nav, "content": content, "now": ctx.now.strftime("%Y-%m-%d %H:%M"), "visits": visits_badge(ctx.visits),
+        "nav": nav, "content": content, "top": top, "now": ctx.now.strftime("%Y-%m-%d %H:%M"), "visits": visits_badge(ctx.visits),
     }
 
 
@@ -705,7 +705,7 @@ HOME_CSS = """
 .bgimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .g1{background:linear-gradient(135deg,#0f766e,#164e63)}.g2{background:linear-gradient(135deg,#7c2d12,#be123c)}
 .g3{background:linear-gradient(135deg,#312e81,#6d28d9)}.g4{background:linear-gradient(135deg,#854d0e,#ca8a04)}.g5{background:linear-gradient(135deg,#1e3a8a,#0284c7)}
-.car{position:relative;min-height:380px}.slide{position:absolute;inset:0;opacity:0;transition:opacity .6s}.slide.on{opacity:1;z-index:1}
+.hero{max-width:1120px;margin:0 auto;padding:12px 16px 0}.hero .car{min-height:clamp(240px,52vw,420px)}@media(max-width:620px){.hero{padding:0}.hero .car{border-radius:0;border:0;min-height:62vw}.hero .ov h2{font-size:19px}.hero .ov{padding:14px;padding-top:46px}.hero .car .nav{display:none}}.car{position:relative;min-height:380px}.slide{position:absolute;inset:0;opacity:0;transition:opacity .6s}.slide.on{opacity:1;z-index:1}
 .car .nav{position:absolute;top:50%;z-index:2;border:0;background:rgba(0,0,0,.45);color:#fff;width:34px;height:48px;cursor:pointer;font-size:18px}
 .car .prev{left:0;border-radius:0 8px 8px 0}.car .next{right:0;border-radius:8px 0 0 8px}
 .cgrp{position:absolute;top:10px;left:10px;right:10px;z-index:2;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}.cgrp::-webkit-scrollbar{display:none}.cgrp b{flex:none;font-size:12px;font-weight:500;padding:3px 10px;border-radius:999px;background:rgba(0,0,0,.45);color:#fff;cursor:pointer;white-space:nowrap}.cgrp b.on{background:#fff;color:#111}.ccnt{position:absolute;bottom:12px;right:16px;z-index:2;font-size:12px;color:#fff;background:rgba(0,0,0,.45);padding:2px 9px;border-radius:999px}.car .ov{padding-top:52px}.car .rk{font-size:13px;opacity:.9}.car .cta{align-self:flex-start;margin-top:8px;font-size:13px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.5);padding:3px 10px;border-radius:999px}
@@ -727,6 +727,7 @@ if(n)n.textContent=x.getAttribute("data-n")||""}
 function auto(){clearInterval(t);t=setInterval(function(){if(!hold&&!document.hidden)go(i+1)},5000)}
 c.querySelector(".prev").onclick=function(e){e.preventDefault();go(i-1);auto()};c.querySelector(".next").onclick=function(e){e.preventDefault();go(i+1);auto()};
 g.forEach(function(b,j){b.onclick=function(){for(var k=0;k<s.length;k++)if(+s[k].getAttribute("data-g")===j){go(k);break}auto()}});
+var sx=null;c.addEventListener("touchstart",function(e){sx=e.touches[0].clientX},{passive:true});c.addEventListener("touchend",function(e){if(sx===null)return;var dx=e.changedTouches[0].clientX-sx;sx=null;if(Math.abs(dx)>40){go(i+(dx<0?1:-1));auto()}});
 c.addEventListener("mouseenter",function(){hold=true});c.addEventListener("mouseleave",function(){hold=false});go(0);auto()})();
 """
 
@@ -835,7 +836,6 @@ def home_page(ctx, d, brief, posts):
     gcls = ["g4", "g3", "g1", "g2", "g5"]
 
     tiles = [
-        carousel,
         _tile("🔥 熱門話題", "trends.html", hot_list(tr.get("hot", []), 10)) if tr.get("hot") else "",
         _tile("💡 你知道嗎？冷知識", "trends.html", faq_list(tr.get("faq", []), 4)) if tr.get("faq") else "",
         _tile("📈 AI 潛力觀察股", "stocks.html", stock_li + CLOSE_BADGE_JS),
@@ -872,12 +872,14 @@ def home_page(ctx, d, brief, posts):
     ]
     tabs = [("index.html", "探索"), ("trends.html", "熱門話題"), ("stocks.html", "財經"), ("etf.html", "ETF"), ("music.html", "音樂"), ("movies.html", "影音"), ("top10.html", "10大熱門"), ("popular.html", "美食運動旅遊"), ("deals.html", "優惠"),
             ("books.html", "閱讀"), ("health.html", "健康"), ("blog/index.html", "專欄")]
-    body = ('<style>%s</style><div class="portal">'
+    # 影音輪播放在整個網站最上方（標題列選單之前），手機一打開就看到
+    top = '<style>%s</style><div class="hero">%s</div>' % (HOME_CSS + SEARCH_CSS, carousel)
+    body = ('<div class="portal">'
             '%s%s'
             '<div class="panel"><div class="ptabs">%s</div><div class="pgrid">%s</div></div>%s</div><script>%s</script>'
-            % (HOME_CSS + SEARCH_CSS, search_bar() + chips, _shortcuts(ctx), "".join('<a href="%s"%s>%s</a>' % (h, ' class="on"' if h == "index.html" else "", x) for h, x in tabs),
+            % (search_bar() + chips, _shortcuts(ctx), "".join('<a href="%s"%s>%s</a>' % (h, ' class="on"' if h == "index.html" else "", x) for h, x in tabs),
                "".join(tiles), ad_slot(ctx), WX_JS + SEARCH_BAR_JS))
-    return page(ctx, "index.html", ctx.site["name"], body, ctx.site["tagline"]).replace('<main class="wrap">', '<main class="wrap portal">', 1)
+    return page(ctx, "index.html", ctx.site["name"], body, ctx.site["tagline"], top=top).replace('<main class="wrap">', '<main class="wrap portal">', 1)
 
 
 def about_page(ctx):

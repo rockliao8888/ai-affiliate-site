@@ -18,14 +18,6 @@
   },
   {
    "rank": 3,
-   "name": "飢餓遊戲 The Hunger Games",
-   "genre": "動作與歷險",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/14/dd/b5/14ddb5cb-a98f-b35b-c032-342827bdefce/HungerGamesThe_iTunes_Transactional-Movies-Cover.jpg/115x170bb.png",
-   "url": "https://itunes.apple.com/tw/movie/%E9%A3%A2%E9%A4%93%E9%81%8A%E6%88%B2-the-hunger-games/id521035514?uo=2",
-   "summary": "《飢餓遊戲》系列的第一部電影。根據暢銷小說改編，十六歲的凱妮絲（珍妮佛勞倫斯飾）自願代替妹妹參加飢餓遊戲。"
-  },
-  {
-   "rank": 4,
    "name": "飢餓遊戲：自由幻夢 終結戰",
    "genre": "動作與歷險",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video114/v4/72/25/b9/7225b9f1-22d1-2bf5-8dd6-9703e0fbe0ef/pr_source.lsr/115x170bb.png",
@@ -33,7 +25,23 @@
    "summary": "劇情接續前集，施惠國已進入全國性戰爭狀態，凱妮絲挺身對抗都城的史諾總統（唐納·蘇德蘭 飾），決心展開最後殊死戰。她與親密夥伴蓋爾（連恩·漢斯沃 飾）、芬尼克（山姆·克萊弗林 飾）和比德（喬許·哈契遜 飾）攜手反攻，集結第13區反抗軍前進都城"
   },
   {
+   "rank": 4,
+   "name": "從前，有個好萊塢",
+   "genre": "劇情片",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/e2/3f/ed/e23fed41-1f38-0da9-4e94-ae5b07afd163/pr_source.lsr/115x170bb.png",
+   "url": "https://itunes.apple.com/tw/movie/%E5%BE%9E%E5%89%8D-%E6%9C%89%E5%80%8B%E5%A5%BD%E8%90%8A%E5%A1%A2/id1474599272?uo=2",
+   "summary": "大導昆汀·塔倫提諾的最新強片【從前，有個好萊塢】，故事在1969年瞬息萬變的洛杉磯展開，電視明星瑞克·達爾頓(李奧納多·狄卡皮歐 飾演)與他長期合作替身搭檔克里夫·布茲(布萊德·彼特 飾演)如何在逐漸陌生的娛樂圈裡，找到自己的一席之地。昆汀"
+  },
+  {
    "rank": 5,
+   "name": "飢餓遊戲 The Hunger Games",
+   "genre": "動作與歷險",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/14/dd/b5/14ddb5cb-a98f-b35b-c032-342827bdefce/HungerGamesThe_iTunes_Transactional-Movies-Cover.jpg/115x170bb.png",
+   "url": "https://itunes.apple.com/tw/movie/%E9%A3%A2%E9%A4%93%E9%81%8A%E6%88%B2-the-hunger-games/id521035514?uo=2",
+   "summary": "《飢餓遊戲》系列的第一部電影。根據暢銷小說改編，十六歲的凱妮絲（珍妮佛勞倫斯飾）自願代替妹妹參加飢餓遊戲。"
+  },
+  {
+   "rank": 6,
    "name": "飢餓遊戲：鳴鳥與游蛇之歌",
    "genre": "動作與歷險",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video112/v4/af/c6/70/afc6707f-5f66-decc-caaf-125bd870a664/GPitTW24036_PosterArt_tw.png/115x170bb.png",
@@ -41,7 +49,7 @@
    "summary": "《飢餓遊戲：鳴鳥與游蛇之歌》背景設定於《飢餓遊戲系列》數十年前，故事聚焦在年輕的「史諾總統」科利奧蘭納斯史諾身上，曾經輝煌的史諾家族在戰後家道中落，十八歲的史諾成為振興落魄家族的最後希望。為了維持生計，史諾不得不接受指派，擔任第十屆飢餓遊戲"
   },
   {
-   "rank": 6,
+   "rank": 7,
    "name": "阿甘正傳",
    "genre": "劇情片",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/6b/01/a3/6b01a3f1-6e73-606a-f72d-ae529f6a6e3a/69e1f589-3b3b-4635-a3a0-58f7d6b771f7_ForrestGump_TW_2000x3000.jpg/115x170bb.png",
@@ -49,31 +57,15 @@
    "summary": "“傻人有傻福”，Forrest Gump（Tom Hanks 飾，他因在本片中的出色表演而獲得奧斯卡獎）向一同等公車的路人談起自己不太靈光的腦袋時說道。雖然天生智障，Gump 卻有著極富傳奇色彩的一生，他近距離見證了 20 世紀下半葉眾多最"
   },
   {
-   "rank": 7,
+   "rank": 8,
    "name": "奧德賽",
    "genre": "動作與歷險",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/af/da/5c/afda5c05-d2d9-473e-d1ec-285e4b98f322/tns.dpozmzyn.jpg/115x170bb.png",
    "url": "https://itunes.apple.com/tw/movie/%E5%A5%A7%E5%BE%B7%E8%B3%BD/id6822007631?uo=2",
-   "summary": "克里斯多福諾蘭將荷馬這部英雄、神祇與怪物的經典巨作搬上大銀幕，打造出一部橫跨全球取景的神話動作史詩。《奧德賽》是一樁無與倫比的影壇盛事，由麥特戴蒙、湯姆霍蘭德、安海瑟威、羅伯派汀森、露琵塔尼詠歐及珊曼莎莫頓領銜主演，並由千黛亞與莎莉賽隆共同"
-  },
-  {
-   "rank": 8,
-   "name": "大賣空",
-   "genre": "劇情片",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video69/v4/5d/6b/73/5d6b7372-cb29-7c23-999a-d0b0f09c5dd0/BigShort_2016_DVD_TW_2000x3000.lsr/115x170bb.png",
-   "url": "https://itunes.apple.com/tw/movie/%E5%A4%A7%E8%B3%A3%E7%A9%BA/id1063493353?uo=2",
-   "summary": "根據真實故事改編，四名門外漢發現大型銀行、媒體及政府所不願面對的真相：全球性經濟崩盤。一項大膽的投資引領他們探索金融界的黑暗內幕，所有人、事、物都令人質疑。"
+   "summary": "克里斯多福·諾蘭將荷馬這部英雄、神祇與怪物的經典巨作搬上大銀幕，打造出一部橫跨全球取景的神話動作史詩。《奧德賽》是一樁無與倫比的影壇盛事，由麥特·戴蒙、湯姆·霍蘭德、安妮·海瑟薇、羅伯·派汀森、露琵塔·尼詠歐及珊曼莎·莫頓領銜主演，並由千黛"
   },
   {
    "rank": 9,
-   "name": "電影版孤獨的美食家",
-   "genre": "劇情片",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/aa/c3/ef/aac3efbd-f052-8150-744e-3ff85445ab83/the_solitary_gourmet_poster_p3.lsr/115x170bb.png",
-   "url": "https://itunes.apple.com/tw/movie/%E9%9B%BB%E5%BD%B1%E7%89%88%E5%AD%A4%E7%8D%A8%E7%9A%84%E7%BE%8E%E9%A3%9F%E5%AE%B6/id1847787097?uo=2",
-   "summary": "從事進口雜貨銷售的井之頭五郎，是個喜歡在工作之餘到處品嚐美饌的老饕。這回，他接到前女友的女兒——千秋的委託，前往法國拜訪千秋的祖父一郎，並要幫助一郎找出童年時曾喝過的湯頭食譜。儘管線索稀少，他依舊踏上尋找「究極湯頭」的旅程，走遍法國、長崎、"
-  },
-  {
-   "rank": 10,
    "name": "正經好人",
    "genre": "喜劇",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/60/af/a1/60afa101-8c29-e863-9f83-08b731cf805f/ASeriousMan_2000x3000_tw_zh-t_keyart_APP_LSR_DIGITAL_sprk.jpg/115x170bb.png",
@@ -81,7 +73,23 @@
    "summary": "奧斯卡金獎導演喬爾與伊森·科恩又一喜劇新作，這部充滿黑色幽默的電影講述一個平凡男人一心想成為一個正經好人的探索過程。物理系教授賴瑞·高尼克（麥可·斯圖巴飾）面臨難以置信的人生遭遇：妻子與他最好的朋友發生婚外情要離開他、他那個遊手好閒的哥哥霸"
   },
   {
+   "rank": 10,
+   "name": "大賣空",
+   "genre": "劇情片",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video69/v4/5d/6b/73/5d6b7372-cb29-7c23-999a-d0b0f09c5dd0/BigShort_2016_DVD_TW_2000x3000.lsr/115x170bb.png",
+   "url": "https://itunes.apple.com/tw/movie/%E5%A4%A7%E8%B3%A3%E7%A9%BA/id1063493353?uo=2",
+   "summary": "根據真實故事改編，四名門外漢發現大型銀行、媒體及政府所不願面對的真相：全球性經濟崩盤。一項大膽的投資引領他們探索金融界的黑暗內幕，所有人、事、物都令人質疑。"
+  },
+  {
    "rank": 11,
+   "name": "電影版孤獨的美食家",
+   "genre": "劇情片",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/aa/c3/ef/aac3efbd-f052-8150-744e-3ff85445ab83/the_solitary_gourmet_poster_p3.lsr/115x170bb.png",
+   "url": "https://itunes.apple.com/tw/movie/%E9%9B%BB%E5%BD%B1%E7%89%88%E5%AD%A4%E7%8D%A8%E7%9A%84%E7%BE%8E%E9%A3%9F%E5%AE%B6/id1847787097?uo=2",
+   "summary": "從事進口雜貨銷售的井之頭五郎，是個喜歡在工作之餘到處品嚐美饌的老饕。這回，他接到前女友的女兒——千秋的委託，前往法國拜訪千秋的祖父一郎，並要幫助一郎找出童年時曾喝過的湯頭食譜。儘管線索稀少，他依舊踏上尋找「究極湯頭」的旅程，走遍法國、長崎、"
+  },
+  {
+   "rank": 12,
    "name": "蜘蛛人：無家日",
    "genre": "動作與歷險",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/b0/66/f6/b066f6d1-a36d-2e60-555b-f4bcb5b8cb94/DP_10275982_SpiderManNoWayHome_2000x3000_TW.jpg/115x170bb.png",
@@ -89,7 +97,7 @@
    "summary": "彼得帕克的蜘蛛人身分曝光，甚至被控殺害了神秘法師，讓他個人生活被超級英雄的身分大受影響，再也無法回到原本平凡的生活。他向奇異博士史傳奇尋求幫助，讓他重新回到沒有人知道他是蜘蛛人的時刻，竟意外的打開了多元宇宙，讓狀況變的更加危險，逼得彼得帕克"
   },
   {
-   "rank": 12,
+   "rank": 13,
    "name": "末日之戰",
    "genre": "劇情片",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/2f/87/40/2f874009-c4e9-1057-4291-087cc0eb1b27/a7f51d89-e555-40e5-a03a-36043ba17c39_WorldWarZ_TW_2000x3000.jpg/115x170bb.png",
@@ -97,39 +105,7 @@
    "summary": "這部懸疑片超殺！”滾石的彼得崔佛斯大力稱讚這部劇情緊湊、令人血脈賁張，描述人類潛在的末日浩劫。前聯合國人員傑瑞藍恩（布萊德彼特飾）臨危受命，協助阻擋蔓延全世界肆虐的流行病，世界各地的人口無一倖免。藍恩對抗怪病保護家人，同時尋找方法阻擋疫情爆"
   },
   {
-   "rank": 13,
-   "name": "愛你致死不渝",
-   "genre": "恐怖片",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/e2/4d/97/e24d9774-8cc1-d970-8778-7e9850571fd6/OBS_Digital_Keyart_APP_2000x3000_TW_ZH-T_XYi.jpg/115x170bb.png",
-   "url": "https://itunes.apple.com/tw/movie/%E6%84%9B%E4%BD%A0%E8%87%B4%E6%AD%BB%E4%B8%8D%E6%B8%9D/id1895899231?uo=2",
-   "summary": "一名無可救藥的浪漫主義者，為了贏得暗戀對象的芳心而折斷神祕的「一願柳」。他確實得償所願，但他很快就發現，有些渴望會要人付出黑暗而邪惡的代價。"
-  },
-  {
    "rank": 14,
-   "name": "藍色巨星",
-   "genre": "日本動漫",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/58/7d/f2/587df28a-7213-bf6d-a918-f19026f835c6/GPitTW23166_PosterArt_tw.png/115x170bb.png",
-   "url": "https://itunes.apple.com/tw/movie/%E8%97%8D%E8%89%B2%E5%B7%A8%E6%98%9F/id1712605005?uo=2",
-   "summary": "住在仙台的高中生宮本大深受爵士樂吸引，每天都獨自在河邊吹奏次中音薩克斯風。畢業後他來到東京，與高中同學玉田俊二、同齡鋼琴家澤邊雪祈組成3人樂團「JASS」。連樂譜都看不懂，只是一心吹奏薩克斯風的大、從小就將一切獻給爵士樂的雪祈以及初學者玉田"
-  },
-  {
-   "rank": 15,
-   "name": "星際效應",
-   "genre": "動作與歷險",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/1d/d9/4d/1dd94dc0-d104-bb14-1883-8a2af1227d06/pr_source.jpg/115x170bb.png",
-   "url": "https://itunes.apple.com/tw/movie/%E6%98%9F%E9%9A%9B%E6%95%88%E6%87%89/id965491522?uo=2",
-   "summary": "隨著地球即將毀滅，一群探險家扛起人類史上最重要的任務：越過這道銀河，到星際間尋找人類未來的可能性。由著名導演克里斯多夫·諾蘭（《The Dark Knight》電影、《Inception》）執導，《Interstellar》明星奧斯卡獎得主"
-  },
-  {
-   "rank": 16,
-   "name": "蜘蛛人: 重生日",
-   "genre": "動作與歷險",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/fe/ea/b4/feeab4c3-2d6e-4a28-2b3f-98c3da0dd980/DP_10561485_Spider-ManBrandNewDay_2000x3000_TW.png/115x170bb.png",
-   "url": "https://itunes.apple.com/tw/movie/%E8%9C%98%E8%9B%9B%E4%BA%BA-%E9%87%8D%E7%94%9F%E6%97%A5/id6793590242?uo=2",
-   "summary": "彼得的身體出現強大的變化，或許是阻止神秘強大威脅襲擊城市的唯一希望。"
-  },
-  {
-   "rank": 17,
    "name": "傲慢與偏見 Pride & Prejudice (2005)",
    "genre": "愛情",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video/v4/cb/23/70/cb23706a-fb5b-63a0-30bd-e06da03b84e8/05603_MLPA_PrideandPrejudice_1400x2100.jpg/115x170bb.png",
@@ -137,12 +113,36 @@
    "summary": "史上最偉大的愛情故事《傲慢與偏見 》，改編搬上大銀幕，由綺拉奈特莉領銜主演。當伊莉莎白班奈特（奈特莉飾）遇見英俊的達西先生（馬修麥費狄恩飾），她相信她絕不會嫁給這個男人。但當他們的人生糾纏進一場突如其來的冒險中，她發現自己愛上她發誓憎恨一生"
   },
   {
+   "rank": 15,
+   "name": "新手人生 Beginners (2010)",
+   "genre": "喜劇",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video1/v4/24/fa/69/24fa69be-b609-1e8c-ceab-ca45d26da166/08B15_MLPA_Beginners1400x2100.jpg/115x170bb.png",
+   "url": "https://itunes.apple.com/tw/movie/%E6%96%B0%E6%89%8B%E4%BA%BA%E7%94%9F-beginners-2010/id781946055?uo=2",
+   "summary": "金球獎提名人伊旺麥奎格、奧斯卡獎提名人克里斯多夫普拉瑪與梅蘭妮蘿倫，主演勵志喜劇《新手人生》，描述人生的歡喜無常。平面設計師奧利佛（麥奎格飾）的父親（普拉莫飾）去世後不久，奧利佛遇見自由奔放的安娜（蘿倫飾），才發現他是長久戀愛的新手。回憶父"
+  },
+  {
+   "rank": 16,
+   "name": "缺席的男人",
+   "genre": "劇情片",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/23/0d/41/230d419c-b047-d743-9406-99adcb8b707e/TheManWhoWasntThere_2000x3000_tw_zh-t_keyart_APP_LSR_DIGITAL_sprk.jpg/115x170bb.png",
+   "url": "https://itunes.apple.com/tw/movie/%E7%BC%BA%E5%B8%AD%E7%9A%84%E7%94%B7%E4%BA%BA/id6783933406?uo=2",
+   "summary": "柯恩兄弟帶著黑暗、扭曲又前所未有的黑色電影回來了。故事發生在1949年的加州小鎮，描寫看似平凡的理髮師利用勒索與報復來跳脫他極其無趣的人生。但是在經典黑色電影的傳統裡，常有意料之外的轉折，劇情也不如表面上這麼簡單。隨著理髮師的陰謀逐漸明朗，"
+  },
+  {
+   "rank": 17,
+   "name": "愛你致死不渝",
+   "genre": "恐怖片",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/e2/4d/97/e24d9774-8cc1-d970-8778-7e9850571fd6/OBS_Digital_Keyart_APP_2000x3000_TW_ZH-T_XYi.jpg/115x170bb.png",
+   "url": "https://itunes.apple.com/tw/movie/%E6%84%9B%E4%BD%A0%E8%87%B4%E6%AD%BB%E4%B8%8D%E6%B8%9D/id1895899231?uo=2",
+   "summary": "一名無可救藥的浪漫主義者，為了贏得暗戀對象的芳心而折斷神祕的「一願柳」。他確實得償所願，但他很快就發現，有些渴望會要人付出黑暗而邪惡的代價。"
+  },
+  {
    "rank": 18,
-   "name": "超時空甩尾",
-   "genre": "日本動漫",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/1e/76/82/1e768205-a198-0b9c-eee6-e6188664c2a7/redline_poster_p3.lsr/115x170bb.png",
-   "url": "https://itunes.apple.com/tw/movie/%E8%B6%85%E6%99%82%E7%A9%BA%E7%94%A9%E5%B0%BE/id1715225272?uo=2",
-   "summary": "在傳統四輪車被空氣動力車取代的未來世界，有著五年舉辦一次的賽車比賽，這個名為『REDLINE』的賽事，旨在選出宇宙最快賽車手，參賽者除了要有高超的駕駛技巧外，大會是允許所有參賽者使用武器裝備攻擊或干擾他人，也因此比賽過程中險象環生，不僅要心"
+   "name": "怪獸與鄧不利多的秘密",
+   "genre": "科幻與奇幻片",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/e0/c4/77/e0c47766-224f-3e95-830c-2f5301ebf7ba/FB3_SecretsOfDumbledore_2026_V_DD_KA_TT_2000x3000_300dpi_TW.jpg/115x170bb.png",
+   "url": "https://itunes.apple.com/tw/movie/%E6%80%AA%E7%8D%B8%E8%88%87%E9%84%A7%E4%B8%8D%E5%88%A9%E5%A4%9A%E7%9A%84%E7%A7%98%E5%AF%86/id1613754352?uo=2",
+   "summary": "阿不思·鄧不利多教授 (裘德洛飾演) 知道法力強大的黑巫師蓋勒·葛林戴華德 (邁茲米克森飾演) 計畫佔領魔法世界。在無法獨力阻止的情況之下，他委託魔法動物學家紐特·斯卡曼德 (艾迪瑞德曼飾演) 帶領一隊強悍的巫師、女巫和一名勇敢的麻瓜烘焙師"
   },
   {
    "rank": 19,
@@ -154,27 +154,27 @@
   },
   {
    "rank": 20,
-   "name": "從前，有個好萊塢",
-   "genre": "劇情片",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/e2/3f/ed/e23fed41-1f38-0da9-4e94-ae5b07afd163/pr_source.lsr/115x170bb.png",
-   "url": "https://itunes.apple.com/tw/movie/%E5%BE%9E%E5%89%8D-%E6%9C%89%E5%80%8B%E5%A5%BD%E8%90%8A%E5%A1%A2/id1474599272?uo=2",
-   "summary": "大導昆汀·塔倫提諾的最新強片【從前，有個好萊塢】，故事在1969年瞬息萬變的洛杉磯展開，電視明星瑞克·達爾頓(李奧納多·狄卡皮歐 飾演)與他長期合作替身搭檔克里夫·布茲(布萊德·彼特 飾演)如何在逐漸陌生的娛樂圈裡，找到自己的一席之地。昆汀"
+   "name": "蜘蛛人: 重生日",
+   "genre": "動作與歷險",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/fe/ea/b4/feeab4c3-2d6e-4a28-2b3f-98c3da0dd980/DP_10561485_Spider-ManBrandNewDay_2000x3000_TW.png/115x170bb.png",
+   "url": "https://itunes.apple.com/tw/movie/%E8%9C%98%E8%9B%9B%E4%BA%BA-%E9%87%8D%E7%94%9F%E6%97%A5/id6793590242?uo=2",
+   "summary": "彼得的身體出現強大的變化，或許是阻止神秘強大威脅襲擊城市的唯一希望。"
   },
   {
    "rank": 21,
-   "name": "巧克力冒險工廠",
-   "genre": "兒童與家庭",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video118/v4/d2/4f/ac/d24fac88-d90c-1a5b-acf3-e30758ae7636/contsched.jxmzfbhf.lsr/115x170bb.png",
-   "url": "https://itunes.apple.com/tw/movie/%E5%B7%A7%E5%85%8B%E5%8A%9B%E5%86%92%E9%9A%AA%E5%B7%A5%E5%BB%A0/id271439854?uo=2",
-   "summary": "導演蒂姆·伯頓的《查理和巧克力工廠》創造了一個奇異美妙的世界，讓觀眾踏上了一次獨特難忘的神奇美味旅程。古怪的糖果製造商威利·旺卡承諾五名幸運兒可獲得終身免費的糖果，並將被邀請參觀他的巧克力工廠。身無分文的查理·巴克特開始尋找可使他成為幸運兒"
+   "name": "惡靈古堡：爆發夜",
+   "genre": "恐怖片",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/2b/4a/74/2b4a745e-32bb-6c7a-d2b9-593e5d119c3c/DP_10619149_ResidentEvil_2026_2000x3000_TW.png/115x170bb.png",
+   "url": "https://itunes.apple.com/tw/movie/%E6%83%A1%E9%9D%88%E5%8F%A4%E5%A0%A1-%E7%88%86%E7%99%BC%E5%A4%9C/id6807575287?uo=2",
+   "summary": "醫療快遞員布萊恩在毫無預警之下，被捲入一場充滿動作、毫不停歇的生存競賽。"
   },
   {
    "rank": 22,
-   "name": "缺席的男人",
-   "genre": "劇情片",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/23/0d/41/230d419c-b047-d743-9406-99adcb8b707e/TheManWhoWasntThere_2000x3000_tw_zh-t_keyart_APP_LSR_DIGITAL_sprk.jpg/115x170bb.png",
-   "url": "https://itunes.apple.com/tw/movie/%E7%BC%BA%E5%B8%AD%E7%9A%84%E7%94%B7%E4%BA%BA/id6783933406?uo=2",
-   "summary": "柯恩兄弟帶著黑暗、扭曲又前所未有的黑色電影回來了。故事發生在1949年的加州小鎮，描寫看似平凡的理髮師利用勒索與報復來跳脫他極其無趣的人生。但是在經典黑色電影的傳統裡，常有意料之外的轉折，劇情也不如表面上這麼簡單。隨著理髮師的陰謀逐漸明朗，"
+   "name": "怪獸與葛林戴華德的罪行",
+   "genre": "動作與歷險",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/39/0e/5c/390e5c00-8e70-e9f4-f4a7-cfd85c02f707/FB2_CrimesOfGrindelwald_2026_V_DD_KA_TT_2000x3000_300dpi_TW.jpg/115x170bb.png",
+   "url": "https://itunes.apple.com/tw/movie/%E6%80%AA%E7%8D%B8%E8%88%87%E8%91%9B%E6%9E%97%E6%88%B4%E8%8F%AF%E5%BE%B7%E7%9A%84%E7%BD%AA%E8%A1%8C/id1440342126?uo=2",
+   "summary": "魔法世界創作者 J·K·羅琳的想像力活現在《怪獸與牠們的產地》影集中，這是在《哈利波特》推出之前的一場魔幻冒險故事。在第一個影片的片尾時，強大的黑暗巫師蓋勒·葛林戴華德 (強尼·戴普飾) 被美利堅魔法國會 (MACUSA) 和紐特·斯卡曼德"
   },
   {
    "rank": 23,
@@ -186,19 +186,19 @@
   },
   {
    "rank": 24,
-   "name": "怪獸與鄧不利多的秘密",
-   "genre": "科幻與奇幻片",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/e0/c4/77/e0c47766-224f-3e95-830c-2f5301ebf7ba/FB3_SecretsOfDumbledore_2026_V_DD_KA_TT_2000x3000_300dpi_TW.jpg/115x170bb.png",
-   "url": "https://itunes.apple.com/tw/movie/%E6%80%AA%E7%8D%B8%E8%88%87%E9%84%A7%E4%B8%8D%E5%88%A9%E5%A4%9A%E7%9A%84%E7%A7%98%E5%AF%86/id1613754352?uo=2",
-   "summary": "阿不思·鄧不利多教授 (裘德洛飾演) 知道法力強大的黑巫師蓋勒·葛林戴華德 (邁茲米克森飾演) 計畫佔領魔法世界。在無法獨力阻止的情況之下，他委託魔法動物學家紐特·斯卡曼德 (艾迪瑞德曼飾演) 帶領一隊強悍的巫師、女巫和一名勇敢的麻瓜烘焙師"
+   "name": "戰疫前線",
+   "genre": "劇情片",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/6f/b2/ea/6fb2ea0a-df8e-57aa-f2a7-aeee669821bd/frontline_poster_p3.lsr/115x170bb.png",
+   "url": "https://itunes.apple.com/tw/movie/%E6%88%B0%E7%96%AB%E5%89%8D%E7%B7%9A/id1846030153?uo=2",
+   "summary": "2020年2月，停泊在橫濱港的豪華郵輪「鑽石公主號」，超過100名乘客出現症狀，是日本第一起發生新型冠狀病毒重大感染的船上事件，負責前線救援的是災害派遣醫療團隊「DMAT」。以搶救乘客性命為優先的DMAT指揮官・結城英晴，以及為了保護國內、"
   },
   {
    "rank": 25,
-   "name": "野獸之心",
-   "genre": "動作與歷險",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/c2/76/11/c27611d8-93af-b83f-1403-a1b462526d45/Heart_of_the_Beast_TW_2000x3000.jpg/115x170bb.png",
-   "url": "https://itunes.apple.com/tw/movie/%E9%87%8E%E7%8D%B8%E4%B9%8B%E5%BF%83/id6812460052?uo=2",
-   "summary": "在經歷了可怕的飛機墜落事件後，特種部隊軍官詹姆斯貝爾蒙（布萊德彼特飾）與他的戰鬥偵察犬奧丁受困在阿拉斯加殘酷的荒野深處。在希望渺茫之際，兩人必須依靠他們的訓練、直覺與彼此，展開極致殘酷的求生之戰。由知名導演大衛艾亞執導，《野獸之心》是一部關"
+   "name": "超時空甩尾",
+   "genre": "日本動漫",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/1e/76/82/1e768205-a198-0b9c-eee6-e6188664c2a7/redline_poster_p3.lsr/115x170bb.png",
+   "url": "https://itunes.apple.com/tw/movie/%E8%B6%85%E6%99%82%E7%A9%BA%E7%94%A9%E5%B0%BE/id1715225272?uo=2",
+   "summary": "在傳統四輪車被空氣動力車取代的未來世界，有著五年舉辦一次的賽車比賽，這個名為『REDLINE』的賽事，旨在選出宇宙最快賽車手，參賽者除了要有高超的駕駛技巧外，大會是允許所有參賽者使用武器裝備攻擊或干擾他人，也因此比賽過程中險象環生，不僅要心"
   }
  ]
 }

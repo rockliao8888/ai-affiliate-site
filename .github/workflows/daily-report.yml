@@ -2,8 +2,8 @@ name: Daily report
 
 on:
   schedule:
-    # 台灣時間每天 06:50 觸發（GitHub 排程常延遲數分鐘到半小時，約 07:00 前後寄達）
-    - cron: "50 22 * * *"
+    # 台灣時間每天 17:50 觸發（GitHub 排程常延遲數分鐘到半小時，約 18:00 前後寄達）
+    - cron: "50 9 * * *"
   workflow_dispatch: {}
 
 permissions:

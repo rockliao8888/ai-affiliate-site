@@ -130,9 +130,9 @@ def build_report(site, day_label, gh, content, aff, deals=None, data=None):
         html.append(_table("📊 各排行資料筆數", data, ("區塊", "筆數")))
         if empty:
             html.append("<p style='color:#b42318'>目前沒有資料（網站會先隱藏）：%s</p>" % e("、".join(empty)))
-    text += ["", "文章：共 %d 篇，昨天新增 %d 篇" % (content["posts"], content["new"]),
+    text += ["", "文章：共 %d 篇，今天新增 %d 篇" % (content["posts"], content["new"]),
              "推薦商品：共 %d 個，還沒換成真實推廣連結 %d 個" % (aff["total"], len(aff["todo"]))]
-    html.append("<h3 style='margin:18px 0 6px'>📝 內容與推薦商品</h3><p>文章共 %d 篇，昨天新增 %d 篇。<br>推薦商品共 %d 個，還沒換成真實推廣連結：%d 個%s</p>"
+    html.append("<h3 style='margin:18px 0 6px'>📝 內容與推薦商品</h3><p>文章共 %d 篇，今天新增 %d 篇。<br>推薦商品共 %d 個，還沒換成真實推廣連結：%d 個%s</p>"
                 % (content["posts"], content["new"], aff["total"], len(aff["todo"]),
                    ("（%s）" % e("、".join(aff["todo"][:6]) + ("…" if len(aff["todo"]) > 6 else ""))) if aff["todo"] else ""))
     if deals is not None:
@@ -143,7 +143,7 @@ def build_report(site, day_label, gh, content, aff, deals=None, data=None):
         html.append("<h3 style='margin:18px 0 6px'>🎁 優惠活動</h3><p>%s%s%s</p>" % (e(line),
                     ("<br>即將結束：%s" % e("、".join(deals["soon"]))) if deals["soon"] else "",
                     ("<br>今天自動移除：%s" % e("、".join(deals["removed"]))) if deals["removed"] else ""))
-    footer = ("<p style='color:#667085;font-size:12px;margin-top:24px'>統計期間：%s（台灣時間）。本報表不含任何訪客個人資料。<br>"
+    footer = ("<p style='color:#667085;font-size:12px;margin-top:24px'>統計期間：%s 00:00 到寄出時（台灣時間）。本報表不含任何訪客個人資料。<br>"
               "<a href='%s'>Google Analytics</a>｜<a href='%s'>打開網站</a></p>" % (e(day_label), ga, e(base)))
     status = ("更新 %d 成功／%d 失敗" % (gh["ok"], len(gh["fails"]))) if gh else "更新狀態未取得"
     subject = "【%s】%s 網站日報：%s" % (site["name"], day_label, status)
@@ -174,14 +174,15 @@ def main():
     dry = "--dry-run" in sys.argv
     site = config("site.json")
     today = datetime.now(TW).replace(hour=0, minute=0, second=0, microsecond=0)
-    start, end = today - timedelta(days=1), today
+    start = today  # 每天傍晚寄出，統計今天 00:00 到寄出當下
     day_label = start.strftime("%Y-%m-%d")
+    yday = (today - timedelta(days=1)).strftime("%Y-%m-%d")
     try:
         gh = github_runs(start)
     except Exception as ex:  # noqa: BLE001
         print("[report] GitHub 失敗：", ex)
         gh = None
-    subject, text, html = build_report(site, day_label, gh, content_stats(day_label), affiliate_status(), deals_status(day_label), data_status())
+    subject, text, html = build_report(site, day_label, gh, content_stats(day_label), affiliate_status(), deals_status(yday), data_status())
     print(subject)
     print(text)
     if not dry:

@@ -2,8 +2,8 @@ name: Daily report
 
 on:
   schedule:
-    # 台灣時間每天 06:50 觸發（GitHub 排程常延遲數分鐘到半小時，約 07:00 前後寄達）
-    - cron: "50 22 * * *"
+    # 台灣時間每天 17:50 觸發（GitHub 排程常延遲數分鐘到半小時，約 18:00 前後寄達）
+    - cron: "50 9 * * *"
   workflow_dispatch: {}
 
 permissions:
@@ -20,9 +20,6 @@ jobs:
           python-version: "3.12"
       - name: Send daily report
         env:
-          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
-          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
-          CF_SITE_TAG: ${{ secrets.CF_SITE_TAG }}
           SMTP_USER: ${{ secrets.SMTP_USER }}
           SMTP_PASS: ${{ secrets.SMTP_PASS }}
           MAIL_TO: ${{ secrets.MAIL_TO }}

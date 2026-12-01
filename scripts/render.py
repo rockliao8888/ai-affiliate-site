@@ -172,13 +172,13 @@ def page(ctx, path, title, body, desc="", side="", top=""):
                        'window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}'
                        'gtag("js",new Date());gtag("config","%s");</script>' % (g, g))
     brand = site_brand(site)  # 例如「每日榜單研究所 Yours News」，讓搜尋網站英文名稱也找得到
-    full_title = "%s｜%s" % (title, brand) if title != site["name"] else "%s｜%s" % (brand, site["tagline"])
+    full_title = "%s｜%s" % (title, brand) if title != site["name"] else "%s｜%s" % (brand, site.get("seo_title") or site["tagline"])
     canonical = page_url(site, path)
     if path == "index.html":  # 首頁：告訴 Google 網站名稱與站內搜尋
         head_extra += '<script type="application/ld+json">%s</script>' % json.dumps({
             "@context": "https://schema.org", "@type": "WebSite", "name": brand,
             "alternateName": [x for x in (site["name"], site.get("brand_en"), site.get("brand_alt"), site.get("custom_domain")) if x],
-            "url": canonical, "inLanguage": site.get("lang", "zh-Hant-TW"),
+            "description": site.get("seo_description") or site["tagline"], "url": canonical, "inLanguage": site.get("lang", "zh-Hant-TW"),
             "potentialAction": {"@type": "SearchAction", "target": canonical + "search.html?q={search_term_string}",
                                 "query-input": "required name=search_term_string"}}, ensure_ascii=False).replace("</", "<\\/")
     content = ('<div class="layout"><div>%s</div><aside>%s</aside></div>' % (body, side)) if side else body
@@ -331,7 +331,7 @@ def stocks_page(ctx, d, brief):
         body = ('<div class="card"><h3>📌 %s</h3><p>%s</p><ul>%s</ul><p class="mini">%s</p></div>'
                 % (e(brief["headline"]), e(brief["summary"]), "".join("<li>%s</li>" % e(b) for b in brief["bullets"]),
                    e(brief["risk_note"]))) + body
-    return page(ctx, "stocks.html", "AI 量化潛力觀察股", body, "每日台股高殖利率、低本益比量化篩選觀察名單", aff_box(ctx, "stocks", 3))
+    return page(ctx, "stocks.html", "AI 量化潛力觀察股｜台股殖利率・本益比・三大法人籌碼", body, "每日台股高殖利率、低本益比量化篩選觀察名單", aff_box(ctx, "stocks", 3))
 
 
 ETF_MIS = "https://mis.twse.com.tw/stock/various-areas/etf-price/indicator-disclosure-etf?lang=zhHant"
@@ -349,7 +349,7 @@ def etf_page(ctx, d, brief):
 <li>多數時候折溢價很小，因為發行商有申購、買回機制拉近價差；新上市、熱門題材或連結海外市場的 ETF 較容易出現大幅溢價。</li></ul>
 <p>各 ETF 發行投信的官網也會公布盤中預估淨值，可以兩邊對照。</p></article></div>
 <p class="note">本頁為一般說明，不構成投資建議。</p>""" % e(ETF_MIS)
-    return page(ctx, "etf.html", "ETF 折溢價怎麼看", body, "ETF 折溢價說明與證交所即時查詢連結", aff_box(ctx, "etf", 3))
+    return page(ctx, "etf.html", "ETF 折溢價排行｜台股 ETF 淨值與市價查詢", body, "ETF 折溢價說明與證交所即時查詢連結", aff_box(ctx, "etf", 3))
 
 
 def fx_page(ctx, d):
@@ -358,7 +358,7 @@ def fx_page(ctx, d):
     body = ('<h1>今日匯率</h1><p class="sub">1 單位外幣可換新台幣（中間價參考）｜%s</p>%s<div class="card tbl"><table>'
             '<tr><th>幣別</th><th>名稱</th><th>新台幣</th></tr>%s</table></div><p class="mini">匯率資料：<a href="https://www.exchangerate-api.com" target="_blank" rel="noopener">Rates By Exchange Rate API</a></p><p class="note">實際換匯請以銀行牌告買賣價為準。</p>'
             % (e(f.get("updated", "")), note_stale(d, "fx"), rows))
-    return page(ctx, "fx.html", "今日匯率", body, "主要外幣兌新台幣匯率", aff_box(ctx, "fx", 2))
+    return page(ctx, "fx.html", "今日匯率｜美元・日圓・人民幣・歐元兌台幣", body, "主要外幣兌新台幣匯率", aff_box(ctx, "fx", 2))
 
 
 def music_page(ctx, d):
@@ -370,7 +370,7 @@ def music_page(ctx, d):
             '<div class="grid"><div class="card"><h3>🎤 華語／台灣榜</h3>%s</div><div class="card"><h3>🎧 英文／美國榜</h3>%s</div></div>'
             % (note_stale(d, "music"), _rank_list(m.get("zh", []), lambda x: ctx.apple(x["url"]), sub),
                _rank_list(m.get("en", []), lambda x: ctx.apple(x["url"]), sub)))
-    return page(ctx, "music.html", "本月中英文歌曲排行", body, "台灣與美國熱門歌曲排行榜", aff_box(ctx, "music", 2))
+    return page(ctx, "music.html", "熱門歌曲排行榜｜華語・西洋流行音樂", body, "台灣與美國熱門歌曲排行榜", aff_box(ctx, "music", 2))
 
 
 def books_page(ctx, d):
@@ -381,7 +381,7 @@ def books_page(ctx, d):
     body = ('<h1>暢銷書排行</h1><p class="sub">%s｜點書名可查詢購買</p>%s<div class="card">%s</div>'
             % (e(b.get("source", "")), note_stale(d, "books"),
                _rank_list(items, lambda x: ctx.book(x["name"]) or ctx.apple(x["url"]), lambda x: x.get("artist") or "")))
-    return page(ctx, "books.html", "暢銷書排行", body, "本週暢銷書排行榜", aff_box(ctx, "books", 2))
+    return page(ctx, "books.html", "暢銷書排行榜｜熱門書籍推薦", body, "本週暢銷書排行榜", aff_box(ctx, "books", 2))
 
 
 def movies_page(ctx, d):
@@ -399,7 +399,7 @@ def movies_page(ctx, d):
             '<p class="note">這是付費電影的排行榜：「看預告片」會在 YouTube 搜尋該片預告；完整電影需在 Apple TV 租借或購買後觀看'
             '（需登入 Apple 帳號，iPhone、iPad、Mac、Apple TV，以及部分智慧電視與瀏覽器可播放）。</p>'
             '<div class="card"><ol class="rank">%s</ol></div>' % (note_stale(d, "movies"), "".join(lis)))
-    return page(ctx, "movies.html", "熱門電影排行", body, "本週熱門電影排行榜，附預告片與租借連結", aff_box(ctx, "movies", 2))
+    return page(ctx, "movies.html", "熱門電影排行榜｜預告片與租借", body, "本週熱門電影排行榜，附預告片與租借連結", aff_box(ctx, "movies", 2))
 
 
 def apps_page(ctx, d):
@@ -441,7 +441,7 @@ def health_page(ctx, posts):
     body = ('<h1>健康小百科</h1><p class="sub">日常保健知識與醫院、政府的官方衛教資源</p>%s'
             '%s<p class="note">本區內容為一般衛教資訊，不能取代醫師診斷；如有身體不適請諮詢醫師。</p>'
             % (health_links_html(ctx), ('<h2>本站健康文章</h2><div class="grid">%s</div>' % "".join(post_card(p) for p in hp)) if hp else ""))
-    return page(ctx, "health.html", "健康小百科", body, "日常保健、睡眠、飲食與運動小知識", aff_box(ctx, "health", 3))
+    return page(ctx, "health.html", "健康小百科｜飲食營養・醫院衛教資訊", body, "日常保健、睡眠、飲食與運動小知識", aff_box(ctx, "health", 3))
 
 
 def blog_index(ctx, posts):
@@ -553,7 +553,7 @@ def top10_page(ctx, d):
             '僅列標題並連結至原平台，著作權屬原權利人所有。</p>'
             % ("".join(note_stale(d, k) for k in ("youtube", "drama")),
                cards or '<p class="mini">排行資料準備中。</p>', ad_slot(ctx)))
-    return page(ctx, "top10.html", "10 大熱門影片、音樂、動漫、追劇", body,
+    return page(ctx, "top10.html", "10 大熱門影片・音樂・動漫・Netflix 追劇排行", body,
                 "YouTube 熱門影片與音樂、本季熱門動漫、Netflix 台灣熱門影集排行", aff_box(ctx, "movies", 2))
 
 
@@ -655,7 +655,7 @@ def popular_page(ctx, d):
                _yt_card("⚽ 運動熱門影片", "YouTube 台灣運動類發燒影片", lf.get("sports", []), no_key),
                _yt_card("🧳 旅遊熱門影片", "近 7 天台灣觀看次數最多", lf.get("travel", []), no_key),
                ad_slot(ctx)))
-    return page(ctx, "popular.html", "美食・運動・旅遊熱門排行", body,
+    return page(ctx, "popular.html", "美食・運動・旅遊熱門影片與景點排行", body,
                 "台灣最熱門景點遊客人次排行，以及美食、運動、旅遊熱門影片", aff_box(ctx, "home", 2))
 
 
@@ -705,7 +705,7 @@ def trends_page(ctx, d):
             % (e(tr.get("date") or ""), note_stale(d, "trends"), hot_list(hot, 20, cols=2), rows or '<tr><td colspan="4">資料更新中</td></tr>',
                faq_list(tr.get("faq", []), 30),
                ('<h2>📅 歷史上的今天</h2><div class="card"><ul class="lst">%s</ul></div>' % otd) if otd else "", WIKI_CC))
-    return page(ctx, "trends.html", "今日熱門話題排行", body, "大家今天在查什麼？每日熱門話題排行、你知道嗎冷知識與歷史上的今天", aff_box(ctx, "trends", 2))
+    return page(ctx, "trends.html", "今日熱門話題排行｜台灣即時熱搜", body, "大家今天在查什麼？每日熱門話題排行、你知道嗎冷知識與歷史上的今天", aff_box(ctx, "trends", 2))
 
 
 HOME_CSS = """
@@ -903,7 +903,7 @@ def home_page(ctx, d, brief, posts):
             '<div class="panel"><div class="ptabs">%s</div><div class="pgrid">%s</div></div>%s</div><script>%s</script>'
             % (search_bar() + chips, _shortcuts(ctx), "".join('<a href="%s"%s>%s</a>' % (h, ' class="on"' if h == "index.html" else "", x) for h, x in tabs),
                "".join(tiles), ad_slot(ctx), WX_JS + SEARCH_BAR_JS))
-    return page(ctx, "index.html", ctx.site["name"], body, ctx.site["tagline"], top=top).replace('<main class="wrap">', '<main class="wrap portal">', 1)
+    return page(ctx, "index.html", ctx.site["name"], body, ctx.site.get("seo_description") or ctx.site["tagline"], top=top).replace('<main class="wrap">', '<main class="wrap portal">', 1)
 
 
 def about_page(ctx):

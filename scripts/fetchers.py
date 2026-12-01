@@ -77,8 +77,11 @@ def twse_day_all():
     try:
         j = _json.loads(raw)
     except ValueError:
-        # 證交所官網有時回傳 HTML（例如擋海外／機房 IP），印出開頭方便判斷原因
-        raise RuntimeError("回應不是 JSON（%d 字元）：%r" % (len(raw), raw[:160]))
+        if raw.lstrip("\ufeff").startswith("日期,") or "證券代號" in raw[:200]:
+            # 官網現在即使指定 response=json 也回傳 CSV（第一欄是民國日期），轉成 dict 列給下面共用
+            j = list(csv.DictReader(io.StringIO(raw.lstrip("\ufeff"))))
+        else:
+            raise RuntimeError("回應不是 JSON 也不是 CSV（%d 字元）：%r" % (len(raw), raw[:160]))
     if isinstance(j, dict) and j.get("stat") not in (None, "OK"):
         return "", {}
     fields = [str(f).strip() for f in (j.get("fields") or [])] if isinstance(j, dict) else []

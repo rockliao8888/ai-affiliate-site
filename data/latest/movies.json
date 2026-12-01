@@ -74,19 +74,19 @@
   },
   {
    "rank": 10,
-   "name": "大賣空",
-   "genre": "劇情片",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video69/v4/5d/6b/73/5d6b7372-cb29-7c23-999a-d0b0f09c5dd0/BigShort_2016_DVD_TW_2000x3000.lsr/115x170bb.png",
-   "url": "https://itunes.apple.com/tw/movie/%E5%A4%A7%E8%B3%A3%E7%A9%BA/id1063493353?uo=2",
-   "summary": "根據真實故事改編，四名門外漢發現大型銀行、媒體及政府所不願面對的真相：全球性經濟崩盤。一項大膽的投資引領他們探索金融界的黑暗內幕，所有人、事、物都令人質疑。"
-  },
-  {
-   "rank": 11,
    "name": "電影版孤獨的美食家",
    "genre": "劇情片",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/aa/c3/ef/aac3efbd-f052-8150-744e-3ff85445ab83/the_solitary_gourmet_poster_p3.lsr/115x170bb.png",
    "url": "https://itunes.apple.com/tw/movie/%E9%9B%BB%E5%BD%B1%E7%89%88%E5%AD%A4%E7%8D%A8%E7%9A%84%E7%BE%8E%E9%A3%9F%E5%AE%B6/id1847787097?uo=2",
    "summary": "從事進口雜貨銷售的井之頭五郎，是個喜歡在工作之餘到處品嚐美饌的老饕。這回，他接到前女友的女兒——千秋的委託，前往法國拜訪千秋的祖父一郎，並要幫助一郎找出童年時曾喝過的湯頭食譜。儘管線索稀少，他依舊踏上尋找「究極湯頭」的旅程，走遍法國、長崎、"
+  },
+  {
+   "rank": 11,
+   "name": "大賣空",
+   "genre": "劇情片",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video69/v4/5d/6b/73/5d6b7372-cb29-7c23-999a-d0b0f09c5dd0/BigShort_2016_DVD_TW_2000x3000.lsr/115x170bb.png",
+   "url": "https://itunes.apple.com/tw/movie/%E5%A4%A7%E8%B3%A3%E7%A9%BA/id1063493353?uo=2",
+   "summary": "根據真實故事改編，四名門外漢發現大型銀行、媒體及政府所不願面對的真相：全球性經濟崩盤。一項大膽的投資引領他們探索金融界的黑暗內幕，所有人、事、物都令人質疑。"
   },
   {
    "rank": 12,
@@ -178,6 +178,14 @@
   },
   {
    "rank": 23,
+   "name": "巧克力冒險工廠",
+   "genre": "兒童與家庭",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video118/v4/d2/4f/ac/d24fac88-d90c-1a5b-acf3-e30758ae7636/contsched.jxmzfbhf.lsr/115x170bb.png",
+   "url": "https://itunes.apple.com/tw/movie/%E5%B7%A7%E5%85%8B%E5%8A%9B%E5%86%92%E9%9A%AA%E5%B7%A5%E5%BB%A0/id271439854?uo=2",
+   "summary": "導演蒂姆·伯頓的《查理和巧克力工廠》創造了一個奇異美妙的世界，讓觀眾踏上了一次獨特難忘的神奇美味旅程。古怪的糖果製造商威利·旺卡承諾五名幸運兒可獲得終身免費的糖果，並將被邀請參觀他的巧克力工廠。身無分文的查理·巴克特開始尋找可使他成為幸運兒"
+  },
+  {
+   "rank": 24,
    "name": "來自深淵：深沉靈魂的黎明",
    "genre": "日本動漫",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video124/v4/33/14/bc/3314bce7-5cb9-1900-5407-d7d363a574e7/pr_source.lsr/115x170bb.png",
@@ -185,20 +193,12 @@
    "summary": "探窟家少女莉可為了找尋身為最偉大白笛探窟家的母親萊薩，與喪失記憶的機器人少年雷古深入世界上殘存的深淵大洞「阿比斯」，一路上遇到各種神祕生物與危險，甚至結伴了生骸娜娜奇同行。\n然而在深淵底層遇到了傳說中的白笛之一「黎明卿」及其女兒，卻莫名其妙"
   },
   {
-   "rank": 24,
+   "rank": 25,
    "name": "戰疫前線",
    "genre": "劇情片",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/6f/b2/ea/6fb2ea0a-df8e-57aa-f2a7-aeee669821bd/frontline_poster_p3.lsr/115x170bb.png",
    "url": "https://itunes.apple.com/tw/movie/%E6%88%B0%E7%96%AB%E5%89%8D%E7%B7%9A/id1846030153?uo=2",
    "summary": "2020年2月，停泊在橫濱港的豪華郵輪「鑽石公主號」，超過100名乘客出現症狀，是日本第一起發生新型冠狀病毒重大感染的船上事件，負責前線救援的是災害派遣醫療團隊「DMAT」。以搶救乘客性命為優先的DMAT指揮官・結城英晴，以及為了保護國內、"
-  },
-  {
-   "rank": 25,
-   "name": "超時空甩尾",
-   "genre": "日本動漫",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/1e/76/82/1e768205-a198-0b9c-eee6-e6188664c2a7/redline_poster_p3.lsr/115x170bb.png",
-   "url": "https://itunes.apple.com/tw/movie/%E8%B6%85%E6%99%82%E7%A9%BA%E7%94%A9%E5%B0%BE/id1715225272?uo=2",
-   "summary": "在傳統四輪車被空氣動力車取代的未來世界，有著五年舉辦一次的賽車比賽，這個名為『REDLINE』的賽事，旨在選出宇宙最快賽車手，參賽者除了要有高超的駕駛技巧外，大會是允許所有參賽者使用武器裝備攻擊或干擾他人，也因此比賽過程中險象環生，不僅要心"
   }
  ]
 }

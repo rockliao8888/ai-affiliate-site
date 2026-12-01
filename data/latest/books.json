@@ -139,6 +139,14 @@
   },
   {
    "rank": 18,
+   "name": "菜根譚",
+   "artist": "洪自誠",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/8d/fa/83/8dfa8307-18ed-a0dc-4c1d-6ae95ed32656/coverArt.f66eb9.jpg/100x148bb.png",
+   "url": "https://books.apple.com/tw/book/%E8%8F%9C%E6%A0%B9%E8%AD%9A/id881462721",
+   "genre": "哲學"
+  },
+  {
+   "rank": 19,
    "name": "臺灣外紀",
    "artist": "江日昇",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/91/76/ee/9176eea5-ec81-a494-892d-74f1d6095ace/coverArt.54b2f9.jpg/100x148bb.png",
@@ -146,7 +154,7 @@
    "genre": "亞洲史"
   },
   {
-   "rank": 19,
+   "rank": 20,
    "name": "易經",
    "artist": "無名氏",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/d7/6c/69/d76c69bb-0cd1-da61-b60f-72b584c1e272/coverArt.bcbc69.jpg/100x148bb.png",
@@ -154,7 +162,7 @@
    "genre": "宗教與靈修"
   },
   {
-   "rank": 20,
+   "rank": 21,
    "name": "辛棄疾詞選",
    "artist": "辛棄疾",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/45/d5/28/45d52872-57ac-cc69-ba2c-f24c98f84f79/coverArt.d8a94e.jpg/100x148bb.png",
@@ -162,20 +170,12 @@
    "genre": "小說與文學"
   },
   {
-   "rank": 21,
+   "rank": 22,
    "name": "徬徨",
    "artist": "魯迅",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/b7/7a/34/b77a34bd-d520-8971-5339-d743fd7f1c86/coverArt.45c72c.jpg/100x148bb.png",
    "url": "https://books.apple.com/tw/book/%E5%BE%AC%E5%BE%A8/id885363976",
    "genre": "小說與文學"
-  },
-  {
-   "rank": 22,
-   "name": "菜根譚",
-   "artist": "洪自誠",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/8d/fa/83/8dfa8307-18ed-a0dc-4c1d-6ae95ed32656/coverArt.f66eb9.jpg/100x148bb.png",
-   "url": "https://books.apple.com/tw/book/%E8%8F%9C%E6%A0%B9%E8%AD%9A/id881462721",
-   "genre": "哲學"
   },
   {
    "rank": 23,

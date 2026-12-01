@@ -72,7 +72,13 @@ def fetch_stock_screen():
 def twse_day_all():
     """證交所官網「每日收盤行情（全部）」，收盤後當天就有資料（OpenAPI 同一份資料常常隔天才更新）。
     回傳 (ISO 日期, {代號: {ClosingPrice, Change, TradeValue}})，欄位名稱比照 OpenAPI。"""
-    j = http_json("https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY_ALL?response=json")
+    import json as _json
+    raw = http_get("https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY_ALL?response=json")
+    try:
+        j = _json.loads(raw)
+    except ValueError:
+        # 證交所官網有時回傳 HTML（例如擋海外／機房 IP），印出開頭方便判斷原因
+        raise RuntimeError("回應不是 JSON（%d 字元）：%r" % (len(raw), raw[:160]))
     if isinstance(j, dict) and j.get("stat") not in (None, "OK"):
         return "", {}
     fields = [str(f).strip() for f in (j.get("fields") or [])] if isinstance(j, dict) else []

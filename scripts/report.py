@@ -1,15 +1,13 @@
-"""每日流量與網站狀態報表：查 Cloudflare Web Analytics 與 GitHub Actions，寄 email 給站長。
+"""每日網站狀態報表：網站自動更新狀態、各排行資料筆數、內容與推薦商品、優惠活動，寄 email 給站長。
+流量統計請直接到 Google Analytics（GA4）查看，報表內附連結。
 
 環境變數（GitHub Secrets）：
-  CF_API_TOKEN   Cloudflare API Token（權限：Account Analytics Read）
-  CF_ACCOUNT_ID  Cloudflare 帳號 ID
-  CF_SITE_TAG    （選填）Web Analytics 網站的 site tag；沒填會依網域自動尋找
   SMTP_USER      寄件的 Gmail 地址
   SMTP_PASS      Gmail 應用程式密碼（16 碼）
   MAIL_TO        （選填）收件人，預設同 SMTP_USER
   GITHUB_TOKEN / GITHUB_REPOSITORY  Actions 自動提供
 
-只讀取匯總統計，不含任何訪客個人資料。
+不含任何訪客個人資料。
 用法：python scripts/report.py [--dry-run]   # --dry-run 只印出、不寄信
 """
 import glob
@@ -27,7 +25,6 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from util import ROOT, config, load_json  # noqa: E402
 
 TW = timezone(timedelta(hours=8))
-CF_GQL = "https://api.cloudflare.com/client/v4/graphql"
 
 
 def _req(url, data=None, headers=None, timeout=30):
@@ -38,51 +35,6 @@ def _req(url, data=None, headers=None, timeout=30):
         return json.loads(r.read().decode())
 
 
-# ------------------------------------------------------------ Cloudflare ----
-def find_site_tag(token, account, host):
-    j = _req("https://api.cloudflare.com/client/v4/accounts/%s/rum/site_info/list?per_page=100" % account,
-             headers={"Authorization": "Bearer " + token})
-    for s in j.get("result") or []:
-        if (s.get("ruleset") or {}).get("zone_name") == host or s.get("host") == host:
-            return s.get("site_tag")
-    sites = j.get("result") or []
-    return sites[0].get("site_tag") if len(sites) == 1 else None
-
-
-Q = """query($acct: string!, $f: AccountRumPageloadEventsAdaptiveGroupsFilter_InputObject!,
-          $w: AccountRumPageloadEventsAdaptiveGroupsFilter_InputObject!) {
-  viewer { accounts(filter: {accountTag: $acct}) {
-    total: rumPageloadEventsAdaptiveGroups(limit: 1, filter: $f) { count sum { visits } }
-    paths: rumPageloadEventsAdaptiveGroups(limit: 10, filter: $f, orderBy: [count_DESC]) { count dimensions { requestPath } }
-    refs: rumPageloadEventsAdaptiveGroups(limit: 8, filter: $f, orderBy: [count_DESC]) { count dimensions { refererHost } }
-    countries: rumPageloadEventsAdaptiveGroups(limit: 6, filter: $f, orderBy: [count_DESC]) { count dimensions { countryName } }
-    devices: rumPageloadEventsAdaptiveGroups(limit: 4, filter: $f, orderBy: [count_DESC]) { count dimensions { deviceType } }
-    week: rumPageloadEventsAdaptiveGroups(limit: 8, filter: $w, orderBy: [date_ASC]) { count sum { visits } dimensions { date } }
-  } } }"""
-
-
-def cloudflare_stats(token, account, site_tag, start, end):
-    utc = lambda d: d.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")  # noqa: E731
-    f = {"siteTag": site_tag, "datetime_geq": utc(start), "datetime_lt": utc(end)}
-    w = dict(f, datetime_geq=utc(end - timedelta(days=7)))
-    j = _req(CF_GQL, {"query": Q, "variables": {"acct": account, "f": f, "w": w}},
-             headers={"Authorization": "Bearer " + token})
-    if j.get("errors"):
-        raise RuntimeError("; ".join(x.get("message", "") for x in j["errors"]))
-    a = j["data"]["viewer"]["accounts"][0]
-    tot = (a.get("total") or [{}])[0] if a.get("total") else {}
-
-    def rows(key, dim):
-        return [((x["dimensions"].get(dim) or "（直接進入）"), x["count"]) for x in a.get(key) or []]
-    return {
-        "pageviews": tot.get("count", 0), "visits": (tot.get("sum") or {}).get("visits", 0),
-        "paths": rows("paths", "requestPath"), "refs": rows("refs", "refererHost"),
-        "countries": rows("countries", "countryName"), "devices": rows("devices", "deviceType"),
-        "week": [(x["dimensions"]["date"], x["count"], (x.get("sum") or {}).get("visits", 0)) for x in a.get("week") or []],
-    }
-
-
-# ---------------------------------------------------------------- GitHub ----
 def github_runs(start):
     tok, repo = os.environ.get("GITHUB_TOKEN"), os.environ.get("GITHUB_REPOSITORY")
     if not (tok and repo):
@@ -118,6 +70,30 @@ def deals_status(day):
             "auto": sum(1 for x in act if x.get("auto")), "searched": log.get("searched") if log.get("date") == today else None}
 
 
+DATA_LABELS = [("stocks", "台股潛力觀察"), ("mops", "重大訊息（公司數）"), ("fx", "匯率"), ("trends", "熱門話題"),
+               ("youtube", "YouTube 熱門影片／音樂"), ("lifestyle", "美食／運動／旅遊影片"), ("music", "Apple 熱門音樂"),
+               ("books", "Apple 熱門書籍"), ("movies", "熱門電影"), ("apps", "熱門 App"), ("drama", "Netflix 追劇"),
+               ("spots", "熱門景點")]
+
+
+def _count(v):
+    if isinstance(v, list):
+        return len(v)
+    if isinstance(v, dict):
+        return sum(_count(x) for x in v.values())
+    return 0
+
+
+def data_status():
+    """各排行榜目前快照的資料筆數；0 代表該區塊沒有資料（網站會自動隱藏）。"""
+    rows = []
+    for key, label in DATA_LABELS:
+        d = load_json(os.path.join(ROOT, "data", "latest", key + ".json"))
+        n = (len(d.get("by_code") or {}) if key == "mops" and isinstance(d, dict) else _count(d)) if d else 0
+        rows.append((label, n))
+    return rows
+
+
 def affiliate_status():
     prods = (config("affiliates.json") or {}).get("products", [])
     todo = [p["name"] for p in prods if "example.com" in (p.get("url") or "")]
@@ -136,30 +112,24 @@ def _table(title, rows, head=("項目", "瀏覽次數")):
             % (e(title), head[0], head[1], tr))
 
 
-def build_report(site, day_label, cf, cf_err, gh, content, aff, deals=None):
+def build_report(site, day_label, gh, content, aff, deals=None, data=None):
     base = site["base_url"].rstrip("/")
-    text, html = [], []
-    if cf:
-        prev = cf["week"][-2][1] if len(cf["week"]) >= 2 else None
-        diff = (" （前一天 %s）" % "{:,}".format(prev)) if prev is not None else ""
-        text += ["瀏覽次數：%s%s" % ("{:,}".format(cf["pageviews"]), diff), "造訪次數：%s" % "{:,}".format(cf["visits"]), "",
-                 "熱門頁面："] + ["  %s  %s" % (k, v) for k, v in cf["paths"]]
-        html.append("<p style='font-size:16px'>瀏覽次數 <b style='font-size:26px'>%s</b>%s　造訪次數 <b style='font-size:26px'>%s</b></p>"
-                    % ("{:,}".format(cf["pageviews"]), e(diff), "{:,}".format(cf["visits"])))
-        html.append(_table("🔥 熱門頁面", [(base + k if k.startswith("/") else k, v) for k, v in cf["paths"]], ("頁面", "瀏覽")))
-        html.append(_table("🔗 流量來源", cf["refs"], ("來源網站", "瀏覽")))
-        html.append(_table("🌏 國家／地區", cf["countries"], ("國家", "瀏覽")))
-        html.append(_table("📱 裝置", cf["devices"], ("裝置", "瀏覽")))
-        html.append(_table("📈 近 7 天（UTC 日期）", [("%s　造訪 %s" % (d, "{:,}".format(v)), c) for d, c, v in cf["week"]], ("日期", "瀏覽")))
-    else:
-        msg = "流量統計尚未設定（需要 Cloudflare Web Analytics 與 CF_API_TOKEN、CF_ACCOUNT_ID）。" if not cf_err else "流量統計讀取失敗：%s" % cf_err
-        text.append(msg)
-        html.append("<p style='color:#b42318'>%s</p>" % e(msg))
+    ga = "https://analytics.google.com/analytics/web/"
+    text, html = ["流量統計請到 Google Analytics 查看：" + ga], []
+    html.append("<p style='background:#f0fdfa;border:1px solid #99f6e4;border-radius:8px;padding:10px 12px'>📈 流量統計（瀏覽人數、熱門頁面、來源、連結點擊）請到 "
+                "<a href='%s'><b>Google Analytics</b></a> 查看；搜尋關鍵字請到 "
+                "<a href='https://search.google.com/search-console'>Search Console</a>。</p>" % ga)
     if gh:
         line = "自動更新：%d 次成功、%d 次失敗" % (gh["ok"], len(gh["fails"]))
         text += ["", line] + ["  失敗：%s %s" % f for f in gh["fails"]]
         html.append("<h3 style='margin:18px 0 6px'>⚙️ 網站自動更新</h3><p>%s</p>%s" % (e(line), "".join(
             "<p>❌ <a href='%s'>%s 的執行紀錄</a></p>" % (e(u), e(t)) for t, u in gh["fails"])))
+    if data:
+        empty = [k for k, v in data if not v]
+        text += ["", "排行資料筆數："] + ["  %s  %s" % (k, v) for k, v in data]
+        html.append(_table("📊 各排行資料筆數", data, ("區塊", "筆數")))
+        if empty:
+            html.append("<p style='color:#b42318'>目前沒有資料（網站會先隱藏）：%s</p>" % e("、".join(empty)))
     text += ["", "文章：共 %d 篇，昨天新增 %d 篇" % (content["posts"], content["new"]),
              "推薦商品：共 %d 個，還沒換成真實推廣連結 %d 個" % (aff["total"], len(aff["todo"]))]
     html.append("<h3 style='margin:18px 0 6px'>📝 內容與推薦商品</h3><p>文章共 %d 篇，昨天新增 %d 篇。<br>推薦商品共 %d 個，還沒換成真實推廣連結：%d 個%s</p>"
@@ -173,11 +143,10 @@ def build_report(site, day_label, cf, cf_err, gh, content, aff, deals=None):
         html.append("<h3 style='margin:18px 0 6px'>🎁 優惠活動</h3><p>%s%s%s</p>" % (e(line),
                     ("<br>即將結束：%s" % e("、".join(deals["soon"]))) if deals["soon"] else "",
                     ("<br>今天自動移除：%s" % e("、".join(deals["removed"]))) if deals["removed"] else ""))
-    footer = ("<p style='color:#667085;font-size:12px;margin-top:24px'>統計期間：%s（台灣時間 00:00–24:00）。數據來自 Cloudflare Web Analytics，"
-              "只含匯總數字，不含任何訪客個人資料。<br><a href='https://dash.cloudflare.com/?to=/:account/web-analytics'>到 Cloudflare 後台看完整統計</a>"
-              "｜<a href='%s'>打開網站</a></p>" % (e(day_label), e(base)))
-    subject = "【%s】%s 流量日報：%s" % (site["name"], day_label,
-                                     "瀏覽 {:,} 次、造訪 {:,} 次".format(cf["pageviews"], cf["visits"]) if cf else "流量統計未取得")
+    footer = ("<p style='color:#667085;font-size:12px;margin-top:24px'>統計期間：%s（台灣時間）。本報表不含任何訪客個人資料。<br>"
+              "<a href='%s'>Google Analytics</a>｜<a href='%s'>打開網站</a></p>" % (e(day_label), ga, e(base)))
+    status = ("更新 %d 成功／%d 失敗" % (gh["ok"], len(gh["fails"]))) if gh else "更新狀態未取得"
+    subject = "【%s】%s 網站日報：%s" % (site["name"], day_label, status)
     body_html = ("<div style='font-family:-apple-system,\"Noto Sans TC\",\"Microsoft JhengHei\",sans-serif;color:#1d2433;max-width:640px'>"
                  "<h2 style='color:#0f766e;margin:0 0 4px'>📊 %s 每日報表</h2><p style='color:#667085;margin:0 0 12px'>%s</p>%s%s</div>"
                  % (e(site["name"]), e(day_label), "".join(html), footer))
@@ -207,24 +176,12 @@ def main():
     today = datetime.now(TW).replace(hour=0, minute=0, second=0, microsecond=0)
     start, end = today - timedelta(days=1), today
     day_label = start.strftime("%Y-%m-%d")
-    cf, cf_err = None, None
-    tok, acct = os.environ.get("CF_API_TOKEN"), os.environ.get("CF_ACCOUNT_ID")
-    if tok and acct:
-        try:
-            host = site.get("custom_domain") or site["base_url"].split("//")[-1].split("/")[0]
-            tag = os.environ.get("CF_SITE_TAG") or find_site_tag(tok, acct, host)
-            if not tag:
-                raise RuntimeError("找不到 %s 的 Web Analytics 網站，請設定 CF_SITE_TAG" % host)
-            cf = cloudflare_stats(tok, acct, tag, start, end)
-        except Exception as ex:  # noqa: BLE001
-            cf_err = str(ex)[:300]
-            print("[report] Cloudflare 失敗：", cf_err)
     try:
         gh = github_runs(start)
     except Exception as ex:  # noqa: BLE001
         print("[report] GitHub 失敗：", ex)
         gh = None
-    subject, text, html = build_report(site, day_label, cf, cf_err, gh, content_stats(day_label), affiliate_status(), deals_status(day_label))
+    subject, text, html = build_report(site, day_label, gh, content_stats(day_label), affiliate_status(), deals_status(day_label), data_status())
     print(subject)
     print(text)
     if not dry:

@@ -11,7 +11,7 @@
   {"id": "shopee-3d-mask", "name": "5D 日系立體口罩（台灣現貨）", "desc": "立體版型、多色可選，通勤外出備用。價格依款式與數量不同，以蝦皮頁面為準。", "url": "https://s.shopee.tw/5VXLZfT5C8", "tags": ["health"], "pages": ["health"], "cta": "到蝦皮看看"},
   {"id": "probiotics", "name": "益生菌保健食品", "desc": "多菌種配方，日常保養。", "url": "https://example.com/your-health-link-1", "tags": ["health", "gut"], "pages": ["health"], "cta": "看評價"},
   {"id": "shopee-steam-eye-mask", "name": "日本蒸氣眼罩（一次性溫熱款）", "desc": "拆封即溫熱，午休、睡前或長途移動時使用。價格依款式與數量不同，以蝦皮頁面為準。", "url": "https://s.shopee.tw/AUw1dFnRpR", "tags": ["health", "sleep"], "pages": ["health"], "cta": "到蝦皮看看"},
-  {"id": "smart-watch", "name": "健康智慧手錶", "desc": "心率、睡眠、運動紀錄一手掌握。", "url": "https://example.com/your-watch-link", "tags": ["health", "fitness", "sleep"], "pages": ["health", "apps"], "cta": "查看價格"},
+  {"id": "shopee-sheet-mask", "name": "玩美日記 水絲布面膜（台灣品牌）", "desc": "單片 25ml 獨立包裝，多種款式可選，出門旅行也好帶。價格依款式與數量不同，以蝦皮頁面為準。", "url": "https://s.shopee.tw/2LaJy9kivk", "tags": ["health"], "pages": ["health"], "cta": "到蝦皮看看"},
   {"id": "shopee-slide-trainer", "name": "居家滑盤訓練器（滑步機）", "desc": "不占空間的居家健身器材，看影片、追劇時也能動一動。價格依款式不同，以蝦皮頁面為準。", "url": "https://s.shopee.tw/2qWaVo4KEk", "tags": ["health", "fitness"], "pages": ["health"], "cta": "到蝦皮看看"},
   {"id": "shopee-anc-earbuds", "name": "主動降噪藍牙耳機（入耳式）", "desc": "通勤聽 Podcast、音樂的好夥伴，支援藍牙 5.4。價格依款式不同，以蝦皮頁面為準。", "url": "https://s.shopee.tw/5LDvUqiOiY", "tags": ["music", "podcast", "culture"], "pages": ["music", "apps", "news"], "cta": "到蝦皮看看"}
  ]

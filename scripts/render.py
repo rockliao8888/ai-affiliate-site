@@ -40,7 +40,7 @@ th:first-child,td:first-child,th:nth-child(2),td:nth-child(2){text-align:left}th
 .rank .t{flex:1;min-width:0}.rank .t div{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.rank small{color:var(--mute)}
 .btn{display:inline-block;background:var(--brand);color:#fff;padding:6px 14px;border-radius:8px;font-size:14px;font-weight:600}
 @media (prefers-color-scheme:dark){.btn{color:#062b27}}.btn:hover{text-decoration:none;opacity:.9}
-.aff{border:1px dashed var(--brand);background:var(--brand2)}.aff p{margin:4px 0 10px;font-size:14px;color:var(--mute)}
+.aff{border:1px dashed var(--brand);background:var(--brand2)}.aff.hasimg{display:grid;grid-template-columns:96px 1fr;gap:0 14px;align-items:start}.aff.hasimg .tag{grid-column:1/-1;justify-self:start;margin-bottom:8px}.affimg img{width:96px;height:96px;object-fit:cover;border-radius:12px;background:#fff;display:block}.aff p{margin:4px 0 10px;font-size:14px;color:var(--mute)}
 .tag{font-size:12px;color:var(--mute);border:1px solid var(--line);padding:1px 8px;border-radius:999px}
 .note{background:var(--warn);border-radius:10px;padding:10px 14px;font-size:13px;color:var(--mute);margin:16px 0}
 .ad{min-height:90px;margin:16px 0}.mini{font-size:13px;color:var(--mute)}
@@ -102,9 +102,14 @@ class Ctx(object):
 def aff_box(ctx, page, n=2, ids=None, exclude=()):
     out = []
     for p in ctx.pick_products(page, n, ids, exclude):
-        out.append('<div class="card aff"><span class="tag">贊助推薦</span><h3>%s</h3><p>%s</p>'
-                   '<a class="btn" href="%s" rel="sponsored nofollow noopener" target="_blank">%s →</a></div>'
-                   % (e(p["name"]), e(p.get("desc", "")), e(p["url"]), e(p.get("cta", "看看"))))
+        img = (p.get("img") or "").strip()
+        if img and not img.startswith(("https://", "http://")):
+            img = "/images/" + img.lstrip("/")  # articles/images/ 裡的檔案
+        pic = ('<a class="affimg" href="%s" rel="sponsored nofollow noopener" target="_blank">'
+               '<img loading="lazy" src="%s" alt="%s"></a>' % (e(p["url"]), e(img), e(p["name"]))) if img else ""
+        out.append('<div class="card aff%s"><span class="tag">贊助推薦</span>%s<div class="afft"><h3>%s</h3><p>%s</p>'
+                   '<a class="btn" href="%s" rel="sponsored nofollow noopener" target="_blank">%s →</a></div></div>'
+                   % (" hasimg" if img else "", pic, e(p["name"]), e(p.get("desc", "")), e(p["url"]), e(p.get("cta", "看看"))))
     return "\n".join(out)
 
 

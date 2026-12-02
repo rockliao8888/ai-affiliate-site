@@ -83,6 +83,14 @@
   },
   {
    "rank": 11,
+   "name": "王陽明全集",
+   "artist": "王陽明",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/fe/96/13/fe961376-fbbe-6b27-49f7-9c97c728ca57/coverArt.d1b79b.jpg/100x148bb.png",
+   "url": "https://books.apple.com/tw/book/%E7%8E%8B%E9%99%BD%E6%98%8E%E5%85%A8%E9%9B%86/id882478618",
+   "genre": "哲學"
+  },
+  {
+   "rank": 12,
    "name": "三国演义",
    "artist": "羅貫中",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication42/v4/36/65/41/3665419e-2811-4ab4-61da-db05cbd642c4/mzm.xttpmapb.jpg/100x154bb.png",
@@ -90,20 +98,12 @@
    "genre": "歷史創作"
   },
   {
-   "rank": 12,
+   "rank": 13,
    "name": "封神演義",
    "artist": "陸西星",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/41/1e/fb/411efbd1-69cd-cc17-619d-ac85222b1deb/coverArt.1076fa.jpg/100x148bb.png",
    "url": "https://books.apple.com/tw/book/%E5%B0%81%E7%A5%9E%E6%BC%94%E7%BE%A9/id881458782",
    "genre": "社會科學"
-  },
-  {
-   "rank": 13,
-   "name": "王陽明全集",
-   "artist": "王陽明",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/fe/96/13/fe961376-fbbe-6b27-49f7-9c97c728ca57/coverArt.d1b79b.jpg/100x148bb.png",
-   "url": "https://books.apple.com/tw/book/%E7%8E%8B%E9%99%BD%E6%98%8E%E5%85%A8%E9%9B%86/id882478618",
-   "genre": "哲學"
   },
   {
    "rank": 14,

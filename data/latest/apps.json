@@ -50,18 +50,18 @@
   },
   {
    "rank": 7,
-   "name": "Google Gemini",
-   "artist": "Google",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/00/42/70/0042705c-df7a-cff7-d36e-bc19b959ee3e/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/google-gemini/id6477489729",
-   "genre": ""
-  },
-  {
-   "rank": 8,
    "name": "TW投資人行動網",
    "artist": "TWCA",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f0/30/30/f03030b3-3c84-3c31-5c2c-8e3cdcc94ac2/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/200x200bb.png",
    "url": "https://apps.apple.com/tw/app/tw%E6%8A%95%E8%B3%87%E4%BA%BA%E8%A1%8C%E5%8B%95%E7%B6%B2/id971043141",
+   "genre": ""
+  },
+  {
+   "rank": 8,
+   "name": "Google Gemini",
+   "artist": "Google",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/00/42/70/0042705c-df7a-cff7-d36e-bc19b959ee3e/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/google-gemini/id6477489729",
    "genre": ""
   },
   {
@@ -82,18 +82,18 @@
   },
   {
    "rank": 11,
-   "name": "MUJI passport 台灣",
-   "artist": "台灣無印良品股份有限公司",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0a/7d/e6/0a7de6e6-ffa4-2d16-ee3c-4f576fd1a439/AppIcon-0-0-1x_U007emarketing-0-2-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/muji-passport-%E5%8F%B0%E7%81%A3/id6469475233",
-   "genre": "購物"
-  },
-  {
-   "rank": 12,
    "name": "萬家福 PROSPERiTY PLAZA",
    "artist": "Uni-Prosperity Lifestyle Corp.",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3f/5a/19/3f5a1926-0954-bc35-2138-805365359b5b/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
    "url": "https://apps.apple.com/tw/app/%E8%90%AC%E5%AE%B6%E7%A6%8F-prosperity-plaza/id6761046326",
+   "genre": "購物"
+  },
+  {
+   "rank": 12,
+   "name": "MUJI passport 台灣",
+   "artist": "台灣無印良品股份有限公司",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0a/7d/e6/0a7de6e6-ffa4-2d16-ee3c-4f576fd1a439/AppIcon-0-0-1x_U007emarketing-0-2-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/muji-passport-%E5%8F%B0%E7%81%A3/id6469475233",
    "genre": "購物"
   },
   {
@@ -138,14 +138,6 @@
   },
   {
    "rank": 18,
-   "name": "Microsoft Authenticator",
-   "artist": "Microsoft Corporation",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7b/9e/2c/7b9e2cc2-0b2f-2e9b-c686-cc4da73779ed/AppIcon-0-1x_U007emarketing-0-11-0-sRGB-85-220-0.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/microsoft-authenticator/id983156458",
-   "genre": "生產力工具"
-  },
-  {
-   "rank": 19,
    "name": "Retro — 與朋友分享照片",
    "artist": "Lone Palm Labs, Inc.",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bd/4f/f8/bd4ff89e-b4c6-402d-a954-3c84727498b2/AppIcon-Chrome-0-0-1x_U007ephone-0-0-0-1-0-0-sRGB-85-220.png/200x200bb.png",
@@ -153,7 +145,7 @@
    "genre": "照片和影片"
   },
   {
-   "rank": 20,
+   "rank": 19,
    "name": "Suila Tôo",
    "artist": "Hanpo",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9d/53/7c/9d537c72-8496-9c84-b02f-5eb6bda6f558/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
@@ -161,23 +153,23 @@
    "genre": "照片和影片"
   },
   {
+   "rank": 20,
+   "name": "Microsoft Authenticator",
+   "artist": "Microsoft Corporation",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7b/9e/2c/7b9e2cc2-0b2f-2e9b-c686-cc4da73779ed/AppIcon-0-1x_U007emarketing-0-11-0-sRGB-85-220-0.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/microsoft-authenticator/id983156458",
+   "genre": "生產力工具"
+  },
+  {
    "rank": 21,
    "name": "bilibili-追番追劇彈幕",
    "artist": "BILIBILI SINGAPORE PTE. LTD.",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/39/26/53/392653d5-976d-64bb-f671-bd2ee0e69206/appicon-inter-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/200x200bb.png",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/18/6b/09/186b0932-6bd3-86c1-fc8a-90237e8146b7/appicon-inter-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/200x200bb.png",
    "url": "https://apps.apple.com/tw/app/bilibili-%E8%BF%BD%E7%95%AA%E8%BF%BD%E5%8A%87%E5%BD%88%E5%B9%95/id1517062289",
    "genre": "娛樂"
   },
   {
    "rank": 22,
-   "name": "朋朋 - 不用瞎聊的交友軟體",
-   "artist": "億億唷股份有限公司",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fa/ae/45/faae4508-00cf-6bf4-028e-da0198deee6e/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/%E6%9C%8B%E6%9C%8B-%E4%B8%8D%E7%94%A8%E7%9E%8E%E8%81%8A%E7%9A%84%E4%BA%A4%E5%8F%8B%E8%BB%9F%E9%AB%94/id6801102040",
-   "genre": "生活風格"
-  },
-  {
-   "rank": 23,
    "name": "foodomo生活好幫手",
    "artist": "Connection Labs Ltd.",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/38/97/8a/38978a26-a504-aeb1-368a-c14164b2ffb8/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/200x200bb.png",
@@ -185,20 +177,28 @@
    "genre": "美食佳飲"
   },
   {
+   "rank": 23,
+   "name": "朋朋 - 不用瞎聊的交友軟體",
+   "artist": "億億唷股份有限公司",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fa/ae/45/faae4508-00cf-6bf4-028e-da0198deee6e/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/%E6%9C%8B%E6%9C%8B-%E4%B8%8D%E7%94%A8%E7%9E%8E%E8%81%8A%E7%9A%84%E4%BA%A4%E5%8F%8B%E8%BB%9F%E9%AB%94/id6801102040",
+   "genre": "生活風格"
+  },
+  {
    "rank": 24,
+   "name": "PDF閱讀器 - 檔案檢視與管理",
+   "artist": "All About Housing LLC",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9d/bb/80/9dbb80f0-221b-e775-f3f3-d40339f47cd6/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/pdf%E9%96%B1%E8%AE%80%E5%99%A8-%E6%AA%94%E6%A1%88%E6%AA%A2%E8%A6%96%E8%88%87%E7%AE%A1%E7%90%86/id6746119431",
+   "genre": "工具程式"
+  },
+  {
+   "rank": 25,
    "name": "統一發票兌獎",
    "artist": "財政部",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/01/8a/11/018a1153-3746-0674-6111-6d66395936eb/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
    "url": "https://apps.apple.com/tw/app/%E7%B5%B1%E4%B8%80%E7%99%BC%E7%A5%A8%E5%85%8C%E7%8D%8E/id1445981329",
    "genre": "生活風格"
-  },
-  {
-   "rank": 25,
-   "name": "EZ WAY 易利委",
-   "artist": "Trade-Van Information Services Co.",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/04/6c/b0/046cb0ae-9188-7df7-f4ce-9ba6afbe77f2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/ez-way-%E6%98%93%E5%88%A9%E5%A7%94/id1127781971",
-   "genre": "商業"
   }
  ],
  "podcasts": [

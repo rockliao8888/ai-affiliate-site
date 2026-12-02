@@ -7,7 +7,7 @@
   {"id": "book-investing", "name": "理財入門經典書單", "desc": "ETF、資產配置、被動投資必讀。", "url": "https://example.com/your-books-ap-link", "tags": ["finance", "book"], "pages": ["stocks", "etf", "books", "blog"], "cta": "看書單"},
   {"id": "music-stream", "name": "音樂串流訂閱", "desc": "排行榜歌曲一次聽到飽。", "url": "https://example.com/your-music-affiliate", "tags": ["music", "culture"], "pages": ["music"], "cta": "免費試用"},
   {"id": "video-stream", "name": "影音串流平台", "desc": "熱門電影與影集線上看。", "url": "https://example.com/your-video-affiliate", "tags": ["movie", "culture"], "pages": ["movies"], "cta": "免費試用"},
-  {"id": "ebook-reader", "name": "電子書閱讀器", "desc": "護眼電子紙，帶著上千本書通勤。", "url": "https://example.com/your-ereader-link", "tags": ["book", "culture"], "pages": ["books", "apps"], "cta": "查看價格"},
+  {"id": "shopee-kobo-libra-colour", "name": "樂天 Kobo Libra Colour 7 吋彩色電子書閱讀器", "desc": "7 吋彩色電子紙，帶著上千本書通勤、旅行。價格以蝦皮頁面為準。", "url": "https://s.shopee.tw/5AuVO7TYg4", "tags": ["book", "culture"], "pages": ["books", "apps"], "cta": "到蝦皮看看"},
   {"id": "shopee-3d-mask", "name": "5D 日系立體口罩（台灣現貨）", "desc": "立體版型、多色可選，通勤外出備用。價格依款式與數量不同，以蝦皮頁面為準。", "url": "https://s.shopee.tw/5VXLZfT5C8", "tags": ["health"], "pages": ["health"], "cta": "到蝦皮看看"},
   {"id": "probiotics", "name": "益生菌保健食品", "desc": "多菌種配方，日常保養。", "url": "https://example.com/your-health-link-1", "tags": ["health", "gut"], "pages": ["health"], "cta": "看評價"},
   {"id": "shopee-steam-eye-mask", "name": "日本蒸氣眼罩（一次性溫熱款）", "desc": "拆封即溫熱，午休、睡前或長途移動時使用。價格依款式與數量不同，以蝦皮頁面為準。", "url": "https://s.shopee.tw/AUw1dFnRpR", "tags": ["health", "sleep"], "pages": ["health"], "cta": "到蝦皮看看"},

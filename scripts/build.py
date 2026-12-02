@@ -259,6 +259,10 @@ def main():
         shutil.copytree(img_src, os.path.join(PUBLIC_DIR, "images"), dirs_exist_ok=True)
     if site.get("custom_domain"):  # GitHub Pages 自訂網域
         write_text(os.path.join(PUBLIC_DIR, "CNAME"), site["custom_domain"] + "\n")
+    pub = (site.get("adsense_client") or "").strip()
+    if pub:  # AdSense 要求網站根目錄有 ads.txt，聲明本站授權的廣告賣方
+        pub = pub[3:] if pub.startswith("ca-") else pub
+        write_text(os.path.join(PUBLIC_DIR, "ads.txt"), "google.com, %s, DIRECT, f08c47fec0942fa0\n" % pub)
     write_feeds(ctx, posts)
     print("[build] %d pages -> %s" % (len(pages), PUBLIC_DIR))
 

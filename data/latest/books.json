@@ -19,11 +19,11 @@
   },
   {
    "rank": 3,
-   "name": "唐诗三百首",
-   "artist": "蘅塘退士",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/e4/f2/36/e4f23662-a9a1-41fd-e7cc-d3a71f9164b2/coverArt.25e98f.jpg/100x148bb.png",
-   "url": "https://books.apple.com/tw/book/%E5%94%90%E8%AF%97%E4%B8%89%E7%99%BE%E9%A6%96/id891299235",
-   "genre": "詩歌"
+   "name": "Pride and Prejudice",
+   "artist": "Jane Austen",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/c2/d3/13/c2d3135e-89c9-d032-12e3-46be81d32f50/BKS-WW-ABC-Pride_and_Prejudice-Jane_Austen.png/100x156bb.png",
+   "url": "https://books.apple.com/tw/book/pride-and-prejudice/id395534643",
+   "genre": "小說與文學"
   },
   {
    "rank": 4,
@@ -35,14 +35,22 @@
   },
   {
    "rank": 5,
-   "name": "鬼谷子",
-   "artist": "王诩",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/2c/71/df/2c71df58-9d0c-7f28-d22c-1eeffb257a48/coverArt.1c95fb.jpg/100x148bb.png",
-   "url": "https://books.apple.com/tw/book/%E9%AC%BC%E8%B0%B7%E5%AD%90/id879388834",
+   "name": "道德經",
+   "artist": "老子",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/e2/a1/98/e2a1986f-e6b3-80d6-d032-1565e6a57849/coverArt.aa427f.jpg/100x148bb.png",
+   "url": "https://books.apple.com/tw/book/%E9%81%93%E5%BE%B7%E7%B6%93/id880958138",
    "genre": "哲學"
   },
   {
    "rank": 6,
+   "name": "唐诗三百首",
+   "artist": "蘅塘退士",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/e4/f2/36/e4f23662-a9a1-41fd-e7cc-d3a71f9164b2/coverArt.25e98f.jpg/100x148bb.png",
+   "url": "https://books.apple.com/tw/book/%E5%94%90%E8%AF%97%E4%B8%89%E7%99%BE%E9%A6%96/id891299235",
+   "genre": "詩歌"
+  },
+  {
+   "rank": 7,
    "name": "易經",
    "artist": "無名氏",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/d7/6c/69/d76c69bb-0cd1-da61-b60f-72b584c1e272/coverArt.bcbc69.jpg/100x148bb.png",
@@ -50,23 +58,7 @@
    "genre": "宗教與靈修"
   },
   {
-   "rank": 7,
-   "name": "徬徨",
-   "artist": "魯迅",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/b7/7a/34/b77a34bd-d520-8971-5339-d743fd7f1c86/coverArt.45c72c.jpg/100x148bb.png",
-   "url": "https://books.apple.com/tw/book/%E5%BE%AC%E5%BE%A8/id885363976",
-   "genre": "小說與文學"
-  },
-  {
    "rank": 8,
-   "name": "Pride and Prejudice",
-   "artist": "Jane Austen",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/c2/d3/13/c2d3135e-89c9-d032-12e3-46be81d32f50/BKS-WW-ABC-Pride_and_Prejudice-Jane_Austen.png/100x156bb.png",
-   "url": "https://books.apple.com/tw/book/pride-and-prejudice/id395534643",
-   "genre": "小說與文學"
-  },
-  {
-   "rank": 9,
    "name": "論語",
    "artist": "孔子",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/dc/b2/db/dcb2dbee-ad4b-0e16-5bcc-26e1d3ec7ca3/coverArt.0c0b73.jpg/100x148bb.png",
@@ -74,12 +66,20 @@
    "genre": "哲學"
   },
   {
-   "rank": 10,
-   "name": "道德經",
-   "artist": "老子",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/e2/a1/98/e2a1986f-e6b3-80d6-d032-1565e6a57849/coverArt.aa427f.jpg/100x148bb.png",
-   "url": "https://books.apple.com/tw/book/%E9%81%93%E5%BE%B7%E7%B6%93/id880958138",
+   "rank": 9,
+   "name": "鬼谷子",
+   "artist": "王诩",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/2c/71/df/2c71df58-9d0c-7f28-d22c-1eeffb257a48/coverArt.1c95fb.jpg/100x148bb.png",
+   "url": "https://books.apple.com/tw/book/%E9%AC%BC%E8%B0%B7%E5%AD%90/id879388834",
    "genre": "哲學"
+  },
+  {
+   "rank": 10,
+   "name": "徬徨",
+   "artist": "魯迅",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/b7/7a/34/b77a34bd-d520-8971-5339-d743fd7f1c86/coverArt.45c72c.jpg/100x148bb.png",
+   "url": "https://books.apple.com/tw/book/%E5%BE%AC%E5%BE%A8/id885363976",
+   "genre": "小說與文學"
   },
   {
    "rank": 11,
@@ -91,54 +91,6 @@
   },
   {
    "rank": 12,
-   "name": "彷徨",
-   "artist": "魯迅",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication6/v4/2d/4c/14/2d4c146f-f4e5-efc7-8870-b454b1344ea0/50207.jpg/100x154bb.png",
-   "url": "https://books.apple.com/tw/book/%E5%BD%B7%E5%BE%A8/id895767179",
-   "genre": "小說與文學"
-  },
-  {
-   "rank": 13,
-   "name": "A Collection of Beatrix Potter Stories",
-   "artist": "Beatrix Potter",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication4/v4/2f/0d/1b/2f0d1b9a-251c-ac0a-db5d-62134564c82a/cover.png/100x150bb.png",
-   "url": "https://books.apple.com/tw/book/a-collection-of-beatrix-potter-stories/id499195039",
-   "genre": "動物題材小說（兒童）"
-  },
-  {
-   "rank": 14,
-   "name": "A Little Princess",
-   "artist": "法蘭西絲·愛麗莎·霍森·柏納特",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/ef/91/84/ef9184d5-1ad5-d71c-f289-5961f1e2efa8/ABC_A_Little_Princess.jpg/100x156bb.png",
-   "url": "https://books.apple.com/tw/book/a-little-princess/id498469215",
-   "genre": "兒童歷史創作"
-  },
-  {
-   "rank": 15,
-   "name": "世說新語",
-   "artist": "劉義慶",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/70/2a/47/702a47c7-6946-489a-4821-9950d2d99c53/coverArt.459199.jpg/100x148bb.png",
-   "url": "https://books.apple.com/tw/book/%E4%B8%96%E8%AA%AA%E6%96%B0%E8%AA%9E/id881459397",
-   "genre": "小說與文學"
-  },
-  {
-   "rank": 16,
-   "name": "王陽明全集",
-   "artist": "王陽明",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/fe/96/13/fe961376-fbbe-6b27-49f7-9c97c728ca57/coverArt.d1b79b.jpg/100x148bb.png",
-   "url": "https://books.apple.com/tw/book/%E7%8E%8B%E9%99%BD%E6%98%8E%E5%85%A8%E9%9B%86/id882478618",
-   "genre": "哲學"
-  },
-  {
-   "rank": 17,
-   "name": "三国演义",
-   "artist": "羅貫中",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication42/v4/36/65/41/3665419e-2811-4ab4-61da-db05cbd642c4/mzm.xttpmapb.jpg/100x154bb.png",
-   "url": "https://books.apple.com/tw/book/%E4%B8%89%E5%9B%BD%E6%BC%94%E4%B9%89/id893482961",
-   "genre": "歷史創作"
-  },
-  {
-   "rank": 18,
    "name": "封神演義",
    "artist": "陸西星",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/41/1e/fb/411efbd1-69cd-cc17-619d-ac85222b1deb/coverArt.1076fa.jpg/100x148bb.png",
@@ -146,31 +98,15 @@
    "genre": "社會科學"
   },
   {
-   "rank": 19,
-   "name": "西游记",
-   "artist": "吳承恩",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication6/v4/66/cf/26/66cf2672-83b0-fa17-eaa5-ebdfbb36f757/50171.jpg/100x154bb.png",
-   "url": "https://books.apple.com/tw/book/%E8%A5%BF%E6%B8%B8%E8%AE%B0/id895412916",
-   "genre": "童話、神話與寓言"
-  },
-  {
-   "rank": 20,
-   "name": "野草",
+   "rank": 13,
+   "name": "彷徨",
    "artist": "魯迅",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/32/b3/3f/32b33f04-dcff-e844-dc09-6bddd50284ef/coverArt.e504f9.jpg/100x148bb.png",
-   "url": "https://books.apple.com/tw/book/%E9%87%8E%E8%8D%89/id881458340",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication6/v4/2d/4c/14/2d4c146f-f4e5-efc7-8870-b454b1344ea0/50207.jpg/100x154bb.png",
+   "url": "https://books.apple.com/tw/book/%E5%BD%B7%E5%BE%A8/id895767179",
    "genre": "小說與文學"
   },
   {
-   "rank": 21,
-   "name": "木蘭奇女傳",
-   "artist": "無名氏",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/b2/6f/2a/b26f2a25-54aa-d17e-3bd1-731753f241a6/coverArt.0483bc.jpg/100x148bb.png",
-   "url": "https://books.apple.com/tw/book/%E6%9C%A8%E8%98%AD%E5%A5%87%E5%A5%B3%E5%82%B3/id881463893",
-   "genre": "小說與文學"
-  },
-  {
-   "rank": 22,
+   "rank": 14,
    "name": "The Tale of Peter Rabbit",
    "artist": "Beatrix Potter",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication3/v4/cf/eb/91/cfeb91b0-8e39-6f13-482d-beee426d1a7c/cover.png/100x150bb.png",
@@ -178,20 +114,84 @@
    "genre": "小說與文學"
   },
   {
-   "rank": 23,
-   "name": "李義山詩集",
-   "artist": "李商隱",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/a2/17/93/a21793b0-714c-f029-e480-bb4faef97641/coverArt.d74a45.jpg/100x148bb.png",
-   "url": "https://books.apple.com/tw/book/%E6%9D%8E%E7%BE%A9%E5%B1%B1%E8%A9%A9%E9%9B%86/id885362724",
+   "rank": 15,
+   "name": "A Collection of Beatrix Potter Stories",
+   "artist": "Beatrix Potter",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication4/v4/2f/0d/1b/2f0d1b9a-251c-ac0a-db5d-62134564c82a/cover.png/100x150bb.png",
+   "url": "https://books.apple.com/tw/book/a-collection-of-beatrix-potter-stories/id499195039",
+   "genre": "動物題材小說（兒童）"
+  },
+  {
+   "rank": 16,
+   "name": "道德经",
+   "artist": "老子",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication6/v4/64/04/aa/6404aa3b-22f8-1f2a-ace8-96fdc1e58aab/50104.jpg/100x154bb.png",
+   "url": "https://books.apple.com/tw/book/%E9%81%93%E5%BE%B7%E7%BB%8F/id895034076",
+   "genre": "哲學"
+  },
+  {
+   "rank": 17,
+   "name": "A Little Princess",
+   "artist": "法蘭西絲·愛麗莎·霍森·柏納特",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/ef/91/84/ef9184d5-1ad5-d71c-f289-5961f1e2efa8/ABC_A_Little_Princess.jpg/100x156bb.png",
+   "url": "https://books.apple.com/tw/book/a-little-princess/id498469215",
+   "genre": "兒童歷史創作"
+  },
+  {
+   "rank": 18,
+   "name": "世說新語",
+   "artist": "劉義慶",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/70/2a/47/702a47c7-6946-489a-4821-9950d2d99c53/coverArt.459199.jpg/100x148bb.png",
+   "url": "https://books.apple.com/tw/book/%E4%B8%96%E8%AA%AA%E6%96%B0%E8%AA%9E/id881459397",
    "genre": "小說與文學"
   },
   {
+   "rank": 19,
+   "name": "王陽明全集",
+   "artist": "王陽明",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/fe/96/13/fe961376-fbbe-6b27-49f7-9c97c728ca57/coverArt.d1b79b.jpg/100x148bb.png",
+   "url": "https://books.apple.com/tw/book/%E7%8E%8B%E9%99%BD%E6%98%8E%E5%85%A8%E9%9B%86/id882478618",
+   "genre": "哲學"
+  },
+  {
+   "rank": 20,
+   "name": "吶喊",
+   "artist": "魯迅",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication32/v4/12/a1/d0/12a1d031-db77-bb91-7014-76e8d0d8dd3a/mzm.dwiqhtdz.jpg/100x154bb.png",
+   "url": "https://books.apple.com/tw/book/%E5%90%B6%E5%96%8A/id895414238",
+   "genre": "文學小說"
+  },
+  {
+   "rank": 21,
+   "name": "三国演义",
+   "artist": "羅貫中",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication42/v4/36/65/41/3665419e-2811-4ab4-61da-db05cbd642c4/mzm.xttpmapb.jpg/100x154bb.png",
+   "url": "https://books.apple.com/tw/book/%E4%B8%89%E5%9B%BD%E6%BC%94%E4%B9%89/id893482961",
+   "genre": "歷史創作"
+  },
+  {
+   "rank": 22,
+   "name": "红楼梦",
+   "artist": "曹雪芹",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication6/v4/c3/24/b5/c324b5c4-1e00-24b7-214c-1a587bb5ccab/50139.jpg/100x154bb.png",
+   "url": "https://books.apple.com/tw/book/%E7%BA%A2%E6%A5%BC%E6%A2%A6/id895043939",
+   "genre": "歷史創作"
+  },
+  {
+   "rank": 23,
+   "name": "西游记",
+   "artist": "吳承恩",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication6/v4/66/cf/26/66cf2672-83b0-fa17-eaa5-ebdfbb36f757/50171.jpg/100x154bb.png",
+   "url": "https://books.apple.com/tw/book/%E8%A5%BF%E6%B8%B8%E8%AE%B0/id895412916",
+   "genre": "童話、神話與寓言"
+  },
+  {
    "rank": 24,
-   "name": "金剛般若波羅蜜經",
-   "artist": "黃崑山",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/c1/8e/ba/c18eba65-145b-4316-9767-9f26b8ddf0a3/coverArt.73b48e.jpg/100x148bb.png",
-   "url": "https://books.apple.com/tw/book/%E9%87%91%E5%89%9B%E8%88%AC%E8%8B%A5%E6%B3%A2%E7%BE%85%E8%9C%9C%E7%B6%93/id878640645",
-   "genre": "佛教"
+   "name": "野草",
+   "artist": "魯迅",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/32/b3/3f/32b33f04-dcff-e844-dc09-6bddd50284ef/coverArt.e504f9.jpg/100x148bb.png",
+   "url": "https://books.apple.com/tw/book/%E9%87%8E%E8%8D%89/id881458340",
+   "genre": "小說與文學"
   }
  ]
 }

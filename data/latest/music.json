@@ -10,19 +10,19 @@
   },
   {
    "rank": 2,
-   "name": "NEON",
-   "artist": "A2O & A2O LITE",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/9c/af/479caf36-9941-3b8e-51f5-98e761463502/888272190403_Cover.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/neon/6820428726?i=6820428730",
-   "genre": "韓國流行樂"
-  },
-  {
-   "rank": 3,
    "name": "甲乙丙丁Strangers",
    "artist": "李佳薇",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b6/e6/a5/b6e6a5ec-a86c-aece-ca1f-ee5ca56b3caf/196874568842.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/tw/album/%E7%94%B2%E4%B9%99%E4%B8%99%E4%B8%81strangers/6785801843?i=6785801848",
    "genre": "華語流行樂"
+  },
+  {
+   "rank": 3,
+   "name": "NEON",
+   "artist": "A2O & A2O LITE",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/9c/af/479caf36-9941-3b8e-51f5-98e761463502/888272190403_Cover.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/neon/6820428726?i=6820428730",
+   "genre": "韓國流行樂"
   },
   {
    "rank": 4,
@@ -50,14 +50,6 @@
   },
   {
    "rank": 7,
-   "name": "You’re Under Arrest",
-   "artist": "ILLIT",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b9/40/bf/b940bf84-9f10-15e6-423f-3cdca2bbdd21/823375411949_Cover.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/youre-under-arrest/6818511623?i=6818511627",
-   "genre": "韓國流行樂"
-  },
-  {
-   "rank": 8,
    "name": "不該 (with 張惠妹)",
    "artist": "周杰倫",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/58/28/f4/5828f491-62ab-61b6-25b4-23838e4f1dcf/dj.sxbqzong.jpg/200x200bb.jpg",
@@ -65,12 +57,20 @@
    "genre": "華語流行樂"
   },
   {
-   "rank": 9,
+   "rank": 8,
    "name": "七里香",
    "artist": "周杰倫",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/29/c1/2d/29c12de6-54b4-f549-9d9f-07d8a04221ea/JAY.jpg/100x111bb.jpg",
    "url": "https://music.apple.com/tw/album/%E4%B8%83%E9%87%8C%E9%A6%99/536114662?i=536115195",
    "genre": "華語流行樂"
+  },
+  {
+   "rank": 9,
+   "name": "You’re Under Arrest",
+   "artist": "ILLIT",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b9/40/bf/b940bf84-9f10-15e6-423f-3cdca2bbdd21/823375411949_Cover.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/youre-under-arrest/6818511623?i=6818511627",
+   "genre": "韓國流行樂"
   },
   {
    "rank": 10,
@@ -146,19 +146,19 @@
   },
   {
    "rank": 19,
-   "name": "NORMAL",
-   "artist": "防彈少年團",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/83/cb/bc/83cbbc49-cfad-aeaf-3292-0dd428290d81/198704942365_Cover.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/normal/1868862375?i=1868862387",
-   "genre": "流行樂"
-  },
-  {
-   "rank": 20,
    "name": "給我一首歌的時間",
    "artist": "周杰倫",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/1b/63/9e/1b639e5b-f8ca-a6e1-8612-6396bc9ff0eb/4711448407424.jpg/100x134bb.jpg",
    "url": "https://music.apple.com/tw/album/%E7%B5%A6%E6%88%91%E4%B8%80%E9%A6%96%E6%AD%8C%E7%9A%84%E6%99%82%E9%96%93/1624000713?i=1624000715",
    "genre": "華語流行樂"
+  },
+  {
+   "rank": 20,
+   "name": "NORMAL",
+   "artist": "防彈少年團",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/83/cb/bc/83cbbc49-cfad-aeaf-3292-0dd428290d81/198704942365_Cover.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/normal/1868862375?i=1868862387",
+   "genre": "流行樂"
   },
   {
    "rank": 21,
@@ -186,19 +186,19 @@
   },
   {
    "rank": 24,
-   "name": "不情之請",
-   "artist": "張惠妹",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5c/4a/2e/5c4a2ec2-520f-a6b4-dc4f-cad6be6ff33c/26UM1IM47798.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/%E4%B8%8D%E6%83%85%E4%B9%8B%E8%AB%8B/6837211876?i=6837211884",
+   "name": "愛情轉移",
+   "artist": "陳奕迅",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/27/cb/d6/27cbd6b4-c991-cd95-49e3-b6019462ff97/00602517338845.rgb.jpg/100x91bb.jpg",
+   "url": "https://music.apple.com/tw/album/%E6%84%9B%E6%83%85%E8%BD%89%E7%A7%BB/1443352354?i=1443352465",
    "genre": "華語流行樂"
   },
   {
    "rank": 25,
-   "name": "No Rules",
-   "artist": "TAEYEON",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/92/56/b1/9256b135-a929-bfc4-607a-b37dd3ea74cc/888735957604.png/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/no-rules/6835781570?i=6835781904",
-   "genre": "韓國流行樂"
+   "name": "告白氣球",
+   "artist": "周杰倫",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/58/28/f4/5828f491-62ab-61b6-25b4-23838e4f1dcf/dj.sxbqzong.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/%E5%91%8A%E7%99%BD%E6%B0%A3%E7%90%83/1118757859?i=1118757877",
+   "genre": "華語流行樂"
   }
  ],
  "en": [
@@ -260,19 +260,19 @@
   },
   {
    "rank": 8,
-   "name": "Last Christmas (Single Version)",
-   "artist": "Wham!",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/last-christmas-single-version/202117886?i=202117984",
-   "genre": "Holiday"
-  },
-  {
-   "rank": 9,
    "name": "BbY WOW",
    "artist": "KAROL G, Judeline & rusowsky",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2b/66/b2/2b66b26c-ab23-faa1-c4ee-06fa2cce8f76/26UM1IM00558.rgb.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/us/album/bby-wow/6796864741?i=6796864754",
    "genre": "Music"
+  },
+  {
+   "rank": 9,
+   "name": "Last Christmas (Single Version)",
+   "artist": "Wham!",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/last-christmas-single-version/202117886?i=202117984",
+   "genre": "Holiday"
   },
   {
    "rank": 10,
@@ -292,11 +292,11 @@
   },
   {
    "rank": 12,
-   "name": "The Christmas Song (Merry Christmas to You)",
-   "artist": "Nat \"King\" Cole",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0f/19/eb/0f19eb0e-1d72-9b00-6e3b-4a8a6fca817d/18UMGIM52342.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/the-christmas-song-merry-christmas-to-you/1435551048?i=1435551062",
-   "genre": "Holiday"
+   "name": "In A Minute",
+   "artist": "Lil Baby",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/9f/c0/99/9fc09958-180d-e66a-bbf7-9462289435f6/22UM1IM13098.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/in-a-minute/1648587138?i=1648587330",
+   "genre": "Hip-Hop/Rap"
   },
   {
    "rank": 13,
@@ -308,18 +308,18 @@
   },
   {
    "rank": 14,
-   "name": "Let It Snow! Let It Snow! Let It Snow!",
-   "artist": "Dean Martin",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/87/ee/3a/87ee3ae8-dc96-e287-6f1e-2332d4ae4c1d/13UAEIM07388.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/let-it-snow-let-it-snow-let-it-snow/1440830105?i=1440830243",
-   "genre": "Music"
+   "name": "The Christmas Song (Merry Christmas to You)",
+   "artist": "Nat \"King\" Cole",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0f/19/eb/0f19eb0e-1d72-9b00-6e3b-4a8a6fca817d/18UMGIM52342.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/the-christmas-song-merry-christmas-to-you/1435551048?i=1435551062",
+   "genre": "Holiday"
   },
   {
    "rank": 15,
-   "name": "In A Minute",
+   "name": "Freestyle",
    "artist": "Lil Baby",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/9f/c0/99/9fc09958-180d-e66a-bbf7-9462289435f6/22UM1IM13098.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/in-a-minute/1648587138?i=1648587330",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/93/e7/aa/93e7aa59-da8b-15bc-2992-5803f70fe8fa/17UM1IM55478.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/freestyle/1440928174?i=1440929293",
    "genre": "Hip-Hop/Rap"
   },
   {
@@ -332,30 +332,22 @@
   },
   {
    "rank": 17,
-   "name": "Freestyle",
-   "artist": "Lil Baby",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/93/e7/aa/93e7aa59-da8b-15bc-2992-5803f70fe8fa/17UM1IM55478.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/freestyle/1440928174?i=1440929293",
-   "genre": "Hip-Hop/Rap"
+   "name": "Let It Snow! Let It Snow! Let It Snow!",
+   "artist": "Dean Martin",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/87/ee/3a/87ee3ae8-dc96-e287-6f1e-2332d4ae4c1d/13UAEIM07388.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/let-it-snow-let-it-snow-let-it-snow/1440830105?i=1440830243",
+   "genre": "Music"
   },
   {
    "rank": 18,
-   "name": "Rockin' Around the Christmas Tree (Single)",
-   "artist": "Brenda Lee",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d4/ea/6b/d4ea6b89-f9ac-f476-270d-66931315bc4c/06UMGIM02727.rgb.jpg/100x99bb.jpg",
-   "url": "https://music.apple.com/us/album/rockin-around-the-christmas-tree-single/1444032014?i=1444032015",
-   "genre": "Holiday"
+   "name": "the cure",
+   "artist": "Olivia Rodrigo",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/1b/f9/1d1bf9b1-44c6-9a6c-6ffb-c158488c06ce/26UMGIM39303.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/the-cure/1889992111?i=1889992123",
+   "genre": "Pop"
   },
   {
    "rank": 19,
-   "name": "Santa Tell Me",
-   "artist": "Ariana Grande",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/60/c8/2b/60c82b22-cd58-cdcd-5b51-6fad7a8b7055/14UMGIM55455.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/santa-tell-me/1444319981?i=1444319982",
-   "genre": "Holiday"
-  },
-  {
-   "rank": 20,
    "name": "stupid song",
    "artist": "Olivia Rodrigo",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/1b/f9/1d1bf9b1-44c6-9a6c-6ffb-c158488c06ce/26UMGIM39303.rgb.jpg/200x200bb.jpg",
@@ -363,12 +355,20 @@
    "genre": "Pop"
   },
   {
+   "rank": 20,
+   "name": "Santa Tell Me",
+   "artist": "Ariana Grande",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/60/c8/2b/60c82b22-cd58-cdcd-5b51-6fad7a8b7055/14UMGIM55455.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/santa-tell-me/1444319981?i=1444319982",
+   "genre": "Holiday"
+  },
+  {
    "rank": 21,
-   "name": "the cure",
-   "artist": "Olivia Rodrigo",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/1b/f9/1d1bf9b1-44c6-9a6c-6ffb-c158488c06ce/26UMGIM39303.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/the-cure/1889992111?i=1889992123",
-   "genre": "Pop"
+   "name": "Rockin' Around the Christmas Tree (Single)",
+   "artist": "Brenda Lee",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d4/ea/6b/d4ea6b89-f9ac-f476-270d-66931315bc4c/06UMGIM02727.rgb.jpg/100x99bb.jpg",
+   "url": "https://music.apple.com/us/album/rockin-around-the-christmas-tree-single/1444032014?i=1444032015",
+   "genre": "Holiday"
   },
   {
    "rank": 22,
@@ -380,14 +380,6 @@
   },
   {
    "rank": 23,
-   "name": "It's Beginning To Look a Lot Like Christmas",
-   "artist": "Michael Bublé",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/37/2d/6e/372d6e16-7a32-91f0-1a03-0f2d9dbe389e/093624942788.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/its-beginning-to-look-a-lot-like-christmas/669854820?i=669854831",
-   "genre": "Holiday"
-  },
-  {
-   "rank": 24,
    "name": "Best I Ever Had",
    "artist": "Drake",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7e/b0/35/7eb0353b-8f25-32dd-5f5e-71d9ed700247/00602577524004.rgb.jpg/200x200bb.jpg",
@@ -395,12 +387,20 @@
    "genre": "Hip-Hop/Rap"
   },
   {
-   "rank": 25,
+   "rank": 24,
    "name": "LIKE ME (feat. 42 Dugg & Lil Baby)",
    "artist": "Future",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/c1/27/d1/c127d12a-d259-dbd9-7d02-75056e376fb6/196589131805.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/us/album/like-me-feat-42-dugg-lil-baby/1621803882?i=1621803969",
    "genre": "Hip-Hop/Rap"
+  },
+  {
+   "rank": 25,
+   "name": "It's Beginning To Look a Lot Like Christmas",
+   "artist": "Michael Bublé",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/37/2d/6e/372d6e16-7a32-91f0-1a03-0f2d9dbe389e/093624942788.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/its-beginning-to-look-a-lot-like-christmas/669854820?i=669854831",
+   "genre": "Holiday"
   }
  ]
 }

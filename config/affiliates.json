@@ -8,6 +8,7 @@
   {"id": "music-stream", "name": "音樂串流訂閱", "desc": "排行榜歌曲一次聽到飽。", "url": "https://example.com/your-music-affiliate", "tags": ["music", "culture"], "pages": ["music"], "cta": "免費試用"},
   {"id": "video-stream", "name": "影音串流平台", "desc": "熱門電影與影集線上看。", "url": "https://example.com/your-video-affiliate", "tags": ["movie", "culture"], "pages": ["movies"], "cta": "免費試用"},
   {"id": "ebook-reader", "name": "電子書閱讀器", "desc": "護眼電子紙，帶著上千本書通勤。", "url": "https://example.com/your-ereader-link", "tags": ["book", "culture"], "pages": ["books", "apps"], "cta": "查看價格"},
+  {"id": "shopee-3d-mask", "name": "5D 日系立體口罩（台灣現貨）", "desc": "立體版型、多色可選，通勤外出備用。價格依款式與數量不同，以蝦皮頁面為準。", "url": "https://s.shopee.tw/1BOMP5gzG3", "tags": ["health"], "pages": ["health"], "cta": "到蝦皮看看"},
   {"id": "probiotics", "name": "益生菌保健食品", "desc": "多菌種配方，日常保養。", "url": "https://example.com/your-health-link-1", "tags": ["health", "gut"], "pages": ["health"], "cta": "看評價"},
   {"id": "sleep-pillow", "name": "人體工學記憶枕", "desc": "改善睡姿，提升睡眠品質。", "url": "https://example.com/your-health-link-2", "tags": ["health", "sleep"], "pages": ["health"], "cta": "看評價"},
   {"id": "smart-watch", "name": "健康智慧手錶", "desc": "心率、睡眠、運動紀錄一手掌握。", "url": "https://example.com/your-watch-link", "tags": ["health", "fitness", "sleep"], "pages": ["health", "apps"], "cta": "查看價格"},

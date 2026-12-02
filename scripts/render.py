@@ -40,7 +40,7 @@ th:first-child,td:first-child,th:nth-child(2),td:nth-child(2){text-align:left}th
 .rank .t{flex:1;min-width:0}.rank .t div{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.rank small{color:var(--mute)}
 .btn{display:inline-block;background:var(--brand);color:#fff;padding:6px 14px;border-radius:8px;font-size:14px;font-weight:600}
 @media (prefers-color-scheme:dark){.btn{color:#062b27}}.btn:hover{text-decoration:none;opacity:.9}
-.aff{border:1px dashed var(--brand);background:var(--brand2)}.aff p{margin:4px 0 10px;font-size:14px;color:var(--mute)}
+.aff{border:1px dashed var(--brand);background:var(--brand2)}.aff .pimg{display:block;margin:8px 0;background:#fff;border-radius:10px;overflow:hidden;aspect-ratio:4/3}.aff .pimg img{width:100%;height:100%;object-fit:contain}.aff .price{display:block;color:#c2410c;font-size:15px;margin-top:2px}.aff p{margin:4px 0 10px;font-size:14px;color:var(--mute)}
 .tag{font-size:12px;color:var(--mute);border:1px solid var(--line);padding:1px 8px;border-radius:999px}
 .note{background:var(--warn);border-radius:10px;padding:10px 14px;font-size:13px;color:var(--mute);margin:16px 0}
 .ad{min-height:90px;margin:16px 0}.mini{font-size:13px;color:var(--mute)}
@@ -99,12 +99,33 @@ class Ctx(object):
         return pool[:n]
 
 
+PLACEHOLDER_HOSTS = ("example.com", "example.org", "example.net", "your-", "localhost")
+
+
+def product_live(p):
+    """商品是否可上架：要有名稱，且連結是 https 的真實推廣網址（不是範例網址）。"""
+    u = (p.get("url") or "").strip().lower()
+    return bool(p.get("name")) and u.startswith("https://") and not any(h in u.split("/")[2] for h in PLACEHOLDER_HOSTS)
+
+
+def product_img(p, base=""):
+    """商品圖：只用 https 圖片網址，或放在 articles/images/ 的站內圖片（寫 images/檔名）；沒有就不顯示圖片。"""
+    u = (p.get("img") or "").strip()
+    if u.startswith("images/"):
+        return base.rstrip("/") + "/" + u
+    return u if u.startswith("https://") else ""
+
+
 def aff_box(ctx, page, n=2, ids=None, exclude=()):
     out = []
     for p in ctx.pick_products(page, n, ids, exclude):
-        out.append('<div class="card aff"><span class="tag">贊助推薦</span><h3>%s</h3><p>%s</p>'
+        img = product_img(p, ctx.site["base_url"])
+        pic = ('<a class="pimg" href="%s" rel="sponsored nofollow noopener" target="_blank"><img src="%s" alt="%s" loading="lazy"></a>'
+               % (e(p["url"]), e(img), e(p["name"]))) if img else ""
+        price = '<b class="price">%s</b>' % e(p["price"]) if p.get("price") else ""
+        out.append('<div class="card aff%s"><span class="tag">贊助推薦</span>%s<h3>%s</h3>%s<p>%s</p>'
                    '<a class="btn" href="%s" rel="sponsored nofollow noopener" target="_blank">%s →</a></div>'
-                   % (e(p["name"]), e(p.get("desc", "")), e(p["url"]), e(p.get("cta", "看看"))))
+                   % (" hasimg" if img else "", pic, e(p["name"]), price, e(p.get("desc", "")), e(p["url"]), e(p.get("cta", "看看"))))
     return "\n".join(out)
 
 
@@ -781,10 +802,12 @@ def _tile(title, href, inner, cls=""):
             % (cls, href, title, inner, href))
 
 
-def _aff_tile(p, cls):
-    return ('<a class="tile %s" href="%s" target="_blank" rel="sponsored nofollow noopener"><span class="sp">贊助</span>'
-            '<div class="ov"><h2>%s</h2><small>%s</small><span class="btn" style="margin-top:10px;align-self:flex-start">%s →</span></div></a>'
-            % (cls, e(p["url"]), e(p["name"]), e(p.get("desc", "")), e(p.get("cta", "看看"))))
+def _aff_tile(p, cls, base=""):
+    img = product_img(p, base)
+    pic = '<img class="bgimg" src="%s" alt="%s" loading="lazy" style="object-fit:contain;background:#fff">' % (e(img), e(p["name"])) if img else ""
+    return ('<a class="tile %s" href="%s" target="_blank" rel="sponsored nofollow noopener">%s<span class="sp">贊助</span>'
+            '<div class="ov"><h2>%s</h2><small>%s%s</small><span class="btn" style="margin-top:10px;align-self:flex-start">%s →</span></div></a>'
+            % (cls, e(p["url"]), pic, e(p["name"]), (e(p["price"]) + " · ") if p.get("price") else "", e(p.get("desc", "")), e(p.get("cta", "看看"))))
 
 
 def home_page(ctx, d, brief, posts):
@@ -865,7 +888,7 @@ def home_page(ctx, d, brief, posts):
         _tile("📈 AI 潛力觀察股", "stocks.html", stock_li + CLOSE_BADGE_JS),
         _tile("⚖️ ETF 折溢價", "etf.html", '<p class="mini">買 ETF 前，先確認市價有沒有偏離淨值太多。</p>'
               '<p><a class="btn" href="%s" target="_blank" rel="noopener">證交所即時折溢價 →</a></p>' % e(ETF_MIS)),
-        _aff_tile(affs[0], gcls[0]) if affs else "",
+        _aff_tile(affs[0], gcls[0], ctx.site["base_url"]) if affs else "",
         _tile("🎤 華語熱歌", "music.html", thumbs(m.get("zh", []), lambda x: ctx.apple(x["url"]), lambda x: x.get("artist") or "")),
         _tile("🎧 英文熱歌", "music.html", thumbs(m.get("en", []), lambda x: ctx.apple(x["url"]), lambda x: x.get("artist") or "")),
         _tile("🎬 熱門電影", "movies.html", thumbs(mv.get("items", []), lambda x: ctx.apple(tv_movie_url(x["url"])), lambda x: (x.get("genre") or "") + " · Apple TV 租借／購買")),
@@ -876,7 +899,7 @@ def home_page(ctx, d, brief, posts):
             for x in items[:5]))
         for k, t, ic, desc, items, sub in top10_sets(d)
     ] + [
-        _aff_tile(affs[1], gcls[1]) if len(affs) > 1 else "",
+        _aff_tile(affs[1], gcls[1], ctx.site["base_url"]) if len(affs) > 1 else "",
         _tile("📚 暢銷書", "books.html", thumbs([dict(x, img="") for x in b.get("items", [])] if ctx.book("x") else b.get("items", []),
                                              lambda x: ctx.book(x["name"]) or ctx.apple(x["url"]), lambda x: x.get("artist") or "")),
         _tile("🎁 優惠活動", "deals.html", '<ul class="lst">%s</ul>' % "".join(
@@ -888,11 +911,11 @@ def home_page(ctx, d, brief, posts):
             % (e(x["url"]), x["rank"], e(x["name"]), e(x.get("city") or ""), "{:,}".format(x["visitors"]))
             for x in (d.get("spots") or {}).get("items", [])[:6])) if (d.get("spots") or {}).get("items") else "",
         _tile("💱 今日匯率", "fx.html", fx_li),
-        _aff_tile(affs[2], gcls[2]) if len(affs) > 2 else "",
+        _aff_tile(affs[2], gcls[2], ctx.site["base_url"]) if len(affs) > 2 else "",
         _tile("🎙️ 熱門 Podcast", "apps.html", thumbs(ap.get("podcasts", []), lambda x: ctx.apple(x["url"]), lambda x: x.get("artist") or "")),
         _tile("📱 熱門 App", "apps.html", thumbs(ap.get("apps", []), lambda x: ctx.apple(x["url"]), lambda x: x.get("genre") or "")),
         _tile("✍️ 最新專欄", "blog/index.html", post_li),
-        _aff_tile(affs[3], gcls[3]) if len(affs) > 3 else "",
+        _aff_tile(affs[3], gcls[3], ctx.site["base_url"]) if len(affs) > 3 else "",
     ]
     tabs = [("index.html", "探索"), ("trends.html", "熱門話題"), ("stocks.html", "財經"), ("etf.html", "ETF"), ("music.html", "音樂"), ("movies.html", "影音"), ("top10.html", "10大熱門"), ("popular.html", "美食運動旅遊"), ("deals.html", "優惠"),
             ("books.html", "閱讀"), ("health.html", "健康"), ("blog/index.html", "專欄")]

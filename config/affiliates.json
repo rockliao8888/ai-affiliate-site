@@ -1,5 +1,6 @@
 {
  "_說明": "url 換成你在各聯盟平台（通路王、聯盟網、博客來 AP、momo、Amazon Associates、券商推薦開戶）取得的追蹤連結。tags 用來自動配對頁面主題；pages 指定會在哪些頁面的推薦欄出現。",
+ "_圖片說明": "選填 img：商品圖。可填 https 圖片網址（例如蝦皮聯盟行銷後台的商品圖網址），或把自己拍的／聯盟平台提供的圖片上傳到 articles/images/，再填 images/檔名.jpg。只用自己拍的或聯盟平台提供給推廣者使用的商品圖，不要從其他網站或部落格抓圖。沒填就只顯示文字卡片。選填 price：顯示價格，例如「約 NT$4,990（以蝦皮頁面為準）」。url 還是 example.com 範例網址的商品不會出現在網站上。",
  "products": [
   {"id": "broker-account", "name": "線上券商開戶（手續費優惠）", "desc": "定期定額 ETF 低至 1 元起，開戶享手續費折扣。", "url": "https://example.com/your-broker-referral", "tags": ["finance", "etf", "stock"], "pages": ["stocks", "etf", "fx", "home"], "cta": "免費開戶"},
   {"id": "us-broker", "name": "海外券商（投資美股 ETF）", "desc": "零佣金交易美股與美國 ETF。", "url": "https://example.com/your-us-broker-referral", "tags": ["finance", "etf", "fx"], "pages": ["etf", "fx"], "cta": "了解更多"},

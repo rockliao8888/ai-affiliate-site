@@ -211,7 +211,8 @@ def main():
     args = ap.parse_args()
 
     site = config("site.json")
-    products = config("affiliates.json").get("products", [])
+    # 只上架已換成真實推廣連結的商品；example.com 等範例網址不會出現在網站上
+    products = [p for p in config("affiliates.json").get("products", []) if R.product_live(p)]
     d = gather(not args.no_fetch)
     if site.get("ai_market_brief", True):
         brief = get_brief(site, d) if (d.get("stocks") or d.get("etf")) else None

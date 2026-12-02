@@ -27,14 +27,6 @@
   },
   {
    "rank": 4,
-   "name": "Pride and Prejudice",
-   "artist": "Jane Austen",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/c2/d3/13/c2d3135e-89c9-d032-12e3-46be81d32f50/BKS-WW-ABC-Pride_and_Prejudice-Jane_Austen.png/100x156bb.png",
-   "url": "https://books.apple.com/tw/book/pride-and-prejudice/id395534643",
-   "genre": "小說與文學"
-  },
-  {
-   "rank": 5,
    "name": "阿Q正傳",
    "artist": "魯迅",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/57/0a/77/570a7728-5b12-23be-53f3-f777f13181c2/coverArt.0d4fbd.jpg/100x148bb.png",
@@ -42,23 +34,7 @@
    "genre": "小說與文學"
   },
   {
-   "rank": 6,
-   "name": "論語",
-   "artist": "孔子",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/dc/b2/db/dcb2dbee-ad4b-0e16-5bcc-26e1d3ec7ca3/coverArt.0c0b73.jpg/100x148bb.png",
-   "url": "https://books.apple.com/tw/book/%E8%AB%96%E8%AA%9E/id881907797",
-   "genre": "哲學"
-  },
-  {
-   "rank": 7,
-   "name": "道德經",
-   "artist": "老子",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/e2/a1/98/e2a1986f-e6b3-80d6-d032-1565e6a57849/coverArt.aa427f.jpg/100x148bb.png",
-   "url": "https://books.apple.com/tw/book/%E9%81%93%E5%BE%B7%E7%B6%93/id880958138",
-   "genre": "哲學"
-  },
-  {
-   "rank": 8,
+   "rank": 5,
    "name": "鬼谷子",
    "artist": "王诩",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/2c/71/df/2c71df58-9d0c-7f28-d22c-1eeffb257a48/coverArt.1c95fb.jpg/100x148bb.png",
@@ -66,7 +42,15 @@
    "genre": "哲學"
   },
   {
-   "rank": 9,
+   "rank": 6,
+   "name": "Pride and Prejudice",
+   "artist": "Jane Austen",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/c2/d3/13/c2d3135e-89c9-d032-12e3-46be81d32f50/BKS-WW-ABC-Pride_and_Prejudice-Jane_Austen.png/100x156bb.png",
+   "url": "https://books.apple.com/tw/book/pride-and-prejudice/id395534643",
+   "genre": "小說與文學"
+  },
+  {
+   "rank": 7,
    "name": "易經",
    "artist": "無名氏",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/d7/6c/69/d76c69bb-0cd1-da61-b60f-72b584c1e272/coverArt.bcbc69.jpg/100x148bb.png",
@@ -74,7 +58,31 @@
    "genre": "宗教與靈修"
   },
   {
+   "rank": 8,
+   "name": "論語",
+   "artist": "孔子",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/dc/b2/db/dcb2dbee-ad4b-0e16-5bcc-26e1d3ec7ca3/coverArt.0c0b73.jpg/100x148bb.png",
+   "url": "https://books.apple.com/tw/book/%E8%AB%96%E8%AA%9E/id881907797",
+   "genre": "哲學"
+  },
+  {
+   "rank": 9,
+   "name": "道德經",
+   "artist": "老子",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/e2/a1/98/e2a1986f-e6b3-80d6-d032-1565e6a57849/coverArt.aa427f.jpg/100x148bb.png",
+   "url": "https://books.apple.com/tw/book/%E9%81%93%E5%BE%B7%E7%B6%93/id880958138",
+   "genre": "哲學"
+  },
+  {
    "rank": 10,
+   "name": "徬徨",
+   "artist": "魯迅",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/b7/7a/34/b77a34bd-d520-8971-5339-d743fd7f1c86/coverArt.45c72c.jpg/100x148bb.png",
+   "url": "https://books.apple.com/tw/book/%E5%BE%AC%E5%BE%A8/id885363976",
+   "genre": "小說與文學"
+  },
+  {
+   "rank": 11,
    "name": "Little Women",
    "artist": "Louisa May Alcott",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication123/v4/49/fa/eb/49faebf7-204a-8c61-af4d-1c00f2145330/PD_Little_Women-Adj.jpg/100x156bb.png",
@@ -82,7 +90,23 @@
    "genre": "古典名著"
   },
   {
-   "rank": 11,
+   "rank": 12,
+   "name": "野草",
+   "artist": "魯迅",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/32/b3/3f/32b33f04-dcff-e844-dc09-6bddd50284ef/coverArt.e504f9.jpg/100x148bb.png",
+   "url": "https://books.apple.com/tw/book/%E9%87%8E%E8%8D%89/id881458340",
+   "genre": "小說與文學"
+  },
+  {
+   "rank": 13,
+   "name": "木蘭奇女傳",
+   "artist": "無名氏",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/b2/6f/2a/b26f2a25-54aa-d17e-3bd1-731753f241a6/coverArt.0483bc.jpg/100x148bb.png",
+   "url": "https://books.apple.com/tw/book/%E6%9C%A8%E8%98%AD%E5%A5%87%E5%A5%B3%E5%82%B3/id881463893",
+   "genre": "小說與文學"
+  },
+  {
+   "rank": 14,
    "name": "彷徨",
    "artist": "魯迅",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication6/v4/2d/4c/14/2d4c146f-f4e5-efc7-8870-b454b1344ea0/50207.jpg/100x154bb.png",
@@ -90,7 +114,31 @@
    "genre": "小說與文學"
   },
   {
-   "rank": 12,
+   "rank": 15,
+   "name": "The Tale of Peter Rabbit",
+   "artist": "Beatrix Potter",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication3/v4/cf/eb/91/cfeb91b0-8e39-6f13-482d-beee426d1a7c/cover.png/100x150bb.png",
+   "url": "https://books.apple.com/tw/book/the-tale-of-peter-rabbit/id395687517",
+   "genre": "小說與文學"
+  },
+  {
+   "rank": 16,
+   "name": "A Collection of Beatrix Potter Stories",
+   "artist": "Beatrix Potter",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication4/v4/2f/0d/1b/2f0d1b9a-251c-ac0a-db5d-62134564c82a/cover.png/100x150bb.png",
+   "url": "https://books.apple.com/tw/book/a-collection-of-beatrix-potter-stories/id499195039",
+   "genre": "動物題材小說（兒童）"
+  },
+  {
+   "rank": 17,
+   "name": "李義山詩集",
+   "artist": "李商隱",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/a2/17/93/a21793b0-714c-f029-e480-bb4faef97641/coverArt.d74a45.jpg/100x148bb.png",
+   "url": "https://books.apple.com/tw/book/%E6%9D%8E%E7%BE%A9%E5%B1%B1%E8%A9%A9%E9%9B%86/id885362724",
+   "genre": "小說與文學"
+  },
+  {
+   "rank": 18,
    "name": "金剛般若波羅蜜經",
    "artist": "黃崑山",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/c1/8e/ba/c18eba65-145b-4316-9767-9f26b8ddf0a3/coverArt.73b48e.jpg/100x148bb.png",
@@ -98,7 +146,7 @@
    "genre": "佛教"
   },
   {
-   "rank": 13,
+   "rank": 19,
    "name": "漱玉词",
    "artist": "李清照",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication6/v4/7c/ca/c9/7ccac955-9ee5-dff3-fb31-8462df550efd/50031.jpg/100x154bb.png",
@@ -106,7 +154,23 @@
    "genre": "詩歌"
   },
   {
-   "rank": 14,
+   "rank": 20,
+   "name": "Poems",
+   "artist": "Emily Dickinson",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/ce/e5/bf/cee5bf49-65db-89a4-00ba-37b4139a8cd1/coverArt.6e26e7.jpg/100x148bb.png",
+   "url": "https://books.apple.com/tw/book/poems/id395539873",
+   "genre": "詩歌"
+  },
+  {
+   "rank": 21,
+   "name": "A Little Princess",
+   "artist": "法蘭西絲·愛麗莎·霍森·柏納特",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/ef/91/84/ef9184d5-1ad5-d71c-f289-5961f1e2efa8/ABC_A_Little_Princess.jpg/100x156bb.png",
+   "url": "https://books.apple.com/tw/book/a-little-princess/id498469215",
+   "genre": "兒童歷史創作"
+  },
+  {
+   "rank": 22,
    "name": "世說新語",
    "artist": "劉義慶",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/70/2a/47/702a47c7-6946-489a-4821-9950d2d99c53/coverArt.459199.jpg/100x148bb.png",
@@ -114,7 +178,7 @@
    "genre": "小說與文學"
   },
   {
-   "rank": 15,
+   "rank": 23,
    "name": "王陽明全集",
    "artist": "王陽明",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/fe/96/13/fe961376-fbbe-6b27-49f7-9c97c728ca57/coverArt.d1b79b.jpg/100x148bb.png",
@@ -122,76 +186,12 @@
    "genre": "哲學"
   },
   {
-   "rank": 16,
+   "rank": 24,
    "name": "三国演义",
    "artist": "羅貫中",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication42/v4/36/65/41/3665419e-2811-4ab4-61da-db05cbd642c4/mzm.xttpmapb.jpg/100x154bb.png",
    "url": "https://books.apple.com/tw/book/%E4%B8%89%E5%9B%BD%E6%BC%94%E4%B9%89/id893482961",
    "genre": "歷史創作"
-  },
-  {
-   "rank": 17,
-   "name": "領導力要素",
-   "artist": "Apple Education",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication115/v4/03/e3/b3/03e3b370-b8c2-c52c-ecb0-93b174641fde/elements-of-leadership-cover.png/100x131bb.png",
-   "url": "https://books.apple.com/tw/book/%E9%A0%98%E5%B0%8E%E5%8A%9B%E8%A6%81%E7%B4%A0/id1388649584",
-   "genre": "教育"
-  },
-  {
-   "rank": 18,
-   "name": "A Study in Scarlet",
-   "artist": "Arthur Conan Doyle",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/11/00/ac/1100acce-ac0f-d67d-d682-158d4ac0a152/etext2852.png/100x156bb.png",
-   "url": "https://books.apple.com/tw/book/a-study-in-scarlet/id395540660",
-   "genre": "歷史懸疑"
-  },
-  {
-   "rank": 19,
-   "name": "封神演義",
-   "artist": "陸西星",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/41/1e/fb/411efbd1-69cd-cc17-619d-ac85222b1deb/coverArt.1076fa.jpg/100x148bb.png",
-   "url": "https://books.apple.com/tw/book/%E5%B0%81%E7%A5%9E%E6%BC%94%E7%BE%A9/id881458782",
-   "genre": "社會科學"
-  },
-  {
-   "rank": 20,
-   "name": "The Republic",
-   "artist": "Plato",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/32/c0/fb/32c0fbfb-2d35-b8da-2591-c8b23b1717ed/coverArt.a4b98d.jpg/100x148bb.png",
-   "url": "https://books.apple.com/tw/book/the-republic/id395535342",
-   "genre": "哲學"
-  },
-  {
-   "rank": 21,
-   "name": "開始編寫程式 1 課程",
-   "artist": "Apple Education",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication128/v4/cb/6d/01/cb6d01c3-bd4d-0c53-fe07-f73db4f35297/Cover.png/100x131bb.png",
-   "url": "https://books.apple.com/tw/book/%E9%96%8B%E5%A7%8B%E7%B7%A8%E5%AF%AB%E7%A8%8B%E5%BC%8F-1-%E8%AA%B2%E7%A8%8B/id1445776138",
-   "genre": "教育"
-  },
-  {
-   "rank": 22,
-   "name": "西游记",
-   "artist": "吳承恩",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication6/v4/66/cf/26/66cf2672-83b0-fa17-eaa5-ebdfbb36f757/50171.jpg/100x154bb.png",
-   "url": "https://books.apple.com/tw/book/%E8%A5%BF%E6%B8%B8%E8%AE%B0/id895412916",
-   "genre": "童話、神話與寓言"
-  },
-  {
-   "rank": 23,
-   "name": "傷寒論",
-   "artist": "張仲景",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/4d/e4/58/4de4588b-976d-acc5-5096-94909323a18b/coverArt.e07ac6.jpg/100x148bb.png",
-   "url": "https://books.apple.com/tw/book/%E5%82%B7%E5%AF%92%E8%AB%96/id881472005",
-   "genre": "醫藥"
-  },
-  {
-   "rank": 24,
-   "name": "Develop in Swift Fundamentals",
-   "artist": "Apple Education",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/3d/f1/dc/3df1dc3f-a353-861a-2009-64ea79e8695e/1.2_DIS_Fundamentals_Xcode15.jpg/100x131bb.png",
-   "url": "https://books.apple.com/tw/book/develop-in-swift-fundamentals/id6468967906",
-   "genre": "電腦科學"
   }
  ]
 }

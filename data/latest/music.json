@@ -114,14 +114,6 @@
   },
   {
    "rank": 15,
-   "name": "BAD",
-   "artist": "ATEEZ",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/15/5e/a0/155ea070-3f0d-84ae-7883-128ecd9ed5bf/196874257944.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/bad/6770401924?i=6770401926",
-   "genre": "韓國流行樂"
-  },
-  {
-   "rank": 16,
    "name": "稻香",
    "artist": "周杰倫",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/1b/63/9e/1b639e5b-f8ca-a6e1-8612-6396bc9ff0eb/4711448407424.jpg/100x134bb.jpg",
@@ -129,15 +121,15 @@
    "genre": "華語流行樂"
   },
   {
-   "rank": 17,
-   "name": "NORMAL",
-   "artist": "防彈少年團",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/83/cb/bc/83cbbc49-cfad-aeaf-3292-0dd428290d81/198704942365_Cover.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/normal/1868862375?i=1868862387",
-   "genre": "流行樂"
+   "rank": 16,
+   "name": "BAD",
+   "artist": "ATEEZ",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/15/5e/a0/155ea070-3f0d-84ae-7883-128ecd9ed5bf/196874257944.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/bad/6770401924?i=6770401926",
+   "genre": "韓國流行樂"
   },
   {
-   "rank": 18,
+   "rank": 17,
    "name": "如果雨之後",
    "artist": "周興哲",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e9/7f/5c/e97f5cd3-b170-62d8-5695-57054dcafe54/886446853208.jpg/200x200bb.jpg",
@@ -145,12 +137,20 @@
    "genre": "華語流行樂"
   },
   {
-   "rank": 19,
+   "rank": 18,
    "name": "海嶼你",
    "artist": "馬也_Crabbit & Cole先生",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/45/7d/82/457d82fa-8193-6c46-f01f-28d7adf4cd48/150006421.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/tw/album/%E6%B5%B7%E5%B6%BC%E4%BD%A0/1692508526?i=1692508528",
    "genre": "華語流行樂"
+  },
+  {
+   "rank": 19,
+   "name": "NORMAL",
+   "artist": "防彈少年團",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/83/cb/bc/83cbbc49-cfad-aeaf-3292-0dd428290d81/198704942365_Cover.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/normal/1868862375?i=1868862387",
+   "genre": "流行樂"
   },
   {
    "rank": 20,
@@ -194,11 +194,11 @@
   },
   {
    "rank": 25,
-   "name": "No Rules",
-   "artist": "TAEYEON",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/92/56/b1/9256b135-a929-bfc4-607a-b37dd3ea74cc/888735957604.png/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/no-rules/6835781570?i=6835781904",
-   "genre": "韓國流行樂"
+   "name": "不情之請",
+   "artist": "張惠妹",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5c/4a/2e/5c4a2ec2-520f-a6b4-dc4f-cad6be6ff33c/26UM1IM47798.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/%E4%B8%8D%E6%83%85%E4%B9%8B%E8%AB%8B/6837211876?i=6837211884",
+   "genre": "華語流行樂"
   }
  ],
  "en": [
@@ -212,22 +212,6 @@
   },
   {
    "rank": 2,
-   "name": "Underneath the Tree",
-   "artist": "Kelly Clarkson",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/ee/40/2d/ee402d50-4a55-bcbe-b71c-6690784d4d37/886444201209.jpg/100x99bb.jpg",
-   "url": "https://music.apple.com/us/album/underneath-the-tree/720861443?i=720861445",
-   "genre": "Holiday"
-  },
-  {
-   "rank": 3,
-   "name": "Jingle Bell Rock",
-   "artist": "Bobby Helms",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e8/18/6b/e8186bf9-5696-e721-b273-a5f173caf8c1/18UMGIM07062.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/jingle-bell-rock/1358462130?i=1358462132",
-   "genre": "Holiday"
-  },
-  {
-   "rank": 4,
    "name": "Choosin' Texas",
    "artist": "Ella Langley",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/91/4d/e2914d0a-7f1d-f04c-fbf4-c50b38548838/196873638690.jpg/200x200bb.jpg",
@@ -235,20 +219,36 @@
    "genre": "Country"
   },
   {
-   "rank": 5,
-   "name": "Sleigh Ride",
-   "artist": "The Ronettes",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2e/92/5f/2e925fa4-6a4e-a15e-7cfc-bb3f13f053e1/mzi.ermvbetx.jpg/100x99bb.jpg",
-   "url": "https://music.apple.com/us/album/sleigh-ride/336036941?i=336037282",
-   "genre": "Music"
+   "rank": 3,
+   "name": "Underneath the Tree",
+   "artist": "Kelly Clarkson",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/ee/40/2d/ee402d50-4a55-bcbe-b71c-6690784d4d37/886444201209.jpg/100x99bb.jpg",
+   "url": "https://music.apple.com/us/album/underneath-the-tree/720861443?i=720861445",
+   "genre": "Holiday"
   },
   {
-   "rank": 6,
+   "rank": 4,
+   "name": "Jingle Bell Rock",
+   "artist": "Bobby Helms",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e8/18/6b/e8186bf9-5696-e721-b273-a5f173caf8c1/18UMGIM07062.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/jingle-bell-rock/1358462130?i=1358462132",
+   "genre": "Holiday"
+  },
+  {
+   "rank": 5,
    "name": "Last Thing You Need",
    "artist": "Morgan Wallen",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/us/album/last-thing-you-need/6812476961?i=6812477290",
    "genre": "Country"
+  },
+  {
+   "rank": 6,
+   "name": "Sleigh Ride",
+   "artist": "The Ronettes",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2e/92/5f/2e925fa4-6a4e-a15e-7cfc-bb3f13f053e1/mzi.ermvbetx.jpg/100x99bb.jpg",
+   "url": "https://music.apple.com/us/album/sleigh-ride/336036941?i=336037282",
+   "genre": "Music"
   },
   {
    "rank": 7,
@@ -292,14 +292,6 @@
   },
   {
    "rank": 12,
-   "name": "The Christmas Song (Merry Christmas to You)",
-   "artist": "Nat \"King\" Cole",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0f/19/eb/0f19eb0e-1d72-9b00-6e3b-4a8a6fca817d/18UMGIM52342.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/the-christmas-song-merry-christmas-to-you/1435551048?i=1435551062",
-   "genre": "Holiday"
-  },
-  {
-   "rank": 13,
    "name": "It's the Most Wonderful Time of the Year",
    "artist": "Andy Williams",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d9/84/16/d98416a4-d960-4602-8f2c-4f03165d434d/mzi.hohpjzfa.jpg/200x200bb.jpg",
@@ -307,20 +299,28 @@
    "genre": "Music"
   },
   {
-   "rank": 14,
-   "name": "In A Minute",
-   "artist": "Lil Baby",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/9f/c0/99/9fc09958-180d-e66a-bbf7-9462289435f6/22UM1IM13098.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/in-a-minute/1648587138?i=1648587330",
-   "genre": "Hip-Hop/Rap"
+   "rank": 13,
+   "name": "The Christmas Song (Merry Christmas to You)",
+   "artist": "Nat \"King\" Cole",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0f/19/eb/0f19eb0e-1d72-9b00-6e3b-4a8a6fca817d/18UMGIM52342.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/the-christmas-song-merry-christmas-to-you/1435551048?i=1435551062",
+   "genre": "Holiday"
   },
   {
-   "rank": 15,
+   "rank": 14,
    "name": "Housewife",
    "artist": "Tate McRae",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/69/64/e4/6964e483-c02c-e389-14f4-c426e8c65f2c/196874840146.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/us/album/housewife/6822497770?i=6822497774",
    "genre": "Pop"
+  },
+  {
+   "rank": 15,
+   "name": "In A Minute",
+   "artist": "Lil Baby",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/9f/c0/99/9fc09958-180d-e66a-bbf7-9462289435f6/22UM1IM13098.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/in-a-minute/1648587138?i=1648587330",
+   "genre": "Hip-Hop/Rap"
   },
   {
    "rank": 16,
@@ -340,11 +340,11 @@
   },
   {
    "rank": 18,
-   "name": "stupid song",
-   "artist": "Olivia Rodrigo",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/1b/f9/1d1bf9b1-44c6-9a6c-6ffb-c158488c06ce/26UMGIM39303.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/stupid-song/1889992111?i=1889992115",
-   "genre": "Pop"
+   "name": "Santa Tell Me",
+   "artist": "Ariana Grande",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/60/c8/2b/60c82b22-cd58-cdcd-5b51-6fad7a8b7055/14UMGIM55455.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/santa-tell-me/1444319981?i=1444319982",
+   "genre": "Holiday"
   },
   {
    "rank": 19,
@@ -356,11 +356,11 @@
   },
   {
    "rank": 20,
-   "name": "Santa Tell Me",
-   "artist": "Ariana Grande",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/60/c8/2b/60c82b22-cd58-cdcd-5b51-6fad7a8b7055/14UMGIM55455.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/santa-tell-me/1444319981?i=1444319982",
-   "genre": "Holiday"
+   "name": "stupid song",
+   "artist": "Olivia Rodrigo",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/1b/f9/1d1bf9b1-44c6-9a6c-6ffb-c158488c06ce/26UMGIM39303.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/stupid-song/1889992111?i=1889992115",
+   "genre": "Pop"
   },
   {
    "rank": 21,
@@ -380,11 +380,11 @@
   },
   {
    "rank": 23,
-   "name": "Best I Ever Had",
-   "artist": "Drake",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7e/b0/35/7eb0353b-8f25-32dd-5f5e-71d9ed700247/00602577524004.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/best-i-ever-had/1452017773?i=1452017954",
-   "genre": "Hip-Hop/Rap"
+   "name": "Be Her",
+   "artist": "Ella Langley",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a1/ba/64/a1ba6484-f462-1b88-ddff-d4c014d5f265/196874018361.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/be-her/1869436835?i=1869436845",
+   "genre": "Country"
   },
   {
    "rank": 24,
@@ -396,11 +396,11 @@
   },
   {
    "rank": 25,
-   "name": "Be Her",
-   "artist": "Ella Langley",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a1/ba/64/a1ba6484-f462-1b88-ddff-d4c014d5f265/196874018361.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/be-her/1869436835?i=1869436845",
-   "genre": "Country"
+   "name": "Best I Ever Had",
+   "artist": "Drake",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7e/b0/35/7eb0353b-8f25-32dd-5f5e-71d9ed700247/00602577524004.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/best-i-ever-had/1452017773?i=1452017954",
+   "genre": "Hip-Hop/Rap"
   }
  ]
 }

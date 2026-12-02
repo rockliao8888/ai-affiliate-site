@@ -42,18 +42,18 @@
   },
   {
    "rank": 6,
-   "name": "TW投資人行動網",
-   "artist": "TWCA",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f0/30/30/f03030b3-3c84-3c31-5c2c-8e3cdcc94ac2/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/tw%E6%8A%95%E8%B3%87%E4%BA%BA%E8%A1%8C%E5%8B%95%E7%B6%B2/id971043141",
-   "genre": ""
-  },
-  {
-   "rank": 7,
    "name": "Claude by Anthropic",
    "artist": "Anthropic PBC",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cb/d0/01/cbd00164-5972-2947-c939-02422d04e47c/AppIcon-0-0-1x_U007epad-0-0-0-1-0-85-220.png/200x200bb.png",
    "url": "https://apps.apple.com/tw/app/claude-by-anthropic/id6473753684",
+   "genre": ""
+  },
+  {
+   "rank": 7,
+   "name": "去哪吃",
+   "artist": "Amplified Stream Platform Technologies Inc.",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/40/6d/f8/406df8cd-a0d6-e80e-13c5-375ba7f583c8/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/%E5%8E%BB%E5%93%AA%E5%90%83/id6753272951",
    "genre": ""
   },
   {
@@ -66,18 +66,18 @@
   },
   {
    "rank": 9,
-   "name": "CocoCut｜每天一秒影片日記 生活vlog",
-   "artist": "Chengdu Yichen Technology Co., Ltd",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/49/f7/a2/49f7a2db-26c7-fa14-f0e7-c6886c3d7313/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/cococut-%E6%AF%8F%E5%A4%A9%E4%B8%80%E7%A7%92%E5%BD%B1%E7%89%87%E6%97%A5%E8%A8%98-%E7%94%9F%E6%B4%BBvlog/id6791056763",
+   "name": "TW投資人行動網",
+   "artist": "TWCA",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f0/30/30/f03030b3-3c84-3c31-5c2c-8e3cdcc94ac2/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/tw%E6%8A%95%E8%B3%87%E4%BA%BA%E8%A1%8C%E5%8B%95%E7%B6%B2/id971043141",
    "genre": ""
   },
   {
    "rank": 10,
-   "name": "去哪吃",
-   "artist": "Amplified Stream Platform Technologies Inc.",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/40/6d/f8/406df8cd-a0d6-e80e-13c5-375ba7f583c8/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/%E5%8E%BB%E5%93%AA%E5%90%83/id6753272951",
+   "name": "CocoCut｜每天一秒影片日記 生活vlog",
+   "artist": "Chengdu Yichen Technology Co., Ltd",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/49/f7/a2/49f7a2db-26c7-fa14-f0e7-c6886c3d7313/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/cococut-%E6%AF%8F%E5%A4%A9%E4%B8%80%E7%A7%92%E5%BD%B1%E7%89%87%E6%97%A5%E8%A8%98-%E7%94%9F%E6%B4%BBvlog/id6791056763",
    "genre": ""
   },
   {
@@ -90,14 +90,6 @@
   },
   {
    "rank": 12,
-   "name": "Google Authenticator",
-   "artist": "Google",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d0/18/70/d018707e-ce27-cb7e-49f3-b1587a2d3c0d/app_icon-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/google-authenticator/id388497605",
-   "genre": "工具程式"
-  },
-  {
-   "rank": 13,
    "name": "OLIVE YOUNG Global",
    "artist": "CJ Olive Young Corporation",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ad/2f/59/ad2f5900-99a4-155d-5781-741679262c1e/AppIcon-0-0-1x_U007ephone-0-1-sRGB-85-220.png/200x200bb.png",
@@ -105,28 +97,36 @@
    "genre": "購物"
   },
   {
+   "rank": 13,
+   "name": "MUJI passport 台灣",
+   "artist": "台灣無印良品股份有限公司",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0a/7d/e6/0a7de6e6-ffa4-2d16-ee3c-4f576fd1a439/AppIcon-0-0-1x_U007emarketing-0-2-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/muji-passport-%E5%8F%B0%E7%81%A3/id6469475233",
+   "genre": "購物"
+  },
+  {
    "rank": 14,
+   "name": "Google Authenticator",
+   "artist": "Google",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d0/18/70/d018707e-ce27-cb7e-49f3-b1587a2d3c0d/app_icon-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/google-authenticator/id388497605",
+   "genre": "工具程式"
+  },
+  {
+   "rank": 15,
+   "name": "Suila Tôo",
+   "artist": "Hanpo",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9d/53/7c/9d537c72-8496-9c84-b02f-5eb6bda6f558/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/suila-t%C3%B4o/id6840238305",
+   "genre": "照片和影片"
+  },
+  {
+   "rank": 16,
    "name": "萬家福 PROSPERiTY PLAZA",
    "artist": "Uni-Prosperity Lifestyle Corp.",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3f/5a/19/3f5a1926-0954-bc35-2138-805365359b5b/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
    "url": "https://apps.apple.com/tw/app/%E8%90%AC%E5%AE%B6%E7%A6%8F-prosperity-plaza/id6761046326",
    "genre": "購物"
-  },
-  {
-   "rank": 15,
-   "name": "PDF閱讀器 - 檔案檢視與管理",
-   "artist": "All About Housing LLC",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9d/bb/80/9dbb80f0-221b-e775-f3f3-d40339f47cd6/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/pdf%E9%96%B1%E8%AE%80%E5%99%A8-%E6%AA%94%E6%A1%88%E6%AA%A2%E8%A6%96%E8%88%87%E7%AE%A1%E7%90%86/id6746119431",
-   "genre": "工具程式"
-  },
-  {
-   "rank": 16,
-   "name": "Microsoft Authenticator",
-   "artist": "Microsoft Corporation",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7b/9e/2c/7b9e2cc2-0b2f-2e9b-c686-cc4da73779ed/AppIcon-0-1x_U007emarketing-0-11-0-sRGB-85-220-0.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/microsoft-authenticator/id983156458",
-   "genre": "生產力工具"
   },
   {
    "rank": 17,
@@ -146,19 +146,19 @@
   },
   {
    "rank": 19,
-   "name": "Suila Tôo",
-   "artist": "Hanpo",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9d/53/7c/9d537c72-8496-9c84-b02f-5eb6bda6f558/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/suila-t%C3%B4o/id6840238305",
-   "genre": "照片和影片"
+   "name": "Microsoft Authenticator",
+   "artist": "Microsoft Corporation",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7b/9e/2c/7b9e2cc2-0b2f-2e9b-c686-cc4da73779ed/AppIcon-0-1x_U007emarketing-0-11-0-sRGB-85-220-0.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/microsoft-authenticator/id983156458",
+   "genre": "生產力工具"
   },
   {
    "rank": 20,
-   "name": "MUJI passport 台灣",
-   "artist": "台灣無印良品股份有限公司",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0a/7d/e6/0a7de6e6-ffa4-2d16-ee3c-4f576fd1a439/AppIcon-0-0-1x_U007emarketing-0-2-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/muji-passport-%E5%8F%B0%E7%81%A3/id6469475233",
-   "genre": "購物"
+   "name": "PDF閱讀器 - 檔案檢視與管理",
+   "artist": "All About Housing LLC",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9d/bb/80/9dbb80f0-221b-e775-f3f3-d40339f47cd6/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/pdf%E9%96%B1%E8%AE%80%E5%99%A8-%E6%AA%94%E6%A1%88%E6%AA%A2%E8%A6%96%E8%88%87%E7%AE%A1%E7%90%86/id6746119431",
+   "genre": "工具程式"
   },
   {
    "rank": 21,
@@ -170,14 +170,6 @@
   },
   {
    "rank": 22,
-   "name": "TNF Taiwan",
-   "artist": "V.F. Corporation",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/33/cd/21/33cd21c7-8f13-7c14-2ead-609a1c003538/AppIcon-0-0-1x_U007emarketing-0-2-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/tnf-taiwan/id1272031422",
-   "genre": "購物"
-  },
-  {
-   "rank": 23,
    "name": "bilibili-追番追劇彈幕",
    "artist": "BILIBILI SINGAPORE PTE. LTD.",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/18/6b/09/186b0932-6bd3-86c1-fc8a-90237e8146b7/appicon-inter-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/200x200bb.png",
@@ -185,20 +177,28 @@
    "genre": "娛樂"
   },
   {
-   "rank": 24,
-   "name": "Retro — 與朋友分享照片",
-   "artist": "Lone Palm Labs, Inc.",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bd/4f/f8/bd4ff89e-b4c6-402d-a954-3c84727498b2/AppIcon-Chrome-0-0-1x_U007ephone-0-0-0-1-0-0-sRGB-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/retro-%E8%88%87%E6%9C%8B%E5%8F%8B%E5%88%86%E4%BA%AB%E7%85%A7%E7%89%87/id6443709020",
-   "genre": "照片和影片"
-  },
-  {
-   "rank": 25,
+   "rank": 23,
    "name": "AHEALTH(原MoneyWalk）賺錢的健康習慣",
    "artist": "Gravity Labs Co., Ltd.",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/81/7f/49/817f4979-62fd-1598-2ce5-6d6ea463e0d9/AHEALTH-0-0-1x_U007ephone-0-1-sRGB-85-220.png/200x200bb.png",
    "url": "https://apps.apple.com/tw/app/ahealth-%E5%8E%9Fmoneywalk-%E8%B3%BA%E9%8C%A2%E7%9A%84%E5%81%A5%E5%BA%B7%E7%BF%92%E6%85%A3/id1638253339",
    "genre": "健康與健身"
+  },
+  {
+   "rank": 24,
+   "name": "行動自然人憑證",
+   "artist": "The Ministry of the Interior",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e4/e6/ce/e4e6ce01-21f4-3801-08bc-696406cb5914/AppIcon-1x_U007emarketing-0-6-0-85-220-0.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/%E8%A1%8C%E5%8B%95%E8%87%AA%E7%84%B6%E4%BA%BA%E6%86%91%E8%AD%89/id1462866416",
+   "genre": "工具程式"
+  },
+  {
+   "rank": 25,
+   "name": "Fubon+ 台北富邦行動銀行",
+   "artist": "Taipei Fubon Bank",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/62/39/95/6239959a-bcfb-a79a-3e29-0eb46a767f24/AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/fubon-%E5%8F%B0%E5%8C%97%E5%AF%8C%E9%82%A6%E8%A1%8C%E5%8B%95%E9%8A%80%E8%A1%8C/id6479990131",
+   "genre": "財經"
   }
  ],
  "podcasts": [

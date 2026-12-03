@@ -1317,3 +1317,22 @@ def privacy_page(ctx):
 <h2>外語翻譯</h2><p>瀏覽器語言不是中文的訪客，畫面下方會出現翻譯提示。只有在您點選後，才會透過 Google 翻譯開啟本站的翻譯版本，此時頁面內容會經由 Google 翻譯處理，適用 <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 隱私權政策</a>；不點選則不會傳送任何資料。按 ✕ 關閉後，本站只會在您的瀏覽器記住「不再顯示」，不會收集任何個人資料。</p>
 <h2>聯絡我們</h2>%(contact)s</article></div>""" % {"d": ctx.now.strftime("%Y-%m-%d"), "name": e(site["name"]), "extra": "".join(extra), "contact": contact}
     return page(ctx, "privacy.html", "隱私權政策", body, "%s的隱私權政策" % site["name"])
+
+
+def share_page(ctx, posts):
+    """站長用：今日社群貼文，一鍵複製或直接開 Threads 發文（不列入搜尋引擎）。"""
+    cards = "".join(
+        '<div class="card sp"><h3>%s</h3><pre>%s</pre><p class="mini">%d / 500 字</p>'
+        '<button class="btn cp" type="button">複製</button> '
+        '<a class="btn" href="https://www.threads.net/intent/post?text=%s" target="_blank" rel="noopener">開 Threads 發文 →</a></div>'
+        % (e(p["title"]), e(p["text"]), len(p["text"]), quote(p["text"])) for p in posts) or '<p class="mini">今天沒有可用的排行資料。</p>'
+    body = ('<style>.sp pre{white-space:pre-wrap;word-break:break-word;font:inherit;font-size:14px;background:var(--bg);padding:10px;border-radius:8px;margin:8px 0}'
+            '.sp .btn{border:0;cursor:pointer}</style>'
+            '<h1>今日社群貼文</h1><p class="sub">%s 自動整理，可直接貼到 Threads、Facebook、IG、LINE 社群。按「開 Threads 發文」會開啟 Threads 的發文畫面，確認後再按發佈。</p>'
+            '<div class="grid">%s</div><p class="note">此頁僅供站長使用，不會出現在搜尋引擎。貼文內容取自本站排行，連結附 utm 參數，可在 GA4「流量獲取」看到從 Threads 來的讀者。</p>'
+            '<script>document.querySelectorAll(".cp").forEach(function(b){b.onclick=function(){var t=b.parentNode.querySelector("pre").innerText;'
+            '(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent="已複製 ✓"},function(){'
+            'var r=document.createRange();r.selectNodeContents(b.parentNode.querySelector("pre"));var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent="已選取，請按複製"})}})</script>'
+            % (ctx.now.strftime("%Y-%m-%d"), cards))
+    html = page(ctx, "share.html", "今日社群貼文", body, "今日排行社群貼文")
+    return html.replace("<head><meta charset=\"utf-8\">", "<head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex,nofollow\">", 1)

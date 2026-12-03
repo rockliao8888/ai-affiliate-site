@@ -201,7 +201,7 @@ def page(ctx, path, title, body, desc="", side="", top=""):
         head_extra += ('<script async src="https://www.googletagmanager.com/gtag/js?id=%s"></script><script>'
                        'window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}'
                        'gtag("js",new Date());gtag("config","%s");</script>' % (g, g))
-    brand = site_brand(site)  # 例如「熱門排行榜研究所 Your News」，讓搜尋網站英文名稱也找得到
+    brand = site_brand(site)  # 例如「熱門資訊排行榜 Your News」，讓搜尋網站英文名稱也找得到
     full_title = "%s｜%s" % (title, brand) if title != site["name"] else "%s｜%s" % (brand, site.get("seo_title") or site["tagline"])
     canonical = page_url(site, path)
     if path == "index.html":  # 首頁：告訴 Google 網站名稱與站內搜尋

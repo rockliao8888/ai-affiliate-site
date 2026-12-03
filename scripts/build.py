@@ -223,7 +223,11 @@ def main():
     posts = load_posts()
 
     deals = deals_mod.refresh(site, now_tw(), site.get("deals_search_model") or ai.MODEL, do_network=not args.no_fetch)
-    ctx = R.Ctx(site, products, now_tw(), deals)
+    # 人工整理的百貨週年慶、量販與電商檔期（config/sales_calendar.json），和自動搜尋到的優惠合併顯示
+    calendar = [dict(x, curated=True) for x in config("sales_calendar.json").get("items", [])] if os.path.exists(
+        os.path.join(os.path.dirname(DATA_DIR), "config", "sales_calendar.json")) else []
+    ctx = R.Ctx(site, products, now_tw(), list(deals) + calendar)
+    ctx.calendar = calendar
     ctx.visits = d.get("visits")
     ctx.news = d.get("news")
     ctx.anime = (config("anime.json") or {}).get("items", [])

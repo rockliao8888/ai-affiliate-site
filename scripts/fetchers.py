@@ -577,6 +577,101 @@ def fetch_rankings():
     return {"date": today, "range": "%s～%s" % (start.strftime("%m/%d"), end.strftime("%m/%d")), "lists": out, "canon": cache}
 
 
+# ------------------------------------------------------------- 預售屋建案排行 ----
+LVR = "https://plvr.land.moi.gov.tw/"  # 內政部不動產交易實價查詢服務網（政府資料開放授權條款）
+
+
+def _lvr_zip(url):
+    import zipfile
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; YoursNewsBot/1.0; +https://www.yours-news.com/about.html)"})
+    with urllib.request.urlopen(req, timeout=240) as r:
+        return zipfile.ZipFile(io.BytesIO(r.read()))
+
+
+def _roc_date(v):
+    v = (v or "").strip()
+    return "%d/%s/%s" % (int(v[:-4]), v[-4:-2], v[-2:]) if len(v) >= 6 and v.isdigit() else ""
+
+
+def _presale_rank(z, k):
+    """統計壓縮檔內各縣市「預售屋買賣」（*_lvr_land_b.csv）各建案的成交筆數，排除已解約的交易。"""
+    cities = {}
+    if "manifest.csv" in z.namelist():
+        for r in csv.reader(io.StringIO(z.read("manifest.csv").decode("utf-8-sig"))):
+            if len(r) >= 3 and r[0].endswith("_lvr_land_b.csv"):
+                cities[r[0][0]] = r[2].replace("預售屋買賣", "").replace("不動產買賣", "").strip()
+    agg, dates = {}, []
+    for n in z.namelist():
+        if not n.endswith("_lvr_land_b.csv"):
+            continue
+        rows = list(csv.reader(io.StringIO(z.read(n).decode("utf-8-sig", errors="replace"))))
+        if not rows:
+            continue
+        h = {c: i for i, c in enumerate(rows[0])}
+        need = ("建案名稱", "解約情形", "鄉鎮市區", "交易年月日", "單價元平方公尺", "總價元")
+        if any(c not in h for c in need):
+            continue
+        for r in rows[2:]:
+            if len(r) < len(h):
+                continue
+            case = r[h["建案名稱"]].strip()
+            if not case or r[h["解約情形"]].strip() or "?" in case:
+                continue
+            city = cities.get(n[0], "")
+            key = (city, case)
+            a = agg.setdefault(key, {"case": case, "city": city, "district": r[h["鄉鎮市區"]].strip(), "n": 0, "up": [], "tp": []})
+            a["n"] += 1
+            up, tp = to_float(r[h["單價元平方公尺"]]), to_float(r[h["總價元"]])
+            if up:
+                a["up"].append(up)
+            if tp:
+                a["tp"].append(tp)
+            dates.append(r[h["交易年月日"]])
+    top = sorted(agg.values(), key=lambda a: -a["n"])[:k]
+    out = []
+    for i, a in enumerate(top):
+        out.append({"rank": i + 1, "case": a["case"], "city": a["city"], "district": a["district"], "n": a["n"],
+                    "ping": round(sum(a["up"]) / len(a["up"]) * 3.305785 / 10000, 1) if a["up"] else None,
+                    "total": round(sorted(a["tp"])[len(a["tp"]) // 2] / 10000) if a["tp"] else None})
+    span = "%s～%s" % (_roc_date(min(dates)), _roc_date(max(dates))) if dates else ""
+    return out, span
+
+
+def fetch_presale():
+    """新建案（預售屋）成交排行：內政部實價登錄。最近一季的季資料一週更新一次，最新一期（約 10 天）每天更新。"""
+    from util import DATA_DIR, load_json, now_tw
+    old = load_json(os.path.join(DATA_DIR, "latest", "presale.json")) or {}
+    today = now_tw()
+    out = {"date": today.strftime("%Y-%m-%d")}
+    if old.get("date") == out["date"] and old.get("period"):
+        return old
+    try:
+        top, span = _presale_rank(_lvr_zip(LVR + "Download?type=zip&fileName=lvr_landcsv.zip"), 10)
+        if top:
+            out.update(period=top, period_span=span)
+    except Exception as ex:  # noqa: BLE001
+        print("[presale] 本期資料失敗：%s" % ex)
+    fresh = old.get("season_at") and (today - datetime.strptime(old["season_at"], "%Y-%m-%d").replace(tzinfo=today.tzinfo)).days < 7
+    if fresh and old.get("season_top"):
+        out.update({k: old[k] for k in ("season", "season_span", "season_top", "season_at")})
+    else:
+        roc, q = today.year - 1911, (today.month - 1) // 3 + 1
+        for _ in range(4):  # 由最近的季別往回找，第一個有資料的就是最新一季
+            season = "%dS%d" % (roc, q)
+            try:
+                top, span = _presale_rank(_lvr_zip(LVR + "DownloadSeason?season=%s&type=zip&fileName=lvr_landcsv.zip" % season), 15)
+                if top:
+                    out.update(season=season, season_span=span, season_top=top, season_at=out["date"])
+                    break
+            except Exception:  # noqa: BLE001  該季還沒發布
+                pass
+            roc, q = (roc, q - 1) if q > 1 else (roc - 1, 4)
+        else:
+            if old.get("season_top"):
+                out.update({k: old[k] for k in ("season", "season_span", "season_top", "season_at")})
+    return out if (out.get("period") or out.get("season_top")) else None
+
+
 # ------------------------------------------------------------- 即時新聞跑馬燈 ----
 EY_RSS = "https://www.ey.gov.tw/RSS_Content.aspx?ModuleType=3"  # 行政院「本院新聞」RSS（政府網站資料開放宣告）
 
@@ -672,6 +767,7 @@ ALL = {
     "trends": fetch_wiki_trends,
     "rankings": fetch_rankings,
     "news": fetch_news,
+    "presale": fetch_presale,
     "stocks": fetch_stock_screen,
     "mops": fetch_mops_news,
     "fx": fetch_fx,

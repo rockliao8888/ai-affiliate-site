@@ -226,7 +226,7 @@ def page(ctx, path, title, body, desc="", side="", top=""):
 <p><b>聯盟行銷揭露：</b>本站部分連結為聯盟行銷連結，您透過連結購買或申辦時，本站可能獲得佣金，不影響您的價格。</p>
 <p><b>投資免責聲明：</b>本站理財資訊由程式自公開資料彙整並由 AI 輔助撰寫，僅供參考與教育用途，不構成任何投資建議或要約；
 投資有風險，請自行判斷並承擔損益。健康內容僅為一般衛教，不能取代專業醫療診斷。</p>
-<p>資料來源：臺灣證券交易所、Apple Marketing Tools RSS、<a href="https://zh.wikipedia.org/" target="_blank" rel="noopener">中文維基百科</a>（<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh_TW" target="_blank" rel="noopener">CC BY-SA 4.0</a>）、<a href="https://www.ey.gov.tw/" target="_blank" rel="noopener">行政院新聞</a>、Netflix Top 10、YouTube、交通部觀光署（政府資料開放授權條款第 1 版）、<a href="https://www.exchangerate-api.com" target="_blank" rel="noopener">Rates By Exchange Rate API</a>。最後更新：%(now)s
+<p>資料來源：臺灣證券交易所、Apple Marketing Tools RSS、<a href="https://zh.wikipedia.org/" target="_blank" rel="noopener">中文維基百科</a>（<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh_TW" target="_blank" rel="noopener">CC BY-SA 4.0</a>）、<a href="https://www.ey.gov.tw/" target="_blank" rel="noopener">行政院新聞</a>、<a href="https://plvr.land.moi.gov.tw/" target="_blank" rel="noopener">內政部實價登錄</a>、Netflix Top 10、YouTube、交通部觀光署（政府資料開放授權條款第 1 版）、<a href="https://www.exchangerate-api.com" target="_blank" rel="noopener">Rates By Exchange Rate API</a>。最後更新：%(now)s
 ｜© %(brand)s｜<a href="%(pre)sabout.html">關於與揭露</a>｜<a href="%(pre)sprivacy.html">隱私權政策</a>｜<a href="%(pre)srss.xml">RSS</a></p></div></footer>%(visits)s%(tl)s
 </body></html>""" % {
         "lang": site.get("lang", "zh-Hant"), "t": e(full_title), "d": e(desc or site["tagline"]),
@@ -691,10 +691,10 @@ def popular_page(ctx, d):
 
 # ------------------------------------------------------------- 人氣排行榜 ----
 RANK_GROUPS = [("ktv", "🎤 KTV 點歌排行"), ("anisong", "🎵 動漫主題曲"), ("game", "🎮 電玩遊戲"), ("oldies", "📻 經典老歌"),
-               ("hokkien", "🎙️ 經典閩南語歌"), ("mustsee", "🏞️ 此生必訪景點"), ("hidden", "🌿 私房景點"),
+               ("hokkien", "🎙️ 經典閩南語歌"), ("presale", "🏠 新建案銷售"), ("car", "🚗 汽車車款"), ("mustsee", "🏞️ 此生必訪景點"), ("hidden", "🌿 私房景點"),
                ("foodstreet", "🏮 美食街・老街"), ("trail", "🥾 步道・健行"), ("nightmarket", "🌃 夜市"),
                ("tech", "📱 3C 產品"), ("snack", "🍘 零嘴"), ("noodle", "🍜 泡麵"), ("bucket", "✨ 此生必做的願望")]
-RANK_LINKS = {"anisong": "song", "mustsee": "map", "hidden": "map", "foodstreet": "map", "trail": "map", "nightmarket": "map", "oldies": "song", "hokkien": "song",
+RANK_LINKS = {"car": "car", "anisong": "song", "mustsee": "map", "hidden": "map", "foodstreet": "map", "trail": "map", "nightmarket": "map", "oldies": "song", "hokkien": "song",
               "game": "game", "tech": "shop", "snack": "shop", "noodle": "shop"}
 
 
@@ -710,6 +710,8 @@ def _rank_links(ctx, kind, x):
         links.append(("📍 Google 地圖", "https://www.google.com/maps/search/?api=1&query=" + quote(x["name"]), ""))
     elif kind == "song":
         links += [("▶️ YouTube 聽歌", _yt_q(q), ""), ("🎤 KTV 伴唱版", _yt_q(q + " KTV"), "")]
+    elif kind == "car":
+        links += [("🎬 試駕影片", _yt_q(q + " 試駕"), ""), ("💰 車價與規格", _sq(q + " 車價 規格"), "")]
     elif kind == "game":
         links.append(("🎬 預告與實況", _yt_q(q + " 遊戲"), ""))
     elif kind == "shop" and ctx.shop("x"):
@@ -738,12 +740,38 @@ def _pv_list(ctx, items, kind=""):
         % (x["rank"], e(_sq(x.get("q") or x["name"])), e(x["name"]), "{:,}".format(x.get("views") or 0), _rank_links(ctx, kind, x)) for x in items)
 
 
+def _presale_list(items):
+    return '<ol class="rank">%s</ol>' % "".join(
+        '<li><b>%d</b><div class="t"><div><a href="%s" target="_blank" rel="noopener">%s</a></div>'
+        '<small>%s%s · 成交 %d 戶%s%s</small><div class="mlinks">'
+        '<a href="%s" target="_blank" rel="noopener">📍 Google 地圖</a>'
+        '<a href="https://lvr.land.moi.gov.tw/" target="_blank" rel="noopener">📊 實價登錄查詢</a></div></div></li>'
+        % (x["rank"], e(_sq("%s %s 建案" % (x["case"], x["city"]))), e(x["case"]), e(x["city"]), e(x["district"] if x["district"] != x["city"] else ""), x["n"],
+           " · 均價 %s 萬/坪" % x["ping"] if x.get("ping") else "", " · 總價中位數 %s 萬" % "{:,}".format(x["total"]) if x.get("total") else "",
+           e("https://www.google.com/maps/search/?api=1&query=" + quote("%s %s%s 建案" % (x["case"], x["city"], x["district"]))))
+        for x in items)
+
+
+def _presale_cards(ps):
+    out = []
+    if ps.get("season_top"):
+        out.append('<div class="card" id="presale_season"><h3>🏠 新建案（預售屋）銷售排行</h3><p class="mini">%s 實價登錄・成交日 %s・依成交戶數</p>%s</div>'
+                   % (e(ps.get("season", "").replace("S", " 年第 ") + " 季"), e(ps.get("season_span", "")), _presale_list(ps["season_top"])))
+    if ps.get("period"):
+        out.append('<div class="card" id="presale_latest"><h3>🆕 最新一期建案成交排行</h3><p class="mini">實價登錄最新一期・成交日 %s・約 10 天一期</p>%s</div>'
+                   % (e(ps.get("period_span", "")), _presale_list(ps["period"])))
+    return out
+
+
 def rankings_page(ctx, d):
     rk, m = d.get("rankings") or {}, d.get("music") or {}
     lists = {x["key"]: x for x in rk.get("lists", [])}
     cards = {"ktv": ['<div class="card" id="ktv_tw"><h3>🎤 國內 KTV 熱門點歌參考</h3><p class="mini">依 Apple Music 台灣熱門歌曲排行</p>%s</div>' % _ktv_list(ctx, m.get("zh", [])),
                      '<div class="card" id="ktv_world"><h3>🎤 國外 KTV 熱門點歌參考</h3><p class="mini">依 Apple Music 美國熱門歌曲排行</p>%s</div>' % _ktv_list(ctx, m.get("en", []))]}
+    cards["presale"] = _presale_cards(d.get("presale") or {})
     for g, _ in RANK_GROUPS[1:]:
+        if g == "presale":
+            continue
         cards[g] = ['<div class="card" id="%s"><h3>%s %s</h3><p class="mini">%s維基百科近 30 天瀏覽次數</p>%s</div>'
                     % (e(x["key"]), x.get("icon", ""), e(x["title"]), "中文" if x.get("project") == "zh" else "英文", _pv_list(ctx, x["items"], RANK_LINKS.get(g, "")))
                     for x in (lists.get(g + "_tw"), lists.get(g + "_world")) if x]
@@ -751,15 +779,18 @@ def rankings_page(ctx, d):
     secs = "".join('<h2 id="g-%s">%s</h2><div class="grid">%s</div>' % (g, t, "".join(cards[g])) for g, t in RANK_GROUPS if cards.get(g))
     body = ('<style>.mlinks{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;margin-top:2px}'
             '.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px}.chip{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:14px;color:var(--ink)}</style>'
-            '<h1>人氣排行榜：KTV、動漫歌、電玩、老歌、必訪與私房景點、夜市、3C、美食、願望清單</h1>'
+            '<h1>人氣排行榜：KTV、動漫歌、電玩、老歌、新建案、汽車、必訪與私房景點、夜市、3C、美食、願望清單</h1>'
             '<p class="sub">國內外人氣排行，每日自動更新｜點名稱直接用 Google 搜尋，下方有聽歌、地圖、比價等相關連結</p>%s<div class="chips">%s</div>%s%s'
             '<p class="note">KTV 點歌排行目前沒有可合法使用的 KTV 業者點播資料，因此以 Apple Music 熱門歌曲作為「熱門點歌參考」。'
-            '其他榜單依維基百科條目近 30 天（%s）的瀏覽次數排名（<a href="https://wikimedia.org/api/rest_v1/" target="_blank" rel="noopener">Wikimedia Pageviews API</a>，CC0），'
-            '代表網路上的關注度，不是銷售量、客流量或評價；國內榜用中文維基百科、國外榜用英文維基百科，兩者的數字不能直接比較。候選清單由本站整理，'
+            'KTV 與新建案以外的榜單，依維基百科條目近 30 天（%s）的瀏覽次數排名（<a href="https://wikimedia.org/api/rest_v1/" target="_blank" rel="noopener">Wikimedia Pageviews API</a>，CC0），'
+            '代表網路上的關注度，不是銷售量、客流量或評價（汽車也一樣：政府沒有公開各車款的銷售數字，因此汽車榜是車款關注度，不是銷售量）。'
+            '新建案銷售排行依<a href="https://plvr.land.moi.gov.tw/" target="_blank" rel="noopener">內政部不動產交易實價查詢服務網</a>預售屋買賣資料（政府資料開放授權條款），'
+            '統計各建案的成交戶數，已排除解約交易；均價為每坪單價平均，僅供參考，實際價格請以實價登錄與建商公告為準。'
+            '維基百科榜單中，國內榜用中文維基百科、國外榜用英文維基百科，兩者的數字不能直接比較。候選清單由本站整理，'
             '沒有維基百科條目的項目不會列入。</p>'
             % (note_stale(d, "rankings"), jump, secs, ad_slot(ctx), e(rk.get("range") or "")))
-    return page(ctx, "rankings.html", "人氣排行榜：KTV 點歌、動漫主題曲、電玩、經典老歌、此生必訪與私房景點、願望清單", body,
-                "國內外 KTV 熱門點歌、動漫主題曲、熱門電玩、經典老歌、閩南語歌、此生必訪景點、私房景點、夜市、3C、零嘴、泡麵與此生必做願望清單人氣排行，每日更新", aff_box(ctx, "home", 2))
+    return page(ctx, "rankings.html", "人氣排行榜：新建案銷售、汽車車款、KTV 點歌、動漫主題曲、電玩、經典老歌、必訪與私房景點", body,
+                "預售屋新建案成交排行、國內外汽車車款人氣、KTV 熱門點歌、動漫主題曲、熱門電玩、經典老歌、閩南語歌、此生必訪景點、私房景點、夜市、3C、零嘴、泡麵與此生必做願望清單人氣排行，每日更新", aff_box(ctx, "home", 2))
 
 
 # ------------------------------------------------------------------ 熱門話題 ----

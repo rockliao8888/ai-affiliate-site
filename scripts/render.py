@@ -588,9 +588,11 @@ def top10_page(ctx, d):
 
 
 # ------------------------------------------------------------ 優惠活動 ----
-DEAL_CATS = [("food", "🍜 食", "美食外送、餐廳、超市"), ("clothing", "👕 衣", "服飾、鞋包、美妝"),
+DEAL_CATS = [("anniversary", "🎉 百貨週年慶", "全台百貨公司週年慶檔期"), ("mart", "🛒 量販賣場特惠", "好市多、全聯、大全聯、萬家福、愛買"),
+             ("online", "🛍️ 電商購物節", "蝦皮、momo、PChome 等大促"),
+             ("food", "🍜 食", "美食外送、餐廳、超市"), ("clothing", "👕 衣", "服飾、鞋包、美妝"),
              ("home", "🏠 住", "家電、家具、住宿"), ("travel", "✈️ 行", "機票、交通、旅遊"),
-             ("fun", "🎮 娛樂", "影音、遊戲、票券"), ("anniversary", "🎉 週年慶／特惠", "百貨週年慶、電商大促")]
+             ("fun", "🎮 娛樂", "影音、遊戲、票券")]
 
 
 def active_deals(ctx):
@@ -608,7 +610,20 @@ def active_deals(ctx):
     return sorted(out, key=lambda x: x.get("end") or "9999-12-31")
 
 
+def upcoming_deals(ctx, days=45):
+    """尚未開始、但 days 天內會開始的活動，依開始日排序。"""
+    from datetime import timedelta
+    today = ctx.now.strftime("%Y-%m-%d")
+    lim = (ctx.now + timedelta(days=days)).strftime("%Y-%m-%d")
+    return sorted([x for x in ctx.deals if x.get("start") and today < x["start"] <= lim and x.get("title")
+                   and str(x.get("url", "")).startswith("https://")], key=lambda x: x["start"])
+
+
 def _deal_left(ctx, x):
+    if x.get("start") and x["start"] > ctx.now.strftime("%Y-%m-%d"):
+        from datetime import date
+        n = (date.fromisoformat(x["start"]) - ctx.now.date()).days
+        return ("%d 天後開始" % n, "")
     if not x.get("end"):
         return "長期活動", ""
     from datetime import date
@@ -621,36 +636,51 @@ def _deal_left(ctx, x):
 def _deal_card(ctx, x):
     left, hot = _deal_left(ctx, x)
     rel = "sponsored nofollow noopener" if x.get("affiliate") else "noopener"
-    when = "%s ～ %s" % (x.get("start") or "即日起", x.get("end") or "售完為止")
+    when = ("%s ～ %s" % (x.get("start") or "即日起", x.get("end") or "售完為止")) if (x.get("start") or x.get("end")) else "長期（以官網當期公告為準）"
     code = ('<p class="mini">優惠碼：<b>%s</b></p>' % e(x["code"])) if x.get("code") else ""
-    auto = ' <span class="tag" title="每日自動搜尋整理，內容以官方公告為準">自動整理</span>' if x.get("auto") else ""
-    return ('<div class="card deal"><div class="dh"><span><span class="tag">%s</span>' + auto + '</span><span class="left %s">%s</span></div>'
-            '<h3>%s</h3><p class="mini">%s</p>%s<p class="mini">活動期間：%s</p>'
-            '<a class="btn" href="%s" target="_blank" rel="%s">%s →</a></div>'
-            % (e(x.get("store") or ""), hot, e(left), e(x["title"]), e(x.get("desc") or ""), code, e(when),
-               e(x["url"]), rel, "前往活動頁（推廣連結）" if x.get("affiliate") else "前往官方活動頁"))
+    auto = (' <span class="tag" title="每日自動搜尋整理，內容以官方公告為準">自動整理</span>' if x.get("auto") else
+            ' <span class="tag">%s</span>' % e(x["region"]) if x.get("region") else "")
+    tpl = ('<div class="card deal"><div class="dh"><span><span class="tag">%s</span>' + auto.replace("%", "%%") + '</span><span class="left %s">%s</span></div>'
+           '<h3>%s</h3><p class="mini">%s</p>%s<p class="mini">活動期間：%s</p>'
+           '<a class="btn" href="%s" target="_blank" rel="%s">%s →</a></div>')
+    return tpl % (e(x.get("store") or ""), hot, e(left), e(x["title"]), e(x.get("desc") or ""), code, e(when),
+                  e(x["url"]), rel, "前往活動頁（推廣連結）" if x.get("affiliate") else ("前往官方網站" if x.get("curated") else "前往官方活動頁"))
 
 
 def deals_page(ctx):
-    deals = active_deals(ctx)
-    tabs = "".join('<a href="#%s">%s</a>' % (k, t) for k, t, _ in DEAL_CATS)
-    secs = []
+    deals = active_deals(ctx) + upcoming_deals(ctx)
+    secs, tab_list = [], []
     for k, t, sub in DEAL_CATS:
         items = [x for x in deals if x.get("cat") == k]
-        secs.append('<h2 id="%s">%s <span class="mini">%s</span></h2>%s' % (k, t, e(sub), (
-            '<div class="grid">%s</div>' % "".join(_deal_card(ctx, x) for x in items)) if items else '<p class="mini">目前沒有整理到進行中的活動。</p>'))
+        if not items:  # 沒有活動的分類不顯示，避免空白區塊
+            continue
+        tab_list.append('<a href="#%s">%s</a>' % (k, t))
+        secs.append('<h2 id="%s">%s <span class="mini">%s</span></h2><div class="grid">%s</div>'
+                    % (k, t, e(sub), "".join(_deal_card(ctx, x) for x in items)))
+    today = ctx.now.strftime("%Y-%m-%d")
+    past = sorted([x for x in getattr(ctx, "calendar", []) if x.get("cat") == "anniversary" and x.get("end") and x["end"] < today],
+                  key=lambda x: x["start"])
+    if past:
+        secs.append('<details class="card"><summary><b>📅 %s 年已結束的百貨週年慶（%d 檔，明年可參考）</b></summary><table class="tbl"><tr><th>百貨</th><th>地區</th><th>檔期</th></tr>%s</table></details>'
+                    % (past[0]["start"][:4], len(past), "".join(
+                        '<tr><td><a href="%s" target="_blank" rel="noopener">%s</a></td><td>%s</td><td>%s ～ %s</td></tr>'
+                        % (e(x["url"]), e(x["title"].replace(" 週年慶", "")), e(x.get("region") or ""), x["start"][5:].replace("-", "/"), x["end"][5:].replace("-", "/"))
+                        for x in past)))
+    tabs = "".join(tab_list)
+    if not secs:
+        secs.append('<p class="mini">目前沒有整理到進行中的活動，可先到下方購物平台官網查看。</p>')
     shops = "".join('<a href="%s" target="_blank" rel="%snoopener">%s</a>' % (e(s["url"]), "sponsored nofollow " if s.get("sponsored") else "", e(s["name"]))
                     for s in ctx.site.get("shortcuts", []) if s["url"].startswith("http"))
     body = ('<style>.deal .dh{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}'
             '.deal .left{font-size:12px;color:var(--mute)}.deal .left.hot{color:var(--up);font-weight:700}'
             '.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}.tabs a{padding:4px 12px;border:1px solid var(--line);border-radius:999px;font-size:14px}'
-            '.shops{display:flex;gap:8px;flex-wrap:wrap}.shops a{padding:4px 12px;background:var(--card);border:1px solid var(--line);border-radius:8px;font-size:14px}</style>'
-            '<h1>優惠活動：食衣住行娛樂</h1><p class="sub">整理各大平台官方公告的優惠、週年慶與特惠活動，依結束日排序，過期自動下架</p>'
-            '<div class="tabs">%s</div>%s<p class="note">活動內容與期間以各商家官方公告為準，本站僅整理連結。標示「自動整理」的活動由程式每日搜尋官方網站整理，可能有疏漏。標示「推廣連結」的連結為聯盟行銷連結，透過它購買本站可能獲得佣金，不影響您的價格。</p>'
+            '.tbl{width:100%%;border-collapse:collapse;margin-top:8px;font-size:14px}.tbl td,.tbl th{padding:6px 8px;border-bottom:1px solid var(--line);text-align:left}details summary{cursor:pointer}.shops{display:flex;gap:8px;flex-wrap:wrap}.shops a{padding:4px 12px;background:var(--card);border:1px solid var(--line);border-radius:8px;font-size:14px}</style>'
+            '<h1>優惠活動：百貨週年慶・量販特惠・電商購物節</h1><p class="sub">整理全台百貨週年慶檔期、量販賣場與電商大促，依結束日排序，過期自動下架；45 天內即將開始的活動也會先列出</p>'
+            '<div class="tabs">%s</div>%s<p class="note">活動內容與期間以各商家官方公告為準，本站僅整理連結；週年慶檔期整理自各大媒體報導的館方公告，各分館可能不同。標示「自動整理」的活動由程式每日搜尋官方網站整理，可能有疏漏。標示「推廣連結」的連結為聯盟行銷連結，透過它購買本站可能獲得佣金，不影響您的價格。</p>'
             '<h2>常用購物與旅遊平台</h2><p class="mini">到官網看最新優惠：</p><div class="shops">%s</div>%s'
             % (tabs, "".join(secs), shops, ad_slot(ctx)))
-    return page(ctx, "deals.html", "優惠活動：食衣住行娛樂、週年慶特惠", body,
-                "整理美食、服飾、家電、旅遊、娛樂各類優惠與週年慶活動", aff_box(ctx, "home", 2))
+    return page(ctx, "deals.html", "百貨週年慶檔期與優惠活動｜量販特惠・雙 12 購物節", body,
+                "全台百貨公司週年慶檔期一覽（新光三越、SOGO、遠百、漢神…），好市多、全聯、萬家福量販特惠與蝦皮、momo 雙 12 購物節", aff_box(ctx, "home", 2))
 
 
 # ------------------------------------------------- 美食・運動・旅遊排行 ----

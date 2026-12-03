@@ -61,6 +61,8 @@ article p{margin:0 0 14px}article ul{padding-left:20px}.tabs a{margin-right:12px
 
 class Ctx(object):
     def __init__(self, site, products, now, deals=None):
+        # 還沒換成真實推廣連結的範例商品（example.com）不顯示，避免出現無效連結與未經查證的優惠說明
+        products = [p for p in products if p.get("url", "").startswith("https://") and "example.com" not in p.get("url", "")]
         self.site, self.products, self.now = site, products, now
         self.deals = deals or []
         self.anime = []

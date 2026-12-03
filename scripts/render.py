@@ -201,7 +201,7 @@ def page(ctx, path, title, body, desc="", side="", top=""):
         head_extra += ('<script async src="https://www.googletagmanager.com/gtag/js?id=%s"></script><script>'
                        'window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}'
                        'gtag("js",new Date());gtag("config","%s");</script>' % (g, g))
-    brand = site_brand(site)  # 例如「每日榜單研究所 Yours News」，讓搜尋網站英文名稱也找得到
+    brand = site_brand(site)  # 例如「熱門排行榜研究所 Your News」，讓搜尋網站英文名稱也找得到
     full_title = "%s｜%s" % (title, brand) if title != site["name"] else "%s｜%s" % (brand, site.get("seo_title") or site["tagline"])
     canonical = page_url(site, path)
     if path == "index.html":  # 首頁：告訴 Google 網站名稱與站內搜尋
@@ -1281,4 +1281,4 @@ def privacy_page(ctx):
 <h2>第三方內容</h2><p>本站的排行榜使用 YouTube API 服務、Apple、Netflix 等平台的公開資料，點擊連結會前往這些平台，並適用其隱私權政策。使用 YouTube 相關內容即表示您同意 <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">YouTube 服務條款</a>，Google 對資料的處理請見 <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 隱私權政策</a>。</p>
 <h2>外語翻譯</h2><p>瀏覽器語言不是中文的訪客，畫面下方會出現翻譯提示。只有在您點選後，才會透過 Google 翻譯開啟本站的翻譯版本，此時頁面內容會經由 Google 翻譯處理，適用 <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 隱私權政策</a>；不點選則不會傳送任何資料。按 ✕ 關閉後，本站只會在您的瀏覽器記住「不再顯示」，不會收集任何個人資料。</p>
 <h2>聯絡我們</h2>%(contact)s</article></div>""" % {"d": ctx.now.strftime("%Y-%m-%d"), "name": e(site["name"]), "extra": "".join(extra), "contact": contact}
-    return page(ctx, "privacy.html", "隱私權政策", body, "每日榜單研究所的隱私權政策")
+    return page(ctx, "privacy.html", "隱私權政策", body, "%s的隱私權政策" % site["name"])

@@ -1,4 +1,4 @@
-# 每日榜單研究所：AI 自動更新聯盟行銷網站
+# 熱門排行榜研究所：AI 自動更新聯盟行銷網站
 
 用程式抓公開資料、由 Claude 寫摘要和專欄，產生靜態網站。GitHub Actions 定時執行，部署到 GitHub Pages（免費主機）；有新文章時自動推播到 Telegram／Discord。
 

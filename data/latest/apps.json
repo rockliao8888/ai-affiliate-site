@@ -162,14 +162,6 @@
   },
   {
    "rank": 21,
-   "name": "VV Watch - 壓力、睡眠與錶面",
-   "artist": "建峰 蒋",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/46/47/cc/4647cc7d-451d-d4ee-2d2b-946c98b4aac8/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/vv-watch-%E5%A3%93%E5%8A%9B-%E7%9D%A1%E7%9C%A0%E8%88%87%E9%8C%B6%E9%9D%A2/id6827018277",
-   "genre": "健康與健身"
-  },
-  {
-   "rank": 22,
    "name": "Trip.com - 酒店機票高鐵預訂平台",
    "artist": "Trip.com Travel Singapore Pte. Ltd.",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/57/ca/33/57ca3376-a4dd-8044-71fd-54a5bc51c977/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/200x200bb.png",
@@ -177,7 +169,7 @@
    "genre": "旅遊"
   },
   {
-   "rank": 23,
+   "rank": 22,
    "name": "Pickle: Recipe & Meal Planner",
    "artist": "The Feel Good Project Ltd",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/16/a3/37/16a3377f-fe0b-822b-5460-a2c27d362a85/PickleDeli-0-0-1x_U007epad-0-1-85-220.png/200x200bb.png",
@@ -185,7 +177,7 @@
    "genre": "美食佳飲"
   },
   {
-   "rank": 24,
+   "rank": 23,
    "name": "Google Authenticator",
    "artist": "Google",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d0/18/70/d018707e-ce27-cb7e-49f3-b1587a2d3c0d/app_icon-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/200x200bb.png",
@@ -193,12 +185,20 @@
    "genre": "工具程式"
   },
   {
-   "rank": 25,
+   "rank": 24,
    "name": "麥當勞APP",
    "artist": "McDonald's Global Markets LLC",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fc/92/0b/fc920b44-c045-5927-5391-13d06fdfcf05/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/200x200bb.png",
    "url": "https://apps.apple.com/tw/app/%E9%BA%A5%E7%95%B6%E5%8B%9Eapp/id1217507712",
    "genre": "美食佳飲"
+  },
+  {
+   "rank": 25,
+   "name": "Fubon+ 台北富邦行動銀行",
+   "artist": "Taipei Fubon Bank",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/62/39/95/6239959a-bcfb-a79a-3e29-0eb46a767f24/AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/fubon-%E5%8F%B0%E5%8C%97%E5%AF%8C%E9%82%A6%E8%A1%8C%E5%8B%95%E9%8A%80%E8%A1%8C/id6479990131",
+   "genre": "財經"
   }
  ],
  "podcasts": [

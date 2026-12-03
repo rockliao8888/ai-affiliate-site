@@ -34,11 +34,11 @@
   },
   {
    "rank": 5,
-   "name": "飢餓遊戲 The Hunger Games",
+   "name": "私刑教育2",
    "genre": "動作與歷險",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/14/dd/b5/14ddb5cb-a98f-b35b-c032-342827bdefce/HungerGamesThe_iTunes_Transactional-Movies-Cover.jpg/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id521035514",
-   "summary": "《飢餓遊戲》系列的第一部電影。根據暢銷小說改編，十六歲的凱妮絲（珍妮佛勞倫斯飾）自願代替妹妹參加飢餓遊戲。"
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video128/v4/64/42/06/64420669-fd63-53e7-810f-f80c7d67a85b/SPE_EQLZR2_FINAL_TW_ARTWORK_CMN-HANT_2000x3000_1AUF3F00001NE8.lsr/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id1406533645",
+   "summary": "《私刑教育2》為丹佐華盛頓從影以來首次演出的電影續集，這次他將再次飾演隱身在平民間的勞勃麥考，對抗更棘手的犯罪組織。他堅定貫徹自己的意志，為受到不義者與受壓迫暗地伸張正義，特別當對象是為了他重要之人時，他的私刑正義更無極限。"
   },
   {
    "rank": 6,
@@ -50,6 +50,30 @@
   },
   {
    "rank": 7,
+   "name": "飢餓遊戲 The Hunger Games",
+   "genre": "動作與歷險",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/14/dd/b5/14ddb5cb-a98f-b35b-c032-342827bdefce/HungerGamesThe_iTunes_Transactional-Movies-Cover.jpg/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id521035514",
+   "summary": "《飢餓遊戲》系列的第一部電影。根據暢銷小說改編，十六歲的凱妮絲（珍妮佛勞倫斯飾）自願代替妹妹參加飢餓遊戲。"
+  },
+  {
+   "rank": 8,
+   "name": "以你的名字呼喚我 (Call Me by Your Name)",
+   "genre": "劇情片",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video128/v4/0a/9f/0a/0a9f0a2b-02e2-17d9-195b-b97cf3fc238f/SPE_CMBYN_TW_ARTWORK_CMN-HANT_EN_2000x3000_Y3IO2000007VJ.lsr/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id1300348171",
+   "summary": "改編自安德列艾席蒙同名原著小說，堤摩西柴勒梅、艾米漢默主演。為時六週的愛情，為一生留下印記，義大利里維埃拉這年的夏天，比過往15年還要炫目。"
+  },
+  {
+   "rank": 9,
+   "name": "龍虎少年隊",
+   "genre": "喜劇",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/d9/e6/a8/d9e6a8aa-1576-f976-b6df-5b5ce655449e/pr_source.lsr/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id543013305",
+   "summary": "曾經在高中時期的兩名死對頭成為菜鳥警察拍檔，結果洋相百出，直到他們被安排偽裝成學生，潛入他們的母校以查獲一個販毒集團。他們像青少年一樣生活，重新沉浸在青春期的自我之中，並差點毀了案子以及他們之間的友誼，也因此導致一連串的爆笑情節。這齣超級滑"
+  },
+  {
+   "rank": 10,
    "name": "飢餓遊戲：鳴鳥與游蛇之歌",
    "genre": "動作與歷險",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video112/v4/af/c6/70/afc6707f-5f66-decc-caaf-125bd870a664/GPitTW24036_PosterArt_tw.png/115x170bb.png",
@@ -57,7 +81,7 @@
    "summary": "《飢餓遊戲：鳴鳥與游蛇之歌》背景設定於《飢餓遊戲系列》數十年前，故事聚焦在年輕的「史諾總統」科利奧蘭納斯史諾身上，曾經輝煌的史諾家族在戰後家道中落，十八歲的史諾成為振興落魄家族的最後希望。為了維持生計，史諾不得不接受指派，擔任第十屆飢餓遊戲"
   },
   {
-   "rank": 8,
+   "rank": 11,
    "name": "惡靈古堡：爆發夜",
    "genre": "恐怖片",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/2b/4a/74/2b4a745e-32bb-6c7a-d2b9-593e5d119c3c/DP_10619149_ResidentEvil_2026_2000x3000_TW.png/115x170bb.png",
@@ -65,39 +89,7 @@
    "summary": "醫療快遞員布萊恩在毫無預警之下，被捲入一場充滿動作、毫不停歇的生存競賽。"
   },
   {
-   "rank": 9,
-   "name": "真愛每一天 About Time (2013)",
-   "genre": "喜劇",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video6/v4/ea/1d/8b/ea1d8bba-9b1c-0119-ffb7-3821eaa3a2d6/05681_MLPA_AboutTime_1400x2100.jpg/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id771605287",
-   "summary": "21歲時提姆雷克（多姆納爾格里森飾）發現他能穿越時空…又度過大失所望的新年派對，那晚提姆的父親（比爾奈伊飾）告訴他的兒子他家族的男性都擁有穿越時空的能力。提姆不能改變過去，但他能改變未來和他自己的人生，於是他決定讓他的人生變得更美好…交女朋"
-  },
-  {
-   "rank": 10,
-   "name": "傲慢與偏見 Pride & Prejudice (2005)",
-   "genre": "愛情",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video/v4/cb/23/70/cb23706a-fb5b-63a0-30bd-e06da03b84e8/05603_MLPA_PrideandPrejudice_1400x2100.jpg/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id643623809",
-   "summary": "史上最偉大的愛情故事《傲慢與偏見 》，改編搬上大銀幕，由綺拉奈特莉領銜主演。當伊莉莎白班奈特（奈特莉飾）遇見英俊的達西先生（馬修麥費狄恩飾），她相信她絕不會嫁給這個男人。但當他們的人生糾纏進一場突如其來的冒險中，她發現自己愛上她發誓憎恨一生"
-  },
-  {
-   "rank": 11,
-   "name": "正經好人",
-   "genre": "喜劇",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/60/af/a1/60afa101-8c29-e863-9f83-08b731cf805f/ASeriousMan_2000x3000_tw_zh-t_keyart_APP_LSR_DIGITAL_sprk.jpg/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id6795616397",
-   "summary": "奧斯卡金獎導演喬爾與伊森·科恩又一喜劇新作，這部充滿黑色幽默的電影講述一個平凡男人一心想成為一個正經好人的探索過程。物理系教授賴瑞·高尼克（麥可·斯圖巴飾）面臨難以置信的人生遭遇：妻子與他最好的朋友發生婚外情要離開他、他那個遊手好閒的哥哥霸"
-  },
-  {
    "rank": 12,
-   "name": "大賣空",
-   "genre": "劇情片",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video69/v4/5d/6b/73/5d6b7372-cb29-7c23-999a-d0b0f09c5dd0/BigShort_2016_DVD_TW_2000x3000.lsr/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id1063493353",
-   "summary": "根據真實故事改編，四名門外漢發現大型銀行、媒體及政府所不願面對的真相：全球性經濟崩盤。一項大膽的投資引領他們探索金融界的黑暗內幕，所有人、事、物都令人質疑。"
-  },
-  {
-   "rank": 13,
    "name": "帶針的女孩",
    "genre": "劇情片",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/4b/b7/67/4bb7676a-3b84-7178-2d73-b5a6c0453cd7/PVitTW25007_PosterArt_tw.png/115x170bb.png",
@@ -105,23 +97,23 @@
    "summary": "這故事發生在1919年的哥本哈根，第一次世界大戰剛結束，各國之間忙著善後，不過小鎮上一間紡織廠裡有個小生命也正即將來到這紛亂的世間，蠢蠢欲動、孤苦哀號著。達瑪是經營一家糖果店的老闆娘，也是坊間流傳幫忙領養孩子的善心婦人，她說來領養的家庭多半"
   },
   {
+   "rank": 13,
+   "name": "正經好人",
+   "genre": "喜劇",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/60/af/a1/60afa101-8c29-e863-9f83-08b731cf805f/ASeriousMan_2000x3000_tw_zh-t_keyart_APP_LSR_DIGITAL_sprk.jpg/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id6795616397",
+   "summary": "奧斯卡金獎導演喬爾與伊森·科恩又一喜劇新作，這部充滿黑色幽默的電影講述一個平凡男人一心想成為一個正經好人的探索過程。物理系教授賴瑞·高尼克（麥可·斯圖巴飾）面臨難以置信的人生遭遇：妻子與他最好的朋友發生婚外情要離開他、他那個遊手好閒的哥哥霸"
+  },
+  {
    "rank": 14,
-   "name": "末日之戰",
-   "genre": "劇情片",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/2f/87/40/2f874009-c4e9-1057-4291-087cc0eb1b27/a7f51d89-e555-40e5-a03a-36043ba17c39_WorldWarZ_TW_2000x3000.jpg/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id688781884",
-   "summary": "這部懸疑片超殺！”滾石的彼得崔佛斯大力稱讚這部劇情緊湊、令人血脈賁張，描述人類潛在的末日浩劫。前聯合國人員傑瑞藍恩（布萊德彼特飾）臨危受命，協助阻擋蔓延全世界肆虐的流行病，世界各地的人口無一倖免。藍恩對抗怪病保護家人，同時尋找方法阻擋疫情爆"
+   "name": "偷天盜日 Caught Stealing",
+   "genre": "動作與歷險",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/03/b1/da/03b1da6a-c516-534d-bfad-a752283e6d3f/SPE_CAUGHT_STEALING_TH_ITUNES_TW_ARTWORK_CMN-HANT_2000x3000_3U6QFC00000JLB.lsr/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id1833584132",
+   "summary": "曾是棒球天才的漢克湯普森（奧斯汀巴特勒飾）現在在紐約的酒吧當酒保，有個超棒的女友（柔伊克拉維茲飾），所在的球隊也有爭奪冠軍的機會。鄰居羅斯（馬特史密斯飾）拜託漢克照顧他的貓，卻讓他被一群危險的歹徒盯上。毫無頭緒的漢克只能一邊想盡辦法逃跑一邊"
   },
   {
    "rank": 15,
-   "name": "新手人生 Beginners (2010)",
-   "genre": "喜劇",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video1/v4/24/fa/69/24fa69be-b609-1e8c-ceab-ca45d26da166/08B15_MLPA_Beginners1400x2100.jpg/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id781946055",
-   "summary": "金球獎提名人伊旺麥奎格、奧斯卡獎提名人克里斯多夫普拉瑪與梅蘭妮蘿倫，主演勵志喜劇《新手人生》，描述人生的歡喜無常。平面設計師奧利佛（麥奎格飾）的父親（普拉莫飾）去世後不久，奧利佛遇見自由奔放的安娜（蘿倫飾），才發現他是長久戀愛的新手。回憶父"
-  },
-  {
-   "rank": 16,
    "name": "為你找個家",
    "genre": "劇情片",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/9a/8a/b6/9a8ab627-0db0-ea4a-995f-ea324ad6c9a2/GPitTW21219_PosterArt_tw.png/115x170bb.png",
@@ -129,7 +121,31 @@
    "summary": "約翰是一位35歲的窗戶清潔工，他的一生致力於撫養他三歲的兒子麥可，因為孩子的母親在生完孩子後不久就離開他們。當約翰得知自己來日不多，他開始嘗試為麥可找到一個新的完美家庭，想讓寶貝兒子過上衣食無憂的生活。面對各式各樣的家庭面談，約翰該如何通過"
   },
   {
+   "rank": 16,
+   "name": "末日之戰",
+   "genre": "劇情片",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/2f/87/40/2f874009-c4e9-1057-4291-087cc0eb1b27/a7f51d89-e555-40e5-a03a-36043ba17c39_WorldWarZ_TW_2000x3000.jpg/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id688781884",
+   "summary": "這部懸疑片超殺！”滾石的彼得崔佛斯大力稱讚這部劇情緊湊、令人血脈賁張，描述人類潛在的末日浩劫。前聯合國人員傑瑞藍恩（布萊德彼特飾）臨危受命，協助阻擋蔓延全世界肆虐的流行病，世界各地的人口無一倖免。藍恩對抗怪病保護家人，同時尋找方法阻擋疫情爆"
+  },
+  {
    "rank": 17,
+   "name": "真愛每一天 About Time (2013)",
+   "genre": "喜劇",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video6/v4/ea/1d/8b/ea1d8bba-9b1c-0119-ffb7-3821eaa3a2d6/05681_MLPA_AboutTime_1400x2100.jpg/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id771605287",
+   "summary": "21歲時提姆雷克（多姆納爾格里森飾）發現他能穿越時空…又度過大失所望的新年派對，那晚提姆的父親（比爾奈伊飾）告訴他的兒子他家族的男性都擁有穿越時空的能力。提姆不能改變過去，但他能改變未來和他自己的人生，於是他決定讓他的人生變得更美好…交女朋"
+  },
+  {
+   "rank": 18,
+   "name": "傲慢與偏見 Pride & Prejudice (2005)",
+   "genre": "愛情",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video/v4/cb/23/70/cb23706a-fb5b-63a0-30bd-e06da03b84e8/05603_MLPA_PrideandPrejudice_1400x2100.jpg/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id643623809",
+   "summary": "史上最偉大的愛情故事《傲慢與偏見 》，改編搬上大銀幕，由綺拉奈特莉領銜主演。當伊莉莎白班奈特（奈特莉飾）遇見英俊的達西先生（馬修麥費狄恩飾），她相信她絕不會嫁給這個男人。但當他們的人生糾纏進一場突如其來的冒險中，她發現自己愛上她發誓憎恨一生"
+  },
+  {
+   "rank": 19,
    "name": "Meet the Parents",
    "genre": "喜劇",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video/v4/f7/53/f9/f753f911-3b84-211c-c29e-db0ce2c1f090/11746AP001.jpg/115x170bb.png",
@@ -137,7 +153,23 @@
    "summary": "Male nurse Greg Focker (Ben Stiller) is poised to propose to his girlfriend Pam (Teri Polo) during a weekend stay at her"
   },
   {
-   "rank": 18,
+   "rank": 20,
+   "name": "銀翼殺手2049 (Blade Runner 2049)",
+   "genre": "科幻與奇幻片",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video128/v4/d9/42/11/d94211da-5fd9-d176-48f4-ed56cf9b7286/contsched.sgcskeor.lsr/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id1287369934",
+   "summary": "故事描述在未來2049年時，複製人奴隸已成為文明躍進過程的關鍵，儘管掌權者試圖築起高牆以區分人種，但人造人與真實人類的界線卻越趨模糊、真假難分，引發正反兩面的一連串影響。"
+  },
+  {
+   "rank": 21,
+   "name": "絕地戰警For Life",
+   "genre": "動作與歷險",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video113/v4/c4/87/22/c4872270-a077-479b-31a9-3ef26fd34388/SPE_BAD_BOYS_FOR_LIFE_FINAL_TW_ARTWORK_CMN-HANT_EN_2000x3000_233N4W00000DB0.lsr/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id1494048148",
+   "summary": "《絕地戰警》系列電影自1995年問世以來，靠著喜劇元素與兩位主角幹話無極限的超強默契，再融入暢快刺激及拳拳到肉的動作場面，成功風靡全球創下逾4.14億美元（約新台幣128億元）的傲人票房。本系列除了讓威爾史密斯與馬汀勞倫斯交出大銀幕的代表作"
+  },
+  {
+   "rank": 22,
    "name": "阿甘正傳",
    "genre": "劇情片",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/6b/01/a3/6b01a3f1-6e73-606a-f72d-ae529f6a6e3a/69e1f589-3b3b-4635-a3a0-58f7d6b771f7_ForrestGump_TW_2000x3000.jpg/115x170bb.png",
@@ -145,31 +177,7 @@
    "summary": "“傻人有傻福”，Forrest Gump（Tom Hanks 飾，他因在本片中的出色表演而獲得奧斯卡獎）向一同等公車的路人談起自己不太靈光的腦袋時說道。雖然天生智障，Gump 卻有著極富傳奇色彩的一生，他近距離見證了 20 世紀下半葉眾多最"
   },
   {
-   "rank": 19,
-   "name": "蜘蛛人：無家日",
-   "genre": "動作與歷險",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/b0/66/f6/b066f6d1-a36d-2e60-555b-f4bcb5b8cb94/DP_10275982_SpiderManNoWayHome_2000x3000_TW.jpg/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id1598961641",
-   "summary": "彼得帕克的蜘蛛人身分曝光，甚至被控殺害了神秘法師，讓他個人生活被超級英雄的身分大受影響，再也無法回到原本平凡的生活。他向奇異博士史傳奇尋求幫助，讓他重新回到沒有人知道他是蜘蛛人的時刻，竟意外的打開了多元宇宙，讓狀況變的更加危險，逼得彼得帕克"
-  },
-  {
-   "rank": 20,
-   "name": "電影版孤獨的美食家",
-   "genre": "劇情片",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/aa/c3/ef/aac3efbd-f052-8150-744e-3ff85445ab83/the_solitary_gourmet_poster_p3.lsr/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id1847787097",
-   "summary": "從事進口雜貨銷售的井之頭五郎，是個喜歡在工作之餘到處品嚐美饌的老饕。這回，他接到前女友的女兒——千秋的委託，前往法國拜訪千秋的祖父一郎，並要幫助一郎找出童年時曾喝過的湯頭食譜。儘管線索稀少，他依舊踏上尋找「究極湯頭」的旅程，走遍法國、長崎、"
-  },
-  {
-   "rank": 21,
-   "name": "四個畢業生 Reality Bites (1994)",
-   "genre": "喜劇",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video1/v4/de/cf/0c/decf0c5f-014f-1515-7217-668c69544f13/U5453_MLPA_RealityBites_1400x2100.jpg/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id858068581",
-   "summary": "班史提勒、薇諾娜瑞德、伊森霍克、潔妮安吉勞法羅與史提夫贊恩，主演這部激勵人心的歡樂喜劇小品，探討人生、愛情與追求金錢的工作，抽絲剝繭大學畢業後的人生現實，故事描述一個充滿抱負的電視製作助理莉萊娜（瑞德飾），與憤世嫉俗的室友薇琪（吉勞法羅飾）"
-  },
-  {
-   "rank": 22,
+   "rank": 23,
    "name": "Meet the Fockers",
    "genre": "喜劇",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video/0f/97/3c/mzi.dfvtckrs.jpg/115x170bb.png",
@@ -177,7 +185,7 @@
    "summary": "男護士 Greg Focker（Stiller 飾）的古板前中情局探員岳父（De Niro 飾）要求和他怪誕的父母（Streisand 和 Hoffman 飾）見面，家庭戰爭一觸即發。家庭關係變得錯綜複雜，是一部不容錯過的喜劇！"
   },
   {
-   "rank": 23,
+   "rank": 24,
    "name": "門當父不對之我才是老大",
    "genre": "喜劇",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video/v4/86/69/ff/8669ffa9-a11f-a37e-ff4a-e2cb1ba7f186/LittleFockers_GEN_1400x2100.jpg/115x170bb.png",
@@ -185,20 +193,12 @@
    "summary": "貴格發克（班史提勒）終於贏得前中情局探員岳父傑克柏恩（勞勃狄尼洛）的尊敬，但還有一項終極考驗等著他：貴格會證明他能勝任家族的下一任“教父”嗎？…或是信任圈圈會永遠破局？歐文威爾森、萊絲丹娜、泰瑞波羅、達斯汀霍夫曼，和芭芭拉史翠珊原班人馬上陣"
   },
   {
-   "rank": 24,
-   "name": "來自深淵：深沉靈魂的黎明",
-   "genre": "日本動漫",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video124/v4/33/14/bc/3314bce7-5cb9-1900-5407-d7d363a574e7/pr_source.lsr/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id1526087381",
-   "summary": "探窟家少女莉可為了找尋身為最偉大白笛探窟家的母親萊薩，與喪失記憶的機器人少年雷古深入世界上殘存的深淵大洞「阿比斯」，一路上遇到各種神祕生物與危險，甚至結伴了生骸娜娜奇同行。\n然而在深淵底層遇到了傳說中的白笛之一「黎明卿」及其女兒，卻莫名其妙"
-  },
-  {
    "rank": 25,
-   "name": "怪獸與鄧不利多的秘密",
-   "genre": "科幻與奇幻片",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/e0/c4/77/e0c47766-224f-3e95-830c-2f5301ebf7ba/FB3_SecretsOfDumbledore_2026_V_DD_KA_TT_2000x3000_300dpi_TW.jpg/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id1613754352",
-   "summary": "阿不思·鄧不利多教授 (裘德洛飾演) 知道法力強大的黑巫師蓋勒·葛林戴華德 (邁茲米克森飾演) 計畫佔領魔法世界。在無法獨力阻止的情況之下，他委託魔法動物學家紐特·斯卡曼德 (艾迪瑞德曼飾演) 帶領一隊強悍的巫師、女巫和一名勇敢的麻瓜烘焙師"
+   "name": "大賣空",
+   "genre": "劇情片",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video69/v4/5d/6b/73/5d6b7372-cb29-7c23-999a-d0b0f09c5dd0/BigShort_2016_DVD_TW_2000x3000.lsr/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id1063493353",
+   "summary": "根據真實故事改編，四名門外漢發現大型銀行、媒體及政府所不願面對的真相：全球性經濟崩盤。一項大膽的投資引領他們探索金融界的黑暗內幕，所有人、事、物都令人質疑。"
   }
  ]
 }

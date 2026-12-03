@@ -42,19 +42,19 @@
   },
   {
    "rank": 6,
-   "name": "不該 (with 張惠妹)",
-   "artist": "周杰倫",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/58/28/f4/5828f491-62ab-61b6-25b4-23838e4f1dcf/dj.sxbqzong.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/%E4%B8%8D%E8%A9%B2-with-%E5%BC%B5%E6%83%A0%E5%A6%B9/1118757859?i=1118757873",
-   "genre": "華語流行樂"
-  },
-  {
-   "rank": 7,
    "name": "Good Goodbye",
    "artist": "HWASA",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7c/bd/f4/7cbdf4a9-50e6-ec52-7e54-644c80e6b86d/cover_KM0023526_1.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/tw/album/good-goodbye/1843518967?i=1843518968",
    "genre": "韓國流行樂"
+  },
+  {
+   "rank": 7,
+   "name": "不該 (with 張惠妹)",
+   "artist": "周杰倫",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/58/28/f4/5828f491-62ab-61b6-25b4-23838e4f1dcf/dj.sxbqzong.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/%E4%B8%8D%E8%A9%B2-with-%E5%BC%B5%E6%83%A0%E5%A6%B9/1118757859?i=1118757873",
+   "genre": "華語流行樂"
   },
   {
    "rank": 8,
@@ -82,19 +82,19 @@
   },
   {
    "rank": 11,
-   "name": "Unspecial",
-   "artist": "TAEYEON",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/92/56/b1/9256b135-a929-bfc4-607a-b37dd3ea74cc/888735957604.png/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/unspecial/6835781570?i=6835781901",
-   "genre": "韓國流行樂"
-  },
-  {
-   "rank": 12,
    "name": "太陽與地球",
    "artist": "盧廣仲",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ee/85/8f/ee858f39-7c88-5390-4061-6f2de8c43279/4711508138732.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/tw/album/%E5%A4%AA%E9%99%BD%E8%88%87%E5%9C%B0%E7%90%83/1839368226?i=1839368232",
    "genre": "華語流行樂"
+  },
+  {
+   "rank": 12,
+   "name": "Unspecial",
+   "artist": "TAEYEON",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/92/56/b1/9256b135-a929-bfc4-607a-b37dd3ea74cc/888735957604.png/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/unspecial/6835781570?i=6835781901",
+   "genre": "韓國流行樂"
   },
   {
    "rank": 13,
@@ -122,14 +122,6 @@
   },
   {
    "rank": 16,
-   "name": "我不難過",
-   "artist": "孫燕姿",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/24/fc/1d/24fc1d3e-b37f-968f-3d21-880edc8f8d79/mzi.ybwydvjn.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/%E6%88%91%E4%B8%8D%E9%9B%A3%E9%81%8E/255920420?i=255921025",
-   "genre": "華語流行樂"
-  },
-  {
-   "rank": 17,
    "name": "K21 Cypher: 饒舌歌",
    "artist": "蛋堡, 國蛋, Miss Ko 葛仲珊, 李英宏, Leo王, 春艷, 李權哲, PUZZLEMAN, DJ MR. GIN, 陳嫺靜, 趙翊帆 & 方品融",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7f/a4/8b/7fa48b7f-a005-cb60-ef39-0b40c24db3b1/4712862000918.jpg/200x200bb.jpg",
@@ -137,19 +129,27 @@
    "genre": "音樂"
   },
   {
-   "rank": 18,
-   "name": "海嶼你",
-   "artist": "馬也_Crabbit & Cole先生",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/45/7d/82/457d82fa-8193-6c46-f01f-28d7adf4cd48/150006421.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/%E6%B5%B7%E5%B6%BC%E4%BD%A0/1692508526?i=1692508528",
+   "rank": 17,
+   "name": "我不難過",
+   "artist": "孫燕姿",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/24/fc/1d/24fc1d3e-b37f-968f-3d21-880edc8f8d79/mzi.ybwydvjn.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/%E6%88%91%E4%B8%8D%E9%9B%A3%E9%81%8E/255920420?i=255921025",
    "genre": "華語流行樂"
   },
   {
-   "rank": 19,
+   "rank": 18,
    "name": "給我一首歌的時間",
    "artist": "周杰倫",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/1b/63/9e/1b639e5b-f8ca-a6e1-8612-6396bc9ff0eb/4711448407424.jpg/100x134bb.jpg",
    "url": "https://music.apple.com/tw/album/%E7%B5%A6%E6%88%91%E4%B8%80%E9%A6%96%E6%AD%8C%E7%9A%84%E6%99%82%E9%96%93/1624000713?i=1624000715",
+   "genre": "華語流行樂"
+  },
+  {
+   "rank": 19,
+   "name": "海嶼你",
+   "artist": "馬也_Crabbit & Cole先生",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/45/7d/82/457d82fa-8193-6c46-f01f-28d7adf4cd48/150006421.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/%E6%B5%B7%E5%B6%BC%E4%BD%A0/1692508526?i=1692508528",
    "genre": "華語流行樂"
   },
   {
@@ -162,14 +162,6 @@
   },
   {
    "rank": 21,
-   "name": "告白氣球",
-   "artist": "周杰倫",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/58/28/f4/5828f491-62ab-61b6-25b4-23838e4f1dcf/dj.sxbqzong.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/%E5%91%8A%E7%99%BD%E6%B0%A3%E7%90%83/1118757859?i=1118757877",
-   "genre": "華語流行樂"
-  },
-  {
-   "rank": 22,
    "name": "愛情轉移",
    "artist": "陳奕迅",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/27/cb/d6/27cbd6b4-c991-cd95-49e3-b6019462ff97/00602517338845.rgb.jpg/100x91bb.jpg",
@@ -177,7 +169,7 @@
    "genre": "華語流行樂"
   },
   {
-   "rank": 23,
+   "rank": 22,
    "name": "Golden",
    "artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI & KPop Demon Hunters Cast",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e1/15/42/e1154273-8ecd-5702-e6e6-597f28001681/25UMGIM82363.rgb.jpg/200x200bb.jpg",
@@ -185,20 +177,28 @@
    "genre": "韓國流行樂"
   },
   {
-   "rank": 24,
-   "name": "Hong Kong (feat. 王菲季候風)",
-   "artist": "The Weeknd",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0b/b2/81/0bb281a4-14af-a403-4af4-c39aa3f0d872/ticket.kusbehtm.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/hong-kong-feat-%E7%8E%8B%E8%8F%B2%E5%AD%A3%E5%80%99%E9%A2%A8/6829122413?i=6829122414",
-   "genre": "R&B/靈魂樂"
+   "rank": 23,
+   "name": "告白氣球",
+   "artist": "周杰倫",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/58/28/f4/5828f491-62ab-61b6-25b4-23838e4f1dcf/dj.sxbqzong.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/%E5%91%8A%E7%99%BD%E6%B0%A3%E7%90%83/1118757859?i=1118757877",
+   "genre": "華語流行樂"
   },
   {
-   "rank": 25,
+   "rank": 24,
    "name": "hate that i made you love me",
    "artist": "Ariana Grande",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7e/e6/82/7ee682bd-1b17-6adc-be63-b5af1bdff369/26UMGIM51126.rgb.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/tw/album/hate-that-i-made-you-love-me/1895420989?i=6763656876",
    "genre": "流行樂"
+  },
+  {
+   "rank": 25,
+   "name": "Hong Kong (feat. 王菲季候風)",
+   "artist": "The Weeknd",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0b/b2/81/0bb281a4-14af-a403-4af4-c39aa3f0d872/ticket.kusbehtm.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/hong-kong-feat-%E7%8E%8B%E8%8F%B2%E5%AD%A3%E5%80%99%E9%A2%A8/6829122413?i=6829122414",
+   "genre": "R&B/靈魂樂"
   }
  ],
  "en": [
@@ -244,22 +244,6 @@
   },
   {
    "rank": 6,
-   "name": "Sleigh Ride",
-   "artist": "The Ronettes",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2e/92/5f/2e925fa4-6a4e-a15e-7cfc-bb3f13f053e1/mzi.ermvbetx.jpg/100x99bb.jpg",
-   "url": "https://music.apple.com/us/album/sleigh-ride/336036941?i=336037282",
-   "genre": "Music"
-  },
-  {
-   "rank": 7,
-   "name": "BbY WOW",
-   "artist": "KAROL G, Judeline & rusowsky",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2b/66/b2/2b66b26c-ab23-faa1-c4ee-06fa2cce8f76/26UM1IM00558.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/bby-wow/6796864741?i=6796864754",
-   "genre": "Music"
-  },
-  {
-   "rank": 8,
    "name": "Last Thing You Need",
    "artist": "Morgan Wallen",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/200x200bb.jpg",
@@ -267,15 +251,23 @@
    "genre": "Country"
   },
   {
-   "rank": 9,
-   "name": "Rockin' Around the Christmas Tree (Single)",
-   "artist": "Brenda Lee",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d4/ea/6b/d4ea6b89-f9ac-f476-270d-66931315bc4c/06UMGIM02727.rgb.jpg/100x99bb.jpg",
-   "url": "https://music.apple.com/us/album/rockin-around-the-christmas-tree-single/1444032014?i=1444032015",
-   "genre": "Holiday"
+   "rank": 7,
+   "name": "Sleigh Ride",
+   "artist": "The Ronettes",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2e/92/5f/2e925fa4-6a4e-a15e-7cfc-bb3f13f053e1/mzi.ermvbetx.jpg/100x99bb.jpg",
+   "url": "https://music.apple.com/us/album/sleigh-ride/336036941?i=336037282",
+   "genre": "Music"
   },
   {
-   "rank": 10,
+   "rank": 8,
+   "name": "BbY WOW",
+   "artist": "KAROL G, Judeline & rusowsky",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2b/66/b2/2b66b26c-ab23-faa1-c4ee-06fa2cce8f76/26UM1IM00558.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/bby-wow/6796864741?i=6796864754",
+   "genre": "Music"
+  },
+  {
+   "rank": 9,
    "name": "In A Minute",
    "artist": "Lil Baby",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/9f/c0/99/9fc09958-180d-e66a-bbf7-9462289435f6/22UM1IM13098.rgb.jpg/200x200bb.jpg",
@@ -283,12 +275,20 @@
    "genre": "Hip-Hop/Rap"
   },
   {
-   "rank": 11,
-   "name": "Last Christmas (Single Version)",
-   "artist": "Wham!",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/last-christmas-single-version/202117886?i=202117984",
+   "rank": 10,
+   "name": "Rockin' Around the Christmas Tree (Single)",
+   "artist": "Brenda Lee",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d4/ea/6b/d4ea6b89-f9ac-f476-270d-66931315bc4c/06UMGIM02727.rgb.jpg/100x99bb.jpg",
+   "url": "https://music.apple.com/us/album/rockin-around-the-christmas-tree-single/1444032014?i=1444032015",
    "genre": "Holiday"
+  },
+  {
+   "rank": 11,
+   "name": "Freestyle",
+   "artist": "Lil Baby",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/93/e7/aa/93e7aa59-da8b-15bc-2992-5803f70fe8fa/17UM1IM55478.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/freestyle/1440928174?i=1440929293",
+   "genre": "Hip-Hop/Rap"
   },
   {
    "rank": 12,
@@ -300,19 +300,19 @@
   },
   {
    "rank": 13,
-   "name": "Freestyle",
-   "artist": "Lil Baby",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/93/e7/aa/93e7aa59-da8b-15bc-2992-5803f70fe8fa/17UM1IM55478.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/freestyle/1440928174?i=1440929293",
-   "genre": "Hip-Hop/Rap"
-  },
-  {
-   "rank": 14,
    "name": "Been By Now",
    "artist": "Morgan Wallen",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9f/8d/52/9f8d52a0-b6d9-d038-327b-4fe58bedce67/26UMGIM94572.rgb.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/us/album/been-by-now/6792676858?i=6792676860",
    "genre": "Country"
+  },
+  {
+   "rank": 14,
+   "name": "Last Christmas (Single Version)",
+   "artist": "Wham!",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/last-christmas-single-version/202117886?i=202117984",
+   "genre": "Holiday"
   },
   {
    "rank": 15,
@@ -332,6 +332,14 @@
   },
   {
    "rank": 17,
+   "name": "WAIT FOR U (feat. Drake & Tems)",
+   "artist": "Future",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/65/f2/06/65f2067b-a8ea-239c-c219-8e0f0282dcea/196589073693.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/wait-for-u-feat-drake-tems/1621119097?i=1621119447",
+   "genre": "Hip-Hop/Rap"
+  },
+  {
+   "rank": 18,
    "name": "Housewife",
    "artist": "Tate McRae",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/69/64/e4/6964e483-c02c-e389-14f4-c426e8c65f2c/196874840146.jpg/200x200bb.jpg",
@@ -339,20 +347,12 @@
    "genre": "Pop"
   },
   {
-   "rank": 18,
+   "rank": 19,
    "name": "The Christmas Song (Merry Christmas to You)",
    "artist": "Nat \"King\" Cole",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0f/19/eb/0f19eb0e-1d72-9b00-6e3b-4a8a6fca817d/18UMGIM52342.rgb.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/us/album/the-christmas-song-merry-christmas-to-you/1435551048?i=1435551062",
    "genre": "Holiday"
-  },
-  {
-   "rank": 19,
-   "name": "WAIT FOR U (feat. Drake & Tems)",
-   "artist": "Future",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/65/f2/06/65f2067b-a8ea-239c-c219-8e0f0282dcea/196589073693.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/wait-for-u-feat-drake-tems/1621119097?i=1621119447",
-   "genre": "Hip-Hop/Rap"
   },
   {
    "rank": 20,
@@ -388,19 +388,19 @@
   },
   {
    "rank": 24,
-   "name": "Let It Snow! Let It Snow! Let It Snow!",
-   "artist": "Dean Martin",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/87/ee/3a/87ee3ae8-dc96-e287-6f1e-2332d4ae4c1d/13UAEIM07388.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/let-it-snow-let-it-snow-let-it-snow/1440830105?i=1440830243",
-   "genre": "Music"
-  },
-  {
-   "rank": 25,
    "name": "Solar Eclipse",
    "artist": "Drake & Don Toliver",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bb/45/62/bb4562a3-45a2-539c-b557-a18ea060a476/26UMGIM63616.rgb.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/us/album/solar-eclipse/6818209777?i=6818209989",
    "genre": "R&B/Soul"
+  },
+  {
+   "rank": 25,
+   "name": "Let It Snow! Let It Snow! Let It Snow!",
+   "artist": "Dean Martin",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/87/ee/3a/87ee3ae8-dc96-e287-6f1e-2332d4ae4c1d/13UAEIM07388.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/let-it-snow-let-it-snow-let-it-snow/1440830105?i=1440830243",
+   "genre": "Music"
   }
  ]
 }

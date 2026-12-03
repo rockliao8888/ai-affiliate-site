@@ -240,6 +240,7 @@ def main():
     save_json(os.path.join(LATEST, "social.json"), {"date": now_tw().strftime("%Y-%m-%d"), "posts": sposts})
     pages = {
         "share.html": R.share_page(ctx, sposts),
+        "support.html": R.support_page(ctx),
         "index.html": R.home_page(ctx, d, brief, posts),
         "stocks.html": R.stocks_page(ctx, d, brief),
         "etf.html": R.etf_page(ctx, d, brief),

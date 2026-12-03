@@ -10,7 +10,7 @@ from util import tv_movie_url
 NAV = [("index.html", "首頁"), ("trends.html", "熱門話題"), ("stocks.html", "潛力觀察股"), ("etf.html", "ETF 折溢價"),
        ("fx.html", "匯率"), ("music.html", "音樂榜"), ("books.html", "暢銷書"),
        ("movies.html", "電影榜"), ("top10.html", "10大熱門"), ("popular.html", "美食運動旅遊"), ("rankings.html", "人氣排行"), ("deals.html", "優惠活動"), ("apps.html", "App/Podcast"),
-       ("health.html", "健康小百科"), ("blog/index.html", "專欄")]
+       ("health.html", "健康小百科"), ("blog/index.html", "專欄"), ("support.html", "支持本站")]
 
 CSS = """
 :root{--bg:#f6f7fb;--card:#fff;--ink:#1d2433;--mute:#667085;--line:#e6e8ef;--brand:#0f766e;--brand2:#e0f2f1;--up:#d92d20;--down:#039855;--warn:#fff7e6}
@@ -171,17 +171,67 @@ TICKER_CSS = (".tick{background:#b91c1c;color:#fff;font-size:15px;overflow:hidde
               "@media (prefers-reduced-motion:reduce){.tick .vw{overflow-x:auto}.tick .tr{animation:none}.tick .tr>span+span{display:none}.tick b{animation:none}}")
 
 
-def news_ticker(ctx):
-    """全站跑馬燈：近期國內外新聞（維基百科新聞動態＋行政院新聞），滑鼠移上去會暫停，點擊前往原出處。"""
-    items = (getattr(ctx, "news", None) or {}).get("items", [])
+def prod_img(p):
+    """商品圖網址：https 圖片，或 articles/images/ 裡的檔名（網站上的 /images/）。"""
+    img = (p.get("img") or "").strip()
+    if img and not img.startswith(("https://", "http://")):
+        img = "/images/" + img.lstrip("/").replace("images/", "", 1)
+    return img
+
+
+def promo_ticker(ctx):
+    """全站跑馬燈：聯盟推廣商品（標示贊助），滑鼠移上去會暫停，點擊前往商品頁。"""
+    items = list(getattr(ctx, "products", []) or [])
     if not items:
         return ""
-    links = "".join('<a href="%s" target="_blank" rel="noopener">%s<small>%s</small></a>' % (e(x["u"]), e(x["t"]), e(x["src"])) for x in items)
-    dur = max(40, sum(len(x["t"]) for x in items) // 3)  # 文字越多跑越久，維持易讀速度
-    # 內容放兩份、移動一半長度後無縫接回開頭；第二份只是視覺上的延續，對螢幕閱讀器隱藏
-    return ('<style>%s</style><div class="tick" role="region" aria-label="即時新聞"><div class="wrap"><b>🔴 即時新聞</b>'
+    links = "".join('<a href="%s" target="_blank" rel="sponsored nofollow noopener">%s%s%s</a>' % (
+        e(x["url"]), ('<img src="%s" alt="" loading="lazy">' % e(prod_img(x))) if prod_img(x) else "🛒 ", e(x["name"]),
+        ("<small>%s</small>" % e(x["price"])) if x.get("price") else "") for x in items)
+    dur = max(40, sum(len(x["name"]) for x in items) // 2)
+    return ('<style>%s.tick.promo{background:#0f766e}.tick.promo b{color:#0f766e}.tick.promo img{width:24px;height:24px;border-radius:6px;object-fit:cover;background:#fff;margin-right:6px;vertical-align:-6px}</style>'
+            '<div class="tick promo" role="region" aria-label="贊助推薦商品"><div class="wrap"><b>🛍️ 贊助推薦</b>'
             '<div class="vw"><div class="tr" style="--dur:%ds"><span>%s</span><span aria-hidden="true">%s</span></div></div></div></div>'
             % (TICKER_CSS, dur, links, links.replace('<a ', '<a tabindex="-1" ')))
+
+
+def news_block(ctx, n=12):
+    """首頁即時新聞區塊（原跑馬燈內容）：維基百科新聞動態＋行政院新聞，點擊前往原出處。"""
+    nw = getattr(ctx, "news", None) or {}
+    items = nw.get("items", [])[:n]
+    if not items:
+        return ""
+    li = "".join('<li><a href="%s" target="_blank" rel="noopener">%s</a> <span class="tag">%s</span></li>' % (e(x["u"]), e(x["t"]), e(x["src"]))
+                 for x in items)
+    return ('<section class="card newsb"><h2>🔴 即時新聞 <span class="mini">更新：%s</span></h2><ul>%s</ul>'
+            '<p class="mini">來源：<a href="https://zh.wikipedia.org/wiki/Portal:%%E6%%96%%B0%%E8%%81%%9E%%E5%%8B%%95%%E6%%85%%8B" target="_blank" rel="noopener">維基百科新聞動態</a>'
+            '（CC BY-SA 4.0）、<a href="https://www.ey.gov.tw/Page/6485009ABEC1CB9C" target="_blank" rel="noopener">行政院新聞</a>；點標題前往原出處。</p></section>'
+            % (e(nw.get("updated", "")), li))
+
+
+def support_cards(ctx, limit=None):
+    items = list(getattr(ctx, "products", []) or [])[:limit]
+    return "".join(
+        '<a class="card spc" href="%s" target="_blank" rel="sponsored nofollow noopener">%s<span class="tag">贊助</span><h3>%s</h3>%s<p>%s</p><span class="btn">%s →</span></a>'
+        % (e(x["url"]), ('<span class="spi"><img src="%s" alt="%s" loading="lazy"></span>' % (e(prod_img(x)), e(x["name"]))) if prod_img(x) else '<span class="spi none">🛒</span>',
+           e(x["name"]), ('<b class="price">%s</b>' % e(x["price"])) if x.get("price") else "", e(x.get("desc", "")), e(x.get("cta", "看看")))
+        for x in items)
+
+
+SUPPORT_CSS = (".spg{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px}.spc{display:flex;flex-direction:column;gap:6px;color:var(--ink)}"
+               ".spc:hover{text-decoration:none;border-color:var(--brand)}.spc h3{margin:0;font-size:15px;line-height:1.4}.spc p{margin:0;font-size:13px;color:var(--mute);flex:1}"
+               ".spc .tag{align-self:flex-start}.spc .btn{align-self:flex-start}.spi{display:block;aspect-ratio:1;background:#fff;border-radius:10px;overflow:hidden}"
+               ".spi img{width:100%;height:100%;object-fit:contain}.spi.none{display:flex;align-items:center;justify-content:center;font-size:48px;background:var(--brand2)}"
+               ".spc .price{color:#c2410c;font-size:15px}.newsb ul{margin:6px 0 8px;padding-left:20px;columns:2;column-gap:28px}.newsb li{break-inside:avoid;margin:0 0 6px;font-size:15px}"
+               ".newsb h2,.sup h2{font-size:19px;margin:0 0 4px}@media(max-width:720px){.newsb ul{columns:1}}")
+
+
+def support_page(ctx):
+    cards = support_cards(ctx)
+    body = ('<style>%s</style><h1>支持本站・營運商品</h1><p class="sub">本站免費提供每日排行與資訊；以下商品皆為聯盟行銷推廣連結，'
+            '透過連結購買，本站可獲得少量分潤用於營運，<b>不會增加您的購買價格</b>。商品價格、庫存與售後服務以各購物平台頁面為準。</p>'
+            '<div class="spg">%s</div><p class="note">商品圖片為聯盟平台提供的推廣素材或本站自行拍攝；本站不經手交易、不收集您的購買資料。</p>'
+            % (SUPPORT_CSS, cards or '<p class="mini">商品整理中。</p>'))
+    return page(ctx, "support.html", "支持本站・營運商品｜好物推薦", body, "本站精選好物推薦，透過聯盟連結購買可支持網站營運，不增加您的購買價格")
 
 
 def page(ctx, path, title, body, desc="", side="", top=""):
@@ -232,7 +282,7 @@ def page(ctx, path, title, body, desc="", side="", top=""):
         "lang": site.get("lang", "zh-Hant"), "t": e(full_title), "d": e(desc or site["tagline"]),
         "c": e(canonical), "pre": pre, "he": head_extra, "name": e(site["name"]), "tag": e(site["tagline"]), "brand": e(brand),
         "en_logo": (' <small style="font-weight:700;color:var(--mute)">%s</small>' % e(site["brand_en"])) if site.get("brand_en") else "",
-        "nav": nav, "content": content, "top": top, "tick": news_ticker(ctx), "tl": "<style>%s</style>%s" % (TRANSLATE_CSS, TRANSLATE_JS), "now": ctx.now.strftime("%Y-%m-%d %H:%M"), "visits": visits_badge(ctx.visits),
+        "nav": nav, "content": content, "top": top, "tick": promo_ticker(ctx), "tl": "<style>%s</style>%s" % (TRANSLATE_CSS, TRANSLATE_JS), "now": ctx.now.strftime("%Y-%m-%d %H:%M"), "visits": visits_badge(ctx.visits),
     }
 
 
@@ -1073,7 +1123,10 @@ def home_page(ctx, d, brief, posts):
     body = ('<div class="portal">'
             '%s%s'
             '<div class="panel"><div class="ptabs">%s</div><div class="pgrid">%s</div></div>%s</div><script>%s</script>'
-            % (search_bar() + chips, _shortcuts(ctx), "".join('<a href="%s"%s>%s</a>' % (h, ' class="on"' if h == "index.html" else "", x) for h, x in tabs),
+            % (search_bar() + chips + '<style>%s</style>' % SUPPORT_CSS + news_block(ctx) + (
+                ('<section class="card sup"><h2>💚 支持本站・營運商品 <a class="mini" href="support.html">看全部 →</a></h2>'
+                 '<p class="mini">透過以下聯盟連結購買，本站可獲得少量分潤，不會增加您的價格。</p><div class="spg">%s</div></section>'
+                 % support_cards(ctx, 4)) if getattr(ctx, "products", None) else ""), _shortcuts(ctx), "".join('<a href="%s"%s>%s</a>' % (h, ' class="on"' if h == "index.html" else "", x) for h, x in tabs),
                "".join(tiles), ad_slot(ctx), WX_JS + SEARCH_BAR_JS))
     return page(ctx, "index.html", ctx.site["name"], body, ctx.site.get("seo_description") or ctx.site["tagline"], top=top).replace('<main class="wrap">', '<main class="wrap portal">', 1)
 

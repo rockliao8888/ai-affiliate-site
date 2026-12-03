@@ -181,7 +181,7 @@ def prod_img(p):
 
 def promo_ticker(ctx):
     """全站跑馬燈：聯盟推廣商品（標示贊助），滑鼠移上去會暫停，點擊前往商品頁。"""
-    items = list(getattr(ctx, "products", []) or [])
+    items = list(getattr(ctx, "products", []) or [])[:16]  # 跑馬燈最多 16 個，避免太長
     if not items:
         return ""
     links = "".join('<a href="%s" target="_blank" rel="sponsored nofollow noopener">%s%s%s</a>' % (

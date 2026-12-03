@@ -24,6 +24,7 @@ import fetchers  # noqa: E402
 import render as R  # noqa: E402
 import social  # noqa: E402
 import social_posts  # noqa: E402
+import shopee_aff  # noqa: E402
 from util import DATA_DIR, PUBLIC_DIR, config, load_json, now_tw, save_json, write_text  # noqa: E402
 
 LATEST = os.path.join(DATA_DIR, "latest")
@@ -213,7 +214,9 @@ def main():
     args = ap.parse_args()
 
     site = config("site.json")
-    products = config("affiliates.json").get("products", [])
+    # 手動填的聯盟商品＋蝦皮聯盟 Open API 每天自動抓的商品（有設定金鑰才會抓）
+    products = config("affiliates.json").get("products", []) + (shopee_aff.fetch() if not args.no_fetch else
+                                                                 (load_json(shopee_aff.CACHE) or {}).get("products", []))
     d = gather(not args.no_fetch)
     if site.get("ai_market_brief", True):
         brief = get_brief(site, d) if (d.get("stocks") or d.get("etf")) else None

@@ -19,19 +19,19 @@
   },
   {
    "rank": 3,
-   "name": "Pride and Prejudice",
-   "artist": "Jane Austen",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/c2/d3/13/c2d3135e-89c9-d032-12e3-46be81d32f50/BKS-WW-ABC-Pride_and_Prejudice-Jane_Austen.png/100x156bb.png",
-   "url": "https://books.apple.com/tw/book/pride-and-prejudice/id395534643",
+   "name": "阿Q正傳",
+   "artist": "魯迅",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/57/0a/77/570a7728-5b12-23be-53f3-f777f13181c2/coverArt.0d4fbd.jpg/100x148bb.png",
+   "url": "https://books.apple.com/tw/book/%E9%98%BFq%E6%AD%A3%E5%82%B3/id887371775",
    "genre": "小說與文學"
   },
   {
    "rank": 4,
-   "name": "唐诗三百首",
-   "artist": "蘅塘退士",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/e4/f2/36/e4f23662-a9a1-41fd-e7cc-d3a71f9164b2/coverArt.25e98f.jpg/100x148bb.png",
-   "url": "https://books.apple.com/tw/book/%E5%94%90%E8%AF%97%E4%B8%89%E7%99%BE%E9%A6%96/id891299235",
-   "genre": "詩歌"
+   "name": "道德經",
+   "artist": "老子",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/e2/a1/98/e2a1986f-e6b3-80d6-d032-1565e6a57849/coverArt.aa427f.jpg/100x148bb.png",
+   "url": "https://books.apple.com/tw/book/%E9%81%93%E5%BE%B7%E7%B6%93/id880958138",
+   "genre": "哲學"
   },
   {
    "rank": 5,
@@ -43,26 +43,26 @@
   },
   {
    "rank": 6,
-   "name": "道德經",
-   "artist": "老子",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/e2/a1/98/e2a1986f-e6b3-80d6-d032-1565e6a57849/coverArt.aa427f.jpg/100x148bb.png",
-   "url": "https://books.apple.com/tw/book/%E9%81%93%E5%BE%B7%E7%B6%93/id880958138",
-   "genre": "哲學"
+   "name": "Pride and Prejudice",
+   "artist": "Jane Austen",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/c2/d3/13/c2d3135e-89c9-d032-12e3-46be81d32f50/BKS-WW-ABC-Pride_and_Prejudice-Jane_Austen.png/100x156bb.png",
+   "url": "https://books.apple.com/tw/book/pride-and-prejudice/id395534643",
+   "genre": "小說與文學"
   },
   {
    "rank": 7,
-   "name": "易經",
-   "artist": "無名氏",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/d7/6c/69/d76c69bb-0cd1-da61-b60f-72b584c1e272/coverArt.bcbc69.jpg/100x148bb.png",
-   "url": "https://books.apple.com/tw/book/%E6%98%93%E7%B6%93/id883132621",
-   "genre": "宗教與靈修"
+   "name": "唐诗三百首",
+   "artist": "蘅塘退士",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/e4/f2/36/e4f23662-a9a1-41fd-e7cc-d3a71f9164b2/coverArt.25e98f.jpg/100x148bb.png",
+   "url": "https://books.apple.com/tw/book/%E5%94%90%E8%AF%97%E4%B8%89%E7%99%BE%E9%A6%96/id891299235",
+   "genre": "詩歌"
   },
   {
    "rank": 8,
-   "name": "阿Q正傳",
-   "artist": "魯迅",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/57/0a/77/570a7728-5b12-23be-53f3-f777f13181c2/coverArt.0d4fbd.jpg/100x148bb.png",
-   "url": "https://books.apple.com/tw/book/%E9%98%BFq%E6%AD%A3%E5%82%B3/id887371775",
+   "name": "世說新語",
+   "artist": "劉義慶",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/70/2a/47/702a47c7-6946-489a-4821-9950d2d99c53/coverArt.459199.jpg/100x148bb.png",
+   "url": "https://books.apple.com/tw/book/%E4%B8%96%E8%AA%AA%E6%96%B0%E8%AA%9E/id881459397",
    "genre": "小說與文學"
   },
   {
@@ -75,14 +75,22 @@
   },
   {
    "rank": 10,
-   "name": "世說新語",
-   "artist": "劉義慶",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/70/2a/47/702a47c7-6946-489a-4821-9950d2d99c53/coverArt.459199.jpg/100x148bb.png",
-   "url": "https://books.apple.com/tw/book/%E4%B8%96%E8%AA%AA%E6%96%B0%E8%AA%9E/id881459397",
-   "genre": "小說與文學"
+   "name": "易經",
+   "artist": "無名氏",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/d7/6c/69/d76c69bb-0cd1-da61-b60f-72b584c1e272/coverArt.bcbc69.jpg/100x148bb.png",
+   "url": "https://books.apple.com/tw/book/%E6%98%93%E7%B6%93/id883132621",
+   "genre": "宗教與靈修"
   },
   {
    "rank": 11,
+   "name": "iPhone 使用手冊",
+   "artist": "Apple Inc.",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/69/69/2f/69692fd0-5e1f-1e4f-b2b0-08e5fc06066d/ePubCover_iPhone.png/100x145bb.png",
+   "url": "https://books.apple.com/tw/book/iphone-%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8A/id6443225645",
+   "genre": "電腦"
+  },
+  {
+   "rank": 12,
    "name": "鬼谷子",
    "artist": "王诩",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/2c/71/df/2c71df58-9d0c-7f28-d22c-1eeffb257a48/coverArt.1c95fb.jpg/100x148bb.png",
@@ -90,7 +98,7 @@
    "genre": "哲學"
   },
   {
-   "rank": 12,
+   "rank": 13,
    "name": "金剛般若波羅蜜經",
    "artist": "黃崑山",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/c1/8e/ba/c18eba65-145b-4316-9767-9f26b8ddf0a3/coverArt.73b48e.jpg/100x148bb.png",
@@ -98,7 +106,15 @@
    "genre": "佛教"
   },
   {
-   "rank": 13,
+   "rank": 14,
+   "name": "Poems",
+   "artist": "Emily Dickinson",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/ce/e5/bf/cee5bf49-65db-89a4-00ba-37b4139a8cd1/coverArt.6e26e7.jpg/100x148bb.png",
+   "url": "https://books.apple.com/tw/book/poems/id395539873",
+   "genre": "詩歌"
+  },
+  {
+   "rank": 15,
    "name": "論語",
    "artist": "孔子",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/dc/b2/db/dcb2dbee-ad4b-0e16-5bcc-26e1d3ec7ca3/coverArt.0c0b73.jpg/100x148bb.png",
@@ -106,7 +122,15 @@
    "genre": "哲學"
   },
   {
-   "rank": 14,
+   "rank": 16,
+   "name": "Everyman's Land",
+   "artist": "Charles Norris Williamson",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/56/ac/b4/56acb45e-044d-4ed2-d2aa-7e082d1527d0/coverArt.8353fc.jpg/100x148bb.png",
+   "url": "https://books.apple.com/tw/book/everymans-land/id511100271",
+   "genre": "短篇故事"
+  },
+  {
+   "rank": 17,
    "name": "A Little Princess",
    "artist": "法蘭西絲·愛麗莎·霍森·柏納特",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/ef/91/84/ef9184d5-1ad5-d71c-f289-5961f1e2efa8/ABC_A_Little_Princess.jpg/100x156bb.png",
@@ -114,7 +138,15 @@
    "genre": "兒童歷史創作"
   },
   {
-   "rank": 15,
+   "rank": 18,
+   "name": "浮生六記",
+   "artist": "沈複",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/3c/30/33/3c30337b-a526-2720-9af8-ecf5abd1b324/coverArt.b2cff3.jpg/100x148bb.png",
+   "url": "https://books.apple.com/tw/book/%E6%B5%AE%E7%94%9F%E5%85%AD%E8%A8%98/id893541388",
+   "genre": "小說與文學"
+  },
+  {
+   "rank": 19,
    "name": "傷寒論",
    "artist": "張仲景",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/4d/e4/58/4de4588b-976d-acc5-5096-94909323a18b/coverArt.e07ac6.jpg/100x148bb.png",
@@ -122,7 +154,7 @@
    "genre": "醫藥"
   },
   {
-   "rank": 16,
+   "rank": 20,
    "name": "The Odyssey",
    "artist": "Homer",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication123/v4/10/a6/22/10a62236-2663-bfcb-e3f6-72fceaabc482/PD_The_Odyssey-Adj.jpg/100x156bb.png",
@@ -130,68 +162,36 @@
    "genre": "詩歌"
   },
   {
-   "rank": 17,
-   "name": "詩經",
-   "artist": "無名氏",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/e6/b5/9a/e6b59a36-3efa-0e14-e20c-48e23195b601/coverArt.9d709b.jpg/100x148bb.png",
-   "url": "https://books.apple.com/tw/book/%E8%A9%A9%E7%B6%93/id883570175",
-   "genre": "詩歌"
-  },
-  {
-   "rank": 18,
-   "name": "E. O. Wilson’s Life on Earth Unit 1",
-   "artist": "Edward O. Wilson, Morgan Ryan & Gaël McGill",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication/v4/5d/d1/69/5dd16929-d60c-d054-639a-e81305492057/LOE_Unit1_Cover.jpg/100x131bb.png",
-   "url": "https://books.apple.com/tw/book/e-o-wilsons-life-on-earth-unit-1/id888117973",
-   "genre": "生命科學"
-  },
-  {
-   "rank": 19,
-   "name": "黄帝宅經",
-   "artist": "無名氏",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/74/33/a2/7433a248-7181-04d2-ece0-be88d377be22/coverArt.2527b8.jpg/100x148bb.png",
-   "url": "https://books.apple.com/tw/book/%E9%BB%84%E5%B8%9D%E5%AE%85%E7%B6%93/id891302809",
-   "genre": "靈修"
-  },
-  {
-   "rank": 20,
-   "name": "朝花夕拾",
-   "artist": "魯迅",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication6/v4/08/1f/ed/081fed3b-a24f-7b88-c24d-cfc1954c5f0d/50194.jpg/100x154bb.png",
-   "url": "https://books.apple.com/tw/book/%E6%9C%9D%E8%8A%B1%E5%A4%95%E6%8B%BE/id895765238",
-   "genre": "傳記與回憶錄"
-  },
-  {
    "rank": 21,
-   "name": "Little Women",
-   "artist": "Louisa May Alcott",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication123/v4/49/fa/eb/49faebf7-204a-8c61-af4d-1c00f2145330/PD_Little_Women-Adj.jpg/100x156bb.png",
-   "url": "https://books.apple.com/tw/book/little-women/id392614050",
-   "genre": "古典名著"
+   "name": "Aesop's Fables",
+   "artist": "伊索",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/71/6b/4a/716b4ab1-e4cf-9211-8401-70b62e2c01a4/coverArt.532f6c.jpg/100x148bb.png",
+   "url": "https://books.apple.com/tw/book/aesops-fables/id498471619",
+   "genre": "童話、神話與寓言（青少年）"
   },
   {
    "rank": 22,
-   "name": "彷徨",
-   "artist": "魯迅",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication6/v4/2d/4c/14/2d4c146f-f4e5-efc7-8870-b454b1344ea0/50207.jpg/100x154bb.png",
-   "url": "https://books.apple.com/tw/book/%E5%BD%B7%E5%BE%A8/id895767179",
+   "name": "The Picture of Dorian Gray",
+   "artist": "奥斯卡·王爾德",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication4/v4/67/10/62/671062c8-dc7c-5a19-2df5-771c35f4bfec/cover.png/100x150bb.png",
+   "url": "https://books.apple.com/tw/book/the-picture-of-dorian-gray/id395687963",
    "genre": "小說與文學"
   },
   {
    "rank": 23,
-   "name": "伤寒论",
-   "artist": "张仲景",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication3/v4/a1/b7/15/a1b71579-45b6-1dbe-50e3-a610404842a6/50105.jpg/100x154bb.png",
-   "url": "https://books.apple.com/tw/book/%E4%BC%A4%E5%AF%92%E8%AE%BA/id895036873",
-   "genre": "醫藥"
+   "name": "Mac 版 Keynote 使用手冊",
+   "artist": "Apple Inc.",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication115/v4/b5/26/aa/b526aad1-28d7-93b6-6c46-c8e0fa41d994/ePubCover_Keynote_Mac.png/100x145bb.png",
+   "url": "https://books.apple.com/tw/book/mac-%E7%89%88-keynote-%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8A/id1458659823",
+   "genre": "電腦"
   },
   {
    "rank": 24,
-   "name": "鏡花緣",
-   "artist": "李汝珍",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/9a/86/a6/9a86a6dc-126c-a210-55a6-a1e37dfcb5d4/coverArt.2bd37e.jpg/100x148bb.png",
-   "url": "https://books.apple.com/tw/book/%E9%8F%A1%E8%8A%B1%E7%B7%A3/id881464228",
-   "genre": "文學小說"
+   "name": "A Grammar of the English Tongue",
+   "artist": "Samuel Johnson",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/90/32/d2/9032d236-66bf-8358-6d4f-eebe6ae09982/coverArt.9044af.jpg/100x148bb.png",
+   "url": "https://books.apple.com/tw/book/a-grammar-of-the-english-tongue/id510923246",
+   "genre": "外語"
   }
  ]
 }

@@ -1088,7 +1088,7 @@
     {
      "name": "英雄聯盟",
      "q": "",
-     "views": 47011,
+     "views": 48273,
      "wiki": "https://en.wikipedia.org/wiki/League_of_Legends",
      "rank": 10
     }
@@ -1324,6 +1324,552 @@
      "q": "月夜愁",
      "views": 377,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E6%9C%88%E5%A4%9C%E6%84%81",
+     "rank": 10
+    }
+   ]
+  },
+  {
+   "key": "anisong_tw",
+   "title": "國內熱門動漫主題曲排行",
+   "icon": "🎵",
+   "project": "zh",
+   "items": [
+    {
+     "name": "殘酷天使的行動綱領（新世紀福音戰士）",
+     "q": "残酷な天使のテーゼ",
+     "views": 1430,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E6%AE%8B%E9%85%B7%E5%A4%A9%E4%BD%BF%E7%9A%84%E8%A1%8C%E5%8A%A8%E7%BA%B2%E9%A2%86",
+     "rank": 1
+    },
+    {
+     "name": "偶像（YOASOBI／我推的孩子）",
+     "q": "アイドル YOASOBI",
+     "views": 778,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E5%81%B6%E5%83%8F_%28YOASOBI%E6%AD%8C%E6%9B%B2%29",
+     "rank": 2
+    },
+    {
+     "name": "紅蓮華（LiSA／鬼滅之刃）",
+     "q": "紅蓮華 LiSA",
+     "views": 698,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E7%B4%85%E8%93%AE%E8%8F%AF",
+     "rank": 3
+    },
+    {
+     "name": "紅蓮的弓矢（Linked Horizon／進擊的巨人）",
+     "q": "紅蓮の弓矢 Linked Horizon",
+     "views": 346,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E7%BA%A2%E8%8E%B2%E7%9A%84%E5%BC%93%E7%9F%A2",
+     "rank": 4
+    },
+    {
+     "name": "Bling-Bang-Bang-Born（Creepy Nuts／肌肉魔法使）",
+     "q": "Bling-Bang-Bang-Born Creepy Nuts",
+     "views": 340,
+     "wiki": "https://zh.wikipedia.org/zh-tw/Bling-Bang-Bang-Born",
+     "rank": 5
+    },
+    {
+     "name": "勇者（YOASOBI／葬送的芙莉蓮）",
+     "q": "勇者 YOASOBI",
+     "views": 301,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E5%8B%87%E8%80%85_%28YOASOBI%E6%AD%8C%E6%9B%B2%29",
+     "rank": 6
+    },
+    {
+     "name": "unravel（凜冽時雨／東京喰種）",
+     "q": "unravel TK from 凛として時雨",
+     "views": 249,
+     "wiki": "https://zh.wikipedia.org/zh-tw/Unravel",
+     "rank": 7
+    },
+    {
+     "name": "炎（LiSA／鬼滅之刃 無限列車篇）",
+     "q": "炎 LiSA",
+     "views": 216,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E7%82%8E_%28LiSA%E5%96%AE%E6%9B%B2%29",
+     "rank": 8
+    },
+    {
+     "name": "廻廻奇譚（Eve／咒術迴戰）",
+     "q": "廻廻奇譚 Eve",
+     "views": 130,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E8%BF%B4%E8%BF%B4%E5%A5%87%E8%AD%9A",
+     "rank": 9
+    },
+    {
+     "name": "SPECIALZ（King Gnu／咒術迴戰）",
+     "q": "SPECIALZ King Gnu",
+     "views": 125,
+     "wiki": "https://zh.wikipedia.org/zh-tw/SPECIALZ",
+     "rank": 10
+    }
+   ]
+  },
+  {
+   "key": "anisong_world",
+   "title": "國外熱門動漫主題曲排行",
+   "icon": "🎶",
+   "project": "en",
+   "items": [
+    {
+     "name": "殘酷天使的行動綱領（新世紀福音戰士）",
+     "q": "A Cruel Angel's Thesis",
+     "views": 4701,
+     "wiki": "https://en.wikipedia.org/wiki/A_Cruel_Angel%27s_Thesis",
+     "rank": 1
+    },
+    {
+     "name": "偶像（YOASOBI／我推的孩子）",
+     "q": "Idol YOASOBI",
+     "views": 2492,
+     "wiki": "https://en.wikipedia.org/wiki/Idol_%28Yoasobi_song%29",
+     "rank": 2
+    },
+    {
+     "name": "Bling-Bang-Bang-Born（肌肉魔法使）",
+     "q": "Bling-Bang-Bang-Born Creepy Nuts",
+     "views": 2158,
+     "wiki": "https://en.wikipedia.org/wiki/Bling-Bang-Bang-Born",
+     "rank": 3
+    },
+    {
+     "name": "Blue Bird（生物股長／火影忍者疾風傳）",
+     "q": "Blue Bird Ikimonogakari",
+     "views": 1783,
+     "wiki": "https://en.wikipedia.org/wiki/Blue_Bird_%28Ikimonogakari_song%29",
+     "rank": 4
+    },
+    {
+     "name": "獻出心臟（Linked Horizon／進擊的巨人）",
+     "q": "Shinzou wo Sasageyo Linked Horizon",
+     "views": 1698,
+     "wiki": "https://en.wikipedia.org/wiki/Shinz%C5%8D_wo_Sasageyo%21",
+     "rank": 5
+    },
+    {
+     "name": "紅蓮華（LiSA／鬼滅之刃）",
+     "q": "紅蓮華 LiSA",
+     "views": 1544,
+     "wiki": "https://en.wikipedia.org/wiki/Gurenge",
+     "rank": 6
+    },
+    {
+     "name": "CHA-LA HEAD-CHA-LA（七龍珠Z）",
+     "q": "CHA-LA HEAD-CHA-LA",
+     "views": 1514,
+     "wiki": "https://en.wikipedia.org/wiki/Cha-La_Head-Cha-La",
+     "rank": 7
+    },
+    {
+     "name": "The Rumbling（進擊的巨人）",
+     "q": "The Rumbling SiM",
+     "views": 1240,
+     "wiki": "https://en.wikipedia.org/wiki/The_Rumbling",
+     "rank": 8
+    },
+    {
+     "name": "紅蓮的弓矢（進擊的巨人）",
+     "q": "Guren no Yumiya Linked Horizon",
+     "views": 1113,
+     "wiki": "https://en.wikipedia.org/wiki/Guren_no_Yumiya",
+     "rank": 9
+    },
+    {
+     "name": "KICK BACK（米津玄師／鏈鋸人）",
+     "q": "KICK BACK 米津玄師",
+     "views": 1107,
+     "wiki": "https://en.wikipedia.org/wiki/Kick_Back_%28song%29",
+     "rank": 10
+    }
+   ]
+  },
+  {
+   "key": "mustsee_tw",
+   "title": "國內此生必訪景點排行",
+   "icon": "🏞️",
+   "project": "zh",
+   "items": [
+    {
+     "name": "台北101",
+     "q": "台北101",
+     "views": 15053,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E5%8F%B0%E5%8C%97101",
+     "rank": 1
+    },
+    {
+     "name": "金門",
+     "q": "金門",
+     "views": 15038,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E9%87%91%E9%96%80%E7%B8%A3",
+     "rank": 2
+    },
+    {
+     "name": "故宮博物院",
+     "q": "故宮博物院",
+     "views": 6834,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E5%9C%8B%E7%AB%8B%E6%95%85%E5%AE%AE%E5%8D%9A%E7%89%A9%E9%99%A2",
+     "rank": 3
+    },
+    {
+     "name": "澎湖",
+     "q": "澎湖",
+     "views": 5819,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E6%BE%8E%E6%B9%96%E7%B8%A3",
+     "rank": 4
+    },
+    {
+     "name": "日月潭",
+     "q": "日月潭",
+     "views": 4468,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E6%97%A5%E6%9C%88%E6%BD%AD",
+     "rank": 5
+    },
+    {
+     "name": "赤崁樓",
+     "q": "赤崁樓",
+     "views": 3652,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E8%B5%A4%E5%B4%81%E6%A8%93",
+     "rank": 6
+    },
+    {
+     "name": "蘭嶼",
+     "q": "蘭嶼",
+     "views": 2459,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E8%98%AD%E5%B6%BC",
+     "rank": 7
+    },
+    {
+     "name": "合歡山",
+     "q": "合歡山",
+     "views": 2074,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E5%90%88%E6%AD%A1%E5%B1%B1",
+     "rank": 8
+    },
+    {
+     "name": "九份",
+     "q": "九份",
+     "views": 1958,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E4%B9%9D%E4%BB%BD",
+     "rank": 9
+    },
+    {
+     "name": "佛光山",
+     "q": "佛光山",
+     "views": 1717,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E4%BD%9B%E5%85%89%E5%B1%B1",
+     "rank": 10
+    }
+   ]
+  },
+  {
+   "key": "mustsee_world",
+   "title": "國外此生必訪景點排行",
+   "icon": "🗺️",
+   "project": "en",
+   "items": [
+    {
+     "name": "聖母峰",
+     "q": "聖母峰",
+     "views": 176222,
+     "wiki": "https://en.wikipedia.org/wiki/Mount_Everest",
+     "rank": 1
+    },
+    {
+     "name": "馬爾地夫",
+     "q": "馬爾地夫",
+     "views": 122312,
+     "wiki": "https://en.wikipedia.org/wiki/Maldives",
+     "rank": 2
+    },
+    {
+     "name": "自由女神像（紐約）",
+     "q": "自由女神像（紐約）",
+     "views": 120595,
+     "wiki": "https://en.wikipedia.org/wiki/Statue_of_Liberty",
+     "rank": 3
+    },
+    {
+     "name": "艾菲爾鐵塔（巴黎）",
+     "q": "艾菲爾鐵塔（巴黎）",
+     "views": 108779,
+     "wiki": "https://en.wikipedia.org/wiki/Eiffel_Tower",
+     "rank": 4
+    },
+    {
+     "name": "聖家堂（巴塞隆納）",
+     "q": "聖家堂（巴塞隆納）",
+     "views": 107607,
+     "wiki": "https://en.wikipedia.org/wiki/Sagrada_Fam%C3%ADlia",
+     "rank": 5
+    },
+    {
+     "name": "泰姬瑪哈陵（印度）",
+     "q": "泰姬瑪哈陵（印度）",
+     "views": 105050,
+     "wiki": "https://en.wikipedia.org/wiki/Taj_Mahal",
+     "rank": 6
+    },
+    {
+     "name": "萬里長城（中國）",
+     "q": "萬里長城（中國）",
+     "views": 102378,
+     "wiki": "https://en.wikipedia.org/wiki/Great_Wall_of_China",
+     "rank": 7
+    },
+    {
+     "name": "馬丘比丘（秘魯）",
+     "q": "馬丘比丘（秘魯）",
+     "views": 84911,
+     "wiki": "https://en.wikipedia.org/wiki/Machu_Picchu",
+     "rank": 8
+    },
+    {
+     "name": "羅馬競技場（義大利）",
+     "q": "羅馬競技場（義大利）",
+     "views": 78105,
+     "wiki": "https://en.wikipedia.org/wiki/Colosseum",
+     "rank": 9
+    },
+    {
+     "name": "威尼斯（義大利）",
+     "q": "威尼斯（義大利）",
+     "views": 72689,
+     "wiki": "https://en.wikipedia.org/wiki/Venice",
+     "rank": 10
+    }
+   ]
+  },
+  {
+   "key": "hidden_tw",
+   "title": "國內私房景點排行",
+   "icon": "🌿",
+   "project": "zh",
+   "items": [
+    {
+     "name": "小琉球",
+     "q": "小琉球",
+     "views": 2628,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E7%90%89%E7%90%83%E9%84%89",
+     "rank": 1
+    },
+    {
+     "name": "阿朗壹古道",
+     "q": "阿朗壹古道",
+     "views": 1297,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E9%98%BF%E6%9C%97%E5%A3%B9%E5%8F%A4%E9%81%93",
+     "rank": 2
+    },
+    {
+     "name": "杉林溪",
+     "q": "杉林溪",
+     "views": 1277,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E6%9D%89%E6%9E%97%E6%BA%AA%E6%A3%AE%E6%9E%97%E7%94%9F%E6%85%8B%E6%B8%A1%E5%81%87%E5%9C%92%E5%8D%80",
+     "rank": 3
+    },
+    {
+     "name": "東引",
+     "q": "東引",
+     "views": 1029,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E6%9D%B1%E5%BC%95%E9%84%89",
+     "rank": 4
+    },
+    {
+     "name": "武陵農場",
+     "q": "武陵農場",
+     "views": 872,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E6%AD%A6%E9%99%B5%E8%BE%B2%E5%A0%B4",
+     "rank": 5
+    },
+    {
+     "name": "司馬庫斯",
+     "q": "司馬庫斯",
+     "views": 840,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E5%8F%B8%E9%A6%AC%E5%BA%AB%E6%96%AF",
+     "rank": 6
+    },
+    {
+     "name": "奧萬大",
+     "q": "奧萬大",
+     "views": 662,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E5%A5%A7%E8%90%AC%E5%A4%A7%E5%9C%8B%E5%AE%B6%E6%A3%AE%E6%9E%97%E9%81%8A%E6%A8%82%E5%8D%80",
+     "rank": 7
+    },
+    {
+     "name": "望安",
+     "q": "望安",
+     "views": 548,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E6%9C%9B%E5%AE%89%E9%84%89",
+     "rank": 8
+    },
+    {
+     "name": "北竿",
+     "q": "北竿",
+     "views": 541,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E5%8C%97%E7%AB%BF%E9%84%89",
+     "rank": 9
+    },
+    {
+     "name": "秀姑巒溪",
+     "q": "秀姑巒溪",
+     "views": 424,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E7%A7%80%E5%A7%91%E5%B7%92%E6%BA%AA",
+     "rank": 10
+    }
+   ]
+  },
+  {
+   "key": "hidden_world",
+   "title": "國外私房景點排行",
+   "icon": "🧭",
+   "project": "en",
+   "items": [
+    {
+     "name": "法羅群島",
+     "q": "法羅群島",
+     "views": 94664,
+     "wiki": "https://en.wikipedia.org/wiki/Faroe_Islands",
+     "rank": 1
+    },
+    {
+     "name": "索科特拉島（葉門）",
+     "q": "索科特拉島（葉門）",
+     "views": 37676,
+     "wiki": "https://en.wikipedia.org/wiki/Socotra",
+     "rank": 2
+    },
+    {
+     "name": "哈修塔特（奧地利）",
+     "q": "哈修塔特（奧地利）",
+     "views": 13366,
+     "wiki": "https://en.wikipedia.org/wiki/Hallstatt",
+     "rank": 3
+    },
+    {
+     "name": "馬泰拉（義大利）",
+     "q": "馬泰拉（義大利）",
+     "views": 12395,
+     "wiki": "https://en.wikipedia.org/wiki/Matera",
+     "rank": 4
+    },
+    {
+     "name": "琅勃拉邦（寮國）",
+     "q": "琅勃拉邦（寮國）",
+     "views": 9451,
+     "wiki": "https://en.wikipedia.org/wiki/Luang_Prabang",
+     "rank": 5
+    },
+    {
+     "name": "科托爾（蒙特內哥羅）",
+     "q": "科托爾（蒙特內哥羅）",
+     "views": 9028,
+     "wiki": "https://en.wikipedia.org/wiki/Kotor",
+     "rank": 6
+    },
+    {
+     "name": "舍夫沙萬藍色山城（摩洛哥）",
+     "q": "舍夫沙萬藍色山城（摩洛哥）",
+     "views": 8814,
+     "wiki": "https://en.wikipedia.org/wiki/Chefchaouen",
+     "rank": 7
+    },
+    {
+     "name": "羅弗敦群島（挪威）",
+     "q": "羅弗敦群島（挪威）",
+     "views": 8718,
+     "wiki": "https://en.wikipedia.org/wiki/Lofoten",
+     "rank": 8
+    },
+    {
+     "name": "千湖國家公園（巴西）",
+     "q": "千湖國家公園（巴西）",
+     "views": 8246,
+     "wiki": "https://en.wikipedia.org/wiki/Len%C3%A7%C3%B3is_Maranhenses_National_Park",
+     "rank": 9
+    },
+    {
+     "name": "瓦地倫沙漠（約旦）",
+     "q": "瓦地倫沙漠（約旦）",
+     "views": 8187,
+     "wiki": "https://en.wikipedia.org/wiki/Wadi_Rum",
+     "rank": 10
+    }
+   ]
+  },
+  {
+   "key": "bucket_tw",
+   "title": "此生必做的願望清單排行",
+   "icon": "✨",
+   "project": "zh",
+   "items": [
+    {
+     "name": "登富士山",
+     "q": "登富士山",
+     "views": 8076,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E5%AF%8C%E5%A3%AB%E5%B1%B1",
+     "rank": 1
+    },
+    {
+     "name": "登玉山",
+     "q": "登玉山",
+     "views": 3840,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E7%8E%89%E5%B1%B1",
+     "rank": 2
+    },
+    {
+     "name": "跑一場馬拉松",
+     "q": "馬拉松 報名",
+     "views": 3334,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E9%A9%AC%E6%8B%89%E6%9D%BE",
+     "rank": 3
+    },
+    {
+     "name": "看一次極光",
+     "q": "極光 旅遊",
+     "views": 2621,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E6%9E%81%E5%85%89",
+     "rank": 4
+    },
+    {
+     "name": "走聖雅各朝聖之路",
+     "q": "聖雅各朝聖之路",
+     "views": 2018,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E8%81%96%E9%9B%85%E5%90%84%E4%B9%8B%E8%B7%AF",
+     "rank": 5
+    },
+    {
+     "name": "親眼看日全食",
+     "q": "日全食",
+     "views": 1144,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E6%97%A5%E9%A3%9F",
+     "rank": 6
+    },
+    {
+     "name": "看一場流星雨",
+     "q": "流星雨",
+     "views": 755,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E6%B5%81%E6%98%9F%E9%9B%A8",
+     "rank": 7
+    },
+    {
+     "name": "搭郵輪旅行",
+     "q": "郵輪 旅行",
+     "views": 755,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E9%83%B5%E8%BC%AA",
+     "rank": 8
+    },
+    {
+     "name": "搭熱氣球",
+     "q": "熱氣球 體驗",
+     "views": 620,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E7%83%AD%E6%B0%94%E7%90%83",
+     "rank": 9
+    },
+    {
+     "name": "攀岩",
+     "q": "攀岩 體驗",
+     "views": 430,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E6%94%80%E5%B2%A9",
      "rank": 10
     }
    ]
@@ -1615,6 +2161,136 @@
   "zh|黃昏的故鄉": "黃昏的故鄉",
   "zh|惜別的海岸": "",
   "zh|思慕的人": "思慕的人",
-  "zh|安平追想曲": "安平追想曲"
+  "zh|安平追想曲": "安平追想曲",
+  "zh|紅蓮華": "紅蓮華",
+  "zh|偶像 (YOASOBI歌曲)": "偶像 (YOASOBI歌曲)",
+  "zh|殘酷天使的行動綱領": "残酷天使的行动纲领",
+  "zh|unravel": "Unravel",
+  "zh|炎 (LiSA單曲)": "炎 (LiSA單曲)",
+  "zh|Bling-Bang-Bang-Born": "Bling-Bang-Bang-Born",
+  "zh|勇者 (YOASOBI歌曲)": "勇者 (YOASOBI歌曲)",
+  "zh|红莲的弓矢": "红莲的弓矢",
+  "zh|SPECIALZ": "SPECIALZ",
+  "zh|廻廻奇譚": "迴迴奇譚",
+  "en|Gurenge": "Gurenge",
+  "en|Idol (Yoasobi song)": "Idol (Yoasobi song)",
+  "en|A Cruel Angel's Thesis": "A Cruel Angel's Thesis",
+  "en|Unravel (TK song)": "Unravel (TK song)",
+  "en|Blue Bird (Ikimonogakari song)": "Blue Bird (Ikimonogakari song)",
+  "en|Homura (song)": "Homura (song)",
+  "en|Bling-Bang-Bang-Born": "Bling-Bang-Bang-Born",
+  "en|Kick Back (Kenshi Yonezu song)": "Kick Back (song)",
+  "en|Shinzō wo Sasageyo!": "Shinzō wo Sasageyo!",
+  "en|Guren no Yumiya": "Guren no Yumiya",
+  "en|Cha-La Head-Cha-La": "Cha-La Head-Cha-La",
+  "en|Moonlight Densetsu": "Moonlight Densetsu",
+  "en|Kaikai Kitan": "Kaikai Kitan",
+  "en|Specialz": "Specialz",
+  "en|Mixed Nuts (song)": "Mixed Nuts (song)",
+  "en|Pegasus Fantasy": "Pegasus Fantasy",
+  "en|The Rumbling": "The Rumbling",
+  "en|Yūsha": "Yusha",
+  "en|Silhouette (Kana-Boon song)": "Silhouette (Kana-Boon song)",
+  "en|Again (Yui song)": "Again (Yui song)",
+  "zh|日月潭": "日月潭",
+  "zh|阿里山國家森林遊樂區": "阿里山國家森林遊樂區",
+  "zh|台北101": "台北101",
+  "zh|墾丁國家公園": "墾丁國家公園",
+  "zh|九份": "九份",
+  "zh|野柳地質公園": "野柳風景特定區",
+  "zh|清境農場": "清境農場",
+  "zh|國立故宮博物院": "國立故宮博物院",
+  "zh|龜山島": "龜山島",
+  "zh|綠島": "綠島",
+  "zh|蘭嶼": "蘭嶼",
+  "zh|澎湖縣": "澎湖縣",
+  "zh|高美濕地": "高美野生動物保護區",
+  "zh|金門縣": "金門縣",
+  "zh|陽明山國家公園": "陽明山國家公園",
+  "zh|奮起湖": "奮起湖",
+  "zh|赤崁樓": "赤崁樓",
+  "zh|佛光山": "佛光山",
+  "en|Great Wall of China": "Great Wall of China",
+  "en|Machu Picchu": "Machu Picchu",
+  "en|Eiffel Tower": "Eiffel Tower",
+  "en|Taj Mahal": "Taj Mahal",
+  "en|Grand Canyon": "Grand Canyon",
+  "en|Santorini": "Santorini",
+  "en|Angkor Wat": "Angkor Wat",
+  "en|Petra": "Petra",
+  "en|Colosseum": "Colosseum",
+  "en|Great Barrier Reef": "Great Barrier Reef",
+  "en|Niagara Falls": "Niagara Falls",
+  "en|Iguazu Falls": "Iguazu Falls",
+  "en|Venice": "Venice",
+  "en|Maldives": "Maldives",
+  "en|Salar de Uyuni": "Salar de Uyuni",
+  "en|Giza pyramid complex": "Giza pyramid complex",
+  "en|Hạ Long Bay": "Hạ Long Bay",
+  "en|Statue of Liberty": "Statue of Liberty",
+  "en|Sagrada Família": "Sagrada Família",
+  "en|Mount Everest": "Mount Everest",
+  "en|Serengeti National Park": "Serengeti National Park",
+  "zh|司馬庫斯": "司馬庫斯",
+  "zh|鎮西堡": "鎮西堡",
+  "zh|拉拉山": "拉拉山",
+  "zh|太平山國家森林遊樂區": "太平山國家森林遊樂區",
+  "zh|武陵農場": "武陵農場",
+  "zh|琉球鄉": "琉球鄉",
+  "zh|七美鄉": "七美鄉",
+  "zh|望安鄉": "望安鄉",
+  "zh|北竿鄉": "北竿鄉",
+  "zh|東引鄉": "東引鄉",
+  "zh|奧萬大國家森林遊樂區": "奧萬大國家森林遊樂區",
+  "zh|杉林溪": "杉林溪森林生態渡假園區",
+  "zh|阿塱壹古道": "阿朗壹古道",
+  "zh|都蘭": "都蘭",
+  "zh|三仙台": "三仙台",
+  "zh|惠蓀林場": "惠蓀實驗林場",
+  "zh|觀霧國家森林遊樂區": "觀霧國家森林遊樂區",
+  "zh|大鬼湖": "大鬼湖",
+  "zh|秀姑巒溪": "秀姑巒溪",
+  "zh|小烏來瀑布": "小烏來瀑布",
+  "zh|神木村": "神木村",
+  "en|Faroe Islands": "Faroe Islands",
+  "en|Lofoten": "Lofoten",
+  "en|Hallstatt": "Hallstatt",
+  "en|Raja Ampat Islands": "Raja Ampat Islands",
+  "en|Socotra": "Socotra",
+  "en|Plitvice Lakes National Park": "Plitvice Lakes National Park",
+  "en|Chefchaouen": "Chefchaouen",
+  "en|Svaneti": "Svaneti",
+  "en|Kotor": "Kotor",
+  "en|Matera": "Matera",
+  "en|Giethoorn": "Giethoorn",
+  "en|Lake Bled": "Lake Bled",
+  "en|Hội An": "Hội An",
+  "en|El Nido, Palawan": "El Nido, Palawan",
+  "en|Jiuzhaigou": "Jiuzhaigou",
+  "en|Shirakawa-gō": "Shirakawa Village",
+  "en|Naoshima": "Naoshima",
+  "en|Yakushima": "Yakushima",
+  "en|Wadi Rum": "Wadi Rum",
+  "en|Lençóis Maranhenses National Park": "Lençóis Maranhenses National Park",
+  "en|Luang Prabang": "Luang Prabang",
+  "zh|極光": "极光",
+  "zh|跳伞": "跳伞",
+  "zh|水肺潛水": "水肺潛水",
+  "zh|高空彈跳": "蹦极",
+  "zh|熱氣球": "热气球",
+  "zh|馬拉松": "马拉松",
+  "zh|衝浪": "衝浪",
+  "zh|攀岩": "攀岩",
+  "zh|露營": "露营",
+  "zh|流星雨": "流星雨",
+  "zh|日食": "日食",
+  "zh|滑雪": "滑雪",
+  "zh|浮潜": "浮潜",
+  "zh|郵輪": "郵輪",
+  "zh|背包客": "背包客",
+  "zh|打工度假": "工作假期签证",
+  "zh|環島": "環島",
+  "zh|聖地牙哥朝聖之路": "聖雅各之路",
+  "zh|富士山": "富士山"
  }
 }

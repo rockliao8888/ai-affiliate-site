@@ -388,8 +388,8 @@ WIKI_BLOCK = ("色情", "性交", "AV女優", "成人影片")
 
 def _wiki_get(url):
     """維基媒體 API：要求繁體（臺灣）字詞轉換。"""
-    req = urllib.request.Request(url, headers={"User-Agent": "DailyRankSite/1.0 (static site generator)",
-                                               "Accept-Language": "zh-tw", "Api-User-Agent": "DailyRankSite/1.0"})
+    ua = "YoursNewsBot/1.0 (https://www.yours-news.com/about.html; static site generator)"  # 維基媒體要求附聯絡網址
+    req = urllib.request.Request(url, headers={"User-Agent": ua, "Accept-Language": "zh-tw", "Api-User-Agent": ua})
     with urllib.request.urlopen(req, timeout=25) as r:
         return r.read().decode("utf-8")
 
@@ -516,9 +516,17 @@ def _wiki_canonical(project, titles):
 
 def _pageviews(project, title, start, end):
     import json
+    import time
+    from urllib.error import HTTPError
     url = ("https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/%s.wikipedia/all-access/user/%s/daily/%s00/%s00"
            % (project, quote(title.replace(" ", "_"), safe=""), start, end))
-    return sum(x.get("views", 0) for x in json.loads(_wiki_get(url)).get("items", []))
+    for n in range(3):
+        try:
+            return sum(x.get("views", 0) for x in json.loads(_wiki_get(url)).get("items", []))
+        except HTTPError as ex:
+            if ex.code != 429 or n == 2:  # 404＝條目不存在；429＝被限流，稍等再試
+                raise
+            time.sleep(5 * (n + 1))
 
 
 def fetch_rankings():
@@ -556,7 +564,7 @@ def fetch_rankings():
                 views = _pageviews(proj, title, s, t)
             except Exception:  # noqa: BLE001  單一條目失敗（多半是條目不存在）就略過
                 continue
-            time.sleep(0.05)
+            time.sleep(0.3)
             wiki = ("https://zh.wikipedia.org/zh-tw/" if proj == "zh" else "https://en.wikipedia.org/wiki/") + quote(title.replace(" ", "_"))
             rows.append({"name": x["name"], "views": views, "wiki": wiki})
         rows.sort(key=lambda r: -r["views"])

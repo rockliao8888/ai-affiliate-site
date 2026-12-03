@@ -12,7 +12,7 @@
    {"name": "明洞（首爾）", "wiki": "Myeong-dong"}, {"name": "廣藏市場（首爾）", "wiki": "Gwangjang Market"}, {"name": "考山路（曼谷）", "wiki": "Khaosan Road"},
    {"name": "耀華力路（曼谷唐人街）", "wiki": "Yaowarat Road"}, {"name": "阿美橫町（東京）", "wiki": "Ameya-Yokochō"}, {"name": "老巴剎（新加坡）", "wiki": "Lau Pa Sat"},
    {"name": "紐頓熟食中心（新加坡）", "wiki": "Newton Food Centre"}, {"name": "新關仔角（檳城）", "wiki": "Gurney Drive, George Town"}, {"name": "波羅市場（倫敦）", "wiki": "Borough Market"},
-   {"name": "博蓋利亞市場（巴塞隆納）", "wiki": "La Boqueria"}, {"name": "黑門市場（大阪）", "wiki": "Kuromon Ichiba Market"}, {"name": "札幌二條市場", "wiki": "Nijō Market"}]},
+   {"name": "博蓋利亞市場（巴塞隆納）", "wiki": "La Boqueria"}, {"name": "回憶橫丁（東京新宿）", "wiki": "Omoide Yokochō"}, {"name": "橫濱中華街", "wiki": "Yokohama Chinatown"}]},
   {"key": "trail_tw", "title": "國內步道・健行路線人氣排行", "icon": "🥾", "project": "zh", "items": [
    {"name": "草嶺古道", "wiki": "草嶺古道"}, {"name": "抹茶山（聖母登山步道）", "wiki": "聖母登山步道"}, {"name": "嘉明湖", "wiki": "嘉明湖"},
    {"name": "象山步道", "wiki": "象山 (臺北市)"}, {"name": "七星山", "wiki": "七星山"}, {"name": "砂卡礑步道", "wiki": "砂卡礑步道"},
@@ -36,7 +36,7 @@
    {"name": "濱城市場（胡志明市）", "wiki": "Bến Thành Market"}, {"name": "河濱夜市（曼谷）", "wiki": "Asiatique"}, {"name": "東大門市場（首爾）", "wiki": "Dongdaemun Market"},
    {"name": "南大門市場（首爾）", "wiki": "Namdaemun Market"}, {"name": "茨廠街（吉隆坡）", "wiki": "Petaling Street"}, {"name": "武吉士街（新加坡）", "wiki": "Bugis Street"},
    {"name": "維多利亞女王市場（墨爾本）", "wiki": "Queen Victoria Market"}, {"name": "王府井小吃街（北京）", "wiki": "Wangfujing"}, {"name": "牛車水（新加坡）", "wiki": "Chinatown, Singapore"},
-   {"name": "琅勃拉邦夜市（寮國）", "wiki": "Luang Prabang"}, {"name": "清邁週日夜市", "wiki": "Chiang Mai"}, {"name": "鴨寮街（香港）", "wiki": "Apliu Street"}]},
+   {"name": "雞場街（馬六甲）", "wiki": "Jonker Street"}, {"name": "清邁夜市", "wiki": "Chiang Mai Night Bazaar"}, {"name": "鴨寮街（香港）", "wiki": "Apliu Street"}]},
   {"key": "tech_tw", "title": "國內 3C 產品人氣排行", "icon": "📱", "project": "zh", "items": [
    {"name": "iPhone 17", "wiki": "IPhone 17"}, {"name": "iPhone 17 Pro", "wiki": "IPhone 17 Pro"}, {"name": "iPhone Air", "wiki": "IPhone Air"},
    {"name": "Samsung Galaxy S25", "wiki": "三星Galaxy S25"}, {"name": "Google Pixel 10", "wiki": "Pixel 10"}, {"name": "Nintendo Switch 2", "wiki": "任天堂Switch 2"},
@@ -62,14 +62,14 @@
    {"name": "卡樂比 Calbee", "wiki": "Calbee"}, {"name": "Ritz 餅乾", "wiki": "Ritz Crackers"}, {"name": "士力架 Snickers", "wiki": "Snickers"},
    {"name": "哈瑞寶 Haribo", "wiki": "Haribo"}, {"name": "Hello Panda", "wiki": "Hello Panda"}, {"name": "瑞士三角 Toblerone", "wiki": "Toblerone"}]},
   {"key": "noodle_tw", "title": "國內泡麵人氣排行", "icon": "🍜", "project": "zh", "items": [
-   {"name": "統一肉燥麵", "wiki": "統一肉燥麵"}, {"name": "維力炸醬麵", "wiki": "維力炸醬麵"}, {"name": "來一客", "wiki": "來一客"},
-   {"name": "滿漢大餐", "wiki": "滿漢大餐 (泡麵)"}, {"name": "阿Q桶麵", "wiki": "阿Q桶麵"}, {"name": "味味A排骨雞麵", "wiki": "味味A排骨雞麵"},
+   {"name": "統一（肉燥麵、來一客）", "wiki": "統一企業"}, {"name": "維力炸醬麵", "wiki": "維力炸醬麵"}, {"name": "日清（合味道、出前一丁）", "wiki": "日清食品"},
+   {"name": "農心（辛拉麵）", "wiki": "農心"}, {"name": "康師傅", "wiki": "康師傅控股"}, {"name": "味味A排骨雞麵", "wiki": "味味A排骨雞麵"},
    {"name": "科學麵", "wiki": "科學麵"}, {"name": "統一麵", "wiki": "統一麵"}, {"name": "一度贊", "wiki": "一度贊"},
    {"name": "維力", "wiki": "維力食品"}, {"name": "味丹", "wiki": "味丹企業"}, {"name": "味王", "wiki": "味王"},
    {"name": "辛拉麵", "wiki": "辛拉麵"}, {"name": "出前一丁", "wiki": "出前一丁"}, {"name": "合味道杯麵", "wiki": "合味道"}]},
   {"key": "noodle_world", "title": "國外泡麵人氣排行", "icon": "🍥", "project": "en", "items": [
    {"name": "辛拉麵", "wiki": "Shin Ramyun"}, {"name": "日清合味道 Cup Noodles", "wiki": "Cup Noodles"}, {"name": "Maruchan", "wiki": "Maruchan"},
-   {"name": "營多 Indomie", "wiki": "Indomie"}, {"name": "火辣雞麵 Buldak", "wiki": "Buldak-bokkeum-myeon"}, {"name": "日清雞汁拉麵", "wiki": "Chicken Ramen"},
+   {"name": "營多 Indomie", "wiki": "Indomie"}, {"name": "火辣雞麵 Buldak", "wiki": "Buldak"}, {"name": "日清雞汁拉麵", "wiki": "Chicken Ramen"},
    {"name": "MAMA 泡麵（泰國）", "wiki": "Mama (instant noodle)"}, {"name": "三養拉麵", "wiki": "Samyang Ramen"}, {"name": "出前一丁", "wiki": "Demae Ramen"},
    {"name": "Top Ramen", "wiki": "Top Ramen"}, {"name": "日清 U.F.O. 炒麵", "wiki": "Nissin Yakisoba U.F.O."}, {"name": "真拉麵", "wiki": "Jin Ramen"},
    {"name": "浣熊麵 Neoguri", "wiki": "Neoguri"}, {"name": "炸醬麵 Chapagetti", "wiki": "Chapagetti"}, {"name": "Mi Goreng", "wiki": "Mi goreng"}]}

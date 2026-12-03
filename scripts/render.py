@@ -639,7 +639,11 @@ def _deal_card(ctx, x):
     when = ("%s ～ %s" % (x.get("start") or "即日起", x.get("end") or "售完為止")) if (x.get("start") or x.get("end")) else "長期（以官網當期公告為準）"
     code = ('<p class="mini">優惠碼：<b>%s</b></p>' % e(x["code"])) if x.get("code") else ""
     auto = (' <span class="tag" title="每日自動搜尋整理，內容以官方公告為準">自動整理</span>' if x.get("auto") else
-            ' <span class="tag">%s</span>' % e(x["region"]) if x.get("region") else "")
+            (' <span class="tag">%s</span>' % e(x["region"]) if x.get("region") else ""))
+    if x.get("estimate"):
+        auto += ' <span class="tag" title="依前一年檔期推算，官方尚未公布">預估檔期</span>'
+    elif x.get("verified"):
+        auto += ' <span class="tag" style="color:#047857;border-color:#6ee7b7" title="%s 由程式自動讀取官網確認">官網確認 ✓</span>' % e(x["verified"])
     tpl = ('<div class="card deal"><div class="dh"><span><span class="tag">%s</span>' + auto.replace("%", "%%") + '</span><span class="left %s">%s</span></div>'
            '<h3>%s</h3><p class="mini">%s</p>%s<p class="mini">活動期間：%s</p>'
            '<a class="btn" href="%s" target="_blank" rel="%s">%s →</a></div>')
@@ -658,7 +662,8 @@ def deals_page(ctx):
         secs.append('<h2 id="%s">%s <span class="mini">%s</span></h2><div class="grid">%s</div>'
                     % (k, t, e(sub), "".join(_deal_card(ctx, x) for x in items)))
     today = ctx.now.strftime("%Y-%m-%d")
-    past = sorted([x for x in getattr(ctx, "calendar", []) if x.get("cat") == "anniversary" and x.get("end") and x["end"] < today],
+    past = sorted([x for x in getattr(ctx, "calendar", []) if x.get("cat") == "anniversary" and not x.get("estimate")
+                   and x.get("end") and x["end"] < today and x["start"][:4] == today[:4]],
                   key=lambda x: x["start"])
     if past:
         secs.append('<details class="card"><summary><b>📅 %s 年已結束的百貨週年慶（%d 檔，明年可參考）</b></summary><table class="tbl"><tr><th>百貨</th><th>地區</th><th>檔期</th></tr>%s</table></details>'

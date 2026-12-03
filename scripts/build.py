@@ -19,6 +19,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 import ai  # noqa: E402
 import deals as deals_mod  # noqa: E402
+import calendar_auto  # noqa: E402
 import fetchers  # noqa: E402
 import render as R  # noqa: E402
 import social  # noqa: E402
@@ -224,8 +225,9 @@ def main():
 
     deals = deals_mod.refresh(site, now_tw(), site.get("deals_search_model") or ai.MODEL, do_network=not args.no_fetch)
     # 人工整理的百貨週年慶、量販與電商檔期（config/sales_calendar.json），和自動搜尋到的優惠合併顯示
-    calendar = [dict(x, curated=True) for x in config("sales_calendar.json").get("items", [])] if os.path.exists(
-        os.path.join(os.path.dirname(DATA_DIR), "config", "sales_calendar.json")) else []
+    # 自動解讀官網活動期間、推估明年週年慶、產生固定購物節（scripts/calendar_auto.py，不使用付費 AI）
+    calendar = calendar_auto.build((config("sales_calendar.json") or {}).get("items", []), now_tw().date(),
+                                   do_network=not args.no_fetch)
     ctx = R.Ctx(site, products, now_tw(), list(deals) + calendar)
     ctx.calendar = calendar
     ctx.visits = d.get("visits")

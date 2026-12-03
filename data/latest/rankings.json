@@ -1873,6 +1873,162 @@
      "rank": 10
     }
    ]
+  },
+  {
+   "key": "car_tw",
+   "title": "國內汽車車款人氣排行",
+   "icon": "🚗",
+   "project": "zh",
+   "items": [
+    {
+     "name": "Toyota Corolla Altis",
+     "q": "Toyota Corolla Altis",
+     "views": 2500,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E4%B8%B0%E7%94%B0%E5%8D%A1%E7%BD%97%E6%8B%89",
+     "rank": 1
+    },
+    {
+     "name": "Toyota Camry",
+     "q": "Toyota Camry",
+     "views": 1838,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E4%B8%B0%E7%94%B0%E5%87%AF%E7%BE%8E%E7%91%9E",
+     "rank": 2
+    },
+    {
+     "name": "Toyota RAV4",
+     "q": "Toyota RAV4",
+     "views": 1615,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E8%B1%90%E7%94%B0RAV4",
+     "rank": 3
+    },
+    {
+     "name": "Honda Civic",
+     "q": "Honda Civic",
+     "views": 1566,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E6%9C%AC%E7%94%B0%E6%80%9D%E5%9F%9F",
+     "rank": 4
+    },
+    {
+     "name": "Honda CR-V",
+     "q": "Honda CR-V",
+     "views": 1379,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E6%9C%AC%E7%94%B0CR-V",
+     "rank": 5
+    },
+    {
+     "name": "小米 SU7",
+     "q": "小米 SU7",
+     "views": 1059,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E5%B0%8F%E7%B1%B3SU7",
+     "rank": 6
+    },
+    {
+     "name": "Toyota Corolla Cross",
+     "q": "Toyota Corolla Cross",
+     "views": 1058,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E8%B1%90%E7%94%B0Corolla_Cross",
+     "rank": 7
+    },
+    {
+     "name": "Toyota Sienta",
+     "q": "Toyota Sienta",
+     "views": 867,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E8%B1%90%E7%94%B0Sienta",
+     "rank": 8
+    },
+    {
+     "name": "Toyota Yaris Cross",
+     "q": "Toyota Yaris Cross",
+     "views": 830,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E4%B8%B0%E7%94%B0Yaris_Cross",
+     "rank": 9
+    },
+    {
+     "name": "Tesla Model Y",
+     "q": "Tesla Model Y",
+     "views": 755,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E7%89%B9%E6%96%AF%E6%8B%89Model_Y",
+     "rank": 10
+    }
+   ]
+  },
+  {
+   "key": "car_world",
+   "title": "國外汽車車款人氣排行",
+   "icon": "🏎️",
+   "project": "en",
+   "items": [
+    {
+     "name": "Tesla Cybertruck",
+     "q": "Tesla Cybertruck",
+     "views": 81219,
+     "wiki": "https://en.wikipedia.org/wiki/Tesla_Cybertruck",
+     "rank": 1
+    },
+    {
+     "name": "Toyota Land Cruiser",
+     "q": "Toyota Land Cruiser",
+     "views": 55627,
+     "wiki": "https://en.wikipedia.org/wiki/Toyota_Land_Cruiser",
+     "rank": 2
+    },
+    {
+     "name": "Toyota Hilux",
+     "q": "Toyota Hilux",
+     "views": 53546,
+     "wiki": "https://en.wikipedia.org/wiki/Toyota_Hilux",
+     "rank": 3
+    },
+    {
+     "name": "Toyota RAV4",
+     "q": "Toyota RAV4",
+     "views": 43813,
+     "wiki": "https://en.wikipedia.org/wiki/Toyota_RAV4",
+     "rank": 4
+    },
+    {
+     "name": "Honda CR-V",
+     "q": "Honda CR-V",
+     "views": 37542,
+     "wiki": "https://en.wikipedia.org/wiki/Honda_CR-V",
+     "rank": 5
+    },
+    {
+     "name": "Porsche 911",
+     "q": "Porsche 911",
+     "views": 36576,
+     "wiki": "https://en.wikipedia.org/wiki/Porsche_911",
+     "rank": 6
+    },
+    {
+     "name": "Ford F-150",
+     "q": "Ford F-150",
+     "views": 36055,
+     "wiki": "https://en.wikipedia.org/wiki/Ford_F-Series",
+     "rank": 7
+    },
+    {
+     "name": "Toyota Camry",
+     "q": "Toyota Camry",
+     "views": 32786,
+     "wiki": "https://en.wikipedia.org/wiki/Toyota_Camry",
+     "rank": 8
+    },
+    {
+     "name": "Tesla Model Y",
+     "q": "Tesla Model Y",
+     "views": 29325,
+     "wiki": "https://en.wikipedia.org/wiki/Tesla_Model_Y",
+     "rank": 9
+    },
+    {
+     "name": "BMW X3",
+     "q": "BMW X3",
+     "views": 21312,
+     "wiki": "https://en.wikipedia.org/wiki/BMW_X3",
+     "rank": 10
+    }
+   ]
   }
  ],
  "canon": {
@@ -2291,6 +2447,51 @@
   "zh|打工度假": "工作假期签证",
   "zh|環島": "環島",
   "zh|聖地牙哥朝聖之路": "聖雅各之路",
-  "zh|富士山": "富士山"
+  "zh|富士山": "富士山",
+  "zh|豐田Corolla Cross": "豐田Corolla Cross",
+  "zh|豐田RAV4": "豐田RAV4",
+  "zh|本田CR-V": "本田CR-V",
+  "zh|丰田Yaris Cross": "丰田Yaris Cross",
+  "zh|特斯拉Model Y": "特斯拉Model Y",
+  "zh|特斯拉Model 3": "特斯拉Model 3",
+  "zh|馬自達CX-5": "馬自達CX-5",
+  "zh|福特Kuga": "福特翼虎",
+  "zh|凌志NX": "凌志NX",
+  "zh|豐田Sienta": "豐田Sienta",
+  "zh|現代Tucson": "现代途胜",
+  "zh|本田HR-V": "本田HR-V",
+  "zh|BMW X3": "BMW X3",
+  "zh|大众途观": "大众途观",
+  "zh|豐田Camry": "丰田凯美瑞",
+  "zh|豐田Corolla": "丰田卡罗拉",
+  "zh|納智捷n7": "納智捷n7",
+  "zh|小米SU7": "小米SU7",
+  "zh|比亞迪海豹": "比亞迪海豹",
+  "zh|三菱Outlander": "三菱Outlander",
+  "zh|本田Civic": "本田思域",
+  "en|Toyota Corolla Cross": "Toyota Corolla Cross",
+  "en|Toyota RAV4": "Toyota RAV4",
+  "en|Honda CR-V": "Honda CR-V",
+  "en|Toyota Yaris Cross": "Toyota Yaris Cross",
+  "en|Tesla Model Y": "Tesla Model Y",
+  "en|Tesla Model 3": "Tesla Model 3",
+  "en|Mazda CX-5": "Mazda CX-5",
+  "en|Ford Escape": "Ford Escape",
+  "en|Lexus NX": "Lexus NX",
+  "en|Hyundai Tucson": "Hyundai Tucson",
+  "en|Kia Sportage": "Kia Sportage",
+  "en|Honda HR-V": "Honda HR-V",
+  "en|Mercedes-Benz GLC-Class": "Mercedes-Benz GLC",
+  "en|BMW X3": "BMW X3",
+  "en|Volkswagen Tiguan": "Volkswagen Tiguan",
+  "en|Toyota Camry": "Toyota Camry",
+  "en|Toyota Hilux": "Toyota Hilux",
+  "en|Ford F-Series": "Ford F-Series",
+  "en|Toyota Land Cruiser": "Toyota Land Cruiser",
+  "en|Porsche 911": "Porsche 911",
+  "en|BYD Atto 3": "BYD Atto 3",
+  "en|Xiaomi SU7": "Xiaomi SU7",
+  "en|Tesla Cybertruck": "Tesla Cybertruck",
+  "en|BYD Seagull": "BYD Seagull"
  }
 }

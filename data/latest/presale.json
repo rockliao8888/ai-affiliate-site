@@ -1,0 +1,236 @@
+{
+ "date": "2026-12-03",
+ "period": [
+  {
+   "rank": 1,
+   "case": "昭揚大詠",
+   "city": "桃園市",
+   "district": "八德區",
+   "n": 77,
+   "ping": 45.4,
+   "total": 1605
+  },
+  {
+   "rank": 2,
+   "case": "忠泰築明",
+   "city": "新竹縣",
+   "district": "竹東鎮",
+   "n": 53,
+   "ping": 45.5,
+   "total": 1825
+  },
+  {
+   "rank": 3,
+   "case": "達麗吾同",
+   "city": "新竹市",
+   "district": "新竹市",
+   "n": 34,
+   "ping": 75.6,
+   "total": 3090
+  },
+  {
+   "rank": 4,
+   "case": "亞灣205",
+   "city": "高雄市",
+   "district": "前鎮區",
+   "n": 25,
+   "ping": 41.2,
+   "total": 1535
+  },
+  {
+   "rank": 5,
+   "case": "元生琢苑",
+   "city": "桃園市",
+   "district": "中壢區",
+   "n": 24,
+   "ping": 47.5,
+   "total": 2008
+  },
+  {
+   "rank": 6,
+   "case": "京城AIG",
+   "city": "高雄市",
+   "district": "三民區",
+   "n": 19,
+   "ping": 38.2,
+   "total": 986
+  },
+  {
+   "rank": 7,
+   "case": "和宜世界園",
+   "city": "臺南市",
+   "district": "永康區",
+   "n": 18,
+   "ping": 41.5,
+   "total": 1795
+  },
+  {
+   "rank": 8,
+   "case": "遠雄夏綠蒂",
+   "city": "臺中市",
+   "district": "西屯區",
+   "n": 17,
+   "ping": 82.3,
+   "total": 2461
+  },
+  {
+   "rank": 9,
+   "case": "富廣源No.5",
+   "city": "桃園市",
+   "district": "中壢區",
+   "n": 14,
+   "ping": 57.3,
+   "total": 1908
+  },
+  {
+   "rank": 10,
+   "case": "國揚鉑御",
+   "city": "高雄市",
+   "district": "鼓山區",
+   "n": 10,
+   "ping": 67.6,
+   "total": 1864
+  }
+ ],
+ "period_span": "115/10/11～115/10/20",
+ "season": "115S3",
+ "season_span": "115/05/11～115/08/10",
+ "season_top": [
+  {
+   "rank": 1,
+   "case": "亞灣205",
+   "city": "高雄市",
+   "district": "前鎮區",
+   "n": 212,
+   "ping": 38.8,
+   "total": 1438
+  },
+  {
+   "rank": 2,
+   "case": "昭揚開",
+   "city": "桃園市",
+   "district": "大園區",
+   "n": 211,
+   "ping": 39.0,
+   "total": 967
+  },
+  {
+   "rank": 3,
+   "case": "元生琢苑",
+   "city": "桃園市",
+   "district": "中壢區",
+   "n": 143,
+   "ping": 45.5,
+   "total": 1920
+  },
+  {
+   "rank": 4,
+   "case": "元利四季莊園",
+   "city": "臺北市",
+   "district": "文山區",
+   "n": 134,
+   "ping": 107.4,
+   "total": 4882
+  },
+  {
+   "rank": 5,
+   "case": "鼎藏天空樹",
+   "city": "桃園市",
+   "district": "中壢區",
+   "n": 115,
+   "ping": 62.8,
+   "total": 1939
+  },
+  {
+   "rank": 6,
+   "case": "惠宇秋紅谷",
+   "city": "臺中市",
+   "district": "西屯區",
+   "n": 94,
+   "ping": 79.3,
+   "total": 3065
+  },
+  {
+   "rank": 7,
+   "case": "遠揚之森A+",
+   "city": "新北市",
+   "district": "板橋區",
+   "n": 87,
+   "ping": 114.8,
+   "total": 4535
+  },
+  {
+   "rank": 8,
+   "case": "左岸明珠B區",
+   "city": "新北市",
+   "district": "中和區",
+   "n": 82,
+   "ping": 90.6,
+   "total": 2449
+  },
+  {
+   "rank": 9,
+   "case": "漢皇River Sky",
+   "city": "新北市",
+   "district": "永和區",
+   "n": 79,
+   "ping": 91.3,
+   "total": 2578
+  },
+  {
+   "rank": 10,
+   "case": "昇陽國旭",
+   "city": "新北市",
+   "district": "中和區",
+   "n": 74,
+   "ping": 89.6,
+   "total": 3376
+  },
+  {
+   "rank": 11,
+   "case": "長耀辰",
+   "city": "桃園市",
+   "district": "龜山區",
+   "n": 72,
+   "ping": 51.2,
+   "total": 1368
+  },
+  {
+   "rank": 12,
+   "case": "遠雄明玥",
+   "city": "臺北市",
+   "district": "北投區",
+   "n": 70,
+   "ping": 116.1,
+   "total": 4693
+  },
+  {
+   "rank": 13,
+   "case": "大同新紀元",
+   "city": "新北市",
+   "district": "中和區",
+   "n": 69,
+   "ping": 77.3,
+   "total": 3098
+  },
+  {
+   "rank": 14,
+   "case": "昭揚大方",
+   "city": "桃園市",
+   "district": "中壢區",
+   "n": 67,
+   "ping": 47.0,
+   "total": 1542
+  },
+  {
+   "rank": 15,
+   "case": "御邸",
+   "city": "新竹縣",
+   "district": "竹北市",
+   "n": 66,
+   "ping": 78.6,
+   "total": 3831
+  }
+ ],
+ "season_at": "2026-12-03"
+}

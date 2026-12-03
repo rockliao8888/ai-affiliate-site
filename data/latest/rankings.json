@@ -1,0 +1,460 @@
+{
+ "date": "2026-12-03",
+ "range": "11/03～12/02",
+ "lists": [
+  {
+   "key": "foodstreet_tw",
+   "title": "國內美食街・老街人氣排行",
+   "icon": "🏮",
+   "project": "zh",
+   "items": [
+    {
+     "name": "大溪老街",
+     "views": 707,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E5%A4%A7%E6%BA%AA%E8%80%81%E8%A1%97",
+     "rank": 1
+    },
+    {
+     "name": "九份老街",
+     "views": 554,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E4%B9%9D%E4%BB%BD%E8%80%81%E8%A1%97",
+     "rank": 2
+    },
+    {
+     "name": "三峽老街",
+     "views": 494,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E4%B8%89%E5%B3%BD%E8%80%81%E8%A1%97",
+     "rank": 3
+    },
+    {
+     "name": "鹿港老街",
+     "views": 437,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E9%B9%BF%E6%B8%AF%E8%80%81%E8%A1%97",
+     "rank": 4
+    },
+    {
+     "name": "深坑老街",
+     "views": 400,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E6%B7%B1%E5%9D%91%E8%80%81%E8%A1%97",
+     "rank": 5
+    },
+    {
+     "name": "淡水老街",
+     "views": 367,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E6%B7%A1%E6%B0%B4%E8%80%81%E8%A1%97",
+     "rank": 6
+    },
+    {
+     "name": "內灣老街",
+     "views": 366,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E5%85%A7%E7%81%A3%E8%80%81%E8%A1%97",
+     "rank": 7
+    }
+   ]
+  },
+  {
+   "key": "trail_tw",
+   "title": "國內步道・健行路線人氣排行",
+   "icon": "🥾",
+   "project": "zh",
+   "items": [
+    {
+     "name": "嘉明湖",
+     "views": 2200,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E5%98%89%E6%98%8E%E6%B9%96",
+     "rank": 1
+    },
+    {
+     "name": "八通關古道",
+     "views": 618,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E5%85%AB%E9%80%9A%E9%97%9C%E5%8F%A4%E9%81%93",
+     "rank": 2
+    },
+    {
+     "name": "奇萊山",
+     "views": 616,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E5%A5%87%E8%90%8A%E4%B8%BB%E5%B1%B1",
+     "rank": 3
+    },
+    {
+     "name": "象山步道",
+     "views": 595,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E8%B1%A1%E5%B1%B1_%28%E8%87%BA%E5%8C%97%E5%B8%82%29",
+     "rank": 4
+    },
+    {
+     "name": "草嶺古道",
+     "views": 405,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E8%8D%89%E5%B6%BA%E5%8F%A4%E9%81%93",
+     "rank": 5
+    },
+    {
+     "name": "能高越嶺道",
+     "views": 341,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E8%83%BD%E9%AB%98%E8%B6%8A%E5%B6%BA%E9%81%93",
+     "rank": 6
+    },
+    {
+     "name": "砂卡礑步道",
+     "views": 115,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E7%A0%82%E5%8D%A1%E7%A4%91%E6%AD%A5%E9%81%93",
+     "rank": 7
+    },
+    {
+     "name": "七星山",
+     "views": 37,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E4%B8%83%E6%98%9F%E5%B1%B1",
+     "rank": 8
+    },
+    {
+     "name": "抹茶山（聖母登山步道）",
+     "views": 28,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E8%81%96%E6%AF%8D%E7%99%BB%E5%B1%B1%E6%AD%A5%E9%81%93",
+     "rank": 9
+    }
+   ]
+  },
+  {
+   "key": "nightmarket_tw",
+   "title": "國內夜市人氣排行",
+   "icon": "🌃",
+   "project": "zh",
+   "items": [
+    {
+     "name": "逢甲夜市",
+     "views": 628,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E9%80%A2%E7%94%B2%E5%A4%9C%E5%B8%82",
+     "rank": 1
+    },
+    {
+     "name": "寧夏夜市",
+     "views": 505,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E5%AF%A7%E5%A4%8F%E5%A4%9C%E5%B8%82",
+     "rank": 2
+    },
+    {
+     "name": "士林夜市",
+     "views": 490,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E5%A3%AB%E6%9E%97%E5%A4%9C%E5%B8%82",
+     "rank": 3
+    },
+    {
+     "name": "饒河街觀光夜市",
+     "views": 350,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E9%A5%92%E6%B2%B3%E8%A1%97%E8%A7%80%E5%85%89%E5%A4%9C%E5%B8%82",
+     "rank": 4
+    },
+    {
+     "name": "六合夜市",
+     "views": 301,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E5%85%AD%E5%90%88%E5%A4%9C%E5%B8%82",
+     "rank": 5
+    },
+    {
+     "name": "花園夜市",
+     "views": 295,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E8%8A%B1%E5%9C%92%E5%A4%9C%E5%B8%82",
+     "rank": 6
+    },
+    {
+     "name": "瑞豐夜市",
+     "views": 263,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E7%91%9E%E8%B1%90%E5%A4%9C%E5%B8%82",
+     "rank": 7
+    },
+    {
+     "name": "一中街",
+     "views": 241,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E4%B8%80%E4%B8%AD%E5%95%86%E5%9C%88",
+     "rank": 8
+    },
+    {
+     "name": "羅東夜市",
+     "views": 165,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E7%BE%85%E6%9D%B1%E5%A4%9C%E5%B8%82",
+     "rank": 9
+    }
+   ]
+  },
+  {
+   "key": "tech_tw",
+   "title": "國內 3C 產品人氣排行",
+   "icon": "📱",
+   "project": "zh",
+   "items": [
+    {
+     "name": "PlayStation 5",
+     "views": 13117,
+     "wiki": "https://zh.wikipedia.org/zh-tw/PlayStation_5",
+     "rank": 1
+    },
+    {
+     "name": "Nintendo Switch 2",
+     "views": 3793,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E4%BB%BB%E5%A4%A9%E5%A0%82Switch_2",
+     "rank": 2
+    },
+    {
+     "name": "iPad Pro",
+     "views": 1561,
+     "wiki": "https://zh.wikipedia.org/zh-tw/IPad_Pro",
+     "rank": 3
+    },
+    {
+     "name": "iPhone 17",
+     "views": 1391,
+     "wiki": "https://zh.wikipedia.org/zh-tw/IPhone_17",
+     "rank": 4
+    },
+    {
+     "name": "iPhone 17 Pro",
+     "views": 1262,
+     "wiki": "https://zh.wikipedia.org/zh-tw/IPhone_17_Pro",
+     "rank": 5
+    },
+    {
+     "name": "AirPods Pro",
+     "views": 1191,
+     "wiki": "https://zh.wikipedia.org/zh-tw/AirPods_Pro",
+     "rank": 6
+    },
+    {
+     "name": "iPhone Air",
+     "views": 854,
+     "wiki": "https://zh.wikipedia.org/zh-tw/IPhone_Air",
+     "rank": 7
+    },
+    {
+     "name": "Samsung Galaxy S25",
+     "views": 796,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E4%B8%89%E6%98%9FGalaxy_S25",
+     "rank": 8
+    },
+    {
+     "name": "Google Pixel 10",
+     "views": 415,
+     "wiki": "https://zh.wikipedia.org/zh-tw/Pixel_10",
+     "rank": 9
+    }
+   ]
+  },
+  {
+   "key": "snack_tw",
+   "title": "國內零嘴人氣排行",
+   "icon": "🍘",
+   "project": "zh",
+   "items": [
+    {
+     "name": "乖乖",
+     "views": 1700,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E4%B9%96%E4%B9%96",
+     "rank": 1
+    },
+    {
+     "name": "義美",
+     "views": 1405,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E7%BE%A9%E7%BE%8E%E9%A3%9F%E5%93%81",
+     "rank": 2
+    },
+    {
+     "name": "牛軋糖",
+     "views": 1029,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E7%89%9B%E8%BD%A7%E7%B3%96",
+     "rank": 3
+    },
+    {
+     "name": "鳳梨酥",
+     "views": 875,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E9%B3%B3%E6%A2%A8%E9%85%A5",
+     "rank": 4
+    },
+    {
+     "name": "太陽餅",
+     "views": 736,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E5%A4%AA%E9%99%BD%E9%A4%85",
+     "rank": 5
+    },
+    {
+     "name": "可樂果",
+     "views": 633,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E5%8F%AF%E6%A8%82%E6%9E%9C",
+     "rank": 6
+    },
+    {
+     "name": "張君雅小妹妹",
+     "views": 473,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E5%BC%B5%E5%90%9B%E9%9B%85",
+     "rank": 7
+    },
+    {
+     "name": "科學麵",
+     "views": 318,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E7%A7%91%E5%AD%B8%E9%BA%B5",
+     "rank": 8
+    },
+    {
+     "name": "旺旺仙貝",
+     "views": 21,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E6%97%BA%E6%97%BA",
+     "rank": 9
+    }
+   ]
+  },
+  {
+   "key": "noodle_tw",
+   "title": "國內泡麵人氣排行",
+   "icon": "🍜",
+   "project": "zh",
+   "items": [
+    {
+     "name": "味王",
+     "views": 1020,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E5%91%B3%E7%8E%8B",
+     "rank": 1
+    },
+    {
+     "name": "出前一丁",
+     "views": 846,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E5%87%BA%E5%89%8D%E4%B8%80%E4%B8%81",
+     "rank": 2
+    },
+    {
+     "name": "合味道杯麵",
+     "views": 755,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E5%90%88%E5%91%B3%E9%81%93",
+     "rank": 3
+    },
+    {
+     "name": "味丹",
+     "views": 572,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E5%91%B3%E4%B8%B9%E4%BC%81%E6%A5%AD",
+     "rank": 4
+    },
+    {
+     "name": "維力",
+     "views": 446,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E7%B6%AD%E5%8A%9B%E9%A3%9F%E5%93%81",
+     "rank": 5
+    },
+    {
+     "name": "科學麵",
+     "views": 318,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E7%A7%91%E5%AD%B8%E9%BA%B5",
+     "rank": 6
+    },
+    {
+     "name": "維力炸醬麵",
+     "views": 256,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E7%B6%AD%E5%8A%9B%E7%82%B8%E9%86%AC%E9%BA%B5",
+     "rank": 7
+    }
+   ]
+  }
+ ],
+ "canon": {
+  "zh|九份老街": "九份老街",
+  "zh|淡水老街": "淡水老街",
+  "zh|深坑老街": "深坑老街",
+  "zh|鹿港老街": "鹿港老街",
+  "zh|大溪老街": "大溪老街",
+  "zh|三峽老街": "三峽老街",
+  "zh|內灣老街": "內灣老街",
+  "zh|永康街": "永康街",
+  "zh|迪化街": "迪化街",
+  "zh|西門町": "西門町",
+  "zh|剝皮寮": "剝皮寮",
+  "zh|延平街 (臺南市)": "",
+  "zh|旗津區": "旗津區",
+  "zh|金瓜石": "金瓜石",
+  "zh|南庄老街": "南庄老街",
+  "zh|草嶺古道": "草嶺古道",
+  "zh|聖母登山步道": "聖母登山步道",
+  "zh|嘉明湖": "嘉明湖",
+  "zh|象山 (臺北市)": "象山 (臺北市)",
+  "zh|七星山": "七星山",
+  "zh|砂卡礑步道": "砂卡礑步道",
+  "zh|奇萊主山": "奇萊主山",
+  "zh|能高越嶺道": "能高越嶺道",
+  "zh|八通關古道": "八通關古道",
+  "zh|合歡山": "合歡山",
+  "zh|雪山 (臺灣)": "雪山 (台灣)",
+  "zh|玉山": "玉山",
+  "zh|錐麓古道": "",
+  "zh|太魯閣國家公園": "太魯閣國家公園",
+  "zh|阿里山": "阿里山",
+  "zh|士林夜市": "士林夜市",
+  "zh|饒河街觀光夜市": "饒河街觀光夜市",
+  "zh|寧夏夜市": "寧夏夜市",
+  "zh|逢甲夜市": "逢甲夜市",
+  "zh|六合夜市": "六合夜市",
+  "zh|瑞豐夜市": "瑞豐夜市",
+  "zh|花園夜市": "花園夜市",
+  "zh|羅東夜市": "羅東夜市",
+  "zh|一中商圈": "一中商圈",
+  "zh|華西街夜市": "華西街夜市",
+  "zh|基隆廟口": "基隆廟口",
+  "zh|花蓮東大門國際觀光夜市": "花蓮東大門國際觀光夜市",
+  "zh|南機場夜市": "南機場夜市",
+  "zh|臨江街觀光夜市": "臨江街觀光夜市",
+  "zh|樂華夜市": "樂華夜市",
+  "zh|IPhone 17": "IPhone 17",
+  "zh|IPhone 17 Pro": "IPhone 17 Pro",
+  "zh|IPhone Air": "IPhone Air",
+  "zh|三星Galaxy S25": "三星Galaxy S25",
+  "zh|Pixel 10": "Pixel 10",
+  "zh|任天堂Switch 2": "任天堂Switch 2",
+  "zh|PlayStation 5": "PlayStation 5",
+  "zh|AirPods Pro": "AirPods Pro",
+  "zh|IPad Pro": "IPad Pro",
+  "zh|MacBook Air": "MacBook Air",
+  "zh|Steam Deck": "Steam Deck",
+  "zh|Apple Watch": "Apple Watch",
+  "zh|Meta Quest 3": "Meta Quest 3",
+  "zh|Xbox Series X/S": "Xbox Series X/S",
+  "zh|ROG Ally": "",
+  "zh|乖乖": "乖乖",
+  "zh|科學麵": "科學麵",
+  "zh|旺旺": "旺旺",
+  "zh|義美食品": "義美食品",
+  "zh|可樂果": "可樂果",
+  "zh|張君雅": "張君雅",
+  "zh|77乳加": "",
+  "zh|鳳梨酥": "鳳梨酥",
+  "zh|牛軋糖": "牛轧糖",
+  "zh|太陽餅": "太陽餅",
+  "zh|蛋捲": "",
+  "zh|雪餅": "霰餅",
+  "zh|華元食品": "",
+  "zh|聯華食品": "聯華食品",
+  "zh|牛舌餅": "牛舌餅 (台灣小吃)",
+  "zh|統一肉燥麵": "",
+  "zh|維力炸醬麵": "維力炸醬麵",
+  "zh|來一客": "",
+  "zh|滿漢大餐 (泡麵)": "",
+  "zh|阿Q桶麵": "",
+  "zh|味味A排骨雞麵": "",
+  "zh|統一麵": "",
+  "zh|一度贊": "",
+  "zh|維力食品": "維力食品",
+  "zh|味丹企業": "味丹企業",
+  "zh|味王": "味王",
+  "zh|辛拉麵": "",
+  "zh|出前一丁": "出前一丁",
+  "zh|合味道": "合味道",
+  "en|Shin Ramyun": "Shin Ramyun",
+  "en|Cup Noodles": "Cup Noodles",
+  "en|Maruchan": "Maruchan",
+  "en|Indomie": "Indomie",
+  "en|Buldak-bokkeum-myeon": "",
+  "en|Chicken Ramen": "Nissin Chikin Ramen",
+  "en|Mama (instant noodle)": "",
+  "en|Samyang Ramen": "Samyang Ramen",
+  "en|Demae Ramen": "Nissin Foods",
+  "en|Top Ramen": "Top Ramen",
+  "en|Nissin Yakisoba U.F.O.": "",
+  "en|Jin Ramen": "Ottogi",
+  "en|Neoguri": "Neoguri",
+  "en|Chapagetti": "Chapagetti",
+  "en|Mi goreng": "Mi goreng"
+ }
+}

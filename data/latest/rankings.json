@@ -9,46 +9,132 @@
    "project": "zh",
    "items": [
     {
+     "name": "西門町",
+     "views": 1772,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E8%A5%BF%E9%96%80%E7%94%BA",
+     "rank": 1
+    },
+    {
+     "name": "旗津老街",
+     "views": 1726,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E6%97%97%E6%B4%A5%E5%8D%80",
+     "rank": 2
+    },
+    {
+     "name": "剝皮寮",
+     "views": 1185,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E5%89%9D%E7%9A%AE%E5%AF%AE",
+     "rank": 3
+    },
+    {
+     "name": "迪化街",
+     "views": 1032,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E8%BF%AA%E5%8C%96%E8%A1%97",
+     "rank": 4
+    },
+    {
+     "name": "金瓜石",
+     "views": 827,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E9%87%91%E7%93%9C%E7%9F%B3",
+     "rank": 5
+    },
+    {
      "name": "大溪老街",
      "views": 707,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E5%A4%A7%E6%BA%AA%E8%80%81%E8%A1%97",
-     "rank": 1
+     "rank": 6
     },
     {
      "name": "九份老街",
      "views": 554,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E4%B9%9D%E4%BB%BD%E8%80%81%E8%A1%97",
-     "rank": 2
+     "rank": 7
     },
     {
      "name": "三峽老街",
      "views": 494,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E4%B8%89%E5%B3%BD%E8%80%81%E8%A1%97",
-     "rank": 3
+     "rank": 8
     },
     {
      "name": "鹿港老街",
      "views": 437,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E9%B9%BF%E6%B8%AF%E8%80%81%E8%A1%97",
-     "rank": 4
+     "rank": 9
     },
     {
      "name": "深坑老街",
      "views": 400,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E6%B7%B1%E5%9D%91%E8%80%81%E8%A1%97",
+     "rank": 10
+    }
+   ]
+  },
+  {
+   "key": "foodstreet_world",
+   "title": "國外美食街・市場人氣排行",
+   "icon": "🍢",
+   "project": "en",
+   "items": [
+    {
+     "name": "道頓堀（大阪）",
+     "views": 6372,
+     "wiki": "https://en.wikipedia.org/wiki/D%C5%8Dtonbori",
+     "rank": 1
+    },
+    {
+     "name": "考山路（曼谷）",
+     "views": 3307,
+     "wiki": "https://en.wikipedia.org/wiki/Khaosan_Road",
+     "rank": 2
+    },
+    {
+     "name": "築地市場（東京）",
+     "views": 2945,
+     "wiki": "https://en.wikipedia.org/wiki/Tsukiji_fish_market",
+     "rank": 3
+    },
+    {
+     "name": "波羅市場（倫敦）",
+     "views": 2934,
+     "wiki": "https://en.wikipedia.org/wiki/Borough_Market",
+     "rank": 4
+    },
+    {
+     "name": "明洞（首爾）",
+     "views": 2420,
+     "wiki": "https://en.wikipedia.org/wiki/Myeong-dong",
      "rank": 5
     },
     {
-     "name": "淡水老街",
-     "views": 367,
-     "wiki": "https://zh.wikipedia.org/zh-tw/%E6%B7%A1%E6%B0%B4%E8%80%81%E8%A1%97",
+     "name": "橫濱中華街",
+     "views": 2098,
+     "wiki": "https://en.wikipedia.org/wiki/Yokohama_Chinatown",
      "rank": 6
     },
     {
-     "name": "內灣老街",
-     "views": 366,
-     "wiki": "https://zh.wikipedia.org/zh-tw/%E5%85%A7%E7%81%A3%E8%80%81%E8%A1%97",
+     "name": "老巴剎（新加坡）",
+     "views": 1395,
+     "wiki": "https://en.wikipedia.org/wiki/Lau_Pa_Sat",
      "rank": 7
+    },
+    {
+     "name": "廣藏市場（首爾）",
+     "views": 1250,
+     "wiki": "https://en.wikipedia.org/wiki/Gwangjang_Market",
+     "rank": 8
+    },
+    {
+     "name": "耀華力路（曼谷唐人街）",
+     "views": 988,
+     "wiki": "https://en.wikipedia.org/wiki/Yaowarat_Road",
+     "rank": 9
+    },
+    {
+     "name": "博蓋利亞市場（巴塞隆納）",
+     "views": 683,
+     "wiki": "https://en.wikipedia.org/wiki/La_Boqueria",
+     "rank": 10
     }
    ]
   },
@@ -59,58 +145,132 @@
    "project": "zh",
    "items": [
     {
+     "name": "玉山",
+     "views": 3840,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E7%8E%89%E5%B1%B1",
+     "rank": 1
+    },
+    {
      "name": "嘉明湖",
      "views": 2200,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E5%98%89%E6%98%8E%E6%B9%96",
-     "rank": 1
+     "rank": 2
+    },
+    {
+     "name": "合歡山",
+     "views": 2074,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E5%90%88%E6%AD%A1%E5%B1%B1",
+     "rank": 3
+    },
+    {
+     "name": "雪山",
+     "views": 1422,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E9%9B%AA%E5%B1%B1_%28%E5%8F%B0%E7%81%A3%29",
+     "rank": 4
+    },
+    {
+     "name": "太魯閣",
+     "views": 1351,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E5%A4%AA%E9%AD%AF%E9%96%A3%E5%9C%8B%E5%AE%B6%E5%85%AC%E5%9C%92",
+     "rank": 5
     },
     {
      "name": "八通關古道",
      "views": 618,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E5%85%AB%E9%80%9A%E9%97%9C%E5%8F%A4%E9%81%93",
-     "rank": 2
+     "rank": 6
     },
     {
      "name": "奇萊山",
      "views": 616,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E5%A5%87%E8%90%8A%E4%B8%BB%E5%B1%B1",
-     "rank": 3
+     "rank": 7
     },
     {
      "name": "象山步道",
      "views": 595,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E8%B1%A1%E5%B1%B1_%28%E8%87%BA%E5%8C%97%E5%B8%82%29",
-     "rank": 4
+     "rank": 8
     },
     {
      "name": "草嶺古道",
      "views": 405,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E8%8D%89%E5%B6%BA%E5%8F%A4%E9%81%93",
-     "rank": 5
+     "rank": 9
     },
     {
      "name": "能高越嶺道",
      "views": 341,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E8%83%BD%E9%AB%98%E8%B6%8A%E5%B6%BA%E9%81%93",
+     "rank": 10
+    }
+   ]
+  },
+  {
+   "key": "trail_world",
+   "title": "國外健行路線人氣排行",
+   "icon": "🏔️",
+   "project": "en",
+   "items": [
+    {
+     "name": "富士山登山",
+     "views": 57205,
+     "wiki": "https://en.wikipedia.org/wiki/Mount_Fuji",
+     "rank": 1
+    },
+    {
+     "name": "聖雅各之路（西班牙）",
+     "views": 47737,
+     "wiki": "https://en.wikipedia.org/wiki/Camino_de_Santiago",
+     "rank": 2
+    },
+    {
+     "name": "阿帕拉契山徑（美國）",
+     "views": 17973,
+     "wiki": "https://en.wikipedia.org/wiki/Appalachian_Trail",
+     "rank": 3
+    },
+    {
+     "name": "聖母峰基地營",
+     "views": 12978,
+     "wiki": "https://en.wikipedia.org/wiki/Everest_base_camps",
+     "rank": 4
+    },
+    {
+     "name": "五漁村步道（義大利）",
+     "views": 11380,
+     "wiki": "https://en.wikipedia.org/wiki/Cinque_Terre",
+     "rank": 5
+    },
+    {
+     "name": "太平洋屋脊步道（美國）",
+     "views": 8915,
+     "wiki": "https://en.wikipedia.org/wiki/Pacific_Crest_Trail",
      "rank": 6
     },
     {
-     "name": "砂卡礑步道",
-     "views": 115,
-     "wiki": "https://zh.wikipedia.org/zh-tw/%E7%A0%82%E5%8D%A1%E7%A4%91%E6%AD%A5%E9%81%93",
+     "name": "熊野古道（日本）",
+     "views": 4148,
+     "wiki": "https://en.wikipedia.org/wiki/Kumano_Kod%C5%8D",
      "rank": 7
     },
     {
-     "name": "七星山",
-     "views": 37,
-     "wiki": "https://zh.wikipedia.org/zh-tw/%E4%B8%83%E6%98%9F%E5%B1%B1",
+     "name": "安納布爾納環線（尼泊爾）",
+     "views": 3949,
+     "wiki": "https://en.wikipedia.org/wiki/Annapurna_Circuit",
      "rank": 8
     },
     {
-     "name": "抹茶山（聖母登山步道）",
-     "views": 28,
-     "wiki": "https://zh.wikipedia.org/zh-tw/%E8%81%96%E6%AF%8D%E7%99%BB%E5%B1%B1%E6%AD%A5%E9%81%93",
+     "name": "環白朗峰步道",
+     "views": 3529,
+     "wiki": "https://en.wikipedia.org/wiki/Tour_du_Mont_Blanc",
      "rank": 9
+    },
+    {
+     "name": "印加古道（秘魯）",
+     "views": 2814,
+     "wiki": "https://en.wikipedia.org/wiki/Inca_Trail_to_Machu_Picchu",
+     "rank": 10
     }
    ]
   },
@@ -121,58 +281,132 @@
    "project": "zh",
    "items": [
     {
+     "name": "南機場夜市",
+     "views": 862,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E5%8D%97%E6%A9%9F%E5%A0%B4%E5%A4%9C%E5%B8%82",
+     "rank": 1
+    },
+    {
      "name": "逢甲夜市",
      "views": 628,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E9%80%A2%E7%94%B2%E5%A4%9C%E5%B8%82",
-     "rank": 1
+     "rank": 2
     },
     {
      "name": "寧夏夜市",
      "views": 505,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E5%AF%A7%E5%A4%8F%E5%A4%9C%E5%B8%82",
-     "rank": 2
+     "rank": 3
     },
     {
      "name": "士林夜市",
      "views": 490,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E5%A3%AB%E6%9E%97%E5%A4%9C%E5%B8%82",
-     "rank": 3
+     "rank": 4
+    },
+    {
+     "name": "基隆廟口夜市",
+     "views": 360,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E5%9F%BA%E9%9A%86%E5%BB%9F%E5%8F%A3",
+     "rank": 5
     },
     {
      "name": "饒河街觀光夜市",
      "views": 350,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E9%A5%92%E6%B2%B3%E8%A1%97%E8%A7%80%E5%85%89%E5%A4%9C%E5%B8%82",
-     "rank": 4
+     "rank": 6
     },
     {
      "name": "六合夜市",
      "views": 301,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E5%85%AD%E5%90%88%E5%A4%9C%E5%B8%82",
-     "rank": 5
+     "rank": 7
     },
     {
      "name": "花園夜市",
      "views": 295,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E8%8A%B1%E5%9C%92%E5%A4%9C%E5%B8%82",
-     "rank": 6
+     "rank": 8
+    },
+    {
+     "name": "花蓮東大門夜市",
+     "views": 295,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E8%8A%B1%E8%93%AE%E6%9D%B1%E5%A4%A7%E9%96%80%E5%9C%8B%E9%9A%9B%E8%A7%80%E5%85%89%E5%A4%9C%E5%B8%82",
+     "rank": 9
     },
     {
      "name": "瑞豐夜市",
      "views": 263,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E7%91%9E%E8%B1%90%E5%A4%9C%E5%B8%82",
+     "rank": 10
+    }
+   ]
+  },
+  {
+   "key": "nightmarket_world",
+   "title": "國外夜市人氣排行",
+   "icon": "🏮",
+   "project": "en",
+   "items": [
+    {
+     "name": "濱城市場（胡志明市）",
+     "views": 2095,
+     "wiki": "https://en.wikipedia.org/wiki/B%E1%BA%BFn_Th%C3%A0nh_Market",
+     "rank": 1
+    },
+    {
+     "name": "恰圖恰週末市集（曼谷）",
+     "views": 1713,
+     "wiki": "https://en.wikipedia.org/wiki/Chatuchak_Weekend_Market",
+     "rank": 2
+    },
+    {
+     "name": "茨廠街（吉隆坡）",
+     "views": 1659,
+     "wiki": "https://en.wikipedia.org/wiki/Petaling_Street",
+     "rank": 3
+    },
+    {
+     "name": "王府井小吃街（北京）",
+     "views": 1254,
+     "wiki": "https://en.wikipedia.org/wiki/Wangfujing",
+     "rank": 4
+    },
+    {
+     "name": "牛車水（新加坡）",
+     "views": 1156,
+     "wiki": "https://en.wikipedia.org/wiki/Chinatown%2C_Singapore",
+     "rank": 5
+    },
+    {
+     "name": "南大門市場（首爾）",
+     "views": 1034,
+     "wiki": "https://en.wikipedia.org/wiki/Namdaemun_Market",
+     "rank": 6
+    },
+    {
+     "name": "維多利亞女王市場（墨爾本）",
+     "views": 994,
+     "wiki": "https://en.wikipedia.org/wiki/Queen_Victoria_Market",
      "rank": 7
     },
     {
-     "name": "一中街",
-     "views": 241,
-     "wiki": "https://zh.wikipedia.org/zh-tw/%E4%B8%80%E4%B8%AD%E5%95%86%E5%9C%88",
+     "name": "武吉士街（新加坡）",
+     "views": 982,
+     "wiki": "https://en.wikipedia.org/wiki/Bugis_Street",
      "rank": 8
     },
     {
-     "name": "羅東夜市",
-     "views": 165,
-     "wiki": "https://zh.wikipedia.org/zh-tw/%E7%BE%85%E6%9D%B1%E5%A4%9C%E5%B8%82",
+     "name": "東大門市場（首爾）",
+     "views": 668,
+     "wiki": "https://en.wikipedia.org/wiki/Dongdaemun_Market",
      "rank": 9
+    },
+    {
+     "name": "廟街夜市（香港）",
+     "views": 629,
+     "wiki": "https://en.wikipedia.org/wiki/Temple_Street%2C_Hong_Kong",
+     "rank": 10
     }
    ]
   },
@@ -189,52 +423,126 @@
      "rank": 1
     },
     {
+     "name": "Xbox Series X/S",
+     "views": 4915,
+     "wiki": "https://zh.wikipedia.org/zh-tw/Xbox_Series_X/S",
+     "rank": 2
+    },
+    {
      "name": "Nintendo Switch 2",
      "views": 3793,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E4%BB%BB%E5%A4%A9%E5%A0%82Switch_2",
-     "rank": 2
+     "rank": 3
     },
     {
      "name": "iPad Pro",
      "views": 1561,
      "wiki": "https://zh.wikipedia.org/zh-tw/IPad_Pro",
-     "rank": 3
+     "rank": 4
     },
     {
      "name": "iPhone 17",
      "views": 1391,
      "wiki": "https://zh.wikipedia.org/zh-tw/IPhone_17",
-     "rank": 4
+     "rank": 5
     },
     {
      "name": "iPhone 17 Pro",
      "views": 1262,
      "wiki": "https://zh.wikipedia.org/zh-tw/IPhone_17_Pro",
-     "rank": 5
+     "rank": 6
     },
     {
      "name": "AirPods Pro",
      "views": 1191,
      "wiki": "https://zh.wikipedia.org/zh-tw/AirPods_Pro",
-     "rank": 6
+     "rank": 7
+    },
+    {
+     "name": "Apple Watch",
+     "views": 1121,
+     "wiki": "https://zh.wikipedia.org/zh-tw/Apple_Watch",
+     "rank": 8
+    },
+    {
+     "name": "Steam Deck",
+     "views": 996,
+     "wiki": "https://zh.wikipedia.org/zh-tw/Steam_Deck",
+     "rank": 9
     },
     {
      "name": "iPhone Air",
      "views": 854,
      "wiki": "https://zh.wikipedia.org/zh-tw/IPhone_Air",
+     "rank": 10
+    }
+   ]
+  },
+  {
+   "key": "tech_world",
+   "title": "國外 3C 產品人氣排行",
+   "icon": "💻",
+   "project": "en",
+   "items": [
+    {
+     "name": "PlayStation 5",
+     "views": 280232,
+     "wiki": "https://en.wikipedia.org/wiki/PlayStation_5",
+     "rank": 1
+    },
+    {
+     "name": "Nintendo Switch 2",
+     "views": 121345,
+     "wiki": "https://en.wikipedia.org/wiki/Nintendo_Switch_2",
+     "rank": 2
+    },
+    {
+     "name": "Xbox Series X/S",
+     "views": 105336,
+     "wiki": "https://en.wikipedia.org/wiki/Xbox_Series_X_and_Series_S",
+     "rank": 3
+    },
+    {
+     "name": "iPhone 17 Pro",
+     "views": 25043,
+     "wiki": "https://en.wikipedia.org/wiki/IPhone_17_Pro",
+     "rank": 4
+    },
+    {
+     "name": "iPhone 17",
+     "views": 24078,
+     "wiki": "https://en.wikipedia.org/wiki/IPhone_17",
+     "rank": 5
+    },
+    {
+     "name": "Apple Watch",
+     "views": 23260,
+     "wiki": "https://en.wikipedia.org/wiki/Apple_Watch",
+     "rank": 6
+    },
+    {
+     "name": "Steam Deck",
+     "views": 19015,
+     "wiki": "https://en.wikipedia.org/wiki/Steam_Deck",
      "rank": 7
     },
     {
-     "name": "Samsung Galaxy S25",
-     "views": 796,
-     "wiki": "https://zh.wikipedia.org/zh-tw/%E4%B8%89%E6%98%9FGalaxy_S25",
+     "name": "iPhone Air",
+     "views": 16923,
+     "wiki": "https://en.wikipedia.org/wiki/IPhone_Air",
      "rank": 8
     },
     {
-     "name": "Google Pixel 10",
-     "views": 415,
-     "wiki": "https://zh.wikipedia.org/zh-tw/Pixel_10",
+     "name": "iPad Pro",
+     "views": 16081,
+     "wiki": "https://en.wikipedia.org/wiki/IPad_Pro",
      "rank": 9
+    },
+    {
+     "name": "MacBook Air",
+     "views": 15459,
+     "wiki": "https://en.wikipedia.org/wiki/MacBook_Air",
+     "rank": 10
     }
    ]
   },
@@ -281,22 +589,96 @@
      "rank": 6
     },
     {
+     "name": "聯華（可樂果、卡迪那）",
+     "views": 489,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E8%81%AF%E8%8F%AF%E9%A3%9F%E5%93%81",
+     "rank": 7
+    },
+    {
      "name": "張君雅小妹妹",
      "views": 473,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E5%BC%B5%E5%90%9B%E9%9B%85",
-     "rank": 7
+     "rank": 8
     },
     {
      "name": "科學麵",
      "views": 318,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E7%A7%91%E5%AD%B8%E9%BA%B5",
+     "rank": 9
+    },
+    {
+     "name": "牛舌餅",
+     "views": 251,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E7%89%9B%E8%88%8C%E9%A4%85_%28%E5%8F%B0%E7%81%A3%E5%B0%8F%E5%90%83%29",
+     "rank": 10
+    }
+   ]
+  },
+  {
+   "key": "snack_world",
+   "title": "國外零嘴人氣排行",
+   "icon": "🍫",
+   "project": "en",
+   "items": [
+    {
+     "name": "M&M's",
+     "views": 28033,
+     "wiki": "https://en.wikipedia.org/wiki/M%26M%27s",
+     "rank": 1
+    },
+    {
+     "name": "瑞士三角 Toblerone",
+     "views": 24335,
+     "wiki": "https://en.wikipedia.org/wiki/Toblerone",
+     "rank": 2
+    },
+    {
+     "name": "Oreo",
+     "views": 20816,
+     "wiki": "https://en.wikipedia.org/wiki/Oreo",
+     "rank": 3
+    },
+    {
+     "name": "哈瑞寶 Haribo",
+     "views": 19149,
+     "wiki": "https://en.wikipedia.org/wiki/Haribo",
+     "rank": 4
+    },
+    {
+     "name": "品客 Pringles",
+     "views": 17475,
+     "wiki": "https://en.wikipedia.org/wiki/Pringles",
+     "rank": 5
+    },
+    {
+     "name": "士力架 Snickers",
+     "views": 16364,
+     "wiki": "https://en.wikipedia.org/wiki/Snickers",
+     "rank": 6
+    },
+    {
+     "name": "KitKat",
+     "views": 15096,
+     "wiki": "https://en.wikipedia.org/wiki/KitKat",
+     "rank": 7
+    },
+    {
+     "name": "多力多滋 Doritos",
+     "views": 13706,
+     "wiki": "https://en.wikipedia.org/wiki/Doritos",
      "rank": 8
     },
     {
-     "name": "旺旺仙貝",
-     "views": 21,
-     "wiki": "https://zh.wikipedia.org/zh-tw/%E6%97%BA%E6%97%BA",
+     "name": "樂事 Lay's",
+     "views": 13399,
+     "wiki": "https://en.wikipedia.org/wiki/Lay%27s",
      "rank": 9
+    },
+    {
+     "name": "奇多 Cheetos",
+     "views": 12505,
+     "wiki": "https://en.wikipedia.org/wiki/Cheetos",
+     "rank": 10
     }
    ]
   },
@@ -307,46 +689,132 @@
    "project": "zh",
    "items": [
     {
+     "name": "統一（肉燥麵、來一客）",
+     "views": 8221,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E7%B5%B1%E4%B8%80%E4%BC%81%E6%A5%AD",
+     "rank": 1
+    },
+    {
+     "name": "康師傅",
+     "views": 2511,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E5%BA%B7%E5%B8%AB%E5%82%85",
+     "rank": 2
+    },
+    {
+     "name": "日清（合味道、出前一丁）",
+     "views": 1383,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E6%97%A5%E6%B8%85%E9%A3%9F%E5%93%81",
+     "rank": 3
+    },
+    {
+     "name": "農心（辛拉麵）",
+     "views": 1260,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E8%BE%B2%E5%BF%83",
+     "rank": 4
+    },
+    {
      "name": "味王",
      "views": 1020,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E5%91%B3%E7%8E%8B",
-     "rank": 1
+     "rank": 5
     },
     {
      "name": "出前一丁",
      "views": 846,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E5%87%BA%E5%89%8D%E4%B8%80%E4%B8%81",
-     "rank": 2
+     "rank": 6
     },
     {
      "name": "合味道杯麵",
      "views": 755,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E5%90%88%E5%91%B3%E9%81%93",
-     "rank": 3
+     "rank": 7
     },
     {
      "name": "味丹",
      "views": 572,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E5%91%B3%E4%B8%B9%E4%BC%81%E6%A5%AD",
-     "rank": 4
+     "rank": 8
     },
     {
      "name": "維力",
      "views": 446,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E7%B6%AD%E5%8A%9B%E9%A3%9F%E5%93%81",
-     "rank": 5
+     "rank": 9
     },
     {
      "name": "科學麵",
      "views": 318,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E7%A7%91%E5%AD%B8%E9%BA%B5",
+     "rank": 10
+    }
+   ]
+  },
+  {
+   "key": "noodle_world",
+   "title": "國外泡麵人氣排行",
+   "icon": "🍥",
+   "project": "en",
+   "items": [
+    {
+     "name": "火辣雞麵 Buldak",
+     "views": 6504,
+     "wiki": "https://en.wikipedia.org/wiki/Buldak",
+     "rank": 1
+    },
+    {
+     "name": "營多 Indomie",
+     "views": 5614,
+     "wiki": "https://en.wikipedia.org/wiki/Indomie",
+     "rank": 2
+    },
+    {
+     "name": "辛拉麵",
+     "views": 5611,
+     "wiki": "https://en.wikipedia.org/wiki/Shin_Ramyun",
+     "rank": 3
+    },
+    {
+     "name": "出前一丁",
+     "views": 5174,
+     "wiki": "https://en.wikipedia.org/wiki/Nissin_Foods",
+     "rank": 4
+    },
+    {
+     "name": "日清合味道 Cup Noodles",
+     "views": 3836,
+     "wiki": "https://en.wikipedia.org/wiki/Cup_Noodles",
+     "rank": 5
+    },
+    {
+     "name": "Maruchan",
+     "views": 3162,
+     "wiki": "https://en.wikipedia.org/wiki/Maruchan",
      "rank": 6
     },
     {
-     "name": "維力炸醬麵",
-     "views": 256,
-     "wiki": "https://zh.wikipedia.org/zh-tw/%E7%B6%AD%E5%8A%9B%E7%82%B8%E9%86%AC%E9%BA%B5",
+     "name": "炸醬麵 Chapagetti",
+     "views": 2568,
+     "wiki": "https://en.wikipedia.org/wiki/Chapagetti",
      "rank": 7
+    },
+    {
+     "name": "日清雞汁拉麵",
+     "views": 1800,
+     "wiki": "https://en.wikipedia.org/wiki/Nissin_Chikin_Ramen",
+     "rank": 8
+    },
+    {
+     "name": "Top Ramen",
+     "views": 1763,
+     "wiki": "https://en.wikipedia.org/wiki/Top_Ramen",
+     "rank": 9
+    },
+    {
+     "name": "三養拉麵",
+     "views": 703,
+     "wiki": "https://en.wikipedia.org/wiki/Samyang_Ramen",
+     "rank": 10
     }
    ]
   }
@@ -455,6 +923,86 @@
   "en|Jin Ramen": "Ottogi",
   "en|Neoguri": "Neoguri",
   "en|Chapagetti": "Chapagetti",
-  "en|Mi goreng": "Mi goreng"
+  "en|Mi goreng": "Mi goreng",
+  "en|Dōtonbori": "Dōtonbori",
+  "en|Nishiki Market": "Nishiki Market",
+  "en|Tsukiji fish market": "Tsukiji fish market",
+  "en|Myeong-dong": "Myeong-dong",
+  "en|Gwangjang Market": "Gwangjang Market",
+  "en|Khaosan Road": "Khaosan Road",
+  "en|Yaowarat Road": "Yaowarat Road",
+  "en|Ameya-Yokochō": "Ameya-Yokochō",
+  "en|Lau Pa Sat": "Lau Pa Sat",
+  "en|Newton Food Centre": "Newton Food Centre",
+  "en|Gurney Drive, George Town": "Gurney Drive, George Town",
+  "en|Borough Market": "Borough Market",
+  "en|La Boqueria": "La Boqueria",
+  "en|Omoide Yokochō": "Memory Lane (West Shinjuku)",
+  "en|Yokohama Chinatown": "Yokohama Chinatown",
+  "en|Appalachian Trail": "Appalachian Trail",
+  "en|Pacific Crest Trail": "Pacific Crest Trail",
+  "en|Camino de Santiago": "Camino de Santiago",
+  "en|Inca Trail to Machu Picchu": "Inca Trail to Machu Picchu",
+  "en|Kumano Kodō": "Kumano Kodō",
+  "en|Tour du Mont Blanc": "Tour du Mont Blanc",
+  "en|West Highland Way": "West Highland Way",
+  "en|Milford Track": "Milford Track",
+  "en|Everest base camps": "Everest base camps",
+  "en|John Muir Trail": "John Muir Trail",
+  "en|Kalalau Trail": "Kalalau Trail",
+  "en|Laugavegur": "Laugavegur",
+  "en|Annapurna Circuit": "Annapurna Circuit",
+  "en|Mount Fuji": "Mount Fuji",
+  "en|Cinque Terre": "Cinque Terre",
+  "en|Temple Street, Hong Kong": "Temple Street, Hong Kong",
+  "en|Chatuchak Weekend Market": "Chatuchak Weekend Market",
+  "en|Tung Choi Street": "Tung Choi Street",
+  "en|Bến Thành Market": "Bến Thành Market",
+  "en|Asiatique": "Asiatique",
+  "en|Dongdaemun Market": "Dongdaemun Market",
+  "en|Namdaemun Market": "Namdaemun Market",
+  "en|Petaling Street": "Petaling Street",
+  "en|Bugis Street": "Bugis Street",
+  "en|Queen Victoria Market": "Queen Victoria Market",
+  "en|Wangfujing": "Wangfujing",
+  "en|Chinatown, Singapore": "Chinatown, Singapore",
+  "en|Jonker Street": "",
+  "en|Chiang Mai Night Bazaar": "Chiang Mai Night Bazaar",
+  "en|Apliu Street": "Apliu Street",
+  "en|IPhone 17": "IPhone 17",
+  "en|IPhone 17 Pro": "IPhone 17 Pro",
+  "en|IPhone Air": "IPhone Air",
+  "en|Samsung Galaxy S25": "Samsung Galaxy S25",
+  "en|Pixel 10": "Pixel 10",
+  "en|Nintendo Switch 2": "Nintendo Switch 2",
+  "en|PlayStation 5": "PlayStation 5",
+  "en|AirPods Pro": "AirPods Pro",
+  "en|IPad Pro": "IPad Pro",
+  "en|MacBook Air": "MacBook Air",
+  "en|Steam Deck": "Steam Deck",
+  "en|Apple Watch": "Apple Watch",
+  "en|Meta Quest 3": "Meta Quest 3",
+  "en|Xbox Series X and Series S": "Xbox Series X and Series S",
+  "en|Asus ROG Ally": "Asus ROG Ally",
+  "en|Pringles": "Pringles",
+  "en|Oreo": "Oreo",
+  "en|Doritos": "Doritos",
+  "en|Lay's": "Lay's",
+  "en|KitKat": "KitKat",
+  "en|Pocky": "Pocky",
+  "en|Cheetos": "Cheetos",
+  "en|M&M's": "M&M's",
+  "en|Takis": "Takis",
+  "en|Calbee": "Calbee",
+  "en|Ritz Crackers": "Ritz Crackers",
+  "en|Snickers": "Snickers",
+  "en|Haribo": "Haribo",
+  "en|Hello Panda": "Hello Panda",
+  "en|Toblerone": "Toblerone",
+  "zh|統一企業": "統一企業",
+  "zh|日清食品": "日清食品",
+  "zh|農心": "農心",
+  "zh|康師傅控股": "康師傅",
+  "en|Buldak": "Buldak"
  }
 }

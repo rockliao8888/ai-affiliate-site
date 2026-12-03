@@ -1,5 +1,5 @@
 {
- "_說明": "人工整理的百貨週年慶與量販、電商檔期。日期依 2026 年各大媒體整理之官方公告，以各館方最後公告為準；每年 9 月前更新下一年度檔期。連結一律連到官方網站。沒有 start/end 的為長期項目（例如每期 DM）。",
+ "_說明": "人工整理的百貨週年慶與量販、電商檔期。日期依 2026 年各大媒體整理之官方公告，以各館方最後公告為準；每年 9 月前更新下一年度檔期。連結一律連到官方網站。沒有 start/end 的為長期項目（例如每期 DM）。 選填 verify_url＋keyword：程式每天讀取該官方頁面，在關鍵字附近自動解讀活動期間並更新日期（標示官網確認）。週年慶結束後會依當年日期自動推估明年檔期（標示預估）；雙 11、雙 12、618 每年自動產生。設 recur: false 可關閉推估。",
  "_更新": "2026-12-03",
  "items": [
   {
@@ -20,7 +20,9 @@
    "start": "2026-11-18",
    "end": "2026-12-14",
    "url": "https://www.qsquare.com.tw/event-list.php",
-   "desc": "台北・百貨週年慶，滿額贈與刷卡回饋依館方 DM"
+   "desc": "台北・百貨週年慶，滿額贈與刷卡回饋依館方 DM",
+   "verify_url": "https://www.qsquare.com.tw/event-list.php",
+   "keyword": "週年慶"
   },
   {
    "cat": "anniversary",
@@ -318,7 +320,9 @@
    "start": "2026-12-01",
    "end": "2026-12-31",
    "url": "https://www.pxmart.com.tw/mega/campaign/latest-campaign/%202026.12%20%E7%A6%8F%E5%88%A9%E4%BB%BB%E5%8B%99",
-   "desc": "PX Pay 會員完成 App 內 3 項任務，送大全聯購物金 50 元並可參加抽獎"
+   "desc": "PX Pay 會員完成 App 內 3 項任務，送大全聯購物金 50 元並可參加抽獎",
+   "verify_url": "https://www.pxmart.com.tw/mega/campaign/latest-campaign/%202026.12%20%E7%A6%8F%E5%88%A9%E4%BB%BB%E5%8B%99",
+   "keyword": "活動日期"
   },
   {
    "cat": "mart",

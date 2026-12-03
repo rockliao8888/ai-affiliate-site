@@ -23,6 +23,7 @@ import calendar_auto  # noqa: E402
 import fetchers  # noqa: E402
 import render as R  # noqa: E402
 import social  # noqa: E402
+import social_posts  # noqa: E402
 from util import DATA_DIR, PUBLIC_DIR, config, load_json, now_tw, save_json, write_text  # noqa: E402
 
 LATEST = os.path.join(DATA_DIR, "latest")
@@ -234,7 +235,11 @@ def main():
     ctx.news = d.get("news")
     ctx.anime = (config("anime.json") or {}).get("items", [])
     ctx.health_links = deals_mod.health_links(now_tw(), do_network=not args.no_fetch)
+    # 每日社群貼文（Threads 等）：存 data/latest/social.json 給報表用，並產生 share.html 方便手機複製
+    sposts = social_posts.compose(site, d, ctx.deals, now_tw().date())
+    save_json(os.path.join(LATEST, "social.json"), {"date": now_tw().strftime("%Y-%m-%d"), "posts": sposts})
     pages = {
+        "share.html": R.share_page(ctx, sposts),
         "index.html": R.home_page(ctx, d, brief, posts),
         "stocks.html": R.stocks_page(ctx, d, brief),
         "etf.html": R.etf_page(ctx, d, brief),

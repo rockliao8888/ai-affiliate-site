@@ -112,7 +112,7 @@ def _table(title, rows, head=("項目", "瀏覽次數")):
             % (e(title), head[0], head[1], tr))
 
 
-def build_report(site, day_label, gh, content, aff, deals=None, data=None):
+def build_report(site, day_label, gh, content, aff, deals=None, data=None, social=None):
     base = site["base_url"].rstrip("/")
     ga = "https://analytics.google.com/analytics/web/"
     text, html = ["流量統計請到 Google Analytics 查看：" + ga], []
@@ -143,6 +143,12 @@ def build_report(site, day_label, gh, content, aff, deals=None, data=None):
         html.append("<h3 style='margin:18px 0 6px'>🎁 優惠活動</h3><p>%s%s%s</p>" % (e(line),
                     ("<br>即將結束：%s" % e("、".join(deals["soon"]))) if deals["soon"] else "",
                     ("<br>今天自動移除：%s" % e("、".join(deals["removed"]))) if deals["removed"] else ""))
+    if social:
+        text += ["", "今日 Threads 貼文（%d 則）：%s/share.html" % (len(social), base)]
+        html.append("<h3 style='margin:18px 0 6px'>📣 今日 Threads 貼文</h3><p>手機打開 <a href='%s/share.html'><b>今日社群貼文頁</b></a>，"
+                    "每則都有「複製」和「開 Threads 發文」按鈕；也可以直接長按下面文字複製。</p>%s" % (e(base), "".join(
+                        "<p style='margin:12px 0 4px'><b>%s</b></p><pre style='white-space:pre-wrap;font-family:inherit;background:#f6f7f9;"
+                        "border-radius:8px;padding:10px;margin:0'>%s</pre>" % (e(x["title"]), e(x["text"])) for x in social)))
     footer = ("<p style='color:#667085;font-size:12px;margin-top:24px'>統計期間：%s 00:00 到寄出時（台灣時間）。本報表不含任何訪客個人資料。<br>"
               "<a href='%s'>Google Analytics</a>｜<a href='%s'>打開網站</a></p>" % (e(day_label), ga, e(base)))
     status = ("更新 %d 成功／%d 失敗" % (gh["ok"], len(gh["fails"]))) if gh else "更新狀態未取得"
@@ -182,7 +188,8 @@ def main():
     except Exception as ex:  # noqa: BLE001
         print("[report] GitHub 失敗：", ex)
         gh = None
-    subject, text, html = build_report(site, day_label, gh, content_stats(day_label), affiliate_status(), deals_status(yday), data_status())
+    subject, text, html = build_report(site, day_label, gh, content_stats(day_label), affiliate_status(), deals_status(yday), data_status(),
+                                             (load_json(os.path.join(ROOT, "data", "latest", "social.json")) or {}).get("posts"))
     print(subject)
     print(text)
     if not dry:

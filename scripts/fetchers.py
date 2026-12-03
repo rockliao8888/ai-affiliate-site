@@ -484,6 +484,91 @@ VISITS_Q = """query($acct: string!, $f: AccountRumPageloadEventsAdaptiveGroupsFi
   } } }"""
 
 
+# ------------------------------------------------------------- 人氣排行榜 ----
+def _wiki_canonical(project, titles):
+    """批次查詢條目的正式名稱（處理重新導向）；不存在的條目不回傳。"""
+    import json
+    import time
+    out = {}
+    for i in range(0, len(titles), 50):
+        chunk = titles[i:i + 50]
+        url = "https://%s.wikipedia.org/w/api.php?%s" % (project, urlencode(
+            {"action": "query", "titles": "|".join(chunk), "redirects": 1, "format": "json"}))
+        for n in range(3):  # 被限流（429）時稍等再試
+            try:
+                j = json.loads(_wiki_get(url)).get("query", {})
+                break
+            except Exception:  # noqa: BLE001
+                if n == 2:
+                    raise
+                time.sleep(10 * (n + 1))
+        norm = {r["from"]: r["to"] for r in j.get("normalized", [])}
+        red = {r["from"]: r["to"] for r in j.get("redirects", [])}
+        ok = {p["title"] for p in j.get("pages", {}).values() if "missing" not in p and "invalid" not in p}
+        for t in chunk:
+            n = norm.get(t, t)
+            n = red.get(n, n)
+            if n in ok:
+                out[t] = n
+        time.sleep(1)
+    return out
+
+
+def _pageviews(project, title, start, end):
+    import json
+    url = ("https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/%s.wikipedia/all-access/user/%s/daily/%s00/%s00"
+           % (project, quote(title.replace(" ", "_"), safe=""), start, end))
+    return sum(x.get("views", 0) for x in json.loads(_wiki_get(url)).get("items", []))
+
+
+def fetch_rankings():
+    """人氣排行榜：config/rankings.json 的候選清單，依維基百科近 30 天條目瀏覽次數排名（Wikimedia Pageviews API，CC0）。
+    一天只更新一次；國內榜用中文維基，國外榜用英文維基。"""
+    import time
+    from util import DATA_DIR, config, load_json, now_tw
+    today = now_tw().strftime("%Y-%m-%d")
+    old = load_json(os.path.join(DATA_DIR, "latest", "rankings.json")) or {}
+    cfg = config("rankings.json") or {}
+    keys = [x["key"] for x in cfg.get("lists", [])]
+    if old.get("date") == today and [x["key"] for x in old.get("lists", [])] == keys:
+        return old
+    end = now_tw() - timedelta(days=1)
+    start = end - timedelta(days=29)
+    s, t = start.strftime("%Y%m%d"), end.strftime("%Y%m%d")
+    out, cache = [], dict(old.get("canon") or {})  # 條目正式名稱的快取：「專案|名稱」→ 正式名稱（空字串＝不存在）
+    for lst in cfg.get("lists", []):
+        proj = lst.get("project", "zh")
+        items = [x for x in lst.get("items", []) if x.get("wiki") and x.get("name")]
+        todo = [x["wiki"] for x in items if "%s|%s" % (proj, x["wiki"]) not in cache]
+        if todo:
+            try:
+                found = _wiki_canonical(proj, todo)
+                cache.update({"%s|%s" % (proj, w): found.get(w, "") for w in todo})
+            except Exception as ex:  # noqa: BLE001  查不到正式名稱時先直接用原名稱
+                print("[rankings] %s 查詢條目名稱失敗，改用原名稱：%s" % (lst["key"], ex))
+        rows, seen = [], set()
+        for x in items:
+            title = cache.get("%s|%s" % (proj, x["wiki"]), x["wiki"])
+            if not title or title in seen:
+                continue
+            seen.add(title)
+            try:
+                views = _pageviews(proj, title, s, t)
+            except Exception:  # noqa: BLE001  單一條目失敗（多半是條目不存在）就略過
+                continue
+            time.sleep(0.05)
+            wiki = ("https://zh.wikipedia.org/zh-tw/" if proj == "zh" else "https://en.wikipedia.org/wiki/") + quote(title.replace(" ", "_"))
+            rows.append({"name": x["name"], "views": views, "wiki": wiki})
+        rows.sort(key=lambda r: -r["views"])
+        if len(rows) >= 3:
+            for i, r in enumerate(rows[:10]):
+                r["rank"] = i + 1
+            out.append({"key": lst["key"], "title": lst["title"], "icon": lst.get("icon", ""), "project": proj, "items": rows[:10]})
+    if not out:
+        return None
+    return {"date": today, "range": "%s～%s" % (start.strftime("%m/%d"), end.strftime("%m/%d")), "lists": out, "canon": cache}
+
+
 def fetch_visits():
     """累計瀏覽人次：讀 Cloudflare Web Analytics 的每日瀏覽次數（只有匯總數字，不含任何訪客個人資料）。
     Cloudflare 只保留近期資料，所以每天的數字存進快照，超過 10 天的併入 base，累計 = base + 近幾天加總。
@@ -526,6 +611,7 @@ def merge_visits(old, rows, today, stamp, keep_days=10):
 
 ALL = {
     "trends": fetch_wiki_trends,
+    "rankings": fetch_rankings,
     "stocks": fetch_stock_screen,
     "mops": fetch_mops_news,
     "fx": fetch_fx,

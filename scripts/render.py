@@ -9,7 +9,7 @@ from util import tv_movie_url
 
 NAV = [("index.html", "首頁"), ("trends.html", "熱門話題"), ("stocks.html", "潛力觀察股"), ("etf.html", "ETF 折溢價"),
        ("fx.html", "匯率"), ("music.html", "音樂榜"), ("books.html", "暢銷書"),
-       ("movies.html", "電影榜"), ("top10.html", "10大熱門"), ("popular.html", "美食運動旅遊"), ("deals.html", "優惠活動"), ("apps.html", "App/Podcast"),
+       ("movies.html", "電影榜"), ("top10.html", "10大熱門"), ("popular.html", "美食運動旅遊"), ("rankings.html", "人氣排行"), ("deals.html", "優惠活動"), ("apps.html", "App/Podcast"),
        ("health.html", "健康小百科"), ("blog/index.html", "專欄")]
 
 CSS = """
@@ -664,6 +664,54 @@ def popular_page(ctx, d):
                 "台灣最熱門景點遊客人次排行，以及美食、運動、旅遊熱門影片", aff_box(ctx, "home", 2))
 
 
+# ------------------------------------------------------------- 人氣排行榜 ----
+RANK_GROUPS = [("ktv", "🎤 KTV 點歌排行"), ("foodstreet", "🏮 美食街・老街"), ("trail", "🥾 步道・健行"),
+               ("nightmarket", "🌃 夜市"), ("tech", "📱 3C 產品"), ("snack", "🍘 零嘴"), ("noodle", "🍜 泡麵")]
+
+
+def _ktv_list(ctx, items, k=10):
+    if not items:
+        return '<p class="mini">資料準備中。</p>'
+    return '<ol class="rank">%s</ol>' % "".join(
+        '<li><b>%d</b><div class="t"><div>%s</div><small>%s</small><div class="mlinks">'
+        '<a href="%s" target="_blank" rel="noopener">Apple Music 試聽 →</a>'
+        '<a href="%s" target="_blank" rel="noopener">找 KTV 伴唱版 →</a></div></div></li>'
+        % (x["rank"], e(x.get("name") or ""), e(x.get("artist") or ""), e(ctx.apple(x["url"])),
+           e("https://www.youtube.com/results?search_query=" + quote("%s %s KTV" % (x.get("name") or "", x.get("artist") or ""))))
+        for x in items[:k])
+
+
+def _pv_list(items):
+    return '<ol class="rank">%s</ol>' % "".join(
+        '<li><b>%d</b><div class="t"><div><a href="%s" target="_blank" rel="noopener">%s</a></div>'
+        '<small>近 30 天 %s 次瀏覽 · <a href="%s" target="_blank" rel="noopener">維基百科</a></small></div></li>'
+        % (x["rank"], e(_sq(x["name"])), e(x["name"]), "{:,}".format(x.get("views") or 0), e(x["wiki"])) for x in items)
+
+
+def rankings_page(ctx, d):
+    rk, m = d.get("rankings") or {}, d.get("music") or {}
+    lists = {x["key"]: x for x in rk.get("lists", [])}
+    cards = {"ktv": ['<div class="card" id="ktv_tw"><h3>🎤 國內 KTV 熱門點歌參考</h3><p class="mini">依 Apple Music 台灣熱門歌曲排行</p>%s</div>' % _ktv_list(ctx, m.get("zh", [])),
+                     '<div class="card" id="ktv_world"><h3>🎤 國外 KTV 熱門點歌參考</h3><p class="mini">依 Apple Music 美國熱門歌曲排行</p>%s</div>' % _ktv_list(ctx, m.get("en", []))]}
+    for g, _ in RANK_GROUPS[1:]:
+        cards[g] = ['<div class="card" id="%s"><h3>%s %s</h3><p class="mini">%s維基百科近 30 天瀏覽次數</p>%s</div>'
+                    % (e(x["key"]), x.get("icon", ""), e(x["title"]), "中文" if x.get("project") == "zh" else "英文", _pv_list(x["items"]))
+                    for x in (lists.get(g + "_tw"), lists.get(g + "_world")) if x]
+    jump = " ".join('<a class="chip" href="#g-%s">%s</a>' % (g, t) for g, t in RANK_GROUPS if cards.get(g))
+    secs = "".join('<h2 id="g-%s">%s</h2><div class="grid">%s</div>' % (g, t, "".join(cards[g])) for g, t in RANK_GROUPS if cards.get(g))
+    body = ('<style>.mlinks{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;margin-top:2px}'
+            '.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px}.chip{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:14px;color:var(--ink)}</style>'
+            '<h1>人氣排行榜：KTV、美食街、步道、夜市、3C、零嘴、泡麵</h1>'
+            '<p class="sub">國內外人氣排行，每日自動更新｜點名稱直接用 Google 搜尋</p>%s<div class="chips">%s</div>%s%s'
+            '<p class="note">KTV 點歌排行目前沒有可合法使用的 KTV 業者點播資料，因此以 Apple Music 熱門歌曲作為「熱門點歌參考」。'
+            '其他榜單依維基百科條目近 30 天（%s）的瀏覽次數排名（<a href="https://wikimedia.org/api/rest_v1/" target="_blank" rel="noopener">Wikimedia Pageviews API</a>，CC0），'
+            '代表網路上的關注度，不是銷售量、客流量或評價；國內榜用中文維基百科、國外榜用英文維基百科，兩者的數字不能直接比較。候選清單由本站整理，'
+            '沒有維基百科條目的項目不會列入。</p>'
+            % (note_stale(d, "rankings"), jump, secs, ad_slot(ctx), e(rk.get("range") or "")))
+    return page(ctx, "rankings.html", "人氣排行榜：KTV 點歌、美食街、步道、夜市、3C、零嘴、泡麵", body,
+                "國內外 KTV 熱門點歌、美食街老街、步道健行路線、夜市、3C 產品、零嘴與泡麵人氣排行，每日更新", aff_box(ctx, "home", 2))
+
+
 # ------------------------------------------------------------------ 熱門話題 ----
 WIKI_CC = ('<p class="cc">熱門話題與冷知識取自<a href="https://zh.wikipedia.org/" target="_blank" rel="noopener">中文維基百科</a>'
            '（每日閱讀排行、首頁「你知道嗎？」與「歷史上的今天」），文字依 '
@@ -882,6 +930,9 @@ def home_page(ctx, d, brief, posts):
         for k, t, ic, desc, items, sub in top10_sets(d)
     ] + [
         _aff_tile(affs[1], gcls[1]) if len(affs) > 1 else "",
+        _tile("🏆 人氣排行榜", "rankings.html", '<ul class="lst">%s</ul>' % "".join(
+            '<li><a href="rankings.html#%s">%s %s</a><span class="mini">第 1 名：%s</span></li>' % (e(x["key"]), x.get("icon", ""), e(x["title"]), e(x["items"][0]["name"]))
+            for x in (d.get("rankings") or {}).get("lists", [])[:6])) if (d.get("rankings") or {}).get("lists") else "",
         _tile("📚 暢銷書", "books.html", thumbs([dict(x, img="") for x in b.get("items", [])] if ctx.book("x") else b.get("items", []),
                                              lambda x: ctx.book(x["name"]) or ctx.apple(x["url"]), lambda x: x.get("artist") or "")),
         _tile("🎁 優惠活動", "deals.html", '<ul class="lst">%s</ul>' % "".join(
@@ -899,7 +950,7 @@ def home_page(ctx, d, brief, posts):
         _tile("✍️ 最新專欄", "blog/index.html", post_li),
         _aff_tile(affs[3], gcls[3]) if len(affs) > 3 else "",
     ]
-    tabs = [("index.html", "探索"), ("trends.html", "熱門話題"), ("stocks.html", "財經"), ("etf.html", "ETF"), ("music.html", "音樂"), ("movies.html", "影音"), ("top10.html", "10大熱門"), ("popular.html", "美食運動旅遊"), ("deals.html", "優惠"),
+    tabs = [("index.html", "探索"), ("trends.html", "熱門話題"), ("stocks.html", "財經"), ("etf.html", "ETF"), ("music.html", "音樂"), ("movies.html", "影音"), ("top10.html", "10大熱門"), ("popular.html", "美食運動旅遊"), ("rankings.html", "人氣排行"), ("deals.html", "優惠"),
             ("books.html", "閱讀"), ("health.html", "健康"), ("blog/index.html", "專欄")]
     # 影音輪播放在整個網站最上方（標題列選單之前），手機一打開就看到
     top = '<style>%s</style><div class="hero">%s</div>' % (HOME_CSS + SEARCH_CSS, carousel)

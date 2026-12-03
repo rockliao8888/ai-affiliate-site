@@ -1,0 +1,12 @@
+{
+ "_說明": "蝦皮聯盟 Open API 自動抓商品的關鍵字清單。每組：keyword 搜尋字、limit 抓幾個（最多 20）、sort 排序（1 相關度、2 銷量、5 佣金率）、pages 出現在哪些頁面的推薦欄、tags 主題。需要在 GitHub Secrets 設定 SHOPEE_AFF_APP_ID 與 SHOPEE_AFF_SECRET。改這個檔案後網站會自動重新抓取。",
+ "groups": [
+  {"title": "藍牙耳機", "keyword": "藍牙耳機", "limit": 6, "sort": 2, "pages": ["music", "top10", "home"], "tags": ["music"]},
+  {"title": "電子書閱讀器", "keyword": "電子書閱讀器", "limit": 4, "sort": 2, "pages": ["books"], "tags": ["books"]},
+  {"title": "投影機", "keyword": "家用投影機", "limit": 4, "sort": 2, "pages": ["movies", "top10"], "tags": ["movies"]},
+  {"title": "保健食品", "keyword": "益生菌", "limit": 4, "sort": 2, "pages": ["health"], "tags": ["health"]},
+  {"title": "旅行用品", "keyword": "行李箱", "limit": 4, "sort": 2, "pages": ["popular", "deals"], "tags": ["travel"]},
+  {"title": "居家好物", "keyword": "除濕機", "limit": 4, "sort": 2, "pages": ["home", "deals"], "tags": ["home"]},
+  {"title": "美妝保養", "keyword": "面膜", "limit": 4, "sort": 2, "pages": ["deals", "home"], "tags": ["beauty"]}
+ ]
+}

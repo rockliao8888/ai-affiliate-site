@@ -180,3 +180,26 @@ def _selftest():
 if __name__ == "__main__":
     _selftest()
     print("ok")
+
+
+# ------------------------------------------------- 健康衛教連結：每日檢查 ----
+HCHECKS = os.path.join(DATA_DIR, "latest", "health_link_checks.json")
+
+
+def health_links(today_dt, do_network=True):
+    """回傳要顯示的衛教連結：每天檢查一次，連續 2 天失效先隱藏（不刪除設定檔，恢復後自動再顯示）。"""
+    items = [x for x in ((load_json(os.path.join(CONFIG_DIR, "health_links.json")) or {}).get("items", []))
+             if str(x.get("url", "")).startswith("https://") and x.get("title")]
+    today = today_dt.strftime("%Y-%m-%d")
+    st = load_json(HCHECKS) or {}
+    if do_network and st.get("date") != today:
+        fails = st.get("fails", {})
+        new = {}
+        for x in items:
+            r = check(x["url"])
+            new[x["url"]] = (fails.get(x["url"], 0) + 1) if r == "dead" else 0
+            if new[x["url"]] >= 2:
+                print("[health] hidden (link dead 2 days):", x["title"], x["url"])
+        st = {"date": today, "fails": new}
+        save_json(HCHECKS, st)
+    return [x for x in items if st.get("fails", {}).get(x["url"], 0) < 2]

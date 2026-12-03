@@ -159,6 +159,29 @@ def page_url(site, path):
     return base + path
 
 
+TICKER_CSS = (".tick{background:#b91c1c;color:#fff;font-size:15px;overflow:hidden}.tick .wrap{display:flex;align-items:center;gap:12px;padding-top:7px;padding-bottom:7px}"
+              ".tick b{flex:none;background:#fff;color:#b91c1c;border-radius:6px;padding:1px 8px;font-size:13px;animation:tkp 1.6s ease-in-out infinite}"
+              ".tick .vw{flex:1;overflow:hidden;white-space:nowrap;mask-image:linear-gradient(90deg,transparent,#000 3%,#000 97%,transparent)}"
+              ".tick .tr{display:inline-flex;animation:tks var(--dur,90s) linear infinite}.tick .tr>span{display:inline-flex;gap:48px;padding-right:48px}"
+              ".tick:hover .tr{animation-play-state:paused}"
+              ".tick a{color:#fff;white-space:nowrap}.tick a:hover{text-decoration:underline}.tick small{opacity:.75;margin-left:6px;font-size:12px}"
+              "@keyframes tks{to{transform:translateX(-50%)}}@keyframes tkp{50%{opacity:.55}}"
+              "@media (prefers-reduced-motion:reduce){.tick .vw{overflow-x:auto}.tick .tr{animation:none}.tick .tr>span+span{display:none}.tick b{animation:none}}")
+
+
+def news_ticker(ctx):
+    """全站跑馬燈：近期國內外新聞（維基百科新聞動態＋行政院新聞），滑鼠移上去會暫停，點擊前往原出處。"""
+    items = (getattr(ctx, "news", None) or {}).get("items", [])
+    if not items:
+        return ""
+    links = "".join('<a href="%s" target="_blank" rel="noopener">%s<small>%s</small></a>' % (e(x["u"]), e(x["t"]), e(x["src"])) for x in items)
+    dur = max(40, sum(len(x["t"]) for x in items) // 3)  # 文字越多跑越久，維持易讀速度
+    # 內容放兩份、移動一半長度後無縫接回開頭；第二份只是視覺上的延續，對螢幕閱讀器隱藏
+    return ('<style>%s</style><div class="tick" role="region" aria-label="即時新聞"><div class="wrap"><b>🔴 即時新聞</b>'
+            '<div class="vw"><div class="tr" style="--dur:%ds"><span>%s</span><span aria-hidden="true">%s</span></div></div></div></div>'
+            % (TICKER_CSS, dur, links, links.replace('<a ', '<a tabindex="-1" ')))
+
+
 def page(ctx, path, title, body, desc="", side="", top=""):
     depth = path.count("/")
     pre = "../" * depth
@@ -195,19 +218,19 @@ def page(ctx, path, title, body, desc="", side="", top=""):
 <link rel="alternate" type="application/rss+xml" title="RSS" href="%(pre)srss.xml">
 <link rel="stylesheet" href="%(pre)sassets/style.css">%(he)s</head><body>%(top)s
 <header><div class="wrap"><div class="top"><a class="logo" href="%(pre)sindex.html">📊 <span>%(name)s</span>%(en_logo)s</a>
-<span class="mini">%(tag)s</span><a class="hs" href="%(pre)ssearch.html" aria-label="搜尋">🔍 搜尋</a></div><nav>%(nav)s</nav></div></header>
+<span class="mini">%(tag)s</span><a class="hs" href="%(pre)ssearch.html" aria-label="搜尋">🔍 搜尋</a></div><nav>%(nav)s</nav></div></header>%(tick)s
 <main class="wrap">%(content)s</main>
 <footer><div class="wrap">
 <p><b>聯盟行銷揭露：</b>本站部分連結為聯盟行銷連結，您透過連結購買或申辦時，本站可能獲得佣金，不影響您的價格。</p>
 <p><b>投資免責聲明：</b>本站理財資訊由程式自公開資料彙整並由 AI 輔助撰寫，僅供參考與教育用途，不構成任何投資建議或要約；
 投資有風險，請自行判斷並承擔損益。健康內容僅為一般衛教，不能取代專業醫療診斷。</p>
-<p>資料來源：臺灣證券交易所、Apple Marketing Tools RSS、<a href="https://zh.wikipedia.org/" target="_blank" rel="noopener">中文維基百科</a>（<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh_TW" target="_blank" rel="noopener">CC BY-SA 4.0</a>）、Netflix Top 10、YouTube、交通部觀光署（政府資料開放授權條款第 1 版）、<a href="https://www.exchangerate-api.com" target="_blank" rel="noopener">Rates By Exchange Rate API</a>。最後更新：%(now)s
+<p>資料來源：臺灣證券交易所、Apple Marketing Tools RSS、<a href="https://zh.wikipedia.org/" target="_blank" rel="noopener">中文維基百科</a>（<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh_TW" target="_blank" rel="noopener">CC BY-SA 4.0</a>）、<a href="https://www.ey.gov.tw/" target="_blank" rel="noopener">行政院新聞</a>、Netflix Top 10、YouTube、交通部觀光署（政府資料開放授權條款第 1 版）、<a href="https://www.exchangerate-api.com" target="_blank" rel="noopener">Rates By Exchange Rate API</a>。最後更新：%(now)s
 ｜© %(brand)s｜<a href="%(pre)sabout.html">關於與揭露</a>｜<a href="%(pre)sprivacy.html">隱私權政策</a>｜<a href="%(pre)srss.xml">RSS</a></p></div></footer>%(visits)s%(tl)s
 </body></html>""" % {
         "lang": site.get("lang", "zh-Hant"), "t": e(full_title), "d": e(desc or site["tagline"]),
         "c": e(canonical), "pre": pre, "he": head_extra, "name": e(site["name"]), "tag": e(site["tagline"]), "brand": e(brand),
         "en_logo": (' <small style="font-weight:700;color:var(--mute)">%s</small>' % e(site["brand_en"])) if site.get("brand_en") else "",
-        "nav": nav, "content": content, "top": top, "tl": "<style>%s</style>%s" % (TRANSLATE_CSS, TRANSLATE_JS), "now": ctx.now.strftime("%Y-%m-%d %H:%M"), "visits": visits_badge(ctx.visits),
+        "nav": nav, "content": content, "top": top, "tick": news_ticker(ctx), "tl": "<style>%s</style>%s" % (TRANSLATE_CSS, TRANSLATE_JS), "now": ctx.now.strftime("%Y-%m-%d %H:%M"), "visits": visits_badge(ctx.visits),
     }
 
 
@@ -665,10 +688,11 @@ def popular_page(ctx, d):
 
 
 # ------------------------------------------------------------- 人氣排行榜 ----
-RANK_GROUPS = [("ktv", "🎤 KTV 點歌排行"), ("game", "🎮 電玩遊戲"), ("oldies", "📻 經典老歌"), ("hokkien", "🎙️ 經典閩南語歌"),
+RANK_GROUPS = [("ktv", "🎤 KTV 點歌排行"), ("anisong", "🎵 動漫主題曲"), ("game", "🎮 電玩遊戲"), ("oldies", "📻 經典老歌"),
+               ("hokkien", "🎙️ 經典閩南語歌"), ("mustsee", "🏞️ 此生必訪景點"), ("hidden", "🌿 私房景點"),
                ("foodstreet", "🏮 美食街・老街"), ("trail", "🥾 步道・健行"), ("nightmarket", "🌃 夜市"),
-               ("tech", "📱 3C 產品"), ("snack", "🍘 零嘴"), ("noodle", "🍜 泡麵")]
-RANK_LINKS = {"foodstreet": "map", "trail": "map", "nightmarket": "map", "oldies": "song", "hokkien": "song",
+               ("tech", "📱 3C 產品"), ("snack", "🍘 零嘴"), ("noodle", "🍜 泡麵"), ("bucket", "✨ 此生必做的願望")]
+RANK_LINKS = {"anisong": "song", "mustsee": "map", "hidden": "map", "foodstreet": "map", "trail": "map", "nightmarket": "map", "oldies": "song", "hokkien": "song",
               "game": "game", "tech": "shop", "snack": "shop", "noodle": "shop"}
 
 
@@ -725,15 +749,15 @@ def rankings_page(ctx, d):
     secs = "".join('<h2 id="g-%s">%s</h2><div class="grid">%s</div>' % (g, t, "".join(cards[g])) for g, t in RANK_GROUPS if cards.get(g))
     body = ('<style>.mlinks{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;margin-top:2px}'
             '.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px}.chip{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:14px;color:var(--ink)}</style>'
-            '<h1>人氣排行榜：KTV、電玩、老歌、閩南語歌、美食街、步道、夜市、3C、零嘴、泡麵</h1>'
+            '<h1>人氣排行榜：KTV、動漫歌、電玩、老歌、必訪與私房景點、夜市、3C、美食、願望清單</h1>'
             '<p class="sub">國內外人氣排行，每日自動更新｜點名稱直接用 Google 搜尋，下方有聽歌、地圖、比價等相關連結</p>%s<div class="chips">%s</div>%s%s'
             '<p class="note">KTV 點歌排行目前沒有可合法使用的 KTV 業者點播資料，因此以 Apple Music 熱門歌曲作為「熱門點歌參考」。'
             '其他榜單依維基百科條目近 30 天（%s）的瀏覽次數排名（<a href="https://wikimedia.org/api/rest_v1/" target="_blank" rel="noopener">Wikimedia Pageviews API</a>，CC0），'
             '代表網路上的關注度，不是銷售量、客流量或評價；國內榜用中文維基百科、國外榜用英文維基百科，兩者的數字不能直接比較。候選清單由本站整理，'
             '沒有維基百科條目的項目不會列入。</p>'
             % (note_stale(d, "rankings"), jump, secs, ad_slot(ctx), e(rk.get("range") or "")))
-    return page(ctx, "rankings.html", "人氣排行榜：KTV 點歌、電玩遊戲、經典老歌、閩南語歌、夜市、3C、零嘴、泡麵", body,
-                "國內外 KTV 熱門點歌、熱門電玩遊戲、經典老歌、經典閩南語歌、美食街、步道、夜市、3C 產品、零嘴與泡麵人氣排行，每日更新", aff_box(ctx, "home", 2))
+    return page(ctx, "rankings.html", "人氣排行榜：KTV 點歌、動漫主題曲、電玩、經典老歌、此生必訪與私房景點、願望清單", body,
+                "國內外 KTV 熱門點歌、動漫主題曲、熱門電玩、經典老歌、閩南語歌、此生必訪景點、私房景點、夜市、3C、零嘴、泡麵與此生必做願望清單人氣排行，每日更新", aff_box(ctx, "home", 2))
 
 
 # ------------------------------------------------------------------ 熱門話題 ----

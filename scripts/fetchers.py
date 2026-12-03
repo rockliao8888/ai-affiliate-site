@@ -577,6 +577,57 @@ def fetch_rankings():
     return {"date": today, "range": "%s～%s" % (start.strftime("%m/%d"), end.strftime("%m/%d")), "lists": out, "canon": cache}
 
 
+# ------------------------------------------------------------- 即時新聞跑馬燈 ----
+EY_RSS = "https://www.ey.gov.tw/RSS_Content.aspx?ModuleType=3"  # 行政院「本院新聞」RSS（政府網站資料開放宣告）
+
+
+def _wiki_news():
+    """中文維基百科首頁「新聞動態」：國內外重大新聞，各則連到相關條目（CC BY-SA 4.0）。"""
+    import json
+    import re
+    h = json.loads(_wiki_get(WIKI + "/w/api.php?action=parse&page=Wikipedia:%E9%A6%96%E9%A1%B5&prop=text"
+                             "&format=json&formatversion=2&variant=zh-tw"))["parse"]["text"]
+    i = h.find("新聞動態")
+    if i < 0:
+        return []
+    seg = h[i:h.find("</ul>", i)]
+    out = []
+    for li in re.findall(r"<li[^>]*>(.*?)</li>", seg, re.S):
+        t = _strip(li).replace("（圖）", "").strip()
+        if len(t) < 12 or t.startswith(("正在發生", "最近逝世", "候選", "訃聞", "更多")):
+            continue
+        m = re.search(r'<b>\s*<a href="/(?:wiki|zh-tw|zh-hant)/([^"#?]+)', li) or re.search(r'<a href="/(?:wiki|zh-tw|zh-hant)/([^"#?]+)', li)
+        out.append({"t": t, "u": "%s/zh-tw/%s" % (WIKI, m.group(1)) if m else WIKI + "/zh-tw/Portal:新聞動態", "src": "維基百科"})
+    return out[:8]
+
+
+def _ey_news():
+    raw = http_get(EY_RSS, timeout=25)
+    root = ET.fromstring(raw.lstrip("\ufeff").encode("utf-8") if isinstance(raw, str) else raw)
+    out = []
+    for it in root.iter("item"):
+        t, u = (it.findtext("title") or "").strip(), (it.findtext("link") or "").strip()
+        if t and u.startswith("https://www.ey.gov.tw/"):
+            out.append({"t": t, "u": u, "src": "行政院"})
+    return out[:6]
+
+
+def fetch_news():
+    """跑馬燈新聞：維基百科「新聞動態」（國內外）＋行政院新聞（國內）。只取標題與連結，點擊前往原出處。"""
+    items = []
+    for fn in (_wiki_news, _ey_news):
+        try:
+            items += fn()
+        except Exception as ex:  # noqa: BLE001  其中一個來源失敗不影響另一個
+            print("[news] %s 失敗：%s" % (fn.__name__, ex))
+    if not items:
+        return None
+    from util import now_tw
+    wk, ey = [x for x in items if x["src"] == "維基百科"], [x for x in items if x["src"] == "行政院"]
+    mixed = [x for pair in zip(wk, ey) for x in pair] + wk[len(ey):] + ey[len(wk):]  # 國內外交錯
+    return {"updated": now_tw().strftime("%Y-%m-%d %H:%M"), "items": mixed}
+
+
 def fetch_visits():
     """累計瀏覽人次：讀 Cloudflare Web Analytics 的每日瀏覽次數（只有匯總數字，不含任何訪客個人資料）。
     Cloudflare 只保留近期資料，所以每天的數字存進快照，超過 10 天的併入 base，累計 = base + 近幾天加總。
@@ -620,6 +671,7 @@ def merge_visits(old, rows, today, stamp, keep_days=10):
 ALL = {
     "trends": fetch_wiki_trends,
     "rankings": fetch_rankings,
+    "news": fetch_news,
     "stocks": fetch_stock_screen,
     "mops": fetch_mops_news,
     "fx": fetch_fx,

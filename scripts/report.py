@@ -62,6 +62,11 @@ def deals_status(day):
     soon = (date.fromisoformat(day) + timedelta(days=4)).isoformat()
     ds = [x for x in (config("deals.json") or {}).get("deals", []) if x.get("title")]
     ds += (load_json(os.path.join(ROOT, "data", "latest", "deals_auto.json")) or {}).get("deals", [])
+    try:  # 百貨週年慶、量販與電商檔期（含官網確認、每年推估、固定購物節）
+        import calendar_auto
+        ds += calendar_auto.build((config("sales_calendar.json") or {}).get("items", []), date.fromisoformat(today), do_network=False)
+    except Exception as ex:  # noqa: BLE001
+        print("[report] calendar 讀取失敗：", ex)
     log = load_json(os.path.join(ROOT, "data", "latest", "deals_log.json")) or {}
     act = [x for x in ds if (not x.get("start") or x["start"] <= today) and (not x.get("end") or x["end"] >= today)]
     return {"active": len(act), "soon": [x["title"] for x in act if x.get("end") and x["end"] < soon],
@@ -70,7 +75,8 @@ def deals_status(day):
             "auto": sum(1 for x in act if x.get("auto")), "searched": log.get("searched") if log.get("date") == today else None}
 
 
-DATA_LABELS = [("stocks", "台股潛力觀察"), ("mops", "重大訊息（公司數）"), ("fx", "匯率"), ("trends", "熱門話題"),
+# 匯率、ETF、新聞依來源條款不存進公開 repo，報表讀不到，所以不列（網站上照常顯示）
+DATA_LABELS = [("stocks", "台股潛力觀察"), ("mops", "重大訊息（公司數）"), ("trends", "熱門話題"),
                ("youtube", "YouTube 熱門影片／音樂"), ("lifestyle", "美食／運動／旅遊影片"), ("music", "Apple 熱門音樂"),
                ("books", "Apple 熱門書籍"), ("movies", "熱門電影"), ("apps", "熱門 App"), ("drama", "Netflix 追劇"),
                ("spots", "熱門景點")]
@@ -138,7 +144,7 @@ def build_report(site, day_label, gh, content, aff, deals=None, data=None, socia
     if deals is not None:
         line = "優惠活動：進行中 %d 個（自動搜尋 %d 個），3 天內結束 %d 個" % (deals["active"], deals["auto"], len(deals["soon"]))
         if deals["searched"] is False:
-            line += "；今天沒有執行自動搜尋（未設定 ANTHROPIC_API_KEY 或搜尋失敗）"
+            line += "（AI 自動搜尋未啟用，不影響週年慶與賣場檔期）"
         text += [line]
         html.append("<h3 style='margin:18px 0 6px'>🎁 優惠活動</h3><p>%s%s%s</p>" % (e(line),
                     ("<br>即將結束：%s" % e("、".join(deals["soon"]))) if deals["soon"] else "",

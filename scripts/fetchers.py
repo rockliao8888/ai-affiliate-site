@@ -566,7 +566,7 @@ def fetch_rankings():
                 continue
             time.sleep(0.3)
             wiki = ("https://zh.wikipedia.org/zh-tw/" if proj == "zh" else "https://en.wikipedia.org/wiki/") + quote(title.replace(" ", "_"))
-            rows.append({"name": x["name"], "views": views, "wiki": wiki})
+            rows.append({"name": x["name"], "q": x.get("q") or "", "views": views, "wiki": wiki})
         rows.sort(key=lambda r: -r["views"])
         if len(rows) >= 3:
             for i, r in enumerate(rows[:10]):

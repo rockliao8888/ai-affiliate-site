@@ -665,8 +665,32 @@ def popular_page(ctx, d):
 
 
 # ------------------------------------------------------------- 人氣排行榜 ----
-RANK_GROUPS = [("ktv", "🎤 KTV 點歌排行"), ("foodstreet", "🏮 美食街・老街"), ("trail", "🥾 步道・健行"),
-               ("nightmarket", "🌃 夜市"), ("tech", "📱 3C 產品"), ("snack", "🍘 零嘴"), ("noodle", "🍜 泡麵")]
+RANK_GROUPS = [("ktv", "🎤 KTV 點歌排行"), ("game", "🎮 電玩遊戲"), ("oldies", "📻 經典老歌"), ("hokkien", "🎙️ 經典閩南語歌"),
+               ("foodstreet", "🏮 美食街・老街"), ("trail", "🥾 步道・健行"), ("nightmarket", "🌃 夜市"),
+               ("tech", "📱 3C 產品"), ("snack", "🍘 零嘴"), ("noodle", "🍜 泡麵")]
+RANK_LINKS = {"foodstreet": "map", "trail": "map", "nightmarket": "map", "oldies": "song", "hokkien": "song",
+              "game": "game", "tech": "shop", "snack": "shop", "noodle": "shop"}
+
+
+def _yt_q(q):
+    return "https://www.youtube.com/results?search_query=" + quote(q)
+
+
+def _rank_links(ctx, kind, x):
+    """排行榜每一項的相關資訊連結：地點→Google 地圖；歌曲→YouTube 聽歌、KTV 版；遊戲→預告與實況；商品→比價。"""
+    q = x.get("q") or re.sub(r"[（(].*?[)）]", "", x["name"]).strip() or x["name"]
+    links = []
+    if kind == "map":
+        links.append(("📍 Google 地圖", "https://www.google.com/maps/search/?api=1&query=" + quote(x["name"]), ""))
+    elif kind == "song":
+        links += [("▶️ YouTube 聽歌", _yt_q(q), ""), ("🎤 KTV 伴唱版", _yt_q(q + " KTV"), "")]
+    elif kind == "game":
+        links.append(("🎬 預告與實況", _yt_q(q + " 遊戲"), ""))
+    elif kind == "shop" and ctx.shop("x"):
+        links.append(("🛒 看價格", ctx.shop(q), "sponsored nofollow "))
+    links.append(("📖 維基百科", x["wiki"], ""))
+    return '<div class="mlinks">%s</div>' % "".join(
+        '<a href="%s" target="_blank" rel="%snoopener">%s</a>' % (e(u), rel, t) for t, u, rel in links)
 
 
 def _ktv_list(ctx, items, k=10):
@@ -681,11 +705,11 @@ def _ktv_list(ctx, items, k=10):
         for x in items[:k])
 
 
-def _pv_list(items):
+def _pv_list(ctx, items, kind=""):
     return '<ol class="rank">%s</ol>' % "".join(
         '<li><b>%d</b><div class="t"><div><a href="%s" target="_blank" rel="noopener">%s</a></div>'
-        '<small>近 30 天 %s 次瀏覽 · <a href="%s" target="_blank" rel="noopener">維基百科</a></small></div></li>'
-        % (x["rank"], e(_sq(x["name"])), e(x["name"]), "{:,}".format(x.get("views") or 0), e(x["wiki"])) for x in items)
+        '<small>近 30 天 %s 次瀏覽</small>%s</div></li>'
+        % (x["rank"], e(_sq(x.get("q") or x["name"])), e(x["name"]), "{:,}".format(x.get("views") or 0), _rank_links(ctx, kind, x)) for x in items)
 
 
 def rankings_page(ctx, d):
@@ -695,21 +719,21 @@ def rankings_page(ctx, d):
                      '<div class="card" id="ktv_world"><h3>🎤 國外 KTV 熱門點歌參考</h3><p class="mini">依 Apple Music 美國熱門歌曲排行</p>%s</div>' % _ktv_list(ctx, m.get("en", []))]}
     for g, _ in RANK_GROUPS[1:]:
         cards[g] = ['<div class="card" id="%s"><h3>%s %s</h3><p class="mini">%s維基百科近 30 天瀏覽次數</p>%s</div>'
-                    % (e(x["key"]), x.get("icon", ""), e(x["title"]), "中文" if x.get("project") == "zh" else "英文", _pv_list(x["items"]))
+                    % (e(x["key"]), x.get("icon", ""), e(x["title"]), "中文" if x.get("project") == "zh" else "英文", _pv_list(ctx, x["items"], RANK_LINKS.get(g, "")))
                     for x in (lists.get(g + "_tw"), lists.get(g + "_world")) if x]
     jump = " ".join('<a class="chip" href="#g-%s">%s</a>' % (g, t) for g, t in RANK_GROUPS if cards.get(g))
     secs = "".join('<h2 id="g-%s">%s</h2><div class="grid">%s</div>' % (g, t, "".join(cards[g])) for g, t in RANK_GROUPS if cards.get(g))
     body = ('<style>.mlinks{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;margin-top:2px}'
             '.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px}.chip{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:14px;color:var(--ink)}</style>'
-            '<h1>人氣排行榜：KTV、美食街、步道、夜市、3C、零嘴、泡麵</h1>'
-            '<p class="sub">國內外人氣排行，每日自動更新｜點名稱直接用 Google 搜尋</p>%s<div class="chips">%s</div>%s%s'
+            '<h1>人氣排行榜：KTV、電玩、老歌、閩南語歌、美食街、步道、夜市、3C、零嘴、泡麵</h1>'
+            '<p class="sub">國內外人氣排行，每日自動更新｜點名稱直接用 Google 搜尋，下方有聽歌、地圖、比價等相關連結</p>%s<div class="chips">%s</div>%s%s'
             '<p class="note">KTV 點歌排行目前沒有可合法使用的 KTV 業者點播資料，因此以 Apple Music 熱門歌曲作為「熱門點歌參考」。'
             '其他榜單依維基百科條目近 30 天（%s）的瀏覽次數排名（<a href="https://wikimedia.org/api/rest_v1/" target="_blank" rel="noopener">Wikimedia Pageviews API</a>，CC0），'
             '代表網路上的關注度，不是銷售量、客流量或評價；國內榜用中文維基百科、國外榜用英文維基百科，兩者的數字不能直接比較。候選清單由本站整理，'
             '沒有維基百科條目的項目不會列入。</p>'
             % (note_stale(d, "rankings"), jump, secs, ad_slot(ctx), e(rk.get("range") or "")))
-    return page(ctx, "rankings.html", "人氣排行榜：KTV 點歌、美食街、步道、夜市、3C、零嘴、泡麵", body,
-                "國內外 KTV 熱門點歌、美食街老街、步道健行路線、夜市、3C 產品、零嘴與泡麵人氣排行，每日更新", aff_box(ctx, "home", 2))
+    return page(ctx, "rankings.html", "人氣排行榜：KTV 點歌、電玩遊戲、經典老歌、閩南語歌、夜市、3C、零嘴、泡麵", body,
+                "國內外 KTV 熱門點歌、熱門電玩遊戲、經典老歌、經典閩南語歌、美食街、步道、夜市、3C 產品、零嘴與泡麵人氣排行，每日更新", aff_box(ctx, "home", 2))
 
 
 # ------------------------------------------------------------------ 熱門話題 ----

@@ -220,6 +220,14 @@
   },
   {
    "rank": 3,
+   "name": "兆華與股惑仔",
+   "artist": "李兆華",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/e6/bf/26/e6bf2637-71f1-afff-e109-c3673c3c6eca/mza_7783278422903404291.jpeg/200x200bb.png",
+   "url": "https://podcasts.apple.com/tw/podcast/%E5%85%86%E8%8F%AF%E8%88%87%E8%82%A1%E6%83%91%E4%BB%94/id1590806478",
+   "genre": "商業"
+  },
+  {
+   "rank": 4,
    "name": "Gooaye 股癌",
    "artist": "謝孟恭",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/04/b5/eb/04b5ebdf-7072-21fc-5876-e5feb5ba3dac/mza_7653733142335128691.jpeg/200x200bb.png",
@@ -227,19 +235,11 @@
    "genre": "商業"
   },
   {
-   "rank": 4,
+   "rank": 5,
    "name": "游庭皓的財經皓角",
    "artist": "游庭皓的財經皓角",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts114/v4/7b/2e/cb/7b2ecb25-3220-c23b-0697-019030c70e22/mza_14488366477964175379.jpg/200x200bb.png",
    "url": "https://podcasts.apple.com/tw/podcast/%E6%B8%B8%E5%BA%AD%E7%9A%93%E7%9A%84%E8%B2%A1%E7%B6%93%E7%9A%93%E8%A7%92/id1488295306",
-   "genre": "商業"
-  },
-  {
-   "rank": 5,
-   "name": "兆華與股惑仔",
-   "artist": "李兆華",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/e6/bf/26/e6bf2637-71f1-afff-e109-c3673c3c6eca/mza_7783278422903404291.jpeg/200x200bb.png",
-   "url": "https://podcasts.apple.com/tw/podcast/%E5%85%86%E8%8F%AF%E8%88%87%E8%82%A1%E6%83%91%E4%BB%94/id1590806478",
    "genre": "商業"
   },
   {
@@ -252,19 +252,19 @@
   },
   {
    "rank": 7,
-   "name": "台灣通勤第一品牌",
-   "artist": "台灣通勤第一品牌",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts123/v4/02/4c/58/024c58d2-5b90-84a2-4861-f052b147e1d6/mza_3950128602506399095.jpg/200x200bb.png",
-   "url": "https://podcasts.apple.com/tw/podcast/%E5%8F%B0%E7%81%A3%E9%80%9A%E5%8B%A4%E7%AC%AC%E4%B8%80%E5%93%81%E7%89%8C/id1510554676",
-   "genre": "社會與文化"
-  },
-  {
-   "rank": 8,
    "name": "從前從前",
    "artist": "童話阿姨",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts114/v4/c6/d9/61/c6d9616f-99eb-4bd8-5443-f7b9cd81ec6b/mza_14493183628631760195.png/200x200bb.png",
    "url": "https://podcasts.apple.com/tw/podcast/%E5%BE%9E%E5%89%8D%E5%BE%9E%E5%89%8D/id1535319502",
    "genre": "兒童與家庭"
+  },
+  {
+   "rank": 8,
+   "name": "台灣通勤第一品牌",
+   "artist": "台灣通勤第一品牌",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts123/v4/02/4c/58/024c58d2-5b90-84a2-4861-f052b147e1d6/mza_3950128602506399095.jpg/200x200bb.png",
+   "url": "https://podcasts.apple.com/tw/podcast/%E5%8F%B0%E7%81%A3%E9%80%9A%E5%8B%A4%E7%AC%AC%E4%B8%80%E5%93%81%E7%89%8C/id1510554676",
+   "genre": "社會與文化"
   },
   {
    "rank": 9,
@@ -308,18 +308,18 @@
   },
   {
    "rank": 14,
+   "name": "財經一路發",
+   "artist": "News98",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/81/68/d4/8168d4ec-2e4d-28d6-ddad-46cf504b0205/mza_13598036567493261393.jpg/200x200bb.png",
+   "url": "https://podcasts.apple.com/tw/podcast/%E8%B2%A1%E7%B6%93%E4%B8%80%E8%B7%AF%E7%99%BC/id1531106786",
+   "genre": "商業"
+  },
+  {
+   "rank": 15,
    "name": "法客電台 BY 法律白話文 Plain Law Media",
    "artist": "法律白話文運動",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/72/1d/aa/721daa57-aef9-0713-6673-eb93bb3f2d0d/mza_13554116134655579449.jpg/200x200bb.png",
    "url": "https://podcasts.apple.com/tw/podcast/%E6%B3%95%E5%AE%A2%E9%9B%BB%E5%8F%B0-by-%E6%B3%95%E5%BE%8B%E7%99%BD%E8%A9%B1%E6%96%87-plain-law-media/id1482463498",
-   "genre": "新聞"
-  },
-  {
-   "rank": 15,
-   "name": "聽天下：天下雜誌Podcast",
-   "artist": "天下雜誌",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/ac/10/47/ac104761-d34f-0695-8fe1-4c879065b2f6/mza_10424860706799849966.jpg/200x200bb.png",
-   "url": "https://podcasts.apple.com/tw/podcast/%E8%81%BD%E5%A4%A9%E4%B8%8B-%E5%A4%A9%E4%B8%8B%E9%9B%9C%E8%AA%8Cpodcast/id1486227803",
    "genre": "新聞"
   },
   {
@@ -332,19 +332,19 @@
   },
   {
    "rank": 17,
+   "name": "聽天下：天下雜誌Podcast",
+   "artist": "天下雜誌",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/ac/10/47/ac104761-d34f-0695-8fe1-4c879065b2f6/mza_10424860706799849966.jpg/200x200bb.png",
+   "url": "https://podcasts.apple.com/tw/podcast/%E8%81%BD%E5%A4%A9%E4%B8%8B-%E5%A4%A9%E4%B8%8B%E9%9B%9C%E8%AA%8Cpodcast/id1486227803",
+   "genre": "新聞"
+  },
+  {
+   "rank": 18,
    "name": "愚樂百昏百",
    "artist": "歐娜＆紫砂小貓熊",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/3c/74/b9/3c74b924-8fca-e700-1168-92a623cd52d0/mza_4074638085937953269.jpeg/200x200bb.png",
    "url": "https://podcasts.apple.com/tw/podcast/%E6%84%9A%E6%A8%82%E7%99%BE%E6%98%8F%E7%99%BE/id1580238479",
    "genre": "社會與文化"
-  },
-  {
-   "rank": 18,
-   "name": "財經一路發",
-   "artist": "News98",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/81/68/d4/8168d4ec-2e4d-28d6-ddad-46cf504b0205/mza_13598036567493261393.jpg/200x200bb.png",
-   "url": "https://podcasts.apple.com/tw/podcast/%E8%B2%A1%E7%B6%93%E4%B8%80%E8%B7%AF%E7%99%BC/id1531106786",
-   "genre": "商業"
   },
   {
    "rank": 19,
@@ -380,19 +380,19 @@
   },
   {
    "rank": 23,
+   "name": "一起說故事",
+   "artist": "一起說故事",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c9/85/f8/c985f800-a8de-3b21-7cd7-eb003fb246ed/mza_4970855239979059402.jpg/200x200bb.png",
+   "url": "https://podcasts.apple.com/tw/podcast/%E4%B8%80%E8%B5%B7%E8%AA%AA%E6%95%85%E4%BA%8B/id1530827619",
+   "genre": "兒童與家庭"
+  },
+  {
+   "rank": 24,
    "name": "馬克信箱 (Dear Marcy)",
    "artist": "上班可以聽",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/cc/8c/b2/cc8cb286-d119-6739-fb02-2abc93c6af93/mza_17919426717271122269.jpg/200x200bb.png",
    "url": "https://podcasts.apple.com/tw/podcast/%E9%A6%AC%E5%85%8B%E4%BF%A1%E7%AE%B1-dear-marcy/id1474007441",
    "genre": "社會與文化"
-  },
-  {
-   "rank": 24,
-   "name": "婊姐必請",
-   "artist": "丹妮婊姐",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/53/6f/e0/536fe0ea-8356-2c37-6a81-3384e0c90165/mza_12528611416560239316.jpeg/200x200bb.png",
-   "url": "https://podcasts.apple.com/tw/podcast/%E5%A9%8A%E5%A7%90%E5%BF%85%E8%AB%8B/id1482088693",
-   "genre": "喜劇"
   },
   {
    "rank": 25,

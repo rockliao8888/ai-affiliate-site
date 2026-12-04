@@ -27,11 +27,11 @@
   },
   {
    "rank": 4,
-   "name": "易經",
-   "artist": "無名氏",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/d7/6c/69/d76c69bb-0cd1-da61-b60f-72b584c1e272/coverArt.bcbc69.jpg/100x148bb.png",
-   "url": "https://books.apple.com/tw/book/%E6%98%93%E7%B6%93/id883132621",
-   "genre": "宗教與靈修"
+   "name": "阿Q正傳",
+   "artist": "魯迅",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/57/0a/77/570a7728-5b12-23be-53f3-f777f13181c2/coverArt.0d4fbd.jpg/100x148bb.png",
+   "url": "https://books.apple.com/tw/book/%E9%98%BFq%E6%AD%A3%E5%82%B3/id887371775",
+   "genre": "小說與文學"
   },
   {
    "rank": 5,
@@ -43,19 +43,19 @@
   },
   {
    "rank": 6,
+   "name": "易經",
+   "artist": "無名氏",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/d7/6c/69/d76c69bb-0cd1-da61-b60f-72b584c1e272/coverArt.bcbc69.jpg/100x148bb.png",
+   "url": "https://books.apple.com/tw/book/%E6%98%93%E7%B6%93/id883132621",
+   "genre": "宗教與靈修"
+  },
+  {
+   "rank": 7,
    "name": "鬼谷子",
    "artist": "王诩",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/2c/71/df/2c71df58-9d0c-7f28-d22c-1eeffb257a48/coverArt.1c95fb.jpg/100x148bb.png",
    "url": "https://books.apple.com/tw/book/%E9%AC%BC%E8%B0%B7%E5%AD%90/id879388834",
    "genre": "哲學"
-  },
-  {
-   "rank": 7,
-   "name": "阿Q正傳",
-   "artist": "魯迅",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/57/0a/77/570a7728-5b12-23be-53f3-f777f13181c2/coverArt.0d4fbd.jpg/100x148bb.png",
-   "url": "https://books.apple.com/tw/book/%E9%98%BFq%E6%AD%A3%E5%82%B3/id887371775",
-   "genre": "小說與文學"
   },
   {
    "rank": 8,
@@ -83,14 +83,6 @@
   },
   {
    "rank": 11,
-   "name": "iPhone 使用手冊",
-   "artist": "Apple Inc.",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/69/69/2f/69692fd0-5e1f-1e4f-b2b0-08e5fc06066d/ePubCover_iPhone.png/100x145bb.png",
-   "url": "https://books.apple.com/tw/book/iphone-%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8A/id6443225645",
-   "genre": "電腦"
-  },
-  {
-   "rank": 12,
    "name": "古文观止",
    "artist": "吴乘权",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication6/v4/a5/5f/06/a55f0635-1b78-8614-1818-c1699b9df79f/50060.jpg/100x154bb.png",
@@ -98,23 +90,15 @@
    "genre": "小說與文學"
   },
   {
+   "rank": 12,
+   "name": "iPhone 使用手冊",
+   "artist": "Apple Inc.",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/69/69/2f/69692fd0-5e1f-1e4f-b2b0-08e5fc06066d/ePubCover_iPhone.png/100x145bb.png",
+   "url": "https://books.apple.com/tw/book/iphone-%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8A/id6443225645",
+   "genre": "電腦"
+  },
+  {
    "rank": 13,
-   "name": "徬徨",
-   "artist": "魯迅",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/b7/7a/34/b77a34bd-d520-8971-5339-d743fd7f1c86/coverArt.45c72c.jpg/100x148bb.png",
-   "url": "https://books.apple.com/tw/book/%E5%BE%AC%E5%BE%A8/id885363976",
-   "genre": "小說與文學"
-  },
-  {
-   "rank": 14,
-   "name": "封神演義",
-   "artist": "陸西星",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/41/1e/fb/411efbd1-69cd-cc17-619d-ac85222b1deb/coverArt.1076fa.jpg/100x148bb.png",
-   "url": "https://books.apple.com/tw/book/%E5%B0%81%E7%A5%9E%E6%BC%94%E7%BE%A9/id881458782",
-   "genre": "社會科學"
-  },
-  {
-   "rank": 15,
    "name": "論語",
    "artist": "孔子",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/dc/b2/db/dcb2dbee-ad4b-0e16-5bcc-26e1d3ec7ca3/coverArt.0c0b73.jpg/100x148bb.png",
@@ -122,15 +106,15 @@
    "genre": "哲學"
   },
   {
-   "rank": 16,
-   "name": "菜根譚",
-   "artist": "洪自誠",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/8d/fa/83/8dfa8307-18ed-a0dc-4c1d-6ae95ed32656/coverArt.f66eb9.jpg/100x148bb.png",
-   "url": "https://books.apple.com/tw/book/%E8%8F%9C%E6%A0%B9%E8%AD%9A/id881462721",
-   "genre": "哲學"
+   "rank": 14,
+   "name": "The Tale of Peter Rabbit",
+   "artist": "Beatrix Potter",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication3/v4/cf/eb/91/cfeb91b0-8e39-6f13-482d-beee426d1a7c/cover.png/100x150bb.png",
+   "url": "https://books.apple.com/tw/book/the-tale-of-peter-rabbit/id395687517",
+   "genre": "小說與文學"
   },
   {
-   "rank": 17,
+   "rank": 15,
    "name": "水滸傳",
    "artist": "施耐庵",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/b4/a7/a5/b4a7a5a0-d338-105d-c508-e8d90d8ab35f/coverArt.884904.jpg/100x148bb.png",
@@ -138,7 +122,7 @@
    "genre": "文學小說"
   },
   {
-   "rank": 18,
+   "rank": 16,
    "name": "金剛般若波羅蜜經",
    "artist": "黃崑山",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/c1/8e/ba/c18eba65-145b-4316-9767-9f26b8ddf0a3/coverArt.73b48e.jpg/100x148bb.png",
@@ -146,23 +130,7 @@
    "genre": "佛教"
   },
   {
-   "rank": 19,
-   "name": "Sense and Sensibility",
-   "artist": "Jane Austen",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/43/3b/a9/433ba94d-c7d4-8541-ad31-4b710021782a/BKS-WW-ABC-Sense_and_Sensibility-Jane_Austen-ADAM_ID_481665171.png/100x156bb.png",
-   "url": "https://books.apple.com/tw/book/sense-and-sensibility/id481665171",
-   "genre": "愛情"
-  },
-  {
-   "rank": 20,
-   "name": "The Complete Works of Jane Austen",
-   "artist": "Jane Austen",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/3c/9d/72/3c9d726e-0cb7-2b3b-9dfd-1390a400842c/BKS-WW-ABC-The_Complete_Works_of-Jane_Austen-ADAM_ID_396136510.png/100x156bb.png",
-   "url": "https://books.apple.com/tw/book/the-complete-works-of-jane-austen/id396136510",
-   "genre": "小說與文學"
-  },
-  {
-   "rank": 21,
+   "rank": 17,
    "name": "《人人可創造:影片篇》",
    "artist": "Apple Education",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication125/v4/10/c4/33/10c433d4-cc74-5080-85d2-d516d6eaf78b/everyone-can-create-video-cover.png/100x131bb.png",
@@ -170,15 +138,7 @@
    "genre": "教育"
   },
   {
-   "rank": 22,
-   "name": "The Tale of Benjamin Bunny",
-   "artist": "Beatrix Potter",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication4/v4/6a/b4/76/6ab476a5-8330-0538-d782-edcb4daba6d2/cover.png/100x150bb.png",
-   "url": "https://books.apple.com/tw/book/the-tale-of-benjamin-bunny/id508683613",
-   "genre": "動物題材小說（兒童）"
-  },
-  {
-   "rank": 23,
+   "rank": 18,
    "name": "西游记",
    "artist": "吳承恩",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication6/v4/66/cf/26/66cf2672-83b0-fa17-eaa5-ebdfbb36f757/50171.jpg/100x154bb.png",
@@ -186,12 +146,52 @@
    "genre": "童話、神話與寓言"
   },
   {
-   "rank": 24,
-   "name": "世說新語",
-   "artist": "劉義慶",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/70/2a/47/702a47c7-6946-489a-4821-9950d2d99c53/coverArt.459199.jpg/100x148bb.png",
-   "url": "https://books.apple.com/tw/book/%E4%B8%96%E8%AA%AA%E6%96%B0%E8%AA%9E/id881459397",
+   "rank": 19,
+   "name": "徬徨",
+   "artist": "魯迅",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/b7/7a/34/b77a34bd-d520-8971-5339-d743fd7f1c86/coverArt.45c72c.jpg/100x148bb.png",
+   "url": "https://books.apple.com/tw/book/%E5%BE%AC%E5%BE%A8/id885363976",
    "genre": "小說與文學"
+  },
+  {
+   "rank": 20,
+   "name": "封神演義",
+   "artist": "陸西星",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/41/1e/fb/411efbd1-69cd-cc17-619d-ac85222b1deb/coverArt.1076fa.jpg/100x148bb.png",
+   "url": "https://books.apple.com/tw/book/%E5%B0%81%E7%A5%9E%E6%BC%94%E7%BE%A9/id881458782",
+   "genre": "社會科學"
+  },
+  {
+   "rank": 21,
+   "name": "漱玉詞",
+   "artist": "李清照",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/b1/e8/a0/b1e8a0a2-6e83-6f68-173f-19b83d0cb03c/coverArt.06cde6.jpg/100x148bb.png",
+   "url": "https://books.apple.com/tw/book/%E6%BC%B1%E7%8E%89%E8%A9%9E/id878639297",
+   "genre": "詩歌"
+  },
+  {
+   "rank": 22,
+   "name": "菜根譚",
+   "artist": "洪自誠",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/8d/fa/83/8dfa8307-18ed-a0dc-4c1d-6ae95ed32656/coverArt.f66eb9.jpg/100x148bb.png",
+   "url": "https://books.apple.com/tw/book/%E8%8F%9C%E6%A0%B9%E8%AD%9A/id881462721",
+   "genre": "哲學"
+  },
+  {
+   "rank": 23,
+   "name": "山海经",
+   "artist": "無名氏",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication3/v4/bd/d6/89/bdd6898c-2f7e-5d63-465e-ab5b238a2770/50061.jpg/100x154bb.png",
+   "url": "https://books.apple.com/tw/book/%E5%B1%B1%E6%B5%B7%E7%BB%8F/id894594034",
+   "genre": "亞洲旅遊"
+  },
+  {
+   "rank": 24,
+   "name": "Sense and Sensibility",
+   "artist": "Jane Austen",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/43/3b/a9/433ba94d-c7d4-8541-ad31-4b710021782a/BKS-WW-ABC-Sense_and_Sensibility-Jane_Austen-ADAM_ID_481665171.png/100x156bb.png",
+   "url": "https://books.apple.com/tw/book/sense-and-sensibility/id481665171",
+   "genre": "愛情"
   }
  ]
 }

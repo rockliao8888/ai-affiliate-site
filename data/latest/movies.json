@@ -2,14 +2,6 @@
  "items": [
   {
    "rank": 1,
-   "name": "從前，有個好萊塢",
-   "genre": "劇情片",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/e2/3f/ed/e23fed41-1f38-0da9-4e94-ae5b07afd163/pr_source.lsr/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id1474599272",
-   "summary": "大導昆汀·塔倫提諾的最新強片【從前，有個好萊塢】，故事在1969年瞬息萬變的洛杉磯展開，電視明星瑞克·達爾頓(李奧納多·狄卡皮歐 飾演)與他長期合作替身搭檔克里夫·布茲(布萊德·彼特 飾演)如何在逐漸陌生的娛樂圈裡，找到自己的一席之地。昆汀"
-  },
-  {
-   "rank": 2,
    "name": "奧德賽",
    "genre": "動作與歷險",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/af/da/5c/afda5c05-d2d9-473e-d1ec-285e4b98f322/tns.dpozmzyn.jpg/115x170bb.png",
@@ -17,23 +9,7 @@
    "summary": "克里斯多福·諾蘭將荷馬這部英雄、神祇與怪物的經典巨作搬上大銀幕，打造出一部橫跨全球取景的神話動作史詩。《奧德賽》是一樁無與倫比的影壇盛事，由麥特·戴蒙、湯姆·霍蘭德、安妮·海瑟薇、羅伯·派汀森、露琵塔·尼詠歐及珊曼莎·莫頓領銜主演，並由千黛"
   },
   {
-   "rank": 3,
-   "name": "私刑教育2",
-   "genre": "動作與歷險",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video128/v4/64/42/06/64420669-fd63-53e7-810f-f80c7d67a85b/SPE_EQLZR2_FINAL_TW_ARTWORK_CMN-HANT_2000x3000_1AUF3F00001NE8.lsr/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id1406533645",
-   "summary": "《私刑教育2》為丹佐華盛頓從影以來首次演出的電影續集，這次他將再次飾演隱身在平民間的勞勃麥考，對抗更棘手的犯罪組織。他堅定貫徹自己的意志，為受到不義者與受壓迫暗地伸張正義，特別當對象是為了他重要之人時，他的私刑正義更無極限。"
-  },
-  {
-   "rank": 4,
-   "name": "飢餓遊戲：星火燎原",
-   "genre": "動作與歷險",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video114/v4/27/17/3e/27173ebc-5ecf-ab35-e113-7050f9aa1389/pr_source.lsr/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id1449540500",
-   "summary": "在【飢餓遊戲：星火燎原】中，一開始凱妮絲·艾佛丁在贏得第74屆飢餓遊戲後，跟同鄉貢品比德·梅爾拉克一起安全返家，不過獲勝也表示他們又要再度離開親友，到各區展開「勝利者巡禮」。在途中，凱妮絲感覺到叛亂似乎到一觸即發，但是都城仍大權在握，接著史"
-  },
-  {
-   "rank": 5,
+   "rank": 2,
    "name": "飢餓遊戲 The Hunger Games",
    "genre": "動作與歷險",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/14/dd/b5/14ddb5cb-a98f-b35b-c032-342827bdefce/HungerGamesThe_iTunes_Transactional-Movies-Cover.jpg/115x170bb.png",
@@ -41,15 +17,31 @@
    "summary": "《飢餓遊戲》系列的第一部電影。根據暢銷小說改編，十六歲的凱妮絲（珍妮佛勞倫斯飾）自願代替妹妹參加飢餓遊戲。"
   },
   {
-   "rank": 6,
-   "name": "Arrival 異星入境",
-   "genre": "劇情片",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video111/v4/9e/3d/d4/9e3dd426-ccbb-620f-f3aa-e3feb02e2f01/pr_source.jpg/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id1174618339",
-   "summary": "神秘的太空船在全球降落現身，優秀的語言學家露易絲班克思 (艾美亞當斯 飾) 帶領一支菁英團隊聯手展開調查研究。就在人類徘徊在世界大戰邊緣之際，班克思帶領著團隊與時間賽跑，試圖尋求解答，此舉卻有可能讓自己的生命遭受威脅，乃至人性也可能被泯滅殆"
+   "rank": 3,
+   "name": "飢餓遊戲：星火燎原",
+   "genre": "動作與歷險",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video114/v4/27/17/3e/27173ebc-5ecf-ab35-e113-7050f9aa1389/pr_source.lsr/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id1449540500",
+   "summary": "在【飢餓遊戲：星火燎原】中，一開始凱妮絲·艾佛丁在贏得第74屆飢餓遊戲後，跟同鄉貢品比德·梅爾拉克一起安全返家，不過獲勝也表示他們又要再度離開親友，到各區展開「勝利者巡禮」。在途中，凱妮絲感覺到叛亂似乎到一觸即發，但是都城仍大權在握，接著史"
   },
   {
-   "rank": 7,
+   "rank": 4,
+   "name": "從前，有個好萊塢",
+   "genre": "劇情片",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/e2/3f/ed/e23fed41-1f38-0da9-4e94-ae5b07afd163/pr_source.lsr/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id1474599272",
+   "summary": "大導昆汀·塔倫提諾的最新強片【從前，有個好萊塢】，故事在1969年瞬息萬變的洛杉磯展開，電視明星瑞克·達爾頓(李奧納多·狄卡皮歐 飾演)與他長期合作替身搭檔克里夫·布茲(布萊德·彼特 飾演)如何在逐漸陌生的娛樂圈裡，找到自己的一席之地。昆汀"
+  },
+  {
+   "rank": 5,
+   "name": "私刑教育2",
+   "genre": "動作與歷險",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video128/v4/64/42/06/64420669-fd63-53e7-810f-f80c7d67a85b/SPE_EQLZR2_FINAL_TW_ARTWORK_CMN-HANT_2000x3000_1AUF3F00001NE8.lsr/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id1406533645",
+   "summary": "《私刑教育2》為丹佐華盛頓從影以來首次演出的電影續集，這次他將再次飾演隱身在平民間的勞勃麥考，對抗更棘手的犯罪組織。他堅定貫徹自己的意志，為受到不義者與受壓迫暗地伸張正義，特別當對象是為了他重要之人時，他的私刑正義更無極限。"
+  },
+  {
+   "rank": 6,
    "name": "飢餓遊戲：自由幻夢 I",
    "genre": "動作與歷險",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video114/v4/f3/49/f6/f349f63b-45b9-b59e-4e9d-5ffdbfa9e21e/pr_source.lsr/115x170bb.png",
@@ -57,12 +49,20 @@
    "summary": "「燃燒的女孩」凱妮絲·艾佛丁（珍妮佛·勞倫斯 飾）在大旬祭上被反抗軍救走，比德（喬許·哈契遜 飾）卻不幸落入都城手裡。\n凱妮絲被帶到傳說中已成廢墟的第13區，在反抗軍領袖柯茵（茱莉安·摩爾 飾）和戰友支持下，銜命成為革命的象徵，領導施惠國各"
   },
   {
-   "rank": 8,
+   "rank": 7,
    "name": "飢餓遊戲：自由幻夢 終結戰",
    "genre": "動作與歷險",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video114/v4/72/25/b9/7225b9f1-22d1-2bf5-8dd6-9703e0fbe0ef/pr_source.lsr/115x170bb.png",
    "url": "https://tv.apple.com/tw/movie/id1449541220",
    "summary": "劇情接續前集，施惠國已進入全國性戰爭狀態，凱妮絲挺身對抗都城的史諾總統（唐納·蘇德蘭 飾），決心展開最後殊死戰。她與親密夥伴蓋爾（連恩·漢斯沃 飾）、芬尼克（山姆·克萊弗林 飾）和比德（喬許·哈契遜 飾）攜手反攻，集結第13區反抗軍前進都城"
+  },
+  {
+   "rank": 8,
+   "name": "Arrival 異星入境",
+   "genre": "劇情片",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video111/v4/9e/3d/d4/9e3dd426-ccbb-620f-f3aa-e3feb02e2f01/pr_source.jpg/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id1174618339",
+   "summary": "神秘的太空船在全球降落現身，優秀的語言學家露易絲班克思 (艾美亞當斯 飾) 帶領一支菁英團隊聯手展開調查研究。就在人類徘徊在世界大戰邊緣之際，班克思帶領著團隊與時間賽跑，試圖尋求解答，此舉卻有可能讓自己的生命遭受威脅，乃至人性也可能被泯滅殆"
   },
   {
    "rank": 9,
@@ -98,11 +98,11 @@
   },
   {
    "rank": 13,
-   "name": "龍虎少年隊",
-   "genre": "喜劇",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/d9/e6/a8/d9e6a8aa-1576-f976-b6df-5b5ce655449e/pr_source.lsr/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id543013305",
-   "summary": "曾經在高中時期的兩名死對頭成為菜鳥警察拍檔，結果洋相百出，直到他們被安排偽裝成學生，潛入他們的母校以查獲一個販毒集團。他們像青少年一樣生活，重新沉浸在青春期的自我之中，並差點毀了案子以及他們之間的友誼，也因此導致一連串的爆笑情節。這齣超級滑"
+   "name": "潛行者",
+   "genre": "劇情片",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/0f/1a/45/0f1a45f7-177c-55af-58fb-cfce4a8e3f9f/stalker_poster_p3.jpg/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id1476013143",
+   "summary": "塔可夫斯基經典之作，榮獲坎城影展天主教人道精神獎。傳說二十年前有一顆隕石墜落在俄羅斯一個村落，造成大量死傷而逐漸荒蕪，這個恐怖地區被人稱為「密室」，聽說進入密室能滿足人們潛意式最深層的意願和慾望。於是，一名極欲尋求靈感的作家及一個尋求真相的"
   },
   {
    "rank": 14,
@@ -114,30 +114,6 @@
   },
   {
    "rank": 15,
-   "name": "偷天盜日 Caught Stealing",
-   "genre": "動作與歷險",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/03/b1/da/03b1da6a-c516-534d-bfad-a752283e6d3f/SPE_CAUGHT_STEALING_TH_ITUNES_TW_ARTWORK_CMN-HANT_2000x3000_3U6QFC00000JLB.lsr/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id1833584132",
-   "summary": "曾是棒球天才的漢克湯普森（奧斯汀巴特勒飾）現在在紐約的酒吧當酒保，有個超棒的女友（柔伊克拉維茲飾），所在的球隊也有爭奪冠軍的機會。鄰居羅斯（馬特史密斯飾）拜託漢克照顧他的貓，卻讓他被一群危險的歹徒盯上。毫無頭緒的漢克只能一邊想盡辦法逃跑一邊"
-  },
-  {
-   "rank": 16,
-   "name": "阿甘正傳",
-   "genre": "劇情片",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/6b/01/a3/6b01a3f1-6e73-606a-f72d-ae529f6a6e3a/69e1f589-3b3b-4635-a3a0-58f7d6b771f7_ForrestGump_TW_2000x3000.jpg/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id314029341",
-   "summary": "“傻人有傻福”，Forrest Gump（Tom Hanks 飾，他因在本片中的出色表演而獲得奧斯卡獎）向一同等公車的路人談起自己不太靈光的腦袋時說道。雖然天生智障，Gump 卻有著極富傳奇色彩的一生，他近距離見證了 20 世紀下半葉眾多最"
-  },
-  {
-   "rank": 17,
-   "name": "傲慢與偏見 Pride & Prejudice (2005)",
-   "genre": "愛情",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video/v4/cb/23/70/cb23706a-fb5b-63a0-30bd-e06da03b84e8/05603_MLPA_PrideandPrejudice_1400x2100.jpg/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id643623809",
-   "summary": "史上最偉大的愛情故事《傲慢與偏見 》，改編搬上大銀幕，由綺拉奈特莉領銜主演。當伊莉莎白班奈特（奈特莉飾）遇見英俊的達西先生（馬修麥費狄恩飾），她相信她絕不會嫁給這個男人。但當他們的人生糾纏進一場突如其來的冒險中，她發現自己愛上她發誓憎恨一生"
-  },
-  {
-   "rank": 18,
    "name": "真愛每一天 About Time (2013)",
    "genre": "喜劇",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video6/v4/ea/1d/8b/ea1d8bba-9b1c-0119-ffb7-3821eaa3a2d6/05681_MLPA_AboutTime_1400x2100.jpg/115x170bb.png",
@@ -145,12 +121,36 @@
    "summary": "21歲時提姆雷克（多姆納爾格里森飾）發現他能穿越時空…又度過大失所望的新年派對，那晚提姆的父親（比爾奈伊飾）告訴他的兒子他家族的男性都擁有穿越時空的能力。提姆不能改變過去，但他能改變未來和他自己的人生，於是他決定讓他的人生變得更美好…交女朋"
   },
   {
+   "rank": 16,
+   "name": "偷天盜日 Caught Stealing",
+   "genre": "動作與歷險",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/03/b1/da/03b1da6a-c516-534d-bfad-a752283e6d3f/SPE_CAUGHT_STEALING_TH_ITUNES_TW_ARTWORK_CMN-HANT_2000x3000_3U6QFC00000JLB.lsr/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id1833584132",
+   "summary": "曾是棒球天才的漢克湯普森（奧斯汀巴特勒飾）現在在紐約的酒吧當酒保，有個超棒的女友（柔伊克拉維茲飾），所在的球隊也有爭奪冠軍的機會。鄰居羅斯（馬特史密斯飾）拜託漢克照顧他的貓，卻讓他被一群危險的歹徒盯上。毫無頭緒的漢克只能一邊想盡辦法逃跑一邊"
+  },
+  {
+   "rank": 17,
+   "name": "龍虎少年隊",
+   "genre": "喜劇",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/d9/e6/a8/d9e6a8aa-1576-f976-b6df-5b5ce655449e/pr_source.lsr/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id543013305",
+   "summary": "曾經在高中時期的兩名死對頭成為菜鳥警察拍檔，結果洋相百出，直到他們被安排偽裝成學生，潛入他們的母校以查獲一個販毒集團。他們像青少年一樣生活，重新沉浸在青春期的自我之中，並差點毀了案子以及他們之間的友誼，也因此導致一連串的爆笑情節。這齣超級滑"
+  },
+  {
+   "rank": 18,
+   "name": "愛你致死不渝",
+   "genre": "恐怖片",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/e2/4d/97/e24d9774-8cc1-d970-8778-7e9850571fd6/OBS_Digital_Keyart_APP_2000x3000_TW_ZH-T_XYi.jpg/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id1895899231",
+   "summary": "一名無可救藥的浪漫主義者，為了贏得暗戀對象的芳心而折斷神祕的「一願柳」。他確實得償所願，但他很快就發現，有些渴望會要人付出黑暗而邪惡的代價。"
+  },
+  {
    "rank": 19,
-   "name": "帶針的女孩",
-   "genre": "劇情片",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/4b/b7/67/4bb7676a-3b84-7178-2d73-b5a6c0453cd7/PVitTW25007_PosterArt_tw.png/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id1824360071",
-   "summary": "這故事發生在1919年的哥本哈根，第一次世界大戰剛結束，各國之間忙著善後，不過小鎮上一間紡織廠裡有個小生命也正即將來到這紛亂的世間，蠢蠢欲動、孤苦哀號著。達瑪是經營一家糖果店的老闆娘，也是坊間流傳幫忙領養孩子的善心婦人，她說來領養的家庭多半"
+   "name": "傲慢與偏見 Pride & Prejudice (2005)",
+   "genre": "愛情",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video/v4/cb/23/70/cb23706a-fb5b-63a0-30bd-e06da03b84e8/05603_MLPA_PrideandPrejudice_1400x2100.jpg/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id643623809",
+   "summary": "史上最偉大的愛情故事《傲慢與偏見 》，改編搬上大銀幕，由綺拉奈特莉領銜主演。當伊莉莎白班奈特（奈特莉飾）遇見英俊的達西先生（馬修麥費狄恩飾），她相信她絕不會嫁給這個男人。但當他們的人生糾纏進一場突如其來的冒險中，她發現自己愛上她發誓憎恨一生"
   },
   {
    "rank": 20,
@@ -162,22 +162,30 @@
   },
   {
    "rank": 21,
-   "name": "潛行者",
+   "name": "帶針的女孩",
    "genre": "劇情片",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/0f/1a/45/0f1a45f7-177c-55af-58fb-cfce4a8e3f9f/stalker_poster_p3.jpg/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id1476013143",
-   "summary": "塔可夫斯基經典之作，榮獲坎城影展天主教人道精神獎。傳說二十年前有一顆隕石墜落在俄羅斯一個村落，造成大量死傷而逐漸荒蕪，這個恐怖地區被人稱為「密室」，聽說進入密室能滿足人們潛意式最深層的意願和慾望。於是，一名極欲尋求靈感的作家及一個尋求真相的"
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/4b/b7/67/4bb7676a-3b84-7178-2d73-b5a6c0453cd7/PVitTW25007_PosterArt_tw.png/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id1824360071",
+   "summary": "這故事發生在1919年的哥本哈根，第一次世界大戰剛結束，各國之間忙著善後，不過小鎮上一間紡織廠裡有個小生命也正即將來到這紛亂的世間，蠢蠢欲動、孤苦哀號著。達瑪是經營一家糖果店的老闆娘，也是坊間流傳幫忙領養孩子的善心婦人，她說來領養的家庭多半"
   },
   {
    "rank": 22,
-   "name": "愛你致死不渝",
-   "genre": "恐怖片",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/e2/4d/97/e24d9774-8cc1-d970-8778-7e9850571fd6/OBS_Digital_Keyart_APP_2000x3000_TW_ZH-T_XYi.jpg/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id1895899231",
-   "summary": "一名無可救藥的浪漫主義者，為了贏得暗戀對象的芳心而折斷神祕的「一願柳」。他確實得償所願，但他很快就發現，有些渴望會要人付出黑暗而邪惡的代價。"
+   "name": "電影哆啦A夢:大雄的地球交響樂",
+   "genre": "日本動漫",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/3f/86/c6/3f86c632-9be6-0735-38e0-c4a8ee384105/GPitTW25051_PosterArt_tw.png/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id1800113555",
+   "summary": "為了參加學校的音樂會,大雄努力練習不擅長的直笛,這時神祕的少女米佳突然出現在他面前。米佳很喜歡大雄悠閒自在的音色,便招待哆啦A夢與大雄前往以音樂為能量的「泛籟殿堂」。為了讓泛籟殿堂復甦,米佳正在找尋一起演奏音樂的專家,哆啦A夢使用道具「音樂"
   },
   {
    "rank": 23,
+   "name": "沙丘：第二部",
+   "genre": "動作與歷險",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/57/d6/8c/57d68c7f-4711-0736-737f-295f09ee0a3a/b1ebf15d-d04d-49bd-93af-f98e570fbfd7_DUNE_PART2_PVOD_V_DD_KA_TT_2000x3000_300dpi_TW-srgb.lsr/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id1725365997",
+   "summary": "《沙丘：第二部》將探索保羅亞崔迪的偉大神祕之旅，他將和荃妮以及弗瑞曼人聯手，對毀滅其家族的陰謀者展開報復。保羅必須在他的畢生摯愛與宇宙命運之間做出抉擇，並努力阻止只有他能預見的可怕未來。"
+  },
+  {
+   "rank": 24,
    "name": "蜘蛛人：無家日",
    "genre": "動作與歷險",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/b0/66/f6/b066f6d1-a36d-2e60-555b-f4bcb5b8cb94/DP_10275982_SpiderManNoWayHome_2000x3000_TW.jpg/115x170bb.png",
@@ -185,20 +193,12 @@
    "summary": "彼得帕克的蜘蛛人身分曝光，甚至被控殺害了神秘法師，讓他個人生活被超級英雄的身分大受影響，再也無法回到原本平凡的生活。他向奇異博士史傳奇尋求幫助，讓他重新回到沒有人知道他是蜘蛛人的時刻，竟意外的打開了多元宇宙，讓狀況變的更加危險，逼得彼得帕克"
   },
   {
-   "rank": 24,
-   "name": "尖叫旅社２",
-   "genre": "兒童與家庭",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video69/v4/da/b2/cf/dab2cf3c-dd7f-aa49-797c-5b36d0376fdc/pr_source.lsr/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id1037551705",
-   "summary": "延續第一集的故事，尖叫旅社除了開放給各式各樣的怪物入住之外，也歡迎人類來投宿，營運狀況也因此越來越順利，然而真正讓德古拉擔心的是，他半人半吸血鬼的孫子丹尼斯，一點吸血鬼的樣子也沒有。而忙著與人類親家打好關係的女兒也沒有辦法協助他，於是德古拉"
-  },
-  {
    "rank": 25,
-   "name": "電影哆啦A夢:大雄的地球交響樂",
-   "genre": "日本動漫",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/3f/86/c6/3f86c632-9be6-0735-38e0-c4a8ee384105/GPitTW25051_PosterArt_tw.png/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id1800113555",
-   "summary": "為了參加學校的音樂會,大雄努力練習不擅長的直笛,這時神祕的少女米佳突然出現在他面前。米佳很喜歡大雄悠閒自在的音色,便招待哆啦A夢與大雄前往以音樂為能量的「泛籟殿堂」。為了讓泛籟殿堂復甦,米佳正在找尋一起演奏音樂的專家,哆啦A夢使用道具「音樂"
+   "name": "哭聲",
+   "genre": "劇情片",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video52/v4/b9/f6/dd/b9f6dde9-e1c7-946a-e179-abe0d5e5b290/GPitTW16001_poster_tw.jpg/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id1173898677",
+   "summary": "故事描述韓國一座叫作谷城的山中小鎮，突然間一場瘟疫大流行，無法解釋的原因造成鎮上居民接二連三地死去，純樸的村民們紛紛臆測是一個神祕日本人搞的鬼。警察鍾久開始追查真相，卻沒想到自己女兒的也生病了，而一個從外地來的巫師幫忙作法，卻使得整個狀況更"
   }
  ]
 }

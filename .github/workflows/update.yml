@@ -32,6 +32,8 @@ jobs:
           python-version: "3.12"
       - run: pip install -r requirements.txt
       - name: Link check (temporary)
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
         run: python scripts/linkcheck_tmp.py
       - name: Commit data snapshot
         if: false

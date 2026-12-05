@@ -229,7 +229,24 @@ def fetch_drama():
                     "weeks": int(r.get("cumulative_weeks_in_top_10") or 1), "img": "",
                     # netflix.com/search 需登入，改用 Google 搜尋，第一筆通常是 Netflix 公開影片頁
                     "url": "https://www.google.com/search?q=" + quote(title + " Netflix")})
-    return {"week": week, "items": out}
+    res = {"week": week, "items": out}
+    try:  # 全球影集榜：英語＋非英語兩榜合併，依當週觀看次數排序
+        g = http_get("https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv", timeout=90)
+        grows = [r for r in csv.DictReader(io.StringIO(g), delimiter="\t") if str(r.get("category", "")).startswith("TV")]
+        gw = max(r["week"] for r in grows)
+        cur = sorted((r for r in grows if r["week"] == gw), key=lambda r: -float(r.get("weekly_views") or r.get("weekly_hours_viewed") or 0))
+        gl = []
+        for r in cur[:10]:
+            title, season = r.get("show_title") or "", r.get("season_title") or ""
+            gl.append({"rank": len(gl) + 1, "name": title, "season": "" if season in ("N/A", title) else season,
+                       "weeks": int(r.get("cumulative_weeks_in_top_10") or 1), "img": "",
+                       "lang": "英語" if "(English)" in r.get("category", "") else "非英語",
+                       "views": int(float(r.get("weekly_views") or 0)),
+                       "url": "https://www.google.com/search?q=" + quote(title + " Netflix")})
+        res.update(global_week=gw, global_items=gl)
+    except Exception as ex:  # noqa: BLE001  全球榜失敗不影響台灣榜
+        print("[fetch] drama global failed: %s" % ex)
+    return res
 
 
 # ------------------------------------------------- 美食・運動・旅遊排行 ----
@@ -316,14 +333,15 @@ def fetch_travel_spots():
     return best
 
 
-def _yt_search(q, days=7, n=10):
+def _yt_search(q, days=7, n=10, region="TW", lang="zh-Hant", duration=None):
     key = os.environ.get("YOUTUBE_API_KEY")
     if not key:
         return []
     after = (datetime.now(timezone.utc) - timedelta(days=days)).strftime("%Y-%m-%dT%H:%M:%SZ")
     j = http_json("https://www.googleapis.com/youtube/v3/search?" + urlencode({
-        "part": "id", "type": "video", "q": q, "regionCode": "TW", "relevanceLanguage": "zh-Hant",
-        "order": "viewCount", "publishedAfter": after, "maxResults": n, "safeSearch": "strict", "key": key}))
+        "part": "id", "type": "video", "q": q, "regionCode": region, "relevanceLanguage": lang,
+        "order": "viewCount", "publishedAfter": after, "maxResults": n, "safeSearch": "strict", "key": key,
+        **({"videoDuration": duration} if duration else {})}))
     ids = [x["id"]["videoId"] for x in j.get("items", []) if x.get("id", {}).get("videoId")]
     if not ids:
         return []
@@ -339,13 +357,45 @@ def _yt_search(q, days=7, n=10):
     return out
 
 
+def _yt_shorts(region="TW", n=10, max_sec=180):
+    """YouTube 發燒影片（mostPopular）中長度 ≤ 3 分鐘的短影音，依觀看次數排序；每次只花 1 單位配額。"""
+    import re as _re
+    key = os.environ.get("YOUTUBE_API_KEY")
+    if not key:
+        return []
+    v = http_json("https://www.googleapis.com/youtube/v3/videos?" + urlencode({
+        "part": "snippet,statistics,contentDetails", "chart": "mostPopular", "regionCode": region,
+        "hl": "zh-TW", "maxResults": 50, "key": key}))
+
+    def secs(d):
+        m = _re.match(r"P(?:(\d+)D)?T?(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?", d or "")
+        return sum(int(x or 0) * k for x, k in zip(m.groups(), (86400, 3600, 60, 1))) if m else 9999
+    rows = [x for x in v.get("items", []) if 0 < secs(x.get("contentDetails", {}).get("duration")) <= max_sec]
+    out = []
+    for x in sorted(rows, key=lambda x: -int(x.get("statistics", {}).get("viewCount") or 0))[:n]:
+        sn, th = x.get("snippet", {}), x.get("snippet", {}).get("thumbnails", {})
+        out.append({"rank": len(out) + 1, "name": (sn.get("localized") or {}).get("title") or sn.get("title"),
+                    "artist": sn.get("channelTitle", ""), "views": int(x.get("statistics", {}).get("viewCount") or 0),
+                    "img": (th.get("medium") or th.get("default") or {}).get("url", ""),
+                    "url": "https://www.youtube.com/watch?v=" + x.get("id", "")})
+    return out
+
+
 def fetch_lifestyle_videos():
-    """YouTube：美食、旅遊近 7 天最多觀看的台灣影片，運動為台灣運動類發燒影片（需要 YOUTUBE_API_KEY）。"""
+    """YouTube：美食、旅遊近 7 天最多觀看的台灣影片，運動為台灣運動類發燒影片，英文學習影片，國內外短影音（Shorts）（需要 YOUTUBE_API_KEY）。"""
     if not os.environ.get("YOUTUBE_API_KEY"):
         return None
     out = {}
     for k, fn in (("food", lambda: _yt_search("美食")), ("travel", lambda: _yt_search("旅遊 景點")),
-                  ("sports", lambda: _yt("17"))):
+                  ("sports", lambda: _yt("17")),
+                  # 英文學習：台灣觀眾近 14 天最多觀看
+                  # 只留標題有「英文／英語／English」且像教學的影片，排除只是提到英語的時事節目
+                  ("english", lambda: [dict(x, rank=i + 1) for i, x in enumerate(
+                      [y for y in _yt_search("學英文", days=14, n=25)
+                       if __import__("re").search(r"學(習)?英[文語]|練英[文語]|英[文語](口說|口語|聽力|單字|文法|發音|會話|句|課)|Learn(ing)? English|English (lesson|speaking|listening)",
+                                                  y["name"] or "", __import__("re").I)][:10])]),
+                  # 短影音：YouTube 發燒影片中 3 分鐘以內的影片，國內＝台灣發燒榜、國外＝美國發燒榜
+                  ("shorts_tw", lambda: _yt_shorts("TW")), ("shorts_world", lambda: _yt_shorts("US"))):
         try:
             out[k] = fn()
         except RuntimeError as ex:

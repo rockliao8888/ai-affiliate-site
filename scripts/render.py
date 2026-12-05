@@ -579,7 +579,7 @@ def _views(n):
 
 def top10_sets(d):
     """回傳 [(key, 標題, 圖示, 說明, items, 副標函式)]，沒有資料的榜單不列出。"""
-    yt, dr = d.get("youtube") or {}, d.get("drama") or {}
+    yt, dr, ls = d.get("youtube") or {}, d.get("drama") or {}, d.get("lifestyle") or {}
     dr = dict(dr, items=[dict(x, url="https://www.google.com/search?q=" + quote((x.get("name") or "") + " Netflix"))
                          for x in dr.get("items", [])])  # 舊資料的 netflix.com/search 連結需登入
     sets = [
@@ -589,6 +589,15 @@ def top10_sets(d):
          lambda x: "%s · %s" % (x.get("artist") or "", _views(x.get("views")))),
         ("drama", "Netflix 台灣熱門影集", "📺", "Netflix 官方每週 Top 10（%s 當週）" % dr.get("week", ""), dr.get("items", []),
          lambda x: " · ".join(t for t in (x.get("season"), "上榜第 %d 週" % x["weeks"] if x.get("weeks") else "") if t)),
+        ("drama_world", "Netflix 全球熱門影集", "🌍", "Netflix 官方每週全球 Top 10（英語＋非英語合併，%s 當週）" % dr.get("global_week", ""),
+         dr.get("global_items", []),
+         lambda x: " · ".join(t for t in (x.get("season"), x.get("lang"), "上榜第 %d 週" % x["weeks"] if x.get("weeks") else "") if t)),
+        ("shorts_tw", "國內熱門短片", "📱", "YouTube 台灣發燒榜中 3 分鐘以內的影片（TikTok 沒有開放可商用的排行資料，所以用 YouTube）",
+         ls.get("shorts_tw", []), lambda x: "%s · %s" % (x.get("artist") or "", _views(x.get("views")))),
+        ("shorts_world", "國外熱門短片", "🌐", "YouTube 美國發燒榜中 3 分鐘以內的影片", ls.get("shorts_world", []),
+         lambda x: "%s · %s" % (x.get("artist") or "", _views(x.get("views")))),
+        ("english", "英文學習影片排行", "🔤", "YouTube 台灣近 14 天最多觀看的英文學習影片", ls.get("english", []),
+         lambda x: "%s · %s" % (x.get("artist") or "", _views(x.get("views")))),
     ]
     return [z for z in sets if z[4]]
 

@@ -19,9 +19,12 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 import ai  # noqa: E402
 import deals as deals_mod  # noqa: E402
+import calendar_auto  # noqa: E402
 import fetchers  # noqa: E402
 import render as R  # noqa: E402
 import social  # noqa: E402
+import social_posts  # noqa: E402
+import shopee_aff  # noqa: E402
 from util import DATA_DIR, PUBLIC_DIR, config, load_json, now_tw, save_json, write_text  # noqa: E402
 
 LATEST = os.path.join(DATA_DIR, "latest")
@@ -39,6 +42,11 @@ def gather(do_fetch):
                 print("[fetch] %-7s ok" % key if val else "[fetch] %-7s empty" % key)
             except Exception as ex:  # noqa: BLE001
                 print("[fetch] %-7s FAILED: %s" % (key, ex))
+        if val and key == "stocks":
+            old = load_json(path) or {}
+            if str(val.get("date", "")) < str(old.get("date", "")):
+                print("[fetch] stocks 取得的資料 %s 比快照 %s 舊，保留快照" % (val.get("date"), old.get("date")))
+                val = None
         if val:
             save_json(path, val)
         else:
@@ -190,13 +198,13 @@ def write_feeds(ctx, posts):
     urls = [h for h, _ in R.NAV] + ["about.html", "privacy.html"] + ["blog/%s.html" % p["slug"] for p in posts]
     write_text(os.path.join(PUBLIC_DIR, "sitemap.xml"),
                '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">%s</urlset>'
-               % "".join("<url><loc>%s/%s</loc><lastmod>%s</lastmod></url>" % (base, u, ctx.now.strftime("%Y-%m-%d")) for u in urls))
+               % "".join("<url><loc>%s</loc><lastmod>%s</lastmod></url>" % (e(R.page_url(ctx.site, u)), ctx.now.strftime("%Y-%m-%d")) for u in urls))
     write_text(os.path.join(PUBLIC_DIR, "robots.txt"), "User-agent: *\nAllow: /\nSitemap: %s/sitemap.xml\n" % base)
     items = "".join("<item><title>%s</title><link>%s/blog/%s.html</link><guid>%s/blog/%s.html</guid><description>%s</description><pubDate>%s</pubDate></item>"
                     % (e(p["title"]), base, p["slug"], base, p["slug"], e(p["excerpt"]), e(p["date"])) for p in posts[:30])
     write_text(os.path.join(PUBLIC_DIR, "rss.xml"),
                '<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>%s</title><link>%s</link><description>%s</description>%s</channel></rss>'
-               % (e(ctx.site["name"]), base, e(ctx.site["tagline"]), items))
+               % (e(R.site_brand(ctx.site)), base + "/", e(ctx.site["tagline"]), items))
 
 
 def main():
@@ -206,7 +214,9 @@ def main():
     args = ap.parse_args()
 
     site = config("site.json")
-    products = config("affiliates.json").get("products", [])
+    # 手動填的聯盟商品＋蝦皮聯盟 Open API 每天自動抓的商品（有設定金鑰才會抓）
+    products = config("affiliates.json").get("products", []) + (shopee_aff.fetch() if not args.no_fetch else
+                                                                 (load_json(shopee_aff.CACHE) or {}).get("products", []))
     d = gather(not args.no_fetch)
     if site.get("ai_market_brief", True):
         brief = get_brief(site, d) if (d.get("stocks") or d.get("etf")) else None
@@ -218,9 +228,22 @@ def main():
     posts = load_posts()
 
     deals = deals_mod.refresh(site, now_tw(), site.get("deals_search_model") or ai.MODEL, do_network=not args.no_fetch)
-    ctx = R.Ctx(site, products, now_tw(), deals)
+    # 人工整理的百貨週年慶、量販與電商檔期（config/sales_calendar.json），和自動搜尋到的優惠合併顯示
+    # 自動解讀官網活動期間、推估明年週年慶、產生固定購物節（scripts/calendar_auto.py，不使用付費 AI）
+    calendar = calendar_auto.build((config("sales_calendar.json") or {}).get("items", []), now_tw().date(),
+                                   do_network=not args.no_fetch)
+    ctx = R.Ctx(site, products, now_tw(), list(deals) + calendar)
+    ctx.calendar = calendar
+    ctx.visits = d.get("visits")
+    ctx.news = d.get("news")
     ctx.anime = (config("anime.json") or {}).get("items", [])
+    ctx.health_links = deals_mod.health_links(now_tw(), do_network=not args.no_fetch)
+    # 每日社群貼文（Threads 等）：存 data/latest/social.json 給報表用，並產生 share.html 方便手機複製
+    sposts = social_posts.compose(site, d, ctx.deals, now_tw().date())
+    save_json(os.path.join(LATEST, "social.json"), {"date": now_tw().strftime("%Y-%m-%d"), "posts": sposts})
     pages = {
+        "share.html": R.share_page(ctx, sposts),
+        "support.html": R.support_page(ctx),
         "index.html": R.home_page(ctx, d, brief, posts),
         "stocks.html": R.stocks_page(ctx, d, brief),
         "etf.html": R.etf_page(ctx, d, brief),
@@ -231,12 +254,14 @@ def main():
         "top10.html": R.top10_page(ctx, d),
         "deals.html": R.deals_page(ctx),
         "popular.html": R.popular_page(ctx, d),
+        "rankings.html": R.rankings_page(ctx, d),
         "apps.html": R.apps_page(ctx, d),
         "health.html": R.health_page(ctx, posts),
         "blog/index.html": R.blog_index(ctx, posts),
         "about.html": R.about_page(ctx),
         "privacy.html": R.privacy_page(ctx),
-        "search.html": R.search_page(ctx),
+        "search.html": R.search_page(ctx, d),
+        "trends.html": R.trends_page(ctx, d),
     }
     for p in posts:
         pages["blog/%s.html" % p["slug"]] = R.article_page(ctx, p)
@@ -251,6 +276,10 @@ def main():
         shutil.copytree(img_src, os.path.join(PUBLIC_DIR, "images"), dirs_exist_ok=True)
     if site.get("custom_domain"):  # GitHub Pages 自訂網域
         write_text(os.path.join(PUBLIC_DIR, "CNAME"), site["custom_domain"] + "\n")
+    pub = (site.get("adsense_client") or "").strip()
+    if pub:  # AdSense 要求網站根目錄有 ads.txt，聲明本站授權的廣告賣方
+        pub = pub[3:] if pub.startswith("ca-") else pub
+        write_text(os.path.join(PUBLIC_DIR, "ads.txt"), "google.com, %s, DIRECT, f08c47fec0942fa0\n" % pub)
     write_feeds(ctx, posts)
     print("[build] %d pages -> %s" % (len(pages), PUBLIC_DIR))
 

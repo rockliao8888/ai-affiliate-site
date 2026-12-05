@@ -72,9 +72,7 @@
    "start": "2026-11-19",
    "end": "2026-12-20",
    "url": "https://www.hanshin.com.tw/",
-   "desc": "高雄・百貨週年慶，滿額贈與刷卡回饋依館方 DM",
-   "verify_url": "https://www.hanshin.com.tw/",
-   "keyword": "週年慶"
+   "desc": "高雄・百貨週年慶，滿額贈與刷卡回饋依館方 DM"
   },
   {
    "cat": "anniversary",
@@ -84,9 +82,7 @@
    "start": "2026-11-27",
    "end": "2026-12-27",
    "url": "https://www.edamall.com.tw/",
-   "desc": "高雄・百貨週年慶，滿額贈與刷卡回饋依館方 DM",
-   "verify_url": "https://www.edamall.com.tw/",
-   "keyword": "週年慶"
+   "desc": "高雄・百貨週年慶，滿額贈與刷卡回饋依館方 DM"
   },
   {
    "cat": "anniversary",
@@ -375,6 +371,26 @@
    "end": "2026-12-12",
    "url": "https://24h.pchome.com.tw/",
    "desc": "雙 12 限時優惠與折價券（依 PChome 當期公告）"
+  },
+  {
+   "cat": "intl",
+   "store": "韓國觀光公社",
+   "region": "韓國",
+   "title": "2027 Korea Grand Sale 韓國購物季",
+   "start": "2026-12-23",
+   "end": "2027-02-13",
+   "url": "https://en.koreagrandsale.co.kr/",
+   "desc": "韓國政府主辦、給外國旅客的購物觀光節：機票、住宿、美妝、餐飲折扣（以官網公告為準）"
+  },
+  {
+   "cat": "intl",
+   "store": "高島屋",
+   "region": "日本",
+   "title": "高島屋 2027 新春福袋（線上）",
+   "start": "2026-12-01",
+   "end": "2027-01-31",
+   "url": "https://www.takashimaya.co.jp/shopping/special/fukubukuro/",
+   "desc": "日本百貨新年福袋，線上福袋販售到 1/31，部分品牌限量、依品牌公告開賣（日文網站）"
   }
  ]
 }

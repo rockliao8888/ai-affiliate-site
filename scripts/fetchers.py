@@ -357,6 +357,30 @@ def _yt_search(q, days=7, n=10, region="TW", lang="zh-Hant", duration=None):
     return out
 
 
+def _yt_shorts(region="TW", n=10, max_sec=180):
+    """YouTube 發燒影片（mostPopular）中長度 ≤ 3 分鐘的短影音，依觀看次數排序；每次只花 1 單位配額。"""
+    import re as _re
+    key = os.environ.get("YOUTUBE_API_KEY")
+    if not key:
+        return []
+    v = http_json("https://www.googleapis.com/youtube/v3/videos?" + urlencode({
+        "part": "snippet,statistics,contentDetails", "chart": "mostPopular", "regionCode": region,
+        "hl": "zh-TW", "maxResults": 50, "key": key}))
+
+    def secs(d):
+        m = _re.match(r"P(?:(\d+)D)?T?(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?", d or "")
+        return sum(int(x or 0) * k for x, k in zip(m.groups(), (86400, 3600, 60, 1))) if m else 9999
+    rows = [x for x in v.get("items", []) if 0 < secs(x.get("contentDetails", {}).get("duration")) <= max_sec]
+    out = []
+    for x in sorted(rows, key=lambda x: -int(x.get("statistics", {}).get("viewCount") or 0))[:n]:
+        sn, th = x.get("snippet", {}), x.get("snippet", {}).get("thumbnails", {})
+        out.append({"rank": len(out) + 1, "name": (sn.get("localized") or {}).get("title") or sn.get("title"),
+                    "artist": sn.get("channelTitle", ""), "views": int(x.get("statistics", {}).get("viewCount") or 0),
+                    "img": (th.get("medium") or th.get("default") or {}).get("url", ""),
+                    "url": "https://www.youtube.com/watch?v=" + x.get("id", "")})
+    return out
+
+
 def fetch_lifestyle_videos():
     """YouTube：美食、旅遊近 7 天最多觀看的台灣影片，運動為台灣運動類發燒影片，英文學習影片，國內外短影音（Shorts）（需要 YOUTUBE_API_KEY）。"""
     if not os.environ.get("YOUTUBE_API_KEY"):
@@ -365,10 +389,9 @@ def fetch_lifestyle_videos():
     for k, fn in (("food", lambda: _yt_search("美食")), ("travel", lambda: _yt_search("旅遊 景點")),
                   ("sports", lambda: _yt("17")),
                   # 英文學習：台灣觀眾近 14 天最多觀看
-                  ("english", lambda: _yt_search("英文學習|英文口說|英文聽力|學英文", days=14)),
-                  # 短影音：YouTube Shorts（4 分鐘以內，videoDuration=short），國內＝台灣、國外＝美國
-                  ("shorts_tw", lambda: _yt_search("#shorts", days=3, duration="short")),
-                  ("shorts_world", lambda: _yt_search("#shorts", days=3, region="US", lang="en", duration="short"))):
+                  ("english", lambda: _yt_search("學英文", days=14)),
+                  # 短影音：YouTube 發燒影片中 3 分鐘以內的影片，國內＝台灣發燒榜、國外＝美國發燒榜
+                  ("shorts_tw", lambda: _yt_shorts("TW")), ("shorts_world", lambda: _yt_shorts("US"))):
         try:
             out[k] = fn()
         except RuntimeError as ex:

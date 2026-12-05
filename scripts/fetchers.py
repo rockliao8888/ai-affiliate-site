@@ -389,7 +389,11 @@ def fetch_lifestyle_videos():
     for k, fn in (("food", lambda: _yt_search("美食")), ("travel", lambda: _yt_search("旅遊 景點")),
                   ("sports", lambda: _yt("17")),
                   # 英文學習：台灣觀眾近 14 天最多觀看
-                  ("english", lambda: _yt_search("學英文", days=14)),
+                  # 只留標題有「英文／英語／English」且像教學的影片，排除只是提到英語的時事節目
+                  ("english", lambda: [dict(x, rank=i + 1) for i, x in enumerate(
+                      [y for y in _yt_search("學英文", days=14, n=25)
+                       if __import__("re").search(r"學(習)?英[文語]|練英[文語]|英[文語](口說|口語|聽力|單字|文法|發音|會話|句|課)|Learn(ing)? English|English (lesson|speaking|listening)",
+                                                  y["name"] or "", __import__("re").I)][:10])]),
                   # 短影音：YouTube 發燒影片中 3 分鐘以內的影片，國內＝台灣發燒榜、國外＝美國發燒榜
                   ("shorts_tw", lambda: _yt_shorts("TW")), ("shorts_world", lambda: _yt_shorts("US"))):
         try:
@@ -809,8 +813,69 @@ def merge_visits(old, rows, today, stamp, keep_days=10):
     return {"total": base + sum(days.values()), "base": base, "days": days, "since": since, "updated": stamp}
 
 
+# ------------------------------------------------------------- 近期假日熱門活動 ----
+EVENTS_ZIP = "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Event-json.zip"  # 觀光署 活動－觀光資訊資料庫（OGDL 第 1 版）
+
+
+def fetch_events():
+    """近期國內外假日熱門活動：國內取觀光署活動資料庫中 30 天內開始或進行中、為期 60 天以內的活動；
+    國外取 config/events_world.json 人工整理（官方日期、官方連結）。合計 10 個。"""
+    import zipfile
+    from util import config, now_tw
+    today = now_tw().date()
+    t, lim = today.isoformat(), (today + timedelta(days=30)).isoformat()
+    dom = []
+    try:
+        import json
+        from util import UA
+        with urllib.request.urlopen(urllib.request.Request(EVENTS_ZIP, headers={"User-Agent": UA}), timeout=120) as r:
+            z = zipfile.ZipFile(io.BytesIO(r.read()))
+        j = json.loads(z.read("EventList.json").decode("utf-8-sig", "ignore"))
+        rows = j.get("Events") if isinstance(j, dict) else j
+        if not isinstance(rows, list):
+            rows = next((v for v in (j.values() if isinstance(j, dict) else []) if isinstance(v, list)), [])
+        for x in rows:
+            s0, e0 = str(x.get("StartDateTime") or "")[:10], str(x.get("EndDateTime") or "")[:10]
+            if not (s0 and e0) or e0 < t or s0 > lim or x.get("EventStatus") not in (None, "", "EventScheduled"):
+                continue
+            try:
+                days = (datetime.fromisoformat(e0) - datetime.fromisoformat(s0)).days
+            except ValueError:
+                continue
+            if days > 60:  # 長期展覽、全年優惠不算「近期活動」
+                continue
+            name = (x.get("EventName") or "").strip()
+            city = ((x.get("PostalAddress") or {}).get("City") or "").strip()
+            web = (x.get("WebsiteURL") or "").strip()
+            dom.append({"name": name, "place": city, "start": s0, "end": e0, "intl": False,
+                        "desc": " ".join(str(x.get("Description") or "").split())[:70],
+                        "url": web if web.startswith("https://") else "https://www.google.com/search?q=" + quote(name + " " + city),
+                        "official": web.startswith("https://")})
+    except Exception as ex:  # noqa: BLE001
+        print("[fetch] events domestic failed: %s" % ex)
+    # 依開始日接近今天排序（進行中、即將開始的優先），同名只留一筆
+    seen, dom2 = set(), []
+    for x in sorted(dom, key=lambda x: (max(x["start"], t), x["end"])):
+        if x["name"] and x["name"] not in seen:
+            seen.add(x["name"])
+            dom2.append(x)
+    lim2 = (today + timedelta(days=75)).isoformat()
+    intl = [dict(x, intl=True, official=True) for x in (config("events_world.json") or {}).get("items", [])
+            if x.get("end", "") >= t and x.get("start", "") <= lim2 and str(x.get("url", "")).startswith("https://")]
+    intl.sort(key=lambda x: (max(x["start"], t), x["end"]))
+    n_int = min(len(intl), 4)
+    items = dom2[:10 - n_int] + intl[:n_int]
+    items = items[:10]
+    if not items:
+        return None
+    for i, x in enumerate(items):
+        x["rank"] = i + 1
+    return {"date": t, "items": items}
+
+
 ALL = {
     "trends": fetch_wiki_trends,
+    "events": fetch_events,
     "rankings": fetch_rankings,
     "news": fetch_news,
     "presale": fetch_presale,

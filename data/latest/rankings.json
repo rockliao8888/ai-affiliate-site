@@ -2029,6 +2029,283 @@
      "rank": 10
     }
    ]
+  },
+  {
+   "key": "shopping_tw",
+   "title": "國內購物網站人氣排行",
+   "icon": "🛒",
+   "project": "zh",
+   "items": [
+    {
+     "name": "蝦皮購物",
+     "q": "蝦皮購物",
+     "views": 3902,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E8%9D%A6%E7%9A%AE%E8%B3%BC%E7%89%A9",
+     "rank": 1
+    },
+    {
+     "name": "酷澎 Coupang",
+     "q": "酷澎",
+     "views": 2125,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E9%85%B7%E6%BE%8E",
+     "rank": 2
+    },
+    {
+     "name": "Yahoo奇摩購物中心",
+     "q": "Yahoo奇摩購物中心",
+     "views": 1510,
+     "wiki": "https://zh.wikipedia.org/zh-tw/Yahoo%E5%A5%87%E6%91%A9",
+     "rank": 3
+    },
+    {
+     "name": "樂天市場",
+     "q": "樂天市場",
+     "views": 1471,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E6%A8%82%E5%A4%A9_%281997%E5%B9%B4%E6%88%90%E7%AB%8B%29",
+     "rank": 4
+    },
+    {
+     "name": "博客來",
+     "q": "博客來",
+     "views": 1325,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E5%8D%9A%E5%AE%A2%E4%BE%86",
+     "rank": 5
+    },
+    {
+     "name": "PChome 24h購物",
+     "q": "PChome 24h",
+     "views": 897,
+     "wiki": "https://zh.wikipedia.org/zh-tw/PChome_Online%E7%B6%B2%E8%B7%AF%E5%AE%B6%E5%BA%AD",
+     "rank": 6
+    },
+    {
+     "name": "露天拍賣",
+     "q": "露天拍賣",
+     "views": 497,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E9%9C%B2%E5%A4%A9%E5%B8%82%E9%9B%86",
+     "rank": 7
+    },
+    {
+     "name": "東森購物",
+     "q": "東森購物",
+     "views": 366,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E6%9D%B1%E6%A3%AE%E8%B3%BC%E7%89%A9",
+     "rank": 8
+    },
+    {
+     "name": "Pinkoi",
+     "q": "Pinkoi",
+     "views": 155,
+     "wiki": "https://zh.wikipedia.org/zh-tw/Pinkoi",
+     "rank": 9
+    }
+   ]
+  },
+  {
+   "key": "shopping_world",
+   "title": "國外購物網站人氣排行",
+   "icon": "🛍️",
+   "project": "en",
+   "items": [
+    {
+     "name": "Amazon",
+     "q": "Amazon",
+     "views": 170778,
+     "wiki": "https://en.wikipedia.org/wiki/Amazon_%28company%29",
+     "rank": 1
+    },
+    {
+     "name": "Walmart",
+     "q": "Walmart",
+     "views": 94468,
+     "wiki": "https://en.wikipedia.org/wiki/Walmart",
+     "rank": 2
+    },
+    {
+     "name": "eBay",
+     "q": "eBay",
+     "views": 49620,
+     "wiki": "https://en.wikipedia.org/wiki/EBay",
+     "rank": 3
+    },
+    {
+     "name": "Temu",
+     "q": "Temu",
+     "views": 31784,
+     "wiki": "https://en.wikipedia.org/wiki/Temu",
+     "rank": 4
+    },
+    {
+     "name": "Shein",
+     "q": "Shein",
+     "views": 22736,
+     "wiki": "https://en.wikipedia.org/wiki/Shein",
+     "rank": 5
+    },
+    {
+     "name": "Etsy",
+     "q": "Etsy",
+     "views": 17151,
+     "wiki": "https://en.wikipedia.org/wiki/Etsy",
+     "rank": 6
+    },
+    {
+     "name": "樂天 Rakuten",
+     "q": "Rakuten",
+     "views": 16749,
+     "wiki": "https://en.wikipedia.org/wiki/Rakuten",
+     "rank": 7
+    },
+    {
+     "name": "AliExpress",
+     "q": "AliExpress",
+     "views": 15069,
+     "wiki": "https://en.wikipedia.org/wiki/AliExpress",
+     "rank": 8
+    },
+    {
+     "name": "Shopee",
+     "q": "Shopee",
+     "views": 11673,
+     "wiki": "https://en.wikipedia.org/wiki/Shopee",
+     "rank": 9
+    },
+    {
+     "name": "淘寶 Taobao",
+     "q": "Taobao",
+     "views": 9360,
+     "wiki": "https://en.wikipedia.org/wiki/Taobao",
+     "rank": 10
+    }
+   ]
+  },
+  {
+   "key": "dating_tw",
+   "title": "國內交友軟體人氣排行",
+   "icon": "💞",
+   "project": "zh",
+   "items": [
+    {
+     "name": "Tinder",
+     "q": "Tinder",
+     "views": 630,
+     "wiki": "https://zh.wikipedia.org/zh-tw/Tinder",
+     "rank": 1
+    },
+    {
+     "name": "探探",
+     "q": "探探",
+     "views": 320,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E6%8E%A2%E6%8E%A2",
+     "rank": 2
+    },
+    {
+     "name": "Bumble",
+     "q": "Bumble",
+     "views": 293,
+     "wiki": "https://zh.wikipedia.org/zh-tw/Bumble",
+     "rank": 3
+    },
+    {
+     "name": "Grindr",
+     "q": "Grindr",
+     "views": 250,
+     "wiki": "https://zh.wikipedia.org/zh-tw/Grindr",
+     "rank": 4
+    },
+    {
+     "name": "Badoo",
+     "q": "Badoo",
+     "views": 161,
+     "wiki": "https://zh.wikipedia.org/zh-tw/Badoo",
+     "rank": 5
+    },
+    {
+     "name": "OkCupid",
+     "q": "OkCupid",
+     "views": 61,
+     "wiki": "https://zh.wikipedia.org/zh-tw/OkCupid",
+     "rank": 6
+    }
+   ]
+  },
+  {
+   "key": "dating_world",
+   "title": "國外交友軟體人氣排行",
+   "icon": "💌",
+   "project": "en",
+   "items": [
+    {
+     "name": "Hinge",
+     "q": "Hinge",
+     "views": 16235,
+     "wiki": "https://en.wikipedia.org/wiki/Hinge_%28app%29",
+     "rank": 1
+    },
+    {
+     "name": "Tinder",
+     "q": "Tinder",
+     "views": 15692,
+     "wiki": "https://en.wikipedia.org/wiki/Tinder_%28app%29",
+     "rank": 2
+    },
+    {
+     "name": "Grindr",
+     "q": "Grindr",
+     "views": 12347,
+     "wiki": "https://en.wikipedia.org/wiki/Grindr",
+     "rank": 3
+    },
+    {
+     "name": "Bumble",
+     "q": "Bumble",
+     "views": 11922,
+     "wiki": "https://en.wikipedia.org/wiki/Bumble",
+     "rank": 4
+    },
+    {
+     "name": "Feeld",
+     "q": "Feeld",
+     "views": 7756,
+     "wiki": "https://en.wikipedia.org/wiki/Feeld",
+     "rank": 5
+    },
+    {
+     "name": "Match.com",
+     "q": "Match.com",
+     "views": 5098,
+     "wiki": "https://en.wikipedia.org/wiki/Match.com",
+     "rank": 6
+    },
+    {
+     "name": "Badoo",
+     "q": "Badoo",
+     "views": 4815,
+     "wiki": "https://en.wikipedia.org/wiki/Badoo",
+     "rank": 7
+    },
+    {
+     "name": "Coffee Meets Bagel",
+     "q": "Coffee Meets Bagel",
+     "views": 3459,
+     "wiki": "https://en.wikipedia.org/wiki/Coffee_Meets_Bagel",
+     "rank": 8
+    },
+    {
+     "name": "OkCupid",
+     "q": "OkCupid",
+     "views": 3343,
+     "wiki": "https://en.wikipedia.org/wiki/OkCupid",
+     "rank": 9
+    },
+    {
+     "name": "Happn",
+     "q": "Happn",
+     "views": 1288,
+     "wiki": "https://en.wikipedia.org/wiki/Happn",
+     "rank": 10
+    }
+   ]
   }
  ],
  "canon": {
@@ -2492,6 +2769,52 @@
   "en|BYD Atto 3": "BYD Atto 3",
   "en|Xiaomi SU7": "Xiaomi SU7",
   "en|Tesla Cybertruck": "Tesla Cybertruck",
-  "en|BYD Seagull": "BYD Seagull"
+  "en|BYD Seagull": "BYD Seagull",
+  "zh|蝦皮購物": "蝦皮購物",
+  "zh|momo購物網": "",
+  "zh|PChome Online": "PChome Online網路家庭",
+  "zh|Yahoo!奇摩": "Yahoo奇摩",
+  "zh|博客來": "博客來",
+  "zh|露天拍賣": "露天市集",
+  "zh|Coupang": "酷澎",
+  "zh|東森得易購": "東森購物",
+  "zh|淘寶網": "",
+  "zh|Pinkoi": "Pinkoi",
+  "zh|樂天市場": "樂天 (1997年成立)",
+  "en|Amazon (company)": "Amazon (company)",
+  "en|Temu": "Temu",
+  "en|Shein": "Shein",
+  "en|AliExpress": "AliExpress",
+  "en|Taobao": "Taobao",
+  "en|EBay": "EBay",
+  "en|Walmart": "Walmart",
+  "en|Etsy": "Etsy",
+  "en|Rakuten": "Rakuten",
+  "en|Coupang": "Coupang",
+  "en|Shopee": "Shopee",
+  "en|Zalando": "Zalando",
+  "zh|Tinder": "Tinder",
+  "zh|探探": "探探",
+  "zh|Bumble": "Bumble",
+  "zh|Pairs (應用程式)": "",
+  "zh|Coffee Meets Bagel": "",
+  "zh|Hinge (應用程式)": "",
+  "zh|OkCupid": "OkCupid",
+  "zh|Badoo": "Badoo",
+  "zh|Grindr": "Grindr",
+  "zh|Soul (應用程式)": "",
+  "zh|Omi": "",
+  "en|Tinder (app)": "Tinder (app)",
+  "en|Bumble (app)": "Bumble",
+  "en|Hinge (app)": "Hinge (app)",
+  "en|Grindr": "Grindr",
+  "en|OkCupid": "OkCupid",
+  "en|Badoo": "Badoo",
+  "en|Match.com": "Match.com",
+  "en|Coffee Meets Bagel": "Coffee Meets Bagel",
+  "en|Happn": "Happn",
+  "en|Feeld": "Feeld",
+  "en|Pairs (app)": "",
+  "en|Tantan (app)": ""
  }
 }

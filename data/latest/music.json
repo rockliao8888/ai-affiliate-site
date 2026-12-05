@@ -58,19 +58,19 @@
   },
   {
    "rank": 8,
-   "name": "Good Goodbye",
-   "artist": "HWASA",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7c/bd/f4/7cbdf4a9-50e6-ec52-7e54-644c80e6b86d/cover_KM0023526_1.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/good-goodbye/1843518967?i=1843518968",
-   "genre": "韓國流行樂"
-  },
-  {
-   "rank": 9,
    "name": "七里香",
    "artist": "周杰倫",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/29/c1/2d/29c12de6-54b4-f549-9d9f-07d8a04221ea/JAY.jpg/100x111bb.jpg",
    "url": "https://music.apple.com/tw/album/%E4%B8%83%E9%87%8C%E9%A6%99/536114662?i=536115195",
    "genre": "華語流行樂"
+  },
+  {
+   "rank": 9,
+   "name": "Good Goodbye",
+   "artist": "HWASA",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7c/bd/f4/7cbdf4a9-50e6-ec52-7e54-644c80e6b86d/cover_KM0023526_1.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/good-goodbye/1843518967?i=1843518968",
+   "genre": "韓國流行樂"
   },
   {
    "rank": 10,
@@ -90,18 +90,18 @@
   },
   {
    "rank": 12,
-   "name": "晴天",
-   "artist": "周杰倫",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/45/8a/e4/458ae484-dc8b-5683-ce04-8d2948346462/JAY.jpg/100x109bb.jpg",
-   "url": "https://music.apple.com/tw/album/%E6%99%B4%E5%A4%A9/535824731?i=535824738",
-   "genre": "華語流行樂"
-  },
-  {
-   "rank": 13,
    "name": "聲音的隱喻",
    "artist": "徐佳瑩",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/51/38/e9/5138e99a-5a56-3c55-4304-29fde4a47dff/4711720353227.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/tw/album/%E8%81%B2%E9%9F%B3%E7%9A%84%E9%9A%B1%E5%96%BB/6835774178?i=6835774365",
+   "genre": "華語流行樂"
+  },
+  {
+   "rank": 13,
+   "name": "晴天",
+   "artist": "周杰倫",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/45/8a/e4/458ae484-dc8b-5683-ce04-8d2948346462/JAY.jpg/100x109bb.jpg",
+   "url": "https://music.apple.com/tw/album/%E6%99%B4%E5%A4%A9/535824731?i=535824738",
    "genre": "華語流行樂"
   },
   {
@@ -146,18 +146,18 @@
   },
   {
    "rank": 19,
-   "name": "我不難過",
-   "artist": "孫燕姿",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/24/fc/1d/24fc1d3e-b37f-968f-3d21-880edc8f8d79/mzi.ybwydvjn.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/%E6%88%91%E4%B8%8D%E9%9B%A3%E9%81%8E/255920420?i=255921025",
-   "genre": "華語流行樂"
-  },
-  {
-   "rank": 20,
    "name": "海嶼你",
    "artist": "馬也_Crabbit & Cole先生",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/45/7d/82/457d82fa-8193-6c46-f01f-28d7adf4cd48/150006421.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/tw/album/%E6%B5%B7%E5%B6%BC%E4%BD%A0/1692508526?i=1692508528",
+   "genre": "華語流行樂"
+  },
+  {
+   "rank": 20,
+   "name": "我不難過",
+   "artist": "孫燕姿",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/24/fc/1d/24fc1d3e-b37f-968f-3d21-880edc8f8d79/mzi.ybwydvjn.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/%E6%88%91%E4%B8%8D%E9%9B%A3%E9%81%8E/255920420?i=255921025",
    "genre": "華語流行樂"
   },
   {
@@ -178,14 +178,6 @@
   },
   {
    "rank": 23,
-   "name": "如果雨之後",
-   "artist": "周興哲",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e9/7f/5c/e97f5cd3-b170-62d8-5695-57054dcafe54/886446853208.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/%E5%A6%82%E6%9E%9C%E9%9B%A8%E4%B9%8B%E5%BE%8C/1321295182?i=1321295662",
-   "genre": "華語流行樂"
-  },
-  {
-   "rank": 24,
    "name": "百年好合",
    "artist": "徐佳瑩",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/51/38/e9/5138e99a-5a56-3c55-4304-29fde4a47dff/4711720353227.jpg/200x200bb.jpg",
@@ -193,12 +185,20 @@
    "genre": "華語流行樂"
   },
   {
+   "rank": 24,
+   "name": "如果雨之後",
+   "artist": "周興哲",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e9/7f/5c/e97f5cd3-b170-62d8-5695-57054dcafe54/886446853208.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/%E5%A6%82%E6%9E%9C%E9%9B%A8%E4%B9%8B%E5%BE%8C/1321295182?i=1321295662",
+   "genre": "華語流行樂"
+  },
+  {
    "rank": 25,
-   "name": "Golden",
-   "artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI & KPop Demon Hunters Cast",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e1/15/42/e1154273-8ecd-5702-e6e6-597f28001681/25UMGIM82363.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/golden/1820264137?i=1820264150",
-   "genre": "韓國流行樂"
+   "name": "告白氣球",
+   "artist": "周杰倫",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/58/28/f4/5828f491-62ab-61b6-25b4-23838e4f1dcf/dj.sxbqzong.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/%E5%91%8A%E7%99%BD%E6%B0%A3%E7%90%83/1118757859?i=1118757877",
+   "genre": "華語流行樂"
   }
  ],
  "en": [
@@ -212,30 +212,6 @@
   },
   {
    "rank": 2,
-   "name": "Choosin' Texas",
-   "artist": "Ella Langley",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/91/4d/e2914d0a-7f1d-f04c-fbf4-c50b38548838/196873638690.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/choosin-texas/1844932149?i=1844932150",
-   "genre": "Country"
-  },
-  {
-   "rank": 3,
-   "name": "Jingle Bell Rock",
-   "artist": "Bobby Helms",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e8/18/6b/e8186bf9-5696-e721-b273-a5f173caf8c1/18UMGIM07062.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/jingle-bell-rock/1358462130?i=1358462132",
-   "genre": "Holiday"
-  },
-  {
-   "rank": 4,
-   "name": "Underneath the Tree",
-   "artist": "Kelly Clarkson",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d8/e3/a5/d8e3a5f3-9296-07cc-9714-26069c01fd44/886448741190.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/underneath-the-tree/1537216364?i=1537216368",
-   "genre": "Holiday"
-  },
-  {
-   "rank": 5,
    "name": "CENTERSTAGE",
    "artist": "Don Toliver",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
@@ -243,12 +219,36 @@
    "genre": "Hip-Hop/Rap"
   },
   {
-   "rank": 6,
+   "rank": 3,
    "name": "VOGUE (feat. FKA twigs & Tame Impala)",
    "artist": "Don Toliver",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/us/album/vogue-feat-fka-twigs-tame-impala/6842594048?i=6842594052",
    "genre": "Hip-Hop/Rap"
+  },
+  {
+   "rank": 4,
+   "name": "Choosin' Texas",
+   "artist": "Ella Langley",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/91/4d/e2914d0a-7f1d-f04c-fbf4-c50b38548838/196873638690.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/choosin-texas/1844932149?i=1844932150",
+   "genre": "Country"
+  },
+  {
+   "rank": 5,
+   "name": "Underneath the Tree",
+   "artist": "Kelly Clarkson",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d8/e3/a5/d8e3a5f3-9296-07cc-9714-26069c01fd44/886448741190.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/underneath-the-tree/1537216364?i=1537216368",
+   "genre": "Holiday"
+  },
+  {
+   "rank": 6,
+   "name": "Jingle Bell Rock",
+   "artist": "Bobby Helms",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e8/18/6b/e8186bf9-5696-e721-b273-a5f173caf8c1/18UMGIM07062.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/jingle-bell-rock/1358462130?i=1358462132",
+   "genre": "Holiday"
   },
   {
    "rank": 7,
@@ -260,22 +260,6 @@
   },
   {
    "rank": 8,
-   "name": "Janice STFU",
-   "artist": "Drake",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/35/b9/06/35b90629-a873-14f8-4789-ffc324960038/26UMGIM63614.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/janice-stfu/6769568449?i=6769568596",
-   "genre": "Hip-Hop/Rap"
-  },
-  {
-   "rank": 9,
-   "name": "Sleigh Ride",
-   "artist": "The Ronettes",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2e/92/5f/2e925fa4-6a4e-a15e-7cfc-bb3f13f053e1/mzi.ermvbetx.jpg/100x99bb.jpg",
-   "url": "https://music.apple.com/us/album/sleigh-ride/336036941?i=336037282",
-   "genre": "Music"
-  },
-  {
-   "rank": 10,
    "name": "NEW LIFE (feat. Ye)",
    "artist": "Don Toliver",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
@@ -283,15 +267,7 @@
    "genre": "Hip-Hop/Rap"
   },
   {
-   "rank": 11,
-   "name": "Last Thing You Need",
-   "artist": "Morgan Wallen",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/last-thing-you-need/6812476961?i=6812477290",
-   "genre": "Country"
-  },
-  {
-   "rank": 12,
+   "rank": 9,
    "name": "MSG (feat. SZA)",
    "artist": "Don Toliver",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
@@ -299,7 +275,55 @@
    "genre": "Hip-Hop/Rap"
   },
   {
+   "rank": 10,
+   "name": "Are You In Love?",
+   "artist": "Don Toliver",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/are-you-in-love/6842594048?i=6842594062",
+   "genre": "Hip-Hop/Rap"
+  },
+  {
+   "rank": 11,
+   "name": "DONCHELLA",
+   "artist": "Don Toliver",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/donchella/6842594048?i=6842594063",
+   "genre": "Hip-Hop/Rap"
+  },
+  {
+   "rank": 12,
+   "name": "Crème Brûlée (feat. YoungBoy Never Broke Again)",
+   "artist": "Don Toliver",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/cr%C3%A8me-br%C3%BBl%C3%A9e-feat-youngboy-never-broke-again/6842594048?i=6842594065",
+   "genre": "Hip-Hop/Rap"
+  },
+  {
    "rank": 13,
+   "name": "Janice STFU",
+   "artist": "Drake",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/35/b9/06/35b90629-a873-14f8-4789-ffc324960038/26UMGIM63614.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/janice-stfu/6769568449?i=6769568596",
+   "genre": "Hip-Hop/Rap"
+  },
+  {
+   "rank": 14,
+   "name": "Sleigh Ride",
+   "artist": "The Ronettes",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2e/92/5f/2e925fa4-6a4e-a15e-7cfc-bb3f13f053e1/mzi.ermvbetx.jpg/100x99bb.jpg",
+   "url": "https://music.apple.com/us/album/sleigh-ride/336036941?i=336037282",
+   "genre": "Music"
+  },
+  {
+   "rank": 15,
+   "name": "Last Thing You Need",
+   "artist": "Morgan Wallen",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/last-thing-you-need/6812476961?i=6812477290",
+   "genre": "Country"
+  },
+  {
+   "rank": 16,
    "name": "BbY WOW",
    "artist": "KAROL G, Judeline & rusowsky",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2b/66/b2/2b66b26c-ab23-faa1-c4ee-06fa2cce8f76/26UM1IM00558.rgb.jpg/200x200bb.jpg",
@@ -307,7 +331,7 @@
    "genre": "Music"
   },
   {
-   "rank": 14,
+   "rank": 17,
    "name": "Rockin' Around the Christmas Tree (Single)",
    "artist": "Brenda Lee",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d4/ea/6b/d4ea6b89-f9ac-f476-270d-66931315bc4c/06UMGIM02727.rgb.jpg/100x99bb.jpg",
@@ -315,7 +339,23 @@
    "genre": "Holiday"
   },
   {
-   "rank": 15,
+   "rank": 18,
+   "name": "2 MUCH $ (feat. THE-DREAM)",
+   "artist": "Don Toliver",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/2-much-%24-feat-the-dream/6842594048?i=6842594070",
+   "genre": "Hip-Hop/Rap"
+  },
+  {
+   "rank": 19,
+   "name": "Headache",
+   "artist": "Don Toliver",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/headache/6842594048?i=6842594064",
+   "genre": "Hip-Hop/Rap"
+  },
+  {
+   "rank": 20,
    "name": "Last Christmas (Single Version)",
    "artist": "Wham!",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/200x200bb.jpg",
@@ -323,7 +363,7 @@
    "genre": "Holiday"
   },
   {
-   "rank": 16,
+   "rank": 21,
    "name": "Been By Now",
    "artist": "Morgan Wallen",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9f/8d/52/9f8d52a0-b6d9-d038-327b-4fe58bedce67/26UMGIM94572.rgb.jpg/200x200bb.jpg",
@@ -331,7 +371,7 @@
    "genre": "Country"
   },
   {
-   "rank": 17,
+   "rank": 22,
    "name": "In A Minute",
    "artist": "Lil Baby",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/9f/c0/99/9fc09958-180d-e66a-bbf7-9462289435f6/22UM1IM13098.rgb.jpg/200x200bb.jpg",
@@ -339,23 +379,7 @@
    "genre": "Hip-Hop/Rap"
   },
   {
-   "rank": 18,
-   "name": "Freestyle",
-   "artist": "Lil Baby",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/93/e7/aa/93e7aa59-da8b-15bc-2992-5803f70fe8fa/17UM1IM55478.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/freestyle/1440928174?i=1440929293",
-   "genre": "Hip-Hop/Rap"
-  },
-  {
-   "rank": 19,
-   "name": "The Christmas Song (Merry Christmas to You)",
-   "artist": "Nat \"King\" Cole",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0f/19/eb/0f19eb0e-1d72-9b00-6e3b-4a8a6fca817d/18UMGIM52342.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/the-christmas-song-merry-christmas-to-you/1435551048?i=1435551062",
-   "genre": "Holiday"
-  },
-  {
-   "rank": 20,
+   "rank": 23,
    "name": "It's the Most Wonderful Time of the Year",
    "artist": "Andy Williams",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d9/84/16/d98416a4-d960-4602-8f2c-4f03165d434d/mzi.hohpjzfa.jpg/200x200bb.jpg",
@@ -363,44 +387,20 @@
    "genre": "Music"
   },
   {
-   "rank": 21,
-   "name": "Flower In A Hurricane",
-   "artist": "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/flower-in-a-hurricane/6812476961?i=6812477273",
-   "genre": "Alternative"
-  },
-  {
-   "rank": 22,
-   "name": "Housewife",
-   "artist": "Tate McRae",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/69/64/e4/6964e483-c02c-e389-14f4-c426e8c65f2c/196874840146.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/housewife/6822497770?i=6822497774",
-   "genre": "Pop"
-  },
-  {
-   "rank": 23,
-   "name": "the cure",
-   "artist": "Olivia Rodrigo",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/1b/f9/1d1bf9b1-44c6-9a6c-6ffb-c158488c06ce/26UMGIM39303.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/the-cure/1889992111?i=1889992123",
-   "genre": "Pop"
-  },
-  {
    "rank": 24,
-   "name": "Santa Tell Me",
-   "artist": "Ariana Grande",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/60/c8/2b/60c82b22-cd58-cdcd-5b51-6fad7a8b7055/14UMGIM55455.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/santa-tell-me/1444319981?i=1444319982",
+   "name": "The Christmas Song (Merry Christmas to You)",
+   "artist": "Nat \"King\" Cole",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0f/19/eb/0f19eb0e-1d72-9b00-6e3b-4a8a6fca817d/18UMGIM52342.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/the-christmas-song-merry-christmas-to-you/1435551048?i=1435551062",
    "genre": "Holiday"
   },
   {
    "rank": 25,
-   "name": "stupid song",
-   "artist": "Olivia Rodrigo",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/1b/f9/1d1bf9b1-44c6-9a6c-6ffb-c158488c06ce/26UMGIM39303.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/stupid-song/1889992111?i=1889992115",
-   "genre": "Pop"
+   "name": "Freestyle",
+   "artist": "Lil Baby",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/93/e7/aa/93e7aa59-da8b-15bc-2992-5803f70fe8fa/17UM1IM55478.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/freestyle/1440928174?i=1440929293",
+   "genre": "Hip-Hop/Rap"
   }
  ]
 }

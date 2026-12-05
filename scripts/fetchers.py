@@ -2,48 +2,38 @@
 import csv
 import io
 import os
+import re
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from urllib.parse import quote, urlencode
 
-from util import http_get, http_json, to_float
+from util import http_get, http_json, to_float, tv_movie_url
 
 APPLE = "https://rss.applemarketingtools.com/api/v2/{cc}/{kind}/{chart}/{n}/{typ}.json"
 
 
 # ---------------------------------------------------------------- 理財 ----
-def fetch_etf_premium():
-    """證交所 ETF 即時預估折溢價（每 15 秒更新，收盤後為最終值）。"""
-    raw = http_json("https://mis.twse.com.tw/stock/data/all_etf.txt")
-    rows = []
-    for grp in raw.get("a1", []):
-        for m in grp.get("msgArray", []) or []:
-            prem, price, nav = to_float(m.get("g")), to_float(m.get("e")), to_float(m.get("f"))
-            if prem is None or not price or not nav:
-                continue
-            rows.append({
-                "code": m.get("a"), "name": m.get("b"), "price": price, "nav": nav,
-                "premium": prem, "prev_nav": to_float(m.get("h")),
-                "units": to_float(m.get("c")), "units_chg": to_float(m.get("d")),
-                "time": "%s %s" % (m.get("i", ""), m.get("j", "")),
-            })
-    if not rows:
-        return None
-    rows.sort(key=lambda r: r["premium"], reverse=True)
-    return {
-        "updated": rows[0]["time"],
-        "count": len(rows),
-        "top_premium": rows[:20],
-        "top_discount": sorted(rows, key=lambda r: r["premium"])[:20],
-        "inflow": sorted([r for r in rows if r["units_chg"]], key=lambda r: -(r["units_chg"] or 0))[:10],
-    }
-
-
 def fetch_stock_screen():
     """量化篩選：高殖利率 + 合理本益比 + 低股價淨值比 + 足夠成交值。"""
     val = http_json("https://openapi.twse.com.tw/v1/exchangeReport/BWIBBU_ALL")
-    day = {d["Code"]: d for d in http_json("https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL")}
+    day_rows = http_json("https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL")
+    vdate = roc_to_iso((val[0] if val else {}).get("Date", ""))
+    ddate = roc_to_iso((day_rows[0] if day_rows else {}).get("Date", ""))
+    base = {d["Code"]: d for d in day_rows} if ddate == vdate else {}  # 與本益比同一天的收盤價，換算用
+    # OpenAPI 常常隔天才更新；證交所官網的盤後資料當天下午就有，收盤價優先用官網的
+    try:
+        ndate, new_rows = twse_day_all()
+    except Exception as ex:  # noqa: BLE001
+        print("[stocks] 官網盤後資料取得失敗：%s" % ex)
+        ndate, new_rows = "", {}
+    if ndate and ndate > ddate:
+        pdate, day = ndate, new_rows
+    else:
+        pdate, day = ddate, {d["Code"]: d for d in day_rows}
+    if pdate != vdate and not base:
+        print("[stocks] 本益比資料 %s 與收盤資料 %s 日期不同且無法換算，等下次更新" % (vdate, pdate))
+        return None
     picks = []
     for v in val:
         code = v.get("Code", "")
@@ -55,6 +45,13 @@ def fetch_stock_screen():
             continue
         close, chg = to_float(d.get("ClosingPrice")), to_float(d.get("Change"), 0)
         tv = to_float(d.get("TradeValue"), 0)
+        if close and pdate != vdate:
+            # 每股盈餘、股利、淨值不變，用「今日收盤 ÷ 本益比當天收盤」把三個比率換算到今日收盤價
+            close_v = to_float((base.get(code) or {}).get("ClosingPrice"))
+            if not close_v:
+                continue
+            ratio = close / close_v
+            pe, dy, pb = round(pe * ratio, 2), round(dy / ratio, 2), round(pb * ratio, 2)
                 # 本益比 <5 或殖利率 >12% 多半是一次性業外收益或股價崩跌，排除以免誤導
         if not close or tv < 5e7 or not (5 <= pe <= 18) or not (4 <= dy <= 12) or pb > 2:
             continue
@@ -68,8 +65,45 @@ def fetch_stock_screen():
     picks.sort(key=lambda r: -r["score"])
     if not picks:
         return None
-    date = val[0].get("Date", "")
-    return {"date": roc_to_iso(date), "picks": picks[:20], "universe": len(val)}
+    from util import now_tw
+    return {"date": pdate, "val_date": vdate, "picks": picks[:20], "universe": len(val),
+            "fetched_at": now_tw().strftime("%Y-%m-%d %H:%M")}
+
+
+def twse_day_all():
+    """證交所官網「每日收盤行情（全部）」，收盤後當天就有資料（OpenAPI 同一份資料常常隔天才更新）。
+    回傳 (ISO 日期, {代號: {ClosingPrice, Change, TradeValue}})，欄位名稱比照 OpenAPI。"""
+    import json as _json
+    raw = http_get("https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY_ALL?response=json")
+    try:
+        j = _json.loads(raw)
+    except ValueError:
+        if raw.lstrip("\ufeff").startswith("日期,") or "證券代號" in raw[:200]:
+            # 官網現在即使指定 response=json 也回傳 CSV（第一欄是民國日期），轉成 dict 列給下面共用
+            j = list(csv.DictReader(io.StringIO(raw.lstrip("\ufeff"))))
+        else:
+            raise RuntimeError("回應不是 JSON 也不是 CSV（%d 字元）：%r" % (len(raw), raw[:160]))
+    if isinstance(j, dict) and j.get("stat") not in (None, "OK"):
+        return "", {}
+    fields = [str(f).strip() for f in (j.get("fields") or [])] if isinstance(j, dict) else []
+    rows = (j.get("data") or []) if isinstance(j, dict) else j
+    top = str(j.get("date") or "") if isinstance(j, dict) else ""
+    date = "%s-%s-%s" % (top[:4], top[4:6], top[6:8]) if len(top) == 8 and top.isdigit() else ""
+    out = {}
+    for r in rows:
+        r = dict(zip(fields, r)) if isinstance(r, list) else {str(k).strip(): v for k, v in r.items()}
+        code = str(r.get("證券代號") or r.get("Code") or "").strip()
+        if not code:
+            continue
+        if r.get("日期"):
+            date = roc_to_iso(str(r["日期"]).strip())
+        chg = str(r.get("漲跌價差") if r.get("漲跌價差") is not None else r.get("Change", "")).strip()
+        sign = str(r.get("漲跌(+/-)") or "")  # 舊格式把正負號放在另一欄（可能含 HTML）
+        if "-" in sign and not chg.startswith("-"):
+            chg = "-" + chg
+        out[code] = {"ClosingPrice": r.get("收盤價", r.get("ClosingPrice")), "Change": chg,
+                     "TradeValue": r.get("成交金額", r.get("TradeValue"))}
+    return (date if out else ""), out
 
 
 def fetch_fx():
@@ -131,7 +165,9 @@ def fetch_movies():
             "rank": i + 1, "name": e.get("im:name", {}).get("label"),
             "genre": e.get("category", {}).get("attributes", {}).get("label", ""),
             "img": imgs[-1]["label"] if imgs else "",
-            "url": e.get("id", {}).get("label"),
+            # 直接連 Apple TV 網頁版：舊的 itunes.apple.com 連結在裝了 iTunes／Apple TV App 的 Windows 電腦上
+            # 會被交給 App 開啟，顯示「台灣商店目前沒有你要求的項目」。tv.apple.com 在瀏覽器裡就能看介紹與租借。
+            "url": tv_movie_url(e.get("id", {}).get("label"), e.get("id", {}).get("attributes", {}).get("im:id")),
             "summary": (e.get("summary", {}).get("label") or "")[:120],
         })
     return {"items": out} if out else None
@@ -191,8 +227,26 @@ def fetch_drama():
             season = ""
         out.append({"rank": int(r["weekly_rank"]), "name": title, "season": season,
                     "weeks": int(r.get("cumulative_weeks_in_top_10") or 1), "img": "",
-                    "url": "https://www.netflix.com/search?q=" + quote(title)})
-    return {"week": week, "items": out}
+                    # netflix.com/search 需登入，改用 Google 搜尋，第一筆通常是 Netflix 公開影片頁
+                    "url": "https://www.google.com/search?q=" + quote(title + " Netflix")})
+    res = {"week": week, "items": out}
+    try:  # 全球影集榜：英語＋非英語兩榜合併，依當週觀看次數排序
+        g = http_get("https://www.netflix.com/tudum/top10/data/all-weeks-global.tsv", timeout=90)
+        grows = [r for r in csv.DictReader(io.StringIO(g), delimiter="\t") if str(r.get("category", "")).startswith("TV")]
+        gw = max(r["week"] for r in grows)
+        cur = sorted((r for r in grows if r["week"] == gw), key=lambda r: -float(r.get("weekly_views") or r.get("weekly_hours_viewed") or 0))
+        gl = []
+        for r in cur[:10]:
+            title, season = r.get("show_title") or "", r.get("season_title") or ""
+            gl.append({"rank": len(gl) + 1, "name": title, "season": "" if season in ("N/A", title) else season,
+                       "weeks": int(r.get("cumulative_weeks_in_top_10") or 1), "img": "",
+                       "lang": "英語" if "(English)" in r.get("category", "") else "非英語",
+                       "views": int(float(r.get("weekly_views") or 0)),
+                       "url": "https://www.google.com/search?q=" + quote(title + " Netflix")})
+        res.update(global_week=gw, global_items=gl)
+    except Exception as ex:  # noqa: BLE001  全球榜失敗不影響台灣榜
+        print("[fetch] drama global failed: %s" % ex)
+    return res
 
 
 # ------------------------------------------------- 美食・運動・旅遊排行 ----
@@ -279,14 +333,15 @@ def fetch_travel_spots():
     return best
 
 
-def _yt_search(q, days=7, n=10):
+def _yt_search(q, days=7, n=10, region="TW", lang="zh-Hant", duration=None):
     key = os.environ.get("YOUTUBE_API_KEY")
     if not key:
         return []
     after = (datetime.now(timezone.utc) - timedelta(days=days)).strftime("%Y-%m-%dT%H:%M:%SZ")
     j = http_json("https://www.googleapis.com/youtube/v3/search?" + urlencode({
-        "part": "id", "type": "video", "q": q, "regionCode": "TW", "relevanceLanguage": "zh-Hant",
-        "order": "viewCount", "publishedAfter": after, "maxResults": n, "safeSearch": "strict", "key": key}))
+        "part": "id", "type": "video", "q": q, "regionCode": region, "relevanceLanguage": lang,
+        "order": "viewCount", "publishedAfter": after, "maxResults": n, "safeSearch": "strict", "key": key,
+        **({"videoDuration": duration} if duration else {})}))
     ids = [x["id"]["videoId"] for x in j.get("items", []) if x.get("id", {}).get("videoId")]
     if not ids:
         return []
@@ -303,12 +358,17 @@ def _yt_search(q, days=7, n=10):
 
 
 def fetch_lifestyle_videos():
-    """YouTube：美食、旅遊近 7 天最多觀看的台灣影片，運動為台灣運動類發燒影片（需要 YOUTUBE_API_KEY）。"""
+    """YouTube：美食、旅遊近 7 天最多觀看的台灣影片，運動為台灣運動類發燒影片，英文學習影片，國內外短影音（Shorts）（需要 YOUTUBE_API_KEY）。"""
     if not os.environ.get("YOUTUBE_API_KEY"):
         return None
     out = {}
     for k, fn in (("food", lambda: _yt_search("美食")), ("travel", lambda: _yt_search("旅遊 景點")),
-                  ("sports", lambda: _yt("17"))):
+                  ("sports", lambda: _yt("17")),
+                  # 英文學習：台灣觀眾近 14 天最多觀看
+                  ("english", lambda: _yt_search("英文學習|英文口說|英文聽力|學英文", days=14)),
+                  # 短影音：YouTube Shorts（4 分鐘以內，videoDuration=short），國內＝台灣、國外＝美國
+                  ("shorts_tw", lambda: _yt_search("#shorts", days=3, duration="short")),
+                  ("shorts_world", lambda: _yt_search("#shorts", days=3, region="US", lang="en", duration="short"))):
         try:
             out[k] = fn()
         except RuntimeError as ex:
@@ -317,9 +377,422 @@ def fetch_lifestyle_videos():
     return out if any(out.values()) else None
 
 
+def fetch_mops_news():
+    """證交所 OpenAPI「上市公司每日重大訊息」（開放資料授權，可商用、需標示出處）。
+    每次只提供當日資料，所以和上次快照合併，保留各公司近 30 天、最多 5 則。"""
+    from util import DATA_DIR, load_json
+    rows = http_json("https://openapi.twse.com.tw/v1/opendata/t187ap04_L")
+    old = load_json(os.path.join(DATA_DIR, "latest", "mops.json")) or {}
+    hist = old.get("by_code", {})
+    for r in rows if isinstance(rows, list) else []:
+        r = {str(k).strip(): v for k, v in r.items()}  # 欄位名稱可能帶空白，例如「主旨 」
+        code = str(r.get("公司代號") or "").strip()
+        title = " ".join(str(r.get("主旨") or "").split())
+        if not code or not title:
+            continue
+        date = roc_to_iso(str(r.get("發言日期") or "").strip())
+        item = {"date": date, "time": str(r.get("發言時間") or "").strip(), "title": title[:120]}
+        lst = hist.setdefault(code, [])
+        if not any(x["date"] == item["date"] and x["title"] == item["title"] for x in lst):
+            lst.append(item)
+    cutoff = (datetime.now(timezone.utc) + timedelta(hours=8) - timedelta(days=30)).strftime("%Y-%m-%d")
+    for code in list(hist):
+        hist[code] = sorted([x for x in hist[code] if x["date"] >= cutoff], key=lambda x: (x["date"], x["time"]), reverse=True)[:5]
+        if not hist[code]:
+            del hist[code]
+    return {"by_code": hist} if hist else None
+
+
+# ---------------------------------------------------------- 熱門話題 ----
+WIKI = "https://zh.wikipedia.org"
+WIKI_SKIP = ("Wikipedia:", "Special:", "特殊:", "File:", "Template:", "Help:", "Portal:", "Category:", "維基百科:", "维基百科:", "Talk:")
+WIKI_BLOCK = ("色情", "性交", "AV女優", "成人影片")
+
+
+def _wiki_get(url):
+    """維基媒體 API：要求繁體（臺灣）字詞轉換。"""
+    ua = "YoursNewsBot/1.0 (https://www.yours-news.com/about.html; static site generator)"  # 維基媒體要求附聯絡網址
+    req = urllib.request.Request(url, headers={"User-Agent": ua, "Accept-Language": "zh-tw", "Api-User-Agent": ua})
+    with urllib.request.urlopen(req, timeout=25) as r:
+        return r.read().decode("utf-8")
+
+
+def _strip(html):
+    import re
+    from html import unescape
+    return " ".join(unescape(re.sub(r"<[^>]+>", "", html or "")).split())
+
+
+def _wiki_url(title):
+    return "%s/zh-tw/%s" % (WIKI, quote((title or "").replace(" ", "_")))
+
+
+def _wiki_feed(day):
+    import json
+    return json.loads(_wiki_get("%s/api/rest_v1/feed/featured/%s" % (WIKI, day.strftime("%Y/%m/%d"))))
+
+
+def _wiki_dyk():
+    """中文維基百科首頁「你知道嗎？」：每則是一個冷知識提問，連到解答條目。"""
+    import json
+    import re
+    h = json.loads(_wiki_get(WIKI + "/w/api.php?action=parse&page=Wikipedia:%E9%A6%96%E9%A1%B5&prop=text"
+                             "&format=json&formatversion=2&variant=zh-tw"))["parse"]["text"]
+    i = h.find("你知道嗎")
+    if i < 0:
+        return []
+    seg = h[i:h.find("</ul>", i)]
+    out = []
+    for li in re.findall(r"<li[^>]*>(.*?)</li>", seg, re.S):
+        q = _strip(li).replace("（圖）", "").strip()
+        if len(q) < 8 or not q.endswith("？"):
+            continue  # 略過「候選／存檔」等連結
+        m = re.search(r'<b>\s*<a href="/(?:wiki|zh-tw|zh-hant)/([^"#?]+)', li) or re.search(r'<a href="/(?:wiki|zh-tw|zh-hant)/([^"#?]+)', li)
+        out.append({"q": q, "url": "%s/zh-tw/%s" % (WIKI, m.group(1)) if m else WIKI})
+    return out
+
+
+def fetch_wiki_trends():
+    """熱門話題：中文維基百科每日最多人閱讀的條目、首頁「你知道嗎？」與「歷史上的今天」（CC BY-SA 4.0）。"""
+    from util import DATA_DIR, load_json
+    old = load_json(os.path.join(DATA_DIR, "latest", "trends.json")) or {}
+    today = datetime.now(timezone.utc)
+    feed = _wiki_feed(today)
+    mr = feed.get("mostread") or {}
+    if not mr.get("articles"):  # 當天的閱讀榜還沒產生時，改用前一天
+        feed = _wiki_feed(today - timedelta(days=1))
+        mr = feed.get("mostread") or {}
+    try:
+        # 某天 feed 的閱讀榜是前一天的資料，所以用閱讀榜日期去抓，就能拿到再前一天的榜單做比較
+        prev = _wiki_feed(datetime.strptime(mr["date"][:10], "%Y-%m-%d"))
+        prev_titles = {a["titles"].get("canonical") for a in (prev.get("mostread") or {}).get("articles", [])}
+    except Exception:  # noqa: BLE001
+        prev_titles = set()
+    hot = []
+    for a in mr.get("articles", []):
+        t = a.get("titles") or {}
+        name = t.get("normalized") or _strip(t.get("display")) or ""
+        if not name or name.startswith(WIKI_SKIP) or any(b in name for b in WIKI_BLOCK) or a.get("type") == "disambiguation":
+            continue
+        hot.append({"rank": len(hot) + 1, "q": name, "views": a.get("views") or 0, "desc": a.get("description") or "",
+                    "url": _wiki_url(t.get("canonical") or name), "rising": bool(prev_titles) and t.get("canonical") not in prev_titles})
+        if len(hot) >= 20:
+            break
+    try:
+        dyk = _wiki_dyk()
+    except Exception as ex:  # noqa: BLE001
+        print("[fetch] wiki dyk failed:", ex)
+        dyk = []
+    seen, faq = set(), []
+    for x in dyk + old.get("faq", []):  # 新的在前，保留最近 30 則
+        if x.get("q") and x["q"] not in seen:
+            seen.add(x["q"])
+            faq.append(x)
+    otd = []
+    for x in (feed.get("onthisday") or [])[:8]:
+        pages = [((pg.get("titles") or {}).get("canonical"), (pg.get("titles") or {}).get("normalized") or "") for pg in x.get("pages") or []]
+        txt = x.get("text") or ""  # 優先連到內文最先提到的條目（通常是事件主角）
+        pages = [c for c, n in sorted([p for p in pages if p[0] and p[1] and p[1] in txt], key=lambda p: txt.find(p[1]))]             or [c for c, n in pages if c and not c.endswith("年")]
+        if x.get("text"):
+            otd.append({"year": x.get("year"), "text": x["text"].replace("（圖）", ""), "url": _wiki_url(pages[0]) if pages else WIKI})
+    if not (hot or faq):
+        return None
+    return {"date": (mr.get("date") or "")[:10], "hot": hot, "faq": faq[:30], "onthisday": otd}
+
+
+# ------------------------------------------------------------ 瀏覽人次 ----
+VISITS_Q = """query($acct: string!, $f: AccountRumPageloadEventsAdaptiveGroupsFilter_InputObject!) {
+  viewer { accounts(filter: {accountTag: $acct}) {
+    days: rumPageloadEventsAdaptiveGroups(limit: 20, filter: $f, orderBy: [date_ASC]) { count dimensions { date } }
+  } } }"""
+
+
+# ------------------------------------------------------------- 人氣排行榜 ----
+def _wiki_canonical(project, titles):
+    """批次查詢條目的正式名稱（處理重新導向）；不存在的條目不回傳。"""
+    import json
+    import time
+    out = {}
+    for i in range(0, len(titles), 50):
+        chunk = titles[i:i + 50]
+        url = "https://%s.wikipedia.org/w/api.php?%s" % (project, urlencode(
+            {"action": "query", "titles": "|".join(chunk), "redirects": 1, "format": "json"}))
+        for n in range(3):  # 被限流（429）時稍等再試
+            try:
+                j = json.loads(_wiki_get(url)).get("query", {})
+                break
+            except Exception:  # noqa: BLE001
+                if n == 2:
+                    raise
+                time.sleep(10 * (n + 1))
+        norm = {r["from"]: r["to"] for r in j.get("normalized", [])}
+        red = {r["from"]: r["to"] for r in j.get("redirects", [])}
+        ok = {p["title"] for p in j.get("pages", {}).values() if "missing" not in p and "invalid" not in p}
+        for t in chunk:
+            n = norm.get(t, t)
+            n = red.get(n, n)
+            if n in ok:
+                out[t] = n
+        time.sleep(1)
+    return out
+
+
+def _pageviews(project, title, start, end):
+    import json
+    import time
+    from urllib.error import HTTPError
+    url = ("https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/%s.wikipedia/all-access/user/%s/daily/%s00/%s00"
+           % (project, quote(title.replace(" ", "_"), safe=""), start, end))
+    for n in range(3):
+        try:
+            return sum(x.get("views", 0) for x in json.loads(_wiki_get(url)).get("items", []))
+        except HTTPError as ex:
+            if ex.code != 429 or n == 2:  # 404＝條目不存在；429＝被限流，稍等再試
+                raise
+            time.sleep(5 * (n + 1))
+
+
+def fetch_rankings():
+    """人氣排行榜：config/rankings.json 的候選清單，依維基百科近 30 天條目瀏覽次數排名（Wikimedia Pageviews API，CC0）。
+    一天只更新一次；國內榜用中文維基，國外榜用英文維基。"""
+    import time
+    from util import DATA_DIR, config, load_json, now_tw
+    today = now_tw().strftime("%Y-%m-%d")
+    old = load_json(os.path.join(DATA_DIR, "latest", "rankings.json")) or {}
+    cfg = config("rankings.json") or {}
+    keys = [x["key"] for x in cfg.get("lists", [])]
+    if old.get("date") == today and [x["key"] for x in old.get("lists", [])] == keys:
+        return old
+    end = now_tw() - timedelta(days=1)
+    start = end - timedelta(days=29)
+    s, t = start.strftime("%Y%m%d"), end.strftime("%Y%m%d")
+    out, cache = [], dict(old.get("canon") or {})  # 條目正式名稱的快取：「專案|名稱」→ 正式名稱（空字串＝不存在）
+    for lst in cfg.get("lists", []):
+        proj = lst.get("project", "zh")
+        items = [x for x in lst.get("items", []) if x.get("wiki") and x.get("name")]
+        todo = [x["wiki"] for x in items if "%s|%s" % (proj, x["wiki"]) not in cache]
+        if todo:
+            try:
+                found = _wiki_canonical(proj, todo)
+                cache.update({"%s|%s" % (proj, w): found.get(w, "") for w in todo})
+            except Exception as ex:  # noqa: BLE001  查不到正式名稱時先直接用原名稱
+                print("[rankings] %s 查詢條目名稱失敗，改用原名稱：%s" % (lst["key"], ex))
+        rows, seen = [], set()
+        for x in items:
+            title = cache.get("%s|%s" % (proj, x["wiki"]), x["wiki"])
+            if not title or title in seen:
+                continue
+            seen.add(title)
+            try:
+                views = _pageviews(proj, title, s, t)
+            except Exception:  # noqa: BLE001  單一條目失敗（多半是條目不存在）就略過
+                continue
+            time.sleep(0.3)
+            wiki = ("https://zh.wikipedia.org/zh-tw/" if proj == "zh" else "https://en.wikipedia.org/wiki/") + quote(title.replace(" ", "_"))
+            rows.append({"name": x["name"], "q": x.get("q") or "", "views": views, "wiki": wiki})
+        rows.sort(key=lambda r: -r["views"])
+        if len(rows) >= 3:
+            for i, r in enumerate(rows[:10]):
+                r["rank"] = i + 1
+            out.append({"key": lst["key"], "title": lst["title"], "icon": lst.get("icon", ""), "project": proj, "items": rows[:10]})
+    if not out:
+        return None
+    return {"date": today, "range": "%s～%s" % (start.strftime("%m/%d"), end.strftime("%m/%d")), "lists": out, "canon": cache}
+
+
+# ------------------------------------------------------------- 預售屋建案排行 ----
+LVR = "https://plvr.land.moi.gov.tw/"  # 內政部不動產交易實價查詢服務網（政府資料開放授權條款）
+
+
+def _lvr_zip(url):
+    import zipfile
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; YoursNewsBot/1.0; +https://www.yours-news.com/about.html)"})
+    with urllib.request.urlopen(req, timeout=240) as r:
+        return zipfile.ZipFile(io.BytesIO(r.read()))
+
+
+def _roc_date(v):
+    v = (v or "").strip()
+    return "%d/%s/%s" % (int(v[:-4]), v[-4:-2], v[-2:]) if len(v) >= 6 and v.isdigit() else ""
+
+
+def _presale_rank(z, k):
+    """統計壓縮檔內各縣市「預售屋買賣」（*_lvr_land_b.csv）各建案的成交筆數，排除已解約的交易。"""
+    cities = {}
+    if "manifest.csv" in z.namelist():
+        for r in csv.reader(io.StringIO(z.read("manifest.csv").decode("utf-8-sig"))):
+            if len(r) >= 3 and r[0].endswith("_lvr_land_b.csv"):
+                cities[r[0][0]] = r[2].replace("預售屋買賣", "").replace("不動產買賣", "").strip()
+    agg, dates = {}, []
+    for n in z.namelist():
+        if not n.endswith("_lvr_land_b.csv"):
+            continue
+        rows = list(csv.reader(io.StringIO(z.read(n).decode("utf-8-sig", errors="replace"))))
+        if not rows:
+            continue
+        h = {c: i for i, c in enumerate(rows[0])}
+        need = ("建案名稱", "解約情形", "鄉鎮市區", "交易年月日", "單價元平方公尺", "總價元")
+        if any(c not in h for c in need):
+            continue
+        for r in rows[2:]:
+            if len(r) < len(h):
+                continue
+            case = r[h["建案名稱"]].strip()
+            if not case or r[h["解約情形"]].strip() or "?" in case:
+                continue
+            city = cities.get(n[0], "")
+            key = (city, case)
+            a = agg.setdefault(key, {"case": case, "city": city, "district": r[h["鄉鎮市區"]].strip(), "n": 0, "up": [], "tp": []})
+            a["n"] += 1
+            up, tp = to_float(r[h["單價元平方公尺"]]), to_float(r[h["總價元"]])
+            if up:
+                a["up"].append(up)
+            if tp:
+                a["tp"].append(tp)
+            dates.append(r[h["交易年月日"]])
+    top = sorted(agg.values(), key=lambda a: -a["n"])[:k]
+    out = []
+    for i, a in enumerate(top):
+        out.append({"rank": i + 1, "case": a["case"], "city": a["city"], "district": a["district"], "n": a["n"],
+                    "ping": round(sum(a["up"]) / len(a["up"]) * 3.305785 / 10000, 1) if a["up"] else None,
+                    "total": round(sorted(a["tp"])[len(a["tp"]) // 2] / 10000) if a["tp"] else None})
+    span = "%s～%s" % (_roc_date(min(dates)), _roc_date(max(dates))) if dates else ""
+    return out, span
+
+
+def fetch_presale():
+    """新建案（預售屋）成交排行：內政部實價登錄。最近一季的季資料一週更新一次，最新一期（約 10 天）每天更新。"""
+    from util import DATA_DIR, load_json, now_tw
+    old = load_json(os.path.join(DATA_DIR, "latest", "presale.json")) or {}
+    today = now_tw()
+    out = {"date": today.strftime("%Y-%m-%d")}
+    if old.get("date") == out["date"] and old.get("period"):
+        return old
+    try:
+        top, span = _presale_rank(_lvr_zip(LVR + "Download?type=zip&fileName=lvr_landcsv.zip"), 10)
+        if top:
+            out.update(period=top, period_span=span)
+    except Exception as ex:  # noqa: BLE001
+        print("[presale] 本期資料失敗：%s" % ex)
+    fresh = old.get("season_at") and (today - datetime.strptime(old["season_at"], "%Y-%m-%d").replace(tzinfo=today.tzinfo)).days < 7
+    if fresh and old.get("season_top"):
+        out.update({k: old[k] for k in ("season", "season_span", "season_top", "season_at")})
+    else:
+        roc, q = today.year - 1911, (today.month - 1) // 3 + 1
+        for _ in range(4):  # 由最近的季別往回找，第一個有資料的就是最新一季
+            season = "%dS%d" % (roc, q)
+            try:
+                top, span = _presale_rank(_lvr_zip(LVR + "DownloadSeason?season=%s&type=zip&fileName=lvr_landcsv.zip" % season), 15)
+                if top:
+                    out.update(season=season, season_span=span, season_top=top, season_at=out["date"])
+                    break
+            except Exception:  # noqa: BLE001  該季還沒發布
+                pass
+            roc, q = (roc, q - 1) if q > 1 else (roc - 1, 4)
+        else:
+            if old.get("season_top"):
+                out.update({k: old[k] for k in ("season", "season_span", "season_top", "season_at")})
+    return out if (out.get("period") or out.get("season_top")) else None
+
+
+# ------------------------------------------------------------- 即時新聞跑馬燈 ----
+EY_RSS = "https://www.ey.gov.tw/RSS_Content.aspx?ModuleType=3"  # 行政院「本院新聞」RSS（政府網站資料開放宣告）
+
+
+def _wiki_news():
+    """中文維基百科首頁「新聞動態」：國內外重大新聞，各則連到相關條目（CC BY-SA 4.0）。"""
+    import json
+    import re
+    h = json.loads(_wiki_get(WIKI + "/w/api.php?action=parse&page=Wikipedia:%E9%A6%96%E9%A1%B5&prop=text"
+                             "&format=json&formatversion=2&variant=zh-tw"))["parse"]["text"]
+    i = h.find("新聞動態")
+    if i < 0:
+        return []
+    seg = h[i:h.find("</ul>", i)]
+    out = []
+    for li in re.findall(r"<li[^>]*>(.*?)</li>", seg, re.S):
+        t = _strip(li).replace("（圖）", "").strip()
+        if len(t) < 12 or t.startswith(("正在發生", "最近逝世", "候選", "訃聞", "更多")):
+            continue
+        m = re.search(r'<b>\s*<a href="/(?:wiki|zh-tw|zh-hant)/([^"#?]+)', li) or re.search(r'<a href="/(?:wiki|zh-tw|zh-hant)/([^"#?]+)', li)
+        out.append({"t": t, "u": "%s/zh-tw/%s" % (WIKI, m.group(1)) if m else WIKI + "/zh-tw/Portal:新聞動態", "src": "維基百科"})
+    return out[:8]
+
+
+def _ey_news():
+    raw = http_get(EY_RSS, timeout=25)
+    root = ET.fromstring(raw.lstrip("\ufeff").encode("utf-8") if isinstance(raw, str) else raw)
+    out = []
+    for it in root.iter("item"):
+        t, u = (it.findtext("title") or "").strip(), (it.findtext("link") or "").strip()
+        if t and u.startswith("https://www.ey.gov.tw/"):
+            out.append({"t": t, "u": u, "src": "行政院"})
+    return out[:6]
+
+
+def fetch_news():
+    """跑馬燈新聞：維基百科「新聞動態」（國內外）＋行政院新聞（國內）。只取標題與連結，點擊前往原出處。"""
+    items = []
+    for fn in (_wiki_news, _ey_news):
+        try:
+            items += fn()
+        except Exception as ex:  # noqa: BLE001  其中一個來源失敗不影響另一個
+            print("[news] %s 失敗：%s" % (fn.__name__, ex))
+    if not items:
+        return None
+    from util import now_tw
+    wk, ey = [x for x in items if x["src"] == "維基百科"], [x for x in items if x["src"] == "行政院"]
+    mixed = [x for pair in zip(wk, ey) for x in pair] + wk[len(ey):] + ey[len(wk):]  # 國內外交錯
+    return {"updated": now_tw().strftime("%Y-%m-%d %H:%M"), "items": mixed}
+
+
+def fetch_visits():
+    """累計瀏覽人次：讀 Cloudflare Web Analytics 的每日瀏覽次數（只有匯總數字，不含任何訪客個人資料）。
+    Cloudflare 只保留近期資料，所以每天的數字存進快照，超過 10 天的併入 base，累計 = base + 近幾天加總。
+    沒設定 CF_API_TOKEN / CF_ACCOUNT_ID 時回傳 None（網站就不顯示計數）。"""
+    tok, acct = os.environ.get("CF_API_TOKEN"), os.environ.get("CF_ACCOUNT_ID")
+    if not (tok and acct):
+        return None
+    import report
+    from util import DATA_DIR, config, load_json, now_tw
+    site = config("site.json")
+    host = site.get("custom_domain") or site["base_url"].split("//")[-1].split("/")[0]
+    tag = os.environ.get("CF_SITE_TAG") or report.find_site_tag(tok, acct, host)
+    if not tag:
+        raise RuntimeError("找不到 %s 的 Web Analytics 網站" % host)
+    now = datetime.now(timezone.utc)
+    f = {"siteTag": tag, "datetime_geq": (now - timedelta(days=8)).strftime("%Y-%m-%dT00:00:00Z"),
+         "datetime_lt": now.strftime("%Y-%m-%dT%H:%M:%SZ")}
+    j = report._req(report.CF_GQL, {"query": VISITS_Q, "variables": {"acct": acct, "f": f}},
+                    headers={"Authorization": "Bearer " + tok})
+    if j.get("errors"):
+        raise RuntimeError("; ".join(x.get("message", "") for x in j["errors"]))
+    rows = j["data"]["viewer"]["accounts"][0].get("days") or []
+    return merge_visits(load_json(os.path.join(DATA_DIR, "latest", "visits.json")) or {},
+                        [(x["dimensions"]["date"], int(x.get("count") or 0)) for x in rows],
+                        now.date(), now_tw().strftime("%Y-%m-%d %H:%M"))
+
+
+def merge_visits(old, rows, today, stamp, keep_days=10):
+    days = dict(old.get("days") or {})
+    base = int(old.get("base") or 0)
+    for d, c in rows:
+        days[d] = max(int(days.get(d) or 0), c)  # 取樣數字偶爾會小幅變動，只增不減
+    cut = (today - timedelta(days=keep_days)).isoformat()
+    for d in sorted(days):
+        if d < cut:
+            base += days.pop(d)
+    since = old.get("since") or (min(days) if days else today.isoformat())
+    return {"total": base + sum(days.values()), "base": base, "days": days, "since": since, "updated": stamp}
+
+
 ALL = {
-    "etf": fetch_etf_premium,
+    "trends": fetch_wiki_trends,
+    "rankings": fetch_rankings,
+    "news": fetch_news,
+    "presale": fetch_presale,
     "stocks": fetch_stock_screen,
+    "mops": fetch_mops_news,
     "fx": fetch_fx,
     "music": fetch_music,
     "books": fetch_books,
@@ -329,4 +802,5 @@ ALL = {
     "drama": fetch_drama,
     "spots": fetch_travel_spots,
     "lifestyle": fetch_lifestyle_videos,
+    "visits": fetch_visits,
 }

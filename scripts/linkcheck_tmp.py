@@ -2,7 +2,7 @@ import json, urllib.request, zipfile, io
 UA={"User-Agent":"Mozilla/5.0 yours-news"}
 b=urllib.request.urlopen(urllib.request.Request("https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Event-json.zip",headers=UA),timeout=120).read()
 z=zipfile.ZipFile(io.BytesIO(b)); print("[link] files",z.namelist()[:5], len(b))
-t=z.read(z.namelist()[0]).decode("utf-8-sig","ignore"); j=json.loads(t)
+t=z.read("EventList.json").decode("utf-8-sig","ignore"); j=json.loads(t)
 def first_list(o):
     if isinstance(o,list) and o and isinstance(o[0],dict): return o
     if isinstance(o,dict):

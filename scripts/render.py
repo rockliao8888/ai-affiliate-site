@@ -758,6 +758,23 @@ def _yt_card(title, sub, items, empty):
                if items else '<p class="mini">%s</p>' % empty))
 
 
+def _ev_when(x):
+    s, en = x["start"][5:].replace("-", "/"), x["end"][5:].replace("-", "/")
+    return s if s == en else "%s～%s" % (s, en)
+
+
+def events_html(ev, k=10):
+    items = (ev or {}).get("items", [])[:k]
+    if not items:
+        return '<p class="mini">活動資料準備中。</p>'
+    return '<ol class="rank">%s</ol>' % "".join(
+        '<li><b>%d</b><div class="t"><div><a href="%s" target="_blank" rel="noopener">%s</a> <span class="tag">%s</span></div>'
+        '<small>📅 %s ・ 📍 %s%s</small></div></li>'
+        % (x["rank"], e(x["url"]), e(x["name"]), "國外" if x.get("intl") else "國內", e(_ev_when(x)), e(x.get("place") or "台灣"),
+           "" if x.get("official") else " ・ 點標題搜尋活動資訊")
+        for x in items)
+
+
 def popular_page(ctx, d):
     sp, lf = d.get("spots") or {}, d.get("lifestyle") or {}
     spots = sp.get("items", [])
@@ -770,11 +787,12 @@ def popular_page(ctx, d):
     body = ('<style>.mlinks{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;margin-top:2px}</style>'
             '<h1>美食・運動・旅遊熱門排行</h1><p class="sub">每日自動更新｜點標題前往原平台</p>%s'
             '<div class="grid">'
+            '<div class="card" id="events"><h3>🎉 近期國內外假日熱門活動</h3><p class="mini">國內：交通部觀光署活動資料（30 天內開始或進行中）；國外：本站整理官方公告。日期以主辦單位公告為準</p>%s</div>'
             '<div class="card" id="travel"><h3>✈️ 台灣最熱門景點 Top 10</h3><p class="mini">%s 年全年遊客人次，交通部觀光署統計，每年更新</p>%s<p class="mini">%s</p></div>'
             '%s%s%s</div>%s'
             '<p class="note">影片排行來自 YouTube 公開資料（美食、旅遊為近 7 天台灣觀看次數最多的影片，運動為 YouTube 台灣運動類發燒影片），'
             '僅列標題並連結至 YouTube 觀看。目前沒有可合法商用的餐廳人氣資料，因此美食只提供影片排行。</p>'
-            % ("".join(note_stale(d, k) for k in ("spots", "lifestyle")), e(str(sp.get("year") or "")), spot_html, OGDL,
+            % ("".join(note_stale(d, k) for k in ("spots", "lifestyle")), events_html(d.get("events")), e(str(sp.get("year") or "")), spot_html, OGDL,
                _yt_card("🍜 美食熱門影片", "近 7 天台灣觀看次數最多", lf.get("food", []), no_key),
                _yt_card("⚽ 運動熱門影片", "YouTube 台灣運動類發燒影片", lf.get("sports", []), no_key),
                _yt_card("🧳 旅遊熱門影片", "近 7 天台灣觀看次數最多", lf.get("travel", []), no_key),
@@ -1015,6 +1033,23 @@ def _aff_tile(p, cls):
             % (cls, e(p["url"]), e(p["name"]), e(p.get("desc", "")), e(p.get("cta", "看看"))))
 
 
+TAB_JS = """
+(function(){var bar=document.querySelector(".ptabs"),grid=document.querySelector(".pgrid");if(!bar||!grid||!window.fetch||!window.DOMParser)return;
+var view=document.createElement("div");view.className="pview";view.hidden=true;grid.parentNode.insertBefore(view,grid.nextSibling);var cache={};
+function on(a){bar.querySelectorAll("a").forEach(function(x){x.classList.toggle("on",x===a)})}
+function run(box){box.querySelectorAll("script").forEach(function(o){var n=document.createElement("script");n.textContent=o.textContent;o.parentNode.replaceChild(n,o)})}
+function show(a,html){view.innerHTML='<p class="mini" style="margin:0 0 8px"><a href="'+a.getAttribute("href")+'">在完整頁面開啟 →</a></p>'+html;run(view);view.hidden=false;grid.hidden=true;on(a)}
+bar.addEventListener("click",function(ev){var a=ev.target.closest("a");if(!a||ev.ctrlKey||ev.metaKey||ev.shiftKey)return;var h=a.getAttribute("href");
+if(h.indexOf("/")>=0)return; /* 子資料夾頁面（例如專欄）照常開新頁 */
+ev.preventDefault();if(h==="index.html"){view.hidden=true;grid.hidden=false;on(a);return}
+if(cache[h]){show(a,cache[h]);return}
+view.innerHTML='<p class="mini">載入中…</p>';view.hidden=false;grid.hidden=true;on(a);
+fetch(h).then(function(r){return r.text()}).then(function(t){var doc=new DOMParser().parseFromString(t,"text/html");var m=doc.querySelector("main");
+if(!m){location.href=h;return}m.querySelectorAll(".search,form.srch,.crumbs").forEach(function(x){x.remove()});cache[h]=m.innerHTML;show(a,cache[h])})
+.catch(function(){location.href=h})});})();
+"""
+
+
 def home_page(ctx, d, brief, posts):
     s, t, m, b, mv, ap = (d.get(k) or {} for k in ("stocks", "etf", "music", "books", "movies", "apps"))
     fx = d.get("fx") or {}
@@ -1114,6 +1149,10 @@ def home_page(ctx, d, brief, posts):
             '<li><a href="%s" target="_blank" rel="%s">%s</a><small>%s · %s</small></li>'
             % (e(x["url"]), "sponsored nofollow noopener" if x.get("affiliate") else "noopener", e(x["title"]),
                e(x.get("store") or ""), e(_deal_left(ctx, x)[0])) for x in active_deals(ctx)[:6])) if active_deals(ctx) else "",
+        _tile("🎉 近期假日熱門活動", "popular.html#events", '<ul class="lst">%s</ul>' % "".join(
+            '<li><a href="%s" target="_blank" rel="noopener">%s</a> <small>%s・%s</small></li>' % (
+                e(x["url"]), e(x["name"]), e(_ev_when(x)), e(x.get("place") or "台灣"))
+            for x in (d.get("events") or {}).get("items", [])[:6])) if (d.get("events") or {}).get("items") else "",
         _tile("✈️ 熱門景點", "popular.html#travel", '<ul class="lst">%s</ul>' % "".join(
             '<li><a href="%s" target="_blank" rel="noopener">%d. %s</a><small>%s · %s 人次</small></li>'
             % (e(x["url"]), x["rank"], e(x["name"]), e(x.get("city") or ""), "{:,}".format(x["visitors"]))
@@ -1136,7 +1175,7 @@ def home_page(ctx, d, brief, posts):
                 ('<section class="card sup"><h2>💚 支持本站・營運商品 <a class="mini" href="support.html">看全部 →</a></h2>'
                  '<p class="mini">透過以下聯盟連結購買，本站可獲得少量分潤，不會增加您的價格。</p><div class="spg">%s</div></section>'
                  % support_cards(ctx, 4)) if getattr(ctx, "products", None) else ""), _shortcuts(ctx), "".join('<a href="%s"%s>%s</a>' % (h, ' class="on"' if h == "index.html" else "", x) for h, x in tabs),
-               "".join(tiles), ad_slot(ctx), WX_JS + SEARCH_BAR_JS))
+               "".join(tiles), ad_slot(ctx), WX_JS + SEARCH_BAR_JS + TAB_JS))
     return page(ctx, "index.html", ctx.site["name"], body, ctx.site.get("seo_description") or ctx.site["tagline"], top=top).replace('<main class="wrap">', '<main class="wrap portal">', 1)
 
 

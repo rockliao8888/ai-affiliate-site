@@ -1,0 +1,10 @@
+{
+ "_說明": "國外近期熱門活動（人工整理，日期依官方公告；連結一律連官方網站）。活動結束後自動下架，開始前 75 天內才會顯示。",
+ "items": [
+  {"name": "德國紐倫堡聖誕市集 Christkindlesmarkt", "place": "德國・紐倫堡", "start": "2026-11-27", "end": "2026-12-24", "url": "https://tourismus.nuernberg.de/en/experience/christkindlesmarkt/", "desc": "德國最知名的聖誕市集之一，每天 10:00～21:00（12/24 到 14:00）"},
+  {"name": "紐約時代廣場跨年倒數", "place": "美國・紐約", "start": "2026-12-31", "end": "2026-12-31", "url": "https://www.timessquarenyc.org/", "desc": "全球最知名的跨年水晶球倒數"},
+  {"name": "雪梨跨年煙火", "place": "澳洲・雪梨", "start": "2026-12-31", "end": "2026-12-31", "url": "https://www.sydneynewyearseve.com/", "desc": "雪梨港灣大橋與歌劇院跨年煙火，全球最早迎接新年的大城之一"},
+  {"name": "第 77 屆札幌雪祭", "place": "日本・北海道札幌", "start": "2027-02-04", "end": "2027-02-11", "url": "https://www.sapporo.travel/en/event/event-list/sapporo_snow_festival/", "desc": "大通、薄野、TSUDOME 三會場，大型雪雕與冬季活動"},
+  {"name": "小樽雪燈之路", "place": "日本・北海道小樽", "start": "2027-02-06", "end": "2027-02-13", "url": "https://www.sapporo.travel/en/event/event-list/?cssn%5B%5D=s-winter", "desc": "小樽運河與舊手宮線的雪中燭光，和札幌雪祭時間重疊"}
+ ]
+}

@@ -72,9 +72,11 @@ def config(name):
     return load_json(os.path.join(CONFIG_DIR, name), {})
 
 
-def tv_movie_url(url, mid=None):
-    """把 iTunes 電影連結轉成 Apple TV 網頁版 https://tv.apple.com/tw/movie/id<數字>。"""
+def tv_movie_url(url, mid=None, cc="tw"):
+    """把 iTunes 電影連結轉成 Apple TV 網頁版 https://tv.apple.com/<地區>/movie/id<數字>；已經是 Apple TV 連結就不改。"""
+    if (url or "").startswith("https://tv.apple.com/") and not mid:
+        return url
     if not mid:
         m = re.search(r"/id(\d+)", url or "")
         mid = m.group(1) if m else None
-    return "https://tv.apple.com/tw/movie/id%s" % mid if mid else url
+    return "https://tv.apple.com/%s/movie/id%s" % (cc, mid) if mid else url

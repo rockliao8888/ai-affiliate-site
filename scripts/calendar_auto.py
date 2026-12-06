@@ -29,6 +29,25 @@ SHOPS = [("蝦皮購物", "https://shopee.tw/"), ("momo 購物網", "https://www
          ("PChome 24h 購物", "https://24h.pchome.com.tw/")]
 
 
+def _black_friday(y):
+    """美國感恩節（11 月第 4 個星期四）的隔天。"""
+    d = date(y, 11, 1)
+    thu = d + timedelta(days=(3 - d.weekday()) % 7 + 21)
+    return thu + timedelta(days=1)
+
+
+def intl_festivals(y):
+    """每年固定的國外購物節：(日期, 結束日, 名稱, 商家, 連結, 說明, 地區)"""
+    bf = _black_friday(y)
+    return [
+        (date(y, 11, 11), date(y, 11, 11), "雙 11 全球購物節", "AliExpress 速賣通", "https://www.aliexpress.com/", "阿里巴巴旗下跨境電商的雙 11 折扣（以官網公告為準）", "全球"),
+        (bf, bf, "黑色星期五 Black Friday", "Amazon（美國）", "https://www.amazon.com/", "美國感恩節隔天的年度折扣日，各大電商與百貨同步特價（以各店公告為準）", "美國"),
+        (bf + timedelta(days=3), bf + timedelta(days=3), "網購星期一 Cyber Monday", "Amazon（美國）", "https://www.amazon.com/", "黑色星期五後的星期一，以線上折扣為主（以各店公告為準）", "美國"),
+        (date(y, 12, 26), date(y, 12, 26), "節禮日 Boxing Day 折扣", "英國・加拿大・澳洲", "https://en.wikipedia.org/wiki/Boxing_Day",
+         "聖誕節隔天的傳統折扣日，各大百貨與商場開始年末特賣；連結為節日介紹（維基百科）", "英國等"),
+    ]
+
+
 def item_id(x):
     return x.get("id") or hashlib.md5(("%s|%s" % (x.get("store"), x.get("title"))).encode("utf-8")).hexdigest()[:10]
 
@@ -162,6 +181,13 @@ def build(items, today, do_network=True):
                 out.append({"id": "fest-%s-%s" % (d, item_id({"store": store, "title": name})), "cat": "online", "curated": True,
                             "store": store, "title": "%s %s" % (store.split(" ")[0], name), "start": d, "end": d, "url": url,
                             "desc": "每年固定的電商購物節，當天優惠以 %s 官方公告為準" % store})
+    # 每年固定的國外購物節（黑五、網購星期一、雙 11、節禮日）
+    for y in (today.year, today.year + 1):
+        for s0, e0, name, store, url, desc, region in intl_festivals(y):
+            if not (t <= e0.isoformat() and s0.isoformat() <= lim):
+                continue
+            out.append({"id": "intl-%s-%s" % (s0.isoformat(), item_id({"store": store, "title": name})), "cat": "intl", "curated": True,
+                        "store": store, "title": name, "start": s0.isoformat(), "end": e0.isoformat(), "url": url, "desc": desc, "region": region})
     if do_network:
         save_json(CACHE, cache)
     return out

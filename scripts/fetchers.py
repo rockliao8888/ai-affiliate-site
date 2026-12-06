@@ -106,6 +106,105 @@ def twse_day_all():
     return (date if out else ""), out
 
 
+# ------------------------------------------------------------- ETF 折溢價排行 ----
+SITCA_NAV = "https://www.sitca.org.tw/MemberK0000/F/03/nav.csv"  # 投信投顧公會「基金淨值」，政府資料開放平臺 11109（OGDL 第 1 版）
+ETF_DIV = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data", "latest", "etf_div.json")
+
+
+def _etf_dividends(today):
+    """證交所＋櫃買中心「除權除息預告表」（OpenAPI）裡的 ETF 現金配息，逐日累積成近一年的配息紀錄。"""
+    import json
+    from util import load_json, save_json
+    hist = load_json(ETF_DIV) or {}
+    rows = []
+    try:
+        for r in http_json("https://openapi.twse.com.tw/v1/exchangeReport/TWT48U_ALL"):
+            rows.append((r.get("Code"), r.get("Date"), r.get("CashDividend")))
+    except Exception as ex:  # noqa: BLE001
+        print("[fetch] TWT48U failed: %s" % ex)
+    try:
+        for r in http_json("https://www.tpex.org.tw/openapi/v1/tpex_exright_prepost"):
+            r = {str(k).strip(): v for k, v in r.items()}
+            code = r.get("SecuritiesCompanyCode") or r.get("Code") or r.get("股票代號")
+            dt = r.get("ExRightsExDividendDate") or r.get("Date") or r.get("除權息日期")
+            cash = r.get("CashDividend") or r.get("現金股利") or r.get("CashDividendPerShare")
+            rows.append((code, dt, cash))
+    except Exception as ex:  # noqa: BLE001
+        print("[fetch] tpex exright failed: %s" % ex)
+    for code, dt, cash in rows:
+        code, dt = str(code or "").strip(), roc_to_iso(str(dt or "").strip().replace("/", ""))
+        c = to_float(cash)
+        if not (code.startswith("00") and c and len(dt) == 10):
+            continue
+        hist.setdefault(code, {})[dt] = c
+    cut = (today - timedelta(days=366)).isoformat()
+    hist = {k: {d: c for d, c in v.items() if d >= cut} for k, v in hist.items()}
+    hist = {k: v for k, v in hist.items() if v}
+    save_json(ETF_DIV, hist)
+    return hist
+
+
+def fetch_etf():
+    """ETF 收盤折溢價排行：投信投顧公會每日淨值 × 證交所／櫃買中心收盤價（同一天）計算，加上配息、成交值與定期定額人數。"""
+    from util import now_tw
+    raw = urllib.request.urlopen(urllib.request.Request(SITCA_NAV, headers={"User-Agent": "Mozilla/5.0"}), timeout=120).read()
+    for enc in ("utf-8-sig", "cp950", "big5"):
+        try:
+            text = raw.decode(enc)
+            break
+        except UnicodeDecodeError:
+            continue
+    nav_rows = [r for r in csv.DictReader(io.StringIO(text)) if (r.get("受益憑證代號") or "").strip()]
+    nav = {}
+    for r in nav_rows:  # 同一檔取最新日期
+        code, dt = r["受益憑證代號"].strip(), r.get("日期", "").strip()
+        v = to_float(r.get("基金淨值"))
+        if v and (code not in nav or dt > nav[code]["date"]) and (r.get("幣別") or "TWD").strip() == "TWD":
+            nav[code] = {"date": dt, "nav": v, "issuer": (r.get("公司名稱") or "").strip(), "fund": (r.get("基金名稱") or "").strip()}
+    px = {}
+    for r in http_json("https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL"):
+        px[r.get("Code")] = (roc_to_iso(r.get("Date", "")).replace("-", ""), to_float(r.get("ClosingPrice")), to_float(r.get("Change"), 0),
+                             to_float(r.get("TradeValue"), 0), r.get("Name"), "上市")
+    try:
+        for r in http_json("https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes"):
+            c = r.get("SecuritiesCompanyCode", "")
+            if c.startswith("00"):
+                px[c] = (roc_to_iso(r.get("Date", "")).replace("-", ""), to_float(r.get("Close")), to_float(str(r.get("Change", "")).replace("+", ""), 0),
+                         to_float(r.get("TransactionAmount"), 0), r.get("CompanyName"), "上櫃")
+    except Exception as ex:  # noqa: BLE001
+        print("[fetch] tpex close failed: %s" % ex)
+    acct = {}  # 證交所「定期定額交易戶數統計排行月報表」前 20 名 ETF
+    try:
+        for r in http_json("https://openapi.twse.com.tw/v1/ETFReport/ETFRank"):
+            acct[r.get("ETFsSecurityCode")] = int(to_float(r.get("ETFsNumberofTradingAccounts"), 0))
+    except Exception as ex:  # noqa: BLE001
+        print("[fetch] ETFRank failed: %s" % ex)
+    today = now_tw().date()
+    divs = _etf_dividends(today)
+    items = []
+    for code, n in nav.items():
+        p = px.get(code)
+        if not p or p[0] != n["date"] or not p[1]:
+            continue  # 收盤價和淨值必須是同一天才能算折溢價
+        close, chg, tv, name, mkt = p[1], p[2], p[3], p[4], p[5]
+        d = divs.get(code, {})
+        last = max(d) if d else None
+        yr = round(sum(d.values()) / close * 100, 2) if d else None
+        items.append({"code": code, "name": name or n["fund"], "issuer": n["issuer"], "market": mkt,
+                      "close": close, "chg_pct": round(chg / (close - chg) * 100, 2) if close != chg else 0,
+                      "nav": n["nav"], "premium": round((close / n["nav"] - 1) * 100, 2), "value_m": round(tv / 1e6),
+                      "div_last": d.get(last) if last else None, "div_date": last, "div_n": len(d), "yield_12m": yr,
+                      "accounts": acct.get(code)})
+    if not items:
+        return None
+    liquid = [x for x in items if x["value_m"] >= 10]  # 單日成交值 ≥ 1,000 萬才列入折溢價排行，避免冷門檔的價格失真
+    date = max(x for x in (n["date"] for n in nav.values()))
+    return {"date": "%s-%s-%s" % (date[:4], date[4:6], date[6:]), "updated": now_tw().strftime("%Y-%m-%d %H:%M"), "universe": len(items),
+            "top_premium": sorted(liquid, key=lambda x: -x["premium"])[:15],
+            "top_discount": sorted(liquid, key=lambda x: x["premium"])[:15],
+            "top_value": sorted(items, key=lambda x: -x["value_m"])[:20]}
+
+
 def fetch_fx():
     j = http_json("https://open.er-api.com/v6/latest/TWD")
     r = j.get("rates", {})
@@ -939,6 +1038,7 @@ ALL = {
     "news": fetch_news,
     "presale": fetch_presale,
     "stocks": fetch_stock_screen,
+    "etf": fetch_etf,
     "mops": fetch_mops_news,
     "fx": fetch_fx,
     "music": fetch_music,

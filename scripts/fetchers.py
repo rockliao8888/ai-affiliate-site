@@ -146,18 +146,25 @@ def fetch_music():
 
 
 def fetch_books():
-    for cc, chart in [("tw", "top-paid"), ("tw", "top-free"), ("us", "top-paid")]:
+    """國內＝Apple Books 台灣榜；國外＝Apple Books 美國付費榜。"""
+    res = {}
+    for cc, chart in [("tw", "top-paid"), ("tw", "top-free")]:
         try:
             items = _apple(cc, "books", chart, "books")
         except RuntimeError:
             continue
         if items:
-            return {"source": "Apple Books %s %s" % (cc.upper(), chart), "items": items}
-    return None
+            res = {"source": "Apple Books %s %s" % (cc.upper(), chart), "items": items}
+            break
+    try:
+        res["world"] = _apple("us", "books", "top-paid", "books")
+    except RuntimeError:
+        pass
+    return res if (res.get("items") or res.get("world")) else None
 
 
-def fetch_movies():
-    j = http_json("https://itunes.apple.com/tw/rss/topmovies/limit=25/json")
+def _movies(cc):
+    j = http_json("https://itunes.apple.com/%s/rss/topmovies/limit=25/json" % cc)
     out = []
     for i, e in enumerate(j.get("feed", {}).get("entry", [])):
         imgs = e.get("im:image", [])
@@ -167,24 +174,41 @@ def fetch_movies():
             "img": imgs[-1]["label"] if imgs else "",
             # 直接連 Apple TV 網頁版：舊的 itunes.apple.com 連結在裝了 iTunes／Apple TV App 的 Windows 電腦上
             # 會被交給 App 開啟，顯示「台灣商店目前沒有你要求的項目」。tv.apple.com 在瀏覽器裡就能看介紹與租借。
-            "url": tv_movie_url(e.get("id", {}).get("label"), e.get("id", {}).get("attributes", {}).get("im:id")),
+            "url": tv_movie_url(e.get("id", {}).get("label"), e.get("id", {}).get("attributes", {}).get("im:id"), cc),
             "summary": (e.get("summary", {}).get("label") or "")[:120],
         })
-    return {"items": out} if out else None
+    return out
+
+
+def fetch_movies():
+    """國內＝Apple TV 台灣電影榜；國外＝美國電影榜。"""
+    out = _movies("tw")
+    try:
+        world = _movies("us")
+    except Exception as ex:  # noqa: BLE001
+        print("[fetch] movies us failed: %s" % ex)
+        world = []
+    return {"items": out, "world": world} if (out or world) else None
 
 
 def fetch_apps_podcasts():
     apps = _apple("tw", "apps", "top-free", "apps")
     pods = _apple("tw", "podcasts", "top", "podcasts")
-    return {"apps": apps, "podcasts": pods} if (apps or pods) else None
+    res = {"apps": apps, "podcasts": pods}
+    for k, kind, chart, typ in (("apps_world", "apps", "top-free", "apps"), ("podcasts_world", "podcasts", "top", "podcasts")):
+        try:
+            res[k] = _apple("us", kind, chart, typ)  # 國外＝美國榜
+        except Exception as ex:  # noqa: BLE001
+            print("[fetch] %s failed: %s" % (k, ex))
+    return res if (apps or pods) else None
 
 
 # ---------------------------------------------------------- 10 大熱門 ----
-def _yt(category=None, n=10):
+def _yt(category=None, n=10, region="TW"):
     key = os.environ.get("YOUTUBE_API_KEY")
     if not key:
         return []
-    q = {"part": "snippet,statistics", "chart": "mostPopular", "regionCode": "TW", "hl": "zh-TW",
+    q = {"part": "snippet,statistics", "chart": "mostPopular", "regionCode": region, "hl": "zh-TW",
          "maxResults": n, "key": key}
     if category:
         q["videoCategoryId"] = category
@@ -207,7 +231,13 @@ def fetch_youtube():
         music = _yt("10")
     except RuntimeError:  # 少數地區不支援依類別取熱門，影片榜仍可用
         music = []
-    return {"videos": videos, "music": music} if (videos or music) else None
+    res = {"videos": videos, "music": music}
+    try:  # 國外＝YouTube 美國發燒榜（每次各 1 單位配額）
+        res["videos_world"] = _yt(region="US")
+        res["music_world"] = _yt("10", region="US")
+    except RuntimeError as ex:
+        print("[fetch] youtube us failed: %s" % ex)
+    return res if (videos or music) else None
 
 
 def fetch_drama():
@@ -395,7 +425,11 @@ def fetch_lifestyle_videos():
                        if __import__("re").search(r"學(習)?英[文語]|練英[文語]|英[文語](口說|口語|聽力|單字|文法|發音|會話|句|課)|Learn(ing)? English|English (lesson|speaking|listening)",
                                                   y["name"] or "", __import__("re").I)][:10])]),
                   # 短影音：YouTube 發燒影片中 3 分鐘以內的影片，國內＝台灣發燒榜、國外＝美國發燒榜
-                  ("shorts_tw", lambda: _yt_shorts("TW")), ("shorts_world", lambda: _yt_shorts("US"))):
+                  ("shorts_tw", lambda: _yt_shorts("TW")), ("shorts_world", lambda: _yt_shorts("US")),
+                  # 國外：美國近 7 天最多觀看的美食、旅遊影片，與美國運動類發燒影片
+                  ("food_world", lambda: _yt_search("food", region="US", lang="en")),
+                  ("travel_world", lambda: _yt_search("travel", region="US", lang="en")),
+                  ("sports_world", lambda: _yt("17", region="US"))):
         try:
             out[k] = fn()
         except RuntimeError as ex:
@@ -524,7 +558,32 @@ def fetch_wiki_trends():
             otd.append({"year": x.get("year"), "text": x["text"].replace("（圖）", ""), "url": _wiki_url(pages[0]) if pages else WIKI})
     if not (hot or faq):
         return None
-    return {"date": (mr.get("date") or "")[:10], "hot": hot, "faq": faq[:30], "onthisday": otd}
+    return {"date": (mr.get("date") or "")[:10], "hot": hot, "faq": faq[:30], "onthisday": otd, "hot_world": _wiki_en_hot(today)}
+
+
+def _wiki_en_hot(today, n=20):
+    """國外熱門話題：英文維基百科單日閱讀排行（CC BY-SA 4.0）。"""
+    import json
+    skip = ("Main_Page", "Special:", "Wikipedia:", "Portal:", "File:", "Help:", "Talk:", "Category:")
+    for day in (today, today - timedelta(days=1)):
+        try:
+            mr = json.loads(_wiki_get("https://en.wikipedia.org/api/rest_v1/feed/featured/%s" % day.strftime("%Y/%m/%d"))).get("mostread") or {}
+        except Exception as ex:  # noqa: BLE001
+            print("[fetch] en wiki failed: %s" % ex)
+            continue
+        out = []
+        for a in mr.get("articles", []):
+            t = a.get("titles") or {}
+            c = t.get("canonical") or ""
+            if not c or c.startswith(skip) or a.get("type") == "disambiguation":
+                continue
+            out.append({"rank": len(out) + 1, "q": t.get("normalized") or c.replace("_", " "), "views": a.get("views") or 0,
+                        "desc": a.get("description") or "", "url": "https://en.wikipedia.org/wiki/" + quote(c)})
+            if len(out) >= n:
+                break
+        if out:
+            return out
+    return []
 
 
 # ------------------------------------------------------------ 瀏覽人次 ----

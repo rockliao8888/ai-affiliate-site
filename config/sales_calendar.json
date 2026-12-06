@@ -371,6 +371,26 @@
    "end": "2026-12-12",
    "url": "https://24h.pchome.com.tw/",
    "desc": "雙 12 限時優惠與折價券（依 PChome 當期公告）"
+  },
+  {
+   "cat": "intl",
+   "store": "韓國觀光公社",
+   "region": "韓國",
+   "title": "2027 Korea Grand Sale 韓國購物季",
+   "start": "2026-12-23",
+   "end": "2027-02-13",
+   "url": "https://en.koreagrandsale.co.kr/",
+   "desc": "韓國政府主辦、給外國旅客的購物觀光節：機票、住宿、美妝、餐飲折扣（以官網公告為準）"
+  },
+  {
+   "cat": "intl",
+   "store": "高島屋",
+   "region": "日本",
+   "title": "日本高島屋 2027 新春福袋",
+   "start": "2027-01-01",
+   "end": "2027-01-04",
+   "url": "https://www.takashimaya.co.jp/store/special/fukubukuro/index.html",
+   "desc": "日本百貨新年福袋，2027 新春福袋，各店抽選與販售日程以高島屋官網公告為準（日文網站）"
   }
  ]
 }

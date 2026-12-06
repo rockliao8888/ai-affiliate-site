@@ -302,6 +302,24 @@ def _pct(v):
     return '<span class="%s">%+.2f%%</span>' % (cls, v)
 
 
+def dual(tw_title, tw_html, world_title, world_html, tw_sub="", world_sub=""):
+    """國內／國外兩欄並排；國外沒有資料時只顯示國內。"""
+    card = lambda t, sub, h: '<div class="card"><h3>%s</h3>%s%s</div>' % (t, ('<p class="mini">%s</p>' % sub) if sub else "", h)  # noqa: E731
+    return '<div class="grid">%s%s</div>' % (card("🇹🇼 國內｜" + tw_title, tw_sub, tw_html),
+                                             card("🌍 國外｜" + world_title, world_sub, world_html) if world_html else "")
+
+
+def pv_pair(ctx, d, group):
+    """人氣排行（維基關注度）的國內／國外兩欄，用在股票、ETF 等頁面。"""
+    lists = {x["key"]: x for x in ((d.get("rankings") or {}).get("lists") or [])}
+    a, b = lists.get(group + "_tw"), lists.get(group + "_world")
+    if not (a or b):
+        return ""
+    return dual(e(a["title"]) if a else "", _pv_list(ctx, a["items"]) if a else '<p class="mini">資料準備中</p>',
+                e(b["title"]) if b else "", _pv_list(ctx, b["items"]) if b else "",
+                "中文維基百科近 30 天瀏覽次數（關注度，不是交易量，非投資建議）", "英文維基百科近 30 天瀏覽次數（關注度，不是交易量，非投資建議）")
+
+
 def _rank_list(items, link_fn, sub_fn, limit=25):
     lis = []
     for x in items[:limit]:
@@ -411,6 +429,8 @@ def stocks_page(ctx, d, brief):
         body = ('<div class="card"><h3>📌 %s</h3><p>%s</p><ul>%s</ul><p class="mini">%s</p></div>'
                 % (e(brief["headline"]), e(brief["summary"]), "".join("<li>%s</li>" % e(b) for b in brief["bullets"]),
                    e(brief["risk_note"]))) + body
+    body += ('<h2>🌍 國內外熱門股關注度</h2><p class="sub">國外股市沒有可免費商用的成交資料，因此國內外都以維基百科近 30 天瀏覽次數呈現「大家在關注哪些公司」</p>'
+             + pv_pair(ctx, d, "stock")) if pv_pair(ctx, d, "stock") else ""
     return page(ctx, "stocks.html", "AI 量化潛力觀察股｜台股殖利率・本益比・三大法人籌碼", body, "每日台股高殖利率、低本益比量化篩選觀察名單", aff_box(ctx, "stocks", 3))
 
 
@@ -429,6 +449,9 @@ def etf_page(ctx, d, brief):
 <li>多數時候折溢價很小，因為發行商有申購、買回機制拉近價差；新上市、熱門題材或連結海外市場的 ETF 較容易出現大幅溢價。</li></ul>
 <p>各 ETF 發行投信的官網也會公布盤中預估淨值，可以兩邊對照。</p></article></div>
 <p class="note">本頁為一般說明，不構成投資建議。</p>""" % e(ETF_MIS)
+    # 國外 ETF：維基百科條目太少、也沒有可免費商用的折溢價資料，改導向財經頁的國外熱門股關注度
+    body += ('<h2>🌍 國外 ETF</h2><p class="mini">國外 ETF 目前沒有可免費商用的成交與折溢價資料，'
+             '想看國外熱門標的請到 <a href="stocks.html">財經頁的「國內外熱門股關注度」</a>。</p>')
     return page(ctx, "etf.html", "ETF 折溢價排行｜台股 ETF 淨值與市價查詢", body, "ETF 折溢價說明與證交所即時查詢連結", aff_box(ctx, "etf", 3))
 
 
@@ -447,7 +470,7 @@ def music_page(ctx, d):
     def sub(x):
         return "%s · %s" % (x.get("artist") or "", x.get("genre") or "")
     body = ('<h1>本月熱門歌曲排行</h1><p class="sub">Apple Music 熱門播放榜（台灣／美國），每日更新</p>%s'
-            '<div class="grid"><div class="card"><h3>🎤 華語／台灣榜</h3>%s</div><div class="card"><h3>🎧 英文／美國榜</h3>%s</div></div>'
+            '<div class="grid"><div class="card"><h3>🇹🇼 國內｜Apple Music 台灣榜</h3>%s</div><div class="card"><h3>🌍 國外｜Apple Music 美國榜</h3>%s</div></div>'
             % (note_stale(d, "music"), _rank_list(m.get("zh", []), lambda x: ctx.apple(x["url"]), sub),
                _rank_list(m.get("en", []), lambda x: ctx.apple(x["url"]), sub)))
     return page(ctx, "music.html", "熱門歌曲排行榜｜華語・西洋流行音樂", body, "台灣與美國熱門歌曲排行榜", aff_box(ctx, "music", 2))
@@ -458,14 +481,26 @@ def books_page(ctx, d):
     items = b.get("items", [])
     if ctx.book("x"):  # 連到博客來等非 Apple 商店時，不使用 Apple 提供的封面圖
         items = [dict(x, img="") for x in items]
-    body = ('<h1>暢銷書排行</h1><p class="sub">%s｜點書名可查詢購買</p>%s<div class="card">%s</div>'
+    body = ('<h1>暢銷書排行</h1><p class="sub">%s｜點書名可查詢購買</p>%s%s'
             % (e(b.get("source", "")), note_stale(d, "books"),
-               _rank_list(items, lambda x: ctx.book(x["name"]) or ctx.apple(x["url"]), lambda x: x.get("artist") or "")))
+               dual("Apple Books 台灣榜", _rank_list(items, lambda x: ctx.book(x["name"]) or ctx.apple(x["url"]), lambda x: x.get("artist") or ""),
+                    "Apple Books 美國付費榜", _rank_list(b.get("world", []), lambda x: ctx.apple(x["url"]), lambda x: x.get("artist") or "") if b.get("world") else "")))
     return page(ctx, "books.html", "暢銷書排行榜｜熱門書籍推薦", body, "本週暢銷書排行榜", aff_box(ctx, "books", 2))
 
 
 def movies_page(ctx, d):
     m = d.get("movies") or {}
+
+    def mlist(items):
+        lis = []
+        for x in items[:25]:
+            img = '<img loading="lazy" src="%s" alt="">' % e(x["img"]) if x.get("img") else ""
+            yt = "https://www.youtube.com/results?search_query=" + quote("%s trailer" % (x["name"] or ""))
+            lis.append('<li><b>%d</b>%s<div class="t"><div>%s</div><small>%s</small>'
+                       '<div class="mlinks"><a href="%s" target="_blank" rel="noopener">▶ 看預告片</a>'
+                       '<a href="%s" target="_blank" rel="sponsored nofollow noopener">Apple TV 租借／購買 →</a></div></div></li>'
+                       % (x["rank"], img, e(x["name"] or ""), e(x.get("genre") or ""), e(yt), e(ctx.apple(tv_movie_url(x["url"])) or "#")))
+        return '<ol class="rank">%s</ol>' % "".join(lis)
     lis = []
     for x in m.get("items", [])[:25]:
         img = '<img loading="lazy" src="%s" alt="">' % e(x["img"]) if x.get("img") else ""
@@ -478,16 +513,20 @@ def movies_page(ctx, d):
             '<h1>熱門電影排行</h1><p class="sub">Apple TV（iTunes）台灣電影銷售排行，每日更新</p>%s'
             '<p class="note">這是付費電影的排行榜：「看預告片」會在 YouTube 搜尋該片預告；完整電影需在 Apple TV 租借或購買後觀看'
             '（需登入 Apple 帳號，iPhone、iPad、Mac、Apple TV，以及部分智慧電視與瀏覽器可播放）。</p>'
-            '<div class="card"><ol class="rank">%s</ol></div>' % (note_stale(d, "movies"), "".join(lis)))
+            '%s' % (note_stale(d, "movies"), dual("Apple TV 台灣電影榜", '<ol class="rank">%s</ol>' % "".join(lis),
+                                                 "Apple TV 美國電影榜（美國商店，台灣帳號可能無法租借）", mlist(m.get("world", [])) if m.get("world") else "")))
     return page(ctx, "movies.html", "熱門電影排行榜｜預告片與租借", body, "本週熱門電影排行榜，附預告片與租借連結", aff_box(ctx, "movies", 2))
 
 
 def apps_page(ctx, d):
     a = d.get("apps") or {}
     body = ('<h1>熱門 App 與 Podcast</h1><p class="sub">App Store 台灣免費榜、Apple Podcasts 台灣熱門榜</p>%s'
-            '<div class="grid"><div class="card"><h3>📱 免費 App</h3>%s</div><div class="card"><h3>🎙️ Podcast</h3>%s</div></div>'
-            % (note_stale(d, "apps"), _rank_list(a.get("apps", []), lambda x: ctx.apple(x["url"]), lambda x: x.get("genre") or "", 20),
-               _rank_list(a.get("podcasts", []), lambda x: ctx.apple(x["url"]), lambda x: x.get("artist") or "", 20)))
+            '<h2>📱 免費 App</h2>%s<h2>🎙️ Podcast</h2>%s'
+            % (note_stale(d, "apps"),
+               dual("App Store 台灣", _rank_list(a.get("apps", []), lambda x: ctx.apple(x["url"]), lambda x: x.get("genre") or "", 20),
+                    "App Store 美國", _rank_list(a.get("apps_world", []), lambda x: ctx.apple(x["url"]), lambda x: x.get("genre") or "", 20) if a.get("apps_world") else ""),
+               dual("Apple Podcasts 台灣", _rank_list(a.get("podcasts", []), lambda x: ctx.apple(x["url"]), lambda x: x.get("artist") or "", 20),
+                    "Apple Podcasts 美國", _rank_list(a.get("podcasts_world", []), lambda x: ctx.apple(x["url"]), lambda x: x.get("artist") or "", 20) if a.get("podcasts_world") else "")))
     return page(ctx, "apps.html", "熱門 App 與 Podcast 排行", body, "App 與 Podcast 排行榜", aff_box(ctx, "apps", 2))
 
 
@@ -587,6 +626,10 @@ def top10_sets(d):
          lambda x: "%s · %s" % (x.get("artist") or "", _views(x.get("views")))),
         ("ytm", "YouTube 熱門音樂", "🎵", "YouTube 台灣熱門音樂影片", yt.get("music", []),
          lambda x: "%s · %s" % (x.get("artist") or "", _views(x.get("views")))),
+        ("yt_world", "國外 YouTube 熱門影片", "🌐", "YouTube 美國發燒影片", yt.get("videos_world", []),
+         lambda x: "%s · %s" % (x.get("artist") or "", _views(x.get("views")))),
+        ("ytm_world", "國外 YouTube 熱門音樂", "🎶", "YouTube 美國熱門音樂影片", yt.get("music_world", []),
+         lambda x: "%s · %s" % (x.get("artist") or "", _views(x.get("views")))),
         ("drama", "Netflix 台灣熱門影集", "📺", "Netflix 官方每週 Top 10（%s 當週）" % dr.get("week", ""), dr.get("items", []),
          lambda x: " · ".join(t for t in (x.get("season"), "上榜第 %d 週" % x["weeks"] if x.get("weeks") else "") if t)),
         ("drama_world", "Netflix 全球熱門影集", "🌍", "Netflix 官方每週全球 Top 10（英語＋非英語合併，%s 當週）" % dr.get("global_week", ""),
@@ -647,8 +690,9 @@ def top10_page(ctx, d):
 
 
 # ------------------------------------------------------------ 優惠活動 ----
-DEAL_CATS = [("anniversary", "🎉 百貨週年慶", "全台百貨公司週年慶檔期"), ("mart", "🛒 量販賣場特惠", "好市多、全聯、大全聯、萬家福、愛買"),
-             ("online", "🛍️ 電商購物節", "蝦皮、momo、PChome 等大促"),
+DEAL_CATS = [("anniversary", "🇹🇼 國內｜🎉 百貨週年慶", "全台百貨公司週年慶檔期"), ("mart", "🇹🇼 國內｜🛒 量販賣場特惠", "好市多、全聯、大全聯、萬家福、愛買"),
+             ("online", "🇹🇼 國內｜🛍️ 電商購物節", "蝦皮、momo、PChome 等大促"),
+             ("intl", "🌍 國外｜百貨・購物節優惠", "日本福袋、韓國購物季、歐美黑五與節禮日等"),
              ("food", "🍜 食", "美食外送、餐廳、超市"), ("clothing", "👕 衣", "服飾、鞋包、美妝"),
              ("home", "🏠 住", "家電、家具、住宿"), ("travel", "✈️ 行", "機票、交通、旅遊"),
              ("fun", "🎮 娛樂", "影音、遊戲、票券")]
@@ -796,18 +840,24 @@ def popular_page(ctx, d):
                _yt_card("🍜 美食熱門影片", "近 7 天台灣觀看次數最多", lf.get("food", []), no_key),
                _yt_card("⚽ 運動熱門影片", "YouTube 台灣運動類發燒影片", lf.get("sports", []), no_key),
                _yt_card("🧳 旅遊熱門影片", "近 7 天台灣觀看次數最多", lf.get("travel", []), no_key),
-               ad_slot(ctx)))
+               "<h2>🌍 國外熱門排行</h2>" + pv_pair(ctx, d, "mustsee").replace('<div class="grid">', '<div class="grid" id="travel_world">', 1)
+               + '<div class="grid">%s%s%s</div>' % (
+                   _yt_card("🍔 國外美食熱門影片", "近 7 天美國觀看次數最多", lf.get("food_world", []), no_key),
+                   _yt_card("🏈 國外運動熱門影片", "YouTube 美國運動類發燒影片", lf.get("sports_world", []), no_key),
+                   _yt_card("🗽 國外旅遊熱門影片", "近 7 天美國觀看次數最多", lf.get("travel_world", []), no_key))
+               + ad_slot(ctx)))
     return page(ctx, "popular.html", "美食・運動・旅遊熱門影片與景點排行", body,
                 "台灣最熱門景點遊客人次排行，以及美食、運動、旅遊熱門影片", aff_box(ctx, "home", 2))
 
 
 # ------------------------------------------------------------- 人氣排行榜 ----
 RANK_GROUPS = [("ktv", "🎤 KTV 點歌排行"), ("anisong", "🎵 動漫主題曲"), ("game", "🎮 電玩遊戲"), ("oldies", "📻 經典老歌"),
-               ("hokkien", "🎙️ 經典閩南語歌"), ("presale", "🏠 新建案銷售"), ("car", "🚗 汽車車款"), ("mustsee", "🏞️ 此生必訪景點"), ("hidden", "🌿 私房景點"),
+               ("hokkien", "🎙️ 經典在地語言歌曲（閩南語／日本演歌）"), ("presale", "🏠 新建案銷售"), ("car", "🚗 汽車車款"), ("mustsee", "🏞️ 此生必訪景點"), ("hidden", "🌿 私房景點"),
                ("foodstreet", "🏮 美食街・老街"), ("trail", "🥾 步道・健行"), ("nightmarket", "🌃 夜市"),
-               ("tech", "📱 3C 產品"), ("snack", "🍘 零嘴"), ("noodle", "🍜 泡麵"), ("bucket", "✨ 此生必做的願望")]
+               ("tech", "📱 3C 產品"), ("snack", "🍘 零嘴"), ("noodle", "🍜 泡麵"), ("bucket", "✨ 此生必做的願望"),
+               ("shopping", "🛒 購物網站"), ("dating", "💞 交友軟體"), ("stock", "📈 熱門股（關注度）"), ("etf", "📊 熱門 ETF（關注度）")]
 RANK_LINKS = {"car": "car", "anisong": "song", "mustsee": "map", "hidden": "map", "foodstreet": "map", "trail": "map", "nightmarket": "map", "oldies": "song", "hokkien": "song",
-              "game": "game", "tech": "shop", "snack": "shop", "noodle": "shop"}
+              "game": "game", "tech": "shop", "snack": "shop", "noodle": "shop", "shopping": "", "dating": "", "stock": "", "etf": ""}
 
 
 def _yt_q(q):
@@ -946,9 +996,14 @@ def trends_page(ctx, d):
     body = ('<h1>熱門話題排行</h1><p class="sub">大家今天在查什麼？中文維基百科 %s 單日閱讀次數排行，每天自動更新</p>%s'
             '<div class="card" style="margin-bottom:16px">%s</div>'
             '<div class="card tbl"><table><tr><th>#</th><th>話題</th><th>單日閱讀</th><th></th></tr>%s</table></div>'
+            '%s'
             '<h2>💡 你知道嗎？冷知識</h2><p class="sub">點問題看維基百科上的答案</p>%s'
             '%s%s'
             % (e(tr.get("date") or ""), note_stale(d, "trends"), hot_list(hot, 20, cols=2), rows or '<tr><td colspan="4">資料更新中</td></tr>',
+               ('<h2>🌍 國外熱門話題</h2><p class="sub">英文維基百科單日閱讀次數排行（CC BY-SA 4.0）</p><div class="card tbl"><table><tr><th>#</th><th>Topic</th><th>單日閱讀</th></tr>%s</table></div>'
+                % "".join('<tr><td>%d</td><td><a href="%s" target="_blank" rel="noopener">%s</a><div class="mini" style="white-space:normal">%s</div></td><td>%s</td></tr>'
+                          % (h["rank"], e(h["url"]), e(h["q"]), e(h.get("desc") or ""), "{:,}".format(h.get("views") or 0)) for h in tr.get("hot_world", [])))
+               if tr.get("hot_world") else "",
                faq_list(tr.get("faq", []), 30),
                ('<h2>📅 歷史上的今天</h2><div class="card"><ul class="lst">%s</ul></div>' % otd) if otd else "", WIKI_CC))
     return page(ctx, "trends.html", "今日熱門話題排行｜台灣即時熱搜", body, "大家今天在查什麼？每日熱門話題排行、你知道嗎冷知識與歷史上的今天", aff_box(ctx, "trends", 2))

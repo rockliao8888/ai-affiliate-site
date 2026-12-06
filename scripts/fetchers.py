@@ -126,7 +126,7 @@ def _etf_dividends(today):
         for r in http_json("https://www.tpex.org.tw/openapi/v1/tpex_exright_prepost"):
             r = {str(k).strip(): v for k, v in r.items()}
             code = r.get("SecuritiesCompanyCode") or r.get("Code") or r.get("股票代號")
-            dt = r.get("ExRightsExDividendDate") or r.get("Date") or r.get("除權息日期")
+            dt = r.get("ExRrightsExDividendDate") or r.get("ExRightsExDividendDate") or r.get("Date") or r.get("除權息日期")
             cash = r.get("CashDividend") or r.get("現金股利") or r.get("CashDividendPerShare")
             rows.append((code, dt, cash))
     except Exception as ex:  # noqa: BLE001

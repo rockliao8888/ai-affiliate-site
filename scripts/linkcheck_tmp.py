@@ -17,7 +17,7 @@ def cfg(name):
         c = dict(c, lists=[x for x in c["lists"] if x["key"].split("_")[0] in ("hokkien", "bucket", "stock", "etf")])
     return c
 util.config = cfg
-util.load_json = lambda *a, **k: None
+import os as _o; _f=_o.path.join(_o.path.dirname(__file__),"..","data","latest","rankings.json"); _o.path.exists(_f) and _o.remove(_f)
 r = F.fetch_rankings()
 for x in r["lists"]:
     if x["key"].split("_")[0] in ("hokkien", "bucket", "stock", "etf"):

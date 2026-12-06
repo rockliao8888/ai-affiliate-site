@@ -26,22 +26,6 @@
   },
   {
    "rank": 4,
-   "name": "從前，有個好萊塢",
-   "genre": "劇情片",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/e2/3f/ed/e23fed41-1f38-0da9-4e94-ae5b07afd163/pr_source.lsr/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id1474599272",
-   "summary": "大導昆汀·塔倫提諾的最新強片【從前，有個好萊塢】，故事在1969年瞬息萬變的洛杉磯展開，電視明星瑞克·達爾頓(李奧納多·狄卡皮歐 飾演)與他長期合作替身搭檔克里夫·布茲(布萊德·彼特 飾演)如何在逐漸陌生的娛樂圈裡，找到自己的一席之地。昆汀"
-  },
-  {
-   "rank": 5,
-   "name": "私刑教育2",
-   "genre": "動作與歷險",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video128/v4/64/42/06/64420669-fd63-53e7-810f-f80c7d67a85b/SPE_EQLZR2_FINAL_TW_ARTWORK_CMN-HANT_2000x3000_1AUF3F00001NE8.lsr/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id1406533645",
-   "summary": "《私刑教育2》為丹佐華盛頓從影以來首次演出的電影續集，這次他將再次飾演隱身在平民間的勞勃麥考，對抗更棘手的犯罪組織。他堅定貫徹自己的意志，為受到不義者與受壓迫暗地伸張正義，特別當對象是為了他重要之人時，他的私刑正義更無極限。"
-  },
-  {
-   "rank": 6,
    "name": "飢餓遊戲：自由幻夢 I",
    "genre": "動作與歷險",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video114/v4/f3/49/f6/f349f63b-45b9-b59e-4e9d-5ffdbfa9e21e/pr_source.lsr/115x170bb.png",
@@ -49,12 +33,28 @@
    "summary": "「燃燒的女孩」凱妮絲·艾佛丁（珍妮佛·勞倫斯 飾）在大旬祭上被反抗軍救走，比德（喬許·哈契遜 飾）卻不幸落入都城手裡。\n凱妮絲被帶到傳說中已成廢墟的第13區，在反抗軍領袖柯茵（茱莉安·摩爾 飾）和戰友支持下，銜命成為革命的象徵，領導施惠國各"
   },
   {
-   "rank": 7,
+   "rank": 5,
+   "name": "惡靈古堡：爆發夜",
+   "genre": "恐怖片",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/2b/4a/74/2b4a745e-32bb-6c7a-d2b9-593e5d119c3c/DP_10619149_ResidentEvil_2026_2000x3000_TW.png/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id6807575287",
+   "summary": "醫療快遞員布萊恩在毫無預警之下，被捲入一場充滿動作、毫不停歇的生存競賽。"
+  },
+  {
+   "rank": 6,
    "name": "飢餓遊戲：自由幻夢 終結戰",
    "genre": "動作與歷險",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video114/v4/72/25/b9/7225b9f1-22d1-2bf5-8dd6-9703e0fbe0ef/pr_source.lsr/115x170bb.png",
    "url": "https://tv.apple.com/tw/movie/id1449541220",
    "summary": "劇情接續前集，施惠國已進入全國性戰爭狀態，凱妮絲挺身對抗都城的史諾總統（唐納·蘇德蘭 飾），決心展開最後殊死戰。她與親密夥伴蓋爾（連恩·漢斯沃 飾）、芬尼克（山姆·克萊弗林 飾）和比德（喬許·哈契遜 飾）攜手反攻，集結第13區反抗軍前進都城"
+  },
+  {
+   "rank": 7,
+   "name": "從前，有個好萊塢",
+   "genre": "劇情片",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/e2/3f/ed/e23fed41-1f38-0da9-4e94-ae5b07afd163/pr_source.lsr/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id1474599272",
+   "summary": "大導昆汀·塔倫提諾的最新強片【從前，有個好萊塢】，故事在1969年瞬息萬變的洛杉磯展開，電視明星瑞克·達爾頓(李奧納多·狄卡皮歐 飾演)與他長期合作替身搭檔克里夫·布茲(布萊德·彼特 飾演)如何在逐漸陌生的娛樂圈裡，找到自己的一席之地。昆汀"
   },
   {
    "rank": 8,
@@ -66,19 +66,19 @@
   },
   {
    "rank": 9,
-   "name": "惡靈古堡：爆發夜",
-   "genre": "恐怖片",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/2b/4a/74/2b4a745e-32bb-6c7a-d2b9-593e5d119c3c/DP_10619149_ResidentEvil_2026_2000x3000_TW.png/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id6807575287",
-   "summary": "醫療快遞員布萊恩在毫無預警之下，被捲入一場充滿動作、毫不停歇的生存競賽。"
+   "name": "私刑教育2",
+   "genre": "動作與歷險",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video128/v4/64/42/06/64420669-fd63-53e7-810f-f80c7d67a85b/SPE_EQLZR2_FINAL_TW_ARTWORK_CMN-HANT_2000x3000_1AUF3F00001NE8.lsr/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id1406533645",
+   "summary": "《私刑教育2》為丹佐華盛頓從影以來首次演出的電影續集，這次他將再次飾演隱身在平民間的勞勃麥考，對抗更棘手的犯罪組織。他堅定貫徹自己的意志，為受到不義者與受壓迫暗地伸張正義，特別當對象是為了他重要之人時，他的私刑正義更無極限。"
   },
   {
    "rank": 10,
-   "name": "以你的名字呼喚我 (Call Me by Your Name)",
-   "genre": "劇情片",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video128/v4/0a/9f/0a/0a9f0a2b-02e2-17d9-195b-b97cf3fc238f/SPE_CMBYN_TW_ARTWORK_CMN-HANT_EN_2000x3000_Y3IO2000007VJ.lsr/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id1300348171",
-   "summary": "改編自安德列艾席蒙同名原著小說，堤摩西柴勒梅、艾米漢默主演。為時六週的愛情，為一生留下印記，義大利里維埃拉這年的夏天，比過往15年還要炫目。"
+   "name": "飢餓遊戲：鳴鳥與游蛇之歌",
+   "genre": "動作與歷險",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video112/v4/af/c6/70/afc6707f-5f66-decc-caaf-125bd870a664/GPitTW24036_PosterArt_tw.png/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id1733210853",
+   "summary": "《飢餓遊戲：鳴鳥與游蛇之歌》背景設定於《飢餓遊戲系列》數十年前，故事聚焦在年輕的「史諾總統」科利奧蘭納斯史諾身上，曾經輝煌的史諾家族在戰後家道中落，十八歲的史諾成為振興落魄家族的最後希望。為了維持生計，史諾不得不接受指派，擔任第十屆飢餓遊戲"
   },
   {
    "rank": 11,
@@ -90,30 +90,6 @@
   },
   {
    "rank": 12,
-   "name": "飢餓遊戲：鳴鳥與游蛇之歌",
-   "genre": "動作與歷險",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video112/v4/af/c6/70/afc6707f-5f66-decc-caaf-125bd870a664/GPitTW24036_PosterArt_tw.png/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id1733210853",
-   "summary": "《飢餓遊戲：鳴鳥與游蛇之歌》背景設定於《飢餓遊戲系列》數十年前，故事聚焦在年輕的「史諾總統」科利奧蘭納斯史諾身上，曾經輝煌的史諾家族在戰後家道中落，十八歲的史諾成為振興落魄家族的最後希望。為了維持生計，史諾不得不接受指派，擔任第十屆飢餓遊戲"
-  },
-  {
-   "rank": 13,
-   "name": "潛行者",
-   "genre": "劇情片",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/0f/1a/45/0f1a45f7-177c-55af-58fb-cfce4a8e3f9f/stalker_poster_p3.jpg/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id1476013143",
-   "summary": "塔可夫斯基經典之作，榮獲坎城影展天主教人道精神獎。傳說二十年前有一顆隕石墜落在俄羅斯一個村落，造成大量死傷而逐漸荒蕪，這個恐怖地區被人稱為「密室」，聽說進入密室能滿足人們潛意式最深層的意願和慾望。於是，一名極欲尋求靈感的作家及一個尋求真相的"
-  },
-  {
-   "rank": 14,
-   "name": "絕地戰警For Life",
-   "genre": "動作與歷險",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video113/v4/c4/87/22/c4872270-a077-479b-31a9-3ef26fd34388/SPE_BAD_BOYS_FOR_LIFE_FINAL_TW_ARTWORK_CMN-HANT_EN_2000x3000_233N4W00000DB0.lsr/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id1494048148",
-   "summary": "《絕地戰警》系列電影自1995年問世以來，靠著喜劇元素與兩位主角幹話無極限的超強默契，再融入暢快刺激及拳拳到肉的動作場面，成功風靡全球創下逾4.14億美元（約新台幣128億元）的傲人票房。本系列除了讓威爾史密斯與馬汀勞倫斯交出大銀幕的代表作"
-  },
-  {
-   "rank": 15,
    "name": "真愛每一天 About Time (2013)",
    "genre": "喜劇",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video6/v4/ea/1d/8b/ea1d8bba-9b1c-0119-ffb7-3821eaa3a2d6/05681_MLPA_AboutTime_1400x2100.jpg/115x170bb.png",
@@ -121,23 +97,23 @@
    "summary": "21歲時提姆雷克（多姆納爾格里森飾）發現他能穿越時空…又度過大失所望的新年派對，那晚提姆的父親（比爾奈伊飾）告訴他的兒子他家族的男性都擁有穿越時空的能力。提姆不能改變過去，但他能改變未來和他自己的人生，於是他決定讓他的人生變得更美好…交女朋"
   },
   {
-   "rank": 16,
-   "name": "偷天盜日 Caught Stealing",
-   "genre": "動作與歷險",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/03/b1/da/03b1da6a-c516-534d-bfad-a752283e6d3f/SPE_CAUGHT_STEALING_TH_ITUNES_TW_ARTWORK_CMN-HANT_2000x3000_3U6QFC00000JLB.lsr/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id1833584132",
-   "summary": "曾是棒球天才的漢克湯普森（奧斯汀巴特勒飾）現在在紐約的酒吧當酒保，有個超棒的女友（柔伊克拉維茲飾），所在的球隊也有爭奪冠軍的機會。鄰居羅斯（馬特史密斯飾）拜託漢克照顧他的貓，卻讓他被一群危險的歹徒盯上。毫無頭緒的漢克只能一邊想盡辦法逃跑一邊"
+   "rank": 13,
+   "name": "以你的名字呼喚我 (Call Me by Your Name)",
+   "genre": "劇情片",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video128/v4/0a/9f/0a/0a9f0a2b-02e2-17d9-195b-b97cf3fc238f/SPE_CMBYN_TW_ARTWORK_CMN-HANT_EN_2000x3000_Y3IO2000007VJ.lsr/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id1300348171",
+   "summary": "改編自安德列艾席蒙同名原著小說，堤摩西柴勒梅、艾米漢默主演。為時六週的愛情，為一生留下印記，義大利里維埃拉這年的夏天，比過往15年還要炫目。"
   },
   {
-   "rank": 17,
-   "name": "龍虎少年隊",
-   "genre": "喜劇",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/d9/e6/a8/d9e6a8aa-1576-f976-b6df-5b5ce655449e/pr_source.lsr/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id543013305",
-   "summary": "曾經在高中時期的兩名死對頭成為菜鳥警察拍檔，結果洋相百出，直到他們被安排偽裝成學生，潛入他們的母校以查獲一個販毒集團。他們像青少年一樣生活，重新沉浸在青春期的自我之中，並差點毀了案子以及他們之間的友誼，也因此導致一連串的爆笑情節。這齣超級滑"
+   "rank": 14,
+   "name": "潛行者",
+   "genre": "劇情片",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/0f/1a/45/0f1a45f7-177c-55af-58fb-cfce4a8e3f9f/stalker_poster_p3.jpg/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id1476013143",
+   "summary": "塔可夫斯基經典之作，榮獲坎城影展天主教人道精神獎。傳說二十年前有一顆隕石墜落在俄羅斯一個村落，造成大量死傷而逐漸荒蕪，這個恐怖地區被人稱為「密室」，聽說進入密室能滿足人們潛意式最深層的意願和慾望。於是，一名極欲尋求靈感的作家及一個尋求真相的"
   },
   {
-   "rank": 18,
+   "rank": 15,
    "name": "愛你致死不渝",
    "genre": "恐怖片",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/e2/4d/97/e24d9774-8cc1-d970-8778-7e9850571fd6/OBS_Digital_Keyart_APP_2000x3000_TW_ZH-T_XYi.jpg/115x170bb.png",
@@ -145,7 +121,7 @@
    "summary": "一名無可救藥的浪漫主義者，為了贏得暗戀對象的芳心而折斷神祕的「一願柳」。他確實得償所願，但他很快就發現，有些渴望會要人付出黑暗而邪惡的代價。"
   },
   {
-   "rank": 19,
+   "rank": 16,
    "name": "傲慢與偏見 Pride & Prejudice (2005)",
    "genre": "愛情",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video/v4/cb/23/70/cb23706a-fb5b-63a0-30bd-e06da03b84e8/05603_MLPA_PrideandPrejudice_1400x2100.jpg/115x170bb.png",
@@ -153,7 +129,7 @@
    "summary": "史上最偉大的愛情故事《傲慢與偏見 》，改編搬上大銀幕，由綺拉奈特莉領銜主演。當伊莉莎白班奈特（奈特莉飾）遇見英俊的達西先生（馬修麥費狄恩飾），她相信她絕不會嫁給這個男人。但當他們的人生糾纏進一場突如其來的冒險中，她發現自己愛上她發誓憎恨一生"
   },
   {
-   "rank": 20,
+   "rank": 17,
    "name": "沙丘",
    "genre": "科幻與奇幻片",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/db/70/97/db709776-087a-f9e8-1528-01ea84489fb8/pr_source.lsr/115x170bb.png",
@@ -161,23 +137,7 @@
    "summary": "《沙丘》講述保羅亞崔迪的故事，刻劃充滿神話色彩且高潮迭起的英雄征途。男主角是名天賦異稟的少年，生來命定不凡，他雖難以理解肩負使命，卻注定踏上旅程，勇闖宇宙最危險的星球，拯救家人與族人的命運。沙丘世代，邪惡勢力衝突頻生，為了掌控有力激發人類最"
   },
   {
-   "rank": 21,
-   "name": "帶針的女孩",
-   "genre": "劇情片",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/4b/b7/67/4bb7676a-3b84-7178-2d73-b5a6c0453cd7/PVitTW25007_PosterArt_tw.png/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id1824360071",
-   "summary": "這故事發生在1919年的哥本哈根，第一次世界大戰剛結束，各國之間忙著善後，不過小鎮上一間紡織廠裡有個小生命也正即將來到這紛亂的世間，蠢蠢欲動、孤苦哀號著。達瑪是經營一家糖果店的老闆娘，也是坊間流傳幫忙領養孩子的善心婦人，她說來領養的家庭多半"
-  },
-  {
-   "rank": 22,
-   "name": "電影哆啦A夢:大雄的地球交響樂",
-   "genre": "日本動漫",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/3f/86/c6/3f86c632-9be6-0735-38e0-c4a8ee384105/GPitTW25051_PosterArt_tw.png/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id1800113555",
-   "summary": "為了參加學校的音樂會,大雄努力練習不擅長的直笛,這時神祕的少女米佳突然出現在他面前。米佳很喜歡大雄悠閒自在的音色,便招待哆啦A夢與大雄前往以音樂為能量的「泛籟殿堂」。為了讓泛籟殿堂復甦,米佳正在找尋一起演奏音樂的專家,哆啦A夢使用道具「音樂"
-  },
-  {
-   "rank": 23,
+   "rank": 18,
    "name": "沙丘：第二部",
    "genre": "動作與歷險",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/57/d6/8c/57d68c7f-4711-0736-737f-295f09ee0a3a/b1ebf15d-d04d-49bd-93af-f98e570fbfd7_DUNE_PART2_PVOD_V_DD_KA_TT_2000x3000_300dpi_TW-srgb.lsr/115x170bb.png",
@@ -185,7 +145,31 @@
    "summary": "《沙丘：第二部》將探索保羅亞崔迪的偉大神祕之旅，他將和荃妮以及弗瑞曼人聯手，對毀滅其家族的陰謀者展開報復。保羅必須在他的畢生摯愛與宇宙命運之間做出抉擇，並努力阻止只有他能預見的可怕未來。"
   },
   {
-   "rank": 24,
+   "rank": 19,
+   "name": "絕地戰警For Life",
+   "genre": "動作與歷險",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video113/v4/c4/87/22/c4872270-a077-479b-31a9-3ef26fd34388/SPE_BAD_BOYS_FOR_LIFE_FINAL_TW_ARTWORK_CMN-HANT_EN_2000x3000_233N4W00000DB0.lsr/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id1494048148",
+   "summary": "《絕地戰警》系列電影自1995年問世以來，靠著喜劇元素與兩位主角幹話無極限的超強默契，再融入暢快刺激及拳拳到肉的動作場面，成功風靡全球創下逾4.14億美元（約新台幣128億元）的傲人票房。本系列除了讓威爾史密斯與馬汀勞倫斯交出大銀幕的代表作"
+  },
+  {
+   "rank": 20,
+   "name": "偷天盜日 Caught Stealing",
+   "genre": "動作與歷險",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/03/b1/da/03b1da6a-c516-534d-bfad-a752283e6d3f/SPE_CAUGHT_STEALING_TH_ITUNES_TW_ARTWORK_CMN-HANT_2000x3000_3U6QFC00000JLB.lsr/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id1833584132",
+   "summary": "曾是棒球天才的漢克湯普森（奧斯汀巴特勒飾）現在在紐約的酒吧當酒保，有個超棒的女友（柔伊克拉維茲飾），所在的球隊也有爭奪冠軍的機會。鄰居羅斯（馬特史密斯飾）拜託漢克照顧他的貓，卻讓他被一群危險的歹徒盯上。毫無頭緒的漢克只能一邊想盡辦法逃跑一邊"
+  },
+  {
+   "rank": 21,
+   "name": "電影哆啦A夢:大雄的地球交響樂",
+   "genre": "日本動漫",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/3f/86/c6/3f86c632-9be6-0735-38e0-c4a8ee384105/GPitTW25051_PosterArt_tw.png/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id1800113555",
+   "summary": "為了參加學校的音樂會,大雄努力練習不擅長的直笛,這時神祕的少女米佳突然出現在他面前。米佳很喜歡大雄悠閒自在的音色,便招待哆啦A夢與大雄前往以音樂為能量的「泛籟殿堂」。為了讓泛籟殿堂復甦,米佳正在找尋一起演奏音樂的專家,哆啦A夢使用道具「音樂"
+  },
+  {
+   "rank": 22,
    "name": "蜘蛛人：無家日",
    "genre": "動作與歷險",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/b0/66/f6/b066f6d1-a36d-2e60-555b-f4bcb5b8cb94/DP_10275982_SpiderManNoWayHome_2000x3000_TW.jpg/115x170bb.png",
@@ -193,12 +177,230 @@
    "summary": "彼得帕克的蜘蛛人身分曝光，甚至被控殺害了神秘法師，讓他個人生活被超級英雄的身分大受影響，再也無法回到原本平凡的生活。他向奇異博士史傳奇尋求幫助，讓他重新回到沒有人知道他是蜘蛛人的時刻，竟意外的打開了多元宇宙，讓狀況變的更加危險，逼得彼得帕克"
   },
   {
+   "rank": 23,
+   "name": "龍虎少年隊",
+   "genre": "喜劇",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/d9/e6/a8/d9e6a8aa-1576-f976-b6df-5b5ce655449e/pr_source.lsr/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id543013305",
+   "summary": "曾經在高中時期的兩名死對頭成為菜鳥警察拍檔，結果洋相百出，直到他們被安排偽裝成學生，潛入他們的母校以查獲一個販毒集團。他們像青少年一樣生活，重新沉浸在青春期的自我之中，並差點毀了案子以及他們之間的友誼，也因此導致一連串的爆笑情節。這齣超級滑"
+  },
+  {
+   "rank": 24,
+   "name": "來自深淵：深沉靈魂的黎明",
+   "genre": "日本動漫",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video124/v4/33/14/bc/3314bce7-5cb9-1900-5407-d7d363a574e7/pr_source.lsr/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id1526087381",
+   "summary": "探窟家少女莉可為了找尋身為最偉大白笛探窟家的母親萊薩，與喪失記憶的機器人少年雷古深入世界上殘存的深淵大洞「阿比斯」，一路上遇到各種神祕生物與危險，甚至結伴了生骸娜娜奇同行。\n然而在深淵底層遇到了傳說中的白笛之一「黎明卿」及其女兒，卻莫名其妙"
+  },
+  {
    "rank": 25,
-   "name": "哭聲",
-   "genre": "劇情片",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video52/v4/b9/f6/dd/b9f6dde9-e1c7-946a-e179-abe0d5e5b290/GPitTW16001_poster_tw.jpg/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id1173898677",
-   "summary": "故事描述韓國一座叫作谷城的山中小鎮，突然間一場瘟疫大流行，無法解釋的原因造成鎮上居民接二連三地死去，純樸的村民們紛紛臆測是一個神祕日本人搞的鬼。警察鍾久開始追查真相，卻沒想到自己女兒的也生病了，而一個從外地來的巫師幫忙作法，卻使得整個狀況更"
+   "name": "星際效應",
+   "genre": "動作與歷險",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/1d/d9/4d/1dd94dc0-d104-bb14-1883-8a2af1227d06/pr_source.jpg/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id965491522",
+   "summary": "隨著地球即將毀滅，一群探險家扛起人類史上最重要的任務：越過這道銀河，到星際間尋找人類未來的可能性。由著名導演克里斯多夫·諾蘭（《The Dark Knight》電影、《Inception》）執導，《Interstellar》明星奧斯卡獎得主"
+  }
+ ],
+ "world": [
+  {
+   "rank": 1,
+   "name": "You Can See Everything",
+   "genre": "Documentary",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/29/20/09/29200956-5d33-cef5-ad02-8e290100f4e9/A24-YouCanSeeEverything-Transactional-Movies-Cover.jpg/115x170bb.png",
+   "url": "https://tv.apple.com/us/movie/id6829126960",
+   "summary": "Thirty-four days before she’s sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites Nathan Fielder ("
+  },
+  {
+   "rank": 2,
+   "name": "The Odyssey (2026)",
+   "genre": "Action & Adventure",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/d8/84/43/d88443cf-b9c1-ca18-9ffb-4283bd423f3d/UNI_ODYSSEY_THE_TH_ITUNES_EPO_ARTWORK_WW_ARTWORK_EN_2000x3000_5LMHTJ00000933.jpg/115x170bb.png",
+   "url": "https://tv.apple.com/us/movie/id6821732138",
+   "summary": "Christopher Nolan brings Homer's foundational saga of heroes, gods and monsters to the screen as a mythic action epic sh"
+  },
+  {
+   "rank": 3,
+   "name": "Spider-Man: Brand New Day",
+   "genre": "Action & Adventure",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/1d/28/d7/1d28d78b-a9e3-b0de-fb36-de221d09e2c6/DP_10459864_SPIDER-MANBRANDNEWDAY_2000x3000_PreorderKeyArt_English.png/115x170bb.png",
+   "url": "https://tv.apple.com/us/movie/id6793590242",
+   "summary": "It's a BRAND NEW DAY for Peter Parker. Fighting crime full-time as Spider-Man in a world that doesn't remember him—and t"
+  },
+  {
+   "rank": 4,
+   "name": "Street Fighter",
+   "genre": "Action & Adventure",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/fc/d1/e3/fcd1e3b5-3f90-fa34-6e39-1a71b5c96ba8/Street_Fighter_EN_2000x3000.png/115x170bb.png",
+   "url": "https://tv.apple.com/us/movie/id6818669720",
+   "summary": "Set in 1993, legendary fighters Ryu (Andrew Koji) and Ken Masters (Noah Centineo) reunite after years apart when the mys"
+  },
+  {
+   "rank": 5,
+   "name": "Heart of the Beast",
+   "genre": "Action & Adventure",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/66/4c/c9/664cc989-15d8-c0b0-f272-848ce2ea11af/Heart_of_the_Beast_EN_2000x3000.jpg/115x170bb.png",
+   "url": "https://tv.apple.com/us/movie/id6808370288",
+   "summary": "After a harrowing plane crash, Special Forces veteran James Belmont (Brad Pitt) and his loyal combat dog, Odin, are stra"
+  },
+  {
+   "rank": 6,
+   "name": "Whalefall",
+   "genre": "Thriller",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/a9/e3/85/a9e385b3-e5de-97c1-7285-06a45cc17c07/Whalefall_Apple_CoverArt_2000x3000.png/115x170bb.png",
+   "url": "https://tv.apple.com/us/movie/id6831481164",
+   "summary": "Following the death of his father (Josh Brolin), Jay Gardiner (Austin Abrams) goes diving off the central Coast of Calif"
+  },
+  {
+   "rank": 7,
+   "name": "Illumination Presents: Dr. Seuss' The Grinch",
+   "genre": "Kids & Family",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/3b/ff/bb/3bffbba0-0e10-ec77-26a3-6b8561739de5/Grinch_Holiday_LSR_2000x3000.png/115x170bb.png",
+   "url": "https://tv.apple.com/us/movie/id1440401528",
+   "summary": "Illumination and Universal Pictures present The Grinch, based on Dr. Seuss' beloved classic. The Grinch tells the story "
+  },
+  {
+   "rank": 8,
+   "name": "Rudolph the Red-Nosed Reindeer",
+   "genre": "Kids & Family",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/5f/11/45/5f114526-b88c-3f5a-cda9-94a3b3b9d864/15B58_MLNA.jpg/115x170bb.png",
+   "url": "https://tv.apple.com/us/movie/id1592867461",
+   "summary": "Have a holly jolly Christmas with the most famous reindeer of all in the original holiday special, Rudolph the Red-Nosed"
+  },
+  {
+   "rank": 9,
+   "name": "Primetime",
+   "genre": "Thriller",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/80/61/85/80618575-5bd7-88d9-1a2f-3be8bc13ea39/A24-Primetime-Transactional-Movies-Cover.jpg/115x170bb.png",
+   "url": "https://tv.apple.com/us/movie/id6817876384",
+   "summary": "Inspired by true events in 2006, To Catch a Predator host Chris Hansen (Robert Pattinson) sets out to make television hi"
+  },
+  {
+   "rank": 10,
+   "name": "Dr. Seuss' How the Grinch Stole Christmas",
+   "genre": "Comedy",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video118/v4/bf/0b/e1/bf0be135-a099-6281-4a63-84faf9ac15be/contsched.kgbrgwoe.lsr/115x170bb.png",
+   "url": "https://tv.apple.com/us/movie/id286621192",
+   "summary": "Discover the magic of the Mean One this holiday season! Oscar-winning director Ron Howard and Oscar®-winning producer Br"
+  },
+  {
+   "rank": 11,
+   "name": "Verity",
+   "genre": "Thriller",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/f3/a5/a9/f3a5a9b6-a6c2-ae0b-347f-f1833e7973ff/2000x3000_Verity.jpg/115x170bb.png",
+   "url": "https://tv.apple.com/us/movie/id6808034868",
+   "summary": "Ghostwriting for Verity Crawford, writer Lowen Ashleigh discovers a chilling autobiography and disturbing confessions th"
+  },
+  {
+   "rank": 12,
+   "name": "Coyote vs. Acme",
+   "genre": "Comedy",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/9e/b9/1a/9eb91a5c-41b5-d06a-f053-809d77037bd8/COYOTE_VS_ACME__Apple_poster_art_2000x3000.png/115x170bb.png",
+   "url": "https://tv.apple.com/us/movie/id6805025142",
+   "summary": "After ACME products fail Wile E. Coyote one too many times in his pursuit of the Roadrunner, Wile E. Coyote decides to h"
+  },
+  {
+   "rank": 13,
+   "name": "Resident Evil (2026)",
+   "genre": "Horror",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/55/73/ea/5573ea8f-0627-4e78-194f-9498c5fd75c8/DP_10615928_RESIDENTEVIL_2026_2000x3000_HEKeyArt.jpg/115x170bb.png",
+   "url": "https://tv.apple.com/us/movie/id6807575287",
+   "summary": "From the mind of visionary filmmaker Zach Cregger (Weapons, Barbarian) comes a thrilling — and terrifying — reinvention "
+  },
+  {
+   "rank": 14,
+   "name": "Tenet",
+   "genre": "Action & Adventure",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video114/v4/1b/40/3d/1b403d93-e7dd-3816-a5f3-d8632186b9d3/pr_source.lsr/115x170bb.png",
+   "url": "https://tv.apple.com/us/movie/id1538251548",
+   "summary": "Armed with only one word—Tenet—and fighting for the survival of the entire world, the Protagonist journeys through a twi"
+  },
+  {
+   "rank": 15,
+   "name": "Mortal Kombat II",
+   "genre": "Sci-Fi & Fantasy",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/d2/3f/24/d23f24bd-f298-1370-24fb-861aab7cbff3/MortalKombat2_STD_PREM_V_KA_TT_2000x3000_300dpi_EN.jpg/115x170bb.png",
+   "url": "https://tv.apple.com/us/movie/id1893722349",
+   "summary": "New Line Cinema presents the highly anticipated new installment in the classic video game franchise, MORTAL KOMBAT II. T"
+  },
+  {
+   "rank": 16,
+   "name": "The Social Reckoning",
+   "genre": "Drama",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/54/85/0d/54850d35-8ab4-0a37-c1e5-4ecd919492f1/DP_10683010_SOCIALRECKONINGTHE_2000x3000_HENoTextKeyArt.jpg/115x170bb.png",
+   "url": "https://tv.apple.com/us/movie/id6817542115",
+   "summary": "Inspired by true events and the whistleblower who started the social media reckoning we're seeing play out today, this A"
+  },
+  {
+   "rank": 17,
+   "name": "Wicker",
+   "genre": "Comedy",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/0c/2c/22/0c2c2234-caef-ebc2-6a3a-5b6de46530b0/Wicker_MGM_Poster_2000x3000.jpg/115x170bb.png",
+   "url": "https://tv.apple.com/us/movie/id6817481148",
+   "summary": "Wicker is an audacious comedic fable about sex, marriage, and social convention, centering on a wholly original love sto"
+  },
+  {
+   "rank": 18,
+   "name": "Home Alone",
+   "genre": "Comedy",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video114/v4/8d/3c/95/8d3c9554-9e51-5d6b-3e22-62949d73aa68/FOX_HOME_ALONE_ENGLISH_POST_HOLIDAY_WW_ARTWORK_EN_2000x3000_2EBTV7000000NK.png/115x170bb.png",
+   "url": "https://tv.apple.com/us/movie/id344796733",
+   "summary": "Eight-year-old Kevin McCallister (Macaulay Culkin) has become the man of the house, overnight! Accidentally left behind "
+  },
+  {
+   "rank": 19,
+   "name": "The Muppet Christmas Carol",
+   "genre": "Kids & Family",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video124/v4/d2/fe/96/d2fe968b-0096-2925-e624-ee9700e190e7/DIS_MUPPET_CHRISTMAS_ENGLISH_POST_HOLIDAY_WW_ARTWORK_EN_2000x3000_2K1HPJ000000K0.png/115x170bb.png",
+   "url": "https://tv.apple.com/us/movie/id206329718",
+   "summary": "'Tis the season for love, laughter, and one of the most cherished stories of all time! Join Kermit the Frog, Miss Piggy,"
+  },
+  {
+   "rank": 20,
+   "name": "Breeder",
+   "genre": "Horror",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/ff/68/7f/ff687f56-e964-6bef-46a7-75659e1cb847/IFC_Breeder_2000x3000.jpg/115x170bb.png",
+   "url": "https://tv.apple.com/us/movie/id6826382587",
+   "summary": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, a"
+  },
+  {
+   "rank": 21,
+   "name": "The Italian Job (1969)",
+   "genre": "Action & Adventure",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video113/v4/63/e1/90/63e190de-fa6e-d49d-2b66-6f3f6d61f235/pr_source.jpg/115x170bb.png",
+   "url": "https://tv.apple.com/us/movie/id211846663",
+   "summary": "Charlie Croker (Michael Caine) is out of jail and on the make with an ingenious plan for the heist of the century. Aided"
+  },
+  {
+   "rank": 22,
+   "name": "Elf (2003)",
+   "genre": "Comedy",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video112/v4/cd/f1/29/cdf129c7-04ec-ddb0-bdde-b366295d3194/pr_source.lsr/115x170bb.png",
+   "url": "https://tv.apple.com/us/movie/id287917512",
+   "summary": "One Christmas Eve a long time ago, a baby crawled into Santa's bag of toys... Raised as an elf, Buddy grows into an adul"
+  },
+  {
+   "rank": 23,
+   "name": "Violent Night",
+   "genre": "Action & Adventure",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video122/v4/8c/f6/15/8cf615c7-f5e0-3256-40bd-7068481f1c00/ViolentNight_LSR_2000x3000.lsr/115x170bb.png",
+   "url": "https://tv.apple.com/us/movie/id1657493964",
+   "summary": "From the producers of Nobody and John Wick comes a bare-knuckle, coal-dark holiday action-comedy that says you should al"
+  },
+  {
+   "rank": 24,
+   "name": "Home Alone 2: Lost In New York",
+   "genre": "Comedy",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video124/v4/da/2d/95/da2d9531-f63a-50e8-7fcc-631c82980fa6/FOX_HOME_ALONE_2_ENGLISH_POST_HOLIDAY_WW_ARTWORK_EN_2000x3000_2K36LY000000LP.png/115x170bb.png",
+   "url": "https://tv.apple.com/us/movie/id581019360",
+   "summary": "Great news – Kevin McCallister (Macaulay Culkin) is spending the holidays in New York City! Bad news – his parents are s"
+  },
+  {
+   "rank": 25,
+   "name": "The Man Who Would Be King",
+   "genre": "Drama",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video/eb/45/6b/mzl.iorqlzpo.jpg/115x170bb.png",
+   "url": "https://tv.apple.com/us/movie/id372185439",
+   "summary": "Academy Award-winners Sean Connery (\"Rising Sun,\" \"The Hunt for Red October\") and Michael Caine (\"Hannah and Her Sisters"
   }
  ]
 }

@@ -1,26 +1,18 @@
-import os, sys
+import os, sys, json, base64, gzip, datetime
 sys.path.insert(0, os.path.dirname(__file__))
-import fetchers as F, deals as D
-def show(k, v): print("[link]", k, v)
-
-
-
-
-
-
-
-import util, json
-_c = util.config
-def cfg(name):
-    c = _c(name)
-    if name == "rankings.json":
-        c = dict(c, lists=[x for x in c["lists"] if x["key"].split("_")[0] in ("hokkien", "bucket", "stock", "etf")])
-    return c
-util.config = cfg
-import os as _o; _f=_o.path.join(_o.path.dirname(__file__),"..","data","latest","rankings.json"); _o.path.exists(_f) and _o.remove(_f)
-r = F.fetch_rankings()
-for x in r["lists"]:
-    if x["key"].split("_")[0] in ("hokkien", "bucket", "stock", "etf"):
-        show(x["key"], (len(x["items"]), [i["name"] for i in x["items"]][:4]))
-for u in ["https://en.koreagrandsale.co.kr/", "https://www.takashimaya.co.jp/shopping/special/fukubukuro/", "https://en.wikipedia.org/wiki/Boxing_Day", "https://www.amazon.com/", "https://www.aliexpress.com/"]:
-    show("deal", (u, D.check(u)))
+import fetchers as F, deals as D, calendar_auto as C
+from util import config
+out = {}
+for k in ("books", "movies", "apps", "youtube", "lifestyle", "trends", "rankings", "music", "drama"):
+    try:
+        out[k] = F.ALL[k]()
+        v = out[k]
+        print("[link]", k, {kk: (len(vv) if isinstance(vv, (list, dict)) else "") for kk, vv in (v or {}).items()})
+    except Exception as ex:
+        print("[link]", k, "ERR", ex)
+for x in C.build(config("sales_calendar.json").get("items", []), datetime.date(2026, 12, 6), do_network=False):
+    if x.get("cat") == "intl":
+        print("[link] intl", x["start"], x["end"], x["title"], D.check(x["url"]), x["url"])
+blob = base64.b64encode(gzip.compress(json.dumps(out, ensure_ascii=False).encode())).decode()
+for i in range(0, len(blob), 8000):
+    print("[blob]" + blob[i:i+8000])

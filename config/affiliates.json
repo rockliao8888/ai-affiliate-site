@@ -1,5 +1,5 @@
 {
- "_說明": "url 換成你在各聯盟平台（通路王、聯盟網、博客來 AP、momo、Amazon Associates、券商推薦開戶）取得的追蹤連結。tags 用來自動配對頁面主題；pages 指定會在哪些頁面的推薦欄出現。",
+ "_說明": "url 換成你在各聯盟平台（通路王、聯盟網、博客來 AP、momo、Amazon Associates、券商推薦開戶）取得的追蹤連結。tags 用來自動配對頁面主題；pages 指定會在哪些頁面的推薦欄出現。img（選填）是商品圖片：填聯盟平台提供的圖片網址（https://…），或把圖片放到 articles/images/ 後只填檔名（例如 kobo.jpg）；請只用平台授權的推廣素材或自己拍的照片。",
  "products": [
   {"id": "broker-account", "name": "線上券商開戶（手續費優惠）", "desc": "定期定額 ETF 低至 1 元起，開戶享手續費折扣。", "url": "https://example.com/your-broker-referral", "tags": ["finance", "etf", "stock"], "pages": ["stocks", "etf", "fx", "home"], "cta": "免費開戶"},
   {"id": "us-broker", "name": "海外券商（投資美股 ETF）", "desc": "零佣金交易美股與美國 ETF。", "url": "https://example.com/your-us-broker-referral", "tags": ["finance", "etf", "fx"], "pages": ["etf", "fx"], "cta": "了解更多"},
@@ -7,11 +7,12 @@
   {"id": "book-investing", "name": "理財入門經典書單", "desc": "ETF、資產配置、被動投資必讀。", "url": "https://example.com/your-books-ap-link", "tags": ["finance", "book"], "pages": ["stocks", "etf", "books", "blog"], "cta": "看書單"},
   {"id": "music-stream", "name": "音樂串流訂閱", "desc": "排行榜歌曲一次聽到飽。", "url": "https://example.com/your-music-affiliate", "tags": ["music", "culture"], "pages": ["music"], "cta": "免費試用"},
   {"id": "video-stream", "name": "影音串流平台", "desc": "熱門電影與影集線上看。", "url": "https://example.com/your-video-affiliate", "tags": ["movie", "culture"], "pages": ["movies"], "cta": "免費試用"},
-  {"id": "ebook-reader", "name": "電子書閱讀器", "desc": "護眼電子紙，帶著上千本書通勤。", "url": "https://example.com/your-ereader-link", "tags": ["book", "culture"], "pages": ["books", "apps"], "cta": "查看價格"},
-  {"id": "probiotics", "name": "益生菌保健食品", "desc": "多菌種配方，日常保養。", "url": "https://example.com/your-health-link-1", "tags": ["health", "gut"], "pages": ["health"], "cta": "看評價"},
-  {"id": "sleep-pillow", "name": "人體工學記憶枕", "desc": "改善睡姿，提升睡眠品質。", "url": "https://example.com/your-health-link-2", "tags": ["health", "sleep"], "pages": ["health"], "cta": "看評價"},
-  {"id": "smart-watch", "name": "健康智慧手錶", "desc": "心率、睡眠、運動紀錄一手掌握。", "url": "https://example.com/your-watch-link", "tags": ["health", "fitness", "sleep"], "pages": ["health", "apps"], "cta": "查看價格"},
-  {"id": "yoga-mat", "name": "居家健身組（瑜珈墊＋彈力帶）", "desc": "在家就能做肌力與伸展。", "url": "https://example.com/your-fitness-link", "tags": ["health", "fitness"], "pages": ["health"], "cta": "查看價格"},
-  {"id": "noise-headphone", "name": "降噪耳機", "desc": "通勤聽 Podcast、音樂的好夥伴。", "url": "https://example.com/your-headphone-link", "tags": ["music", "podcast", "culture"], "pages": ["music", "apps", "news"], "cta": "查看價格"}
+  {"id": "shopee-kobo-libra-colour", "name": "樂天 Kobo Libra Colour 7 吋彩色電子書閱讀器", "desc": "7 吋彩色電子紙，帶著上千本書通勤、旅行。價格以蝦皮頁面為準。", "url": "https://s.shopee.tw/5AuVO7TYg4", "tags": ["book", "culture"], "pages": ["books", "apps"], "cta": "到蝦皮看看"},
+  {"id": "shopee-3d-mask", "name": "5D 日系立體口罩（台灣現貨）", "desc": "立體版型、多色可選，通勤外出備用。價格依款式與數量不同，以蝦皮頁面為準。", "url": "https://s.shopee.tw/5VXLZfT5C8", "tags": ["health"], "pages": ["health"], "cta": "到蝦皮看看"},
+  {"id": "shopee-tps-probiotics", "name": "台塑生醫 醫之方 舒暢益生菌（30包/盒）", "desc": "台灣品牌，獨立隨身包裝，方便外出攜帶。食用前請詳閱包裝說明；價格以蝦皮頁面為準。", "url": "https://s.shopee.tw/3qP7novKPs", "tags": ["health", "gut"], "pages": ["health"], "cta": "到蝦皮看看"},
+  {"id": "shopee-steam-eye-mask", "name": "日本蒸氣眼罩（一次性溫熱款）", "desc": "拆封即溫熱，午休、睡前或長途移動時使用。價格依款式與數量不同，以蝦皮頁面為準。", "url": "https://s.shopee.tw/AUw1dFnRpR", "tags": ["health", "sleep"], "pages": ["health"], "cta": "到蝦皮看看"},
+  {"id": "shopee-sheet-mask", "name": "玩美日記 水絲布面膜（台灣品牌）", "desc": "單片 25ml 獨立包裝，多種款式可選，出門旅行也好帶。價格依款式與數量不同，以蝦皮頁面為準。", "url": "https://s.shopee.tw/2LaJy9kivk", "tags": ["health"], "pages": ["health"], "cta": "到蝦皮看看"},
+  {"id": "shopee-slide-trainer", "name": "居家滑盤訓練器（滑步機）", "desc": "不占空間的居家健身器材，看影片、追劇時也能動一動。價格依款式不同，以蝦皮頁面為準。", "url": "https://s.shopee.tw/2qWaVo4KEk", "tags": ["health", "fitness"], "pages": ["health"], "cta": "到蝦皮看看"},
+  {"id": "shopee-anc-earbuds", "name": "主動降噪藍牙耳機（入耳式）", "desc": "通勤聽 Podcast、音樂的好夥伴，支援藍牙 5.4。價格依款式不同，以蝦皮頁面為準。", "url": "https://s.shopee.tw/5LDvUqiOiY", "tags": ["music", "podcast", "culture"], "pages": ["music", "apps", "news"], "cta": "到蝦皮看看"}
  ]
 }

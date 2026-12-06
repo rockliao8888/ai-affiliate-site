@@ -244,19 +244,19 @@
   },
   {
    "rank": 6,
-   "name": "Whalefall",
-   "genre": "Thriller",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/a9/e3/85/a9e385b3-e5de-97c1-7285-06a45cc17c07/Whalefall_Apple_CoverArt_2000x3000.png/115x170bb.png",
-   "url": "https://tv.apple.com/us/movie/id6831481164",
-   "summary": "Following the death of his father (Josh Brolin), Jay Gardiner (Austin Abrams) goes diving off the central Coast of Calif"
-  },
-  {
-   "rank": 7,
    "name": "Illumination Presents: Dr. Seuss' The Grinch",
    "genre": "Kids & Family",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/3b/ff/bb/3bffbba0-0e10-ec77-26a3-6b8561739de5/Grinch_Holiday_LSR_2000x3000.png/115x170bb.png",
    "url": "https://tv.apple.com/us/movie/id1440401528",
    "summary": "Illumination and Universal Pictures present The Grinch, based on Dr. Seuss' beloved classic. The Grinch tells the story "
+  },
+  {
+   "rank": 7,
+   "name": "Whalefall",
+   "genre": "Thriller",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/a9/e3/85/a9e385b3-e5de-97c1-7285-06a45cc17c07/Whalefall_Apple_CoverArt_2000x3000.png/115x170bb.png",
+   "url": "https://tv.apple.com/us/movie/id6831481164",
+   "summary": "Following the death of his father (Josh Brolin), Jay Gardiner (Austin Abrams) goes diving off the central Coast of Calif"
   },
   {
    "rank": 8,
@@ -332,19 +332,19 @@
   },
   {
    "rank": 17,
-   "name": "Wicker",
-   "genre": "Comedy",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/0c/2c/22/0c2c2234-caef-ebc2-6a3a-5b6de46530b0/Wicker_MGM_Poster_2000x3000.jpg/115x170bb.png",
-   "url": "https://tv.apple.com/us/movie/id6817481148",
-   "summary": "Wicker is an audacious comedic fable about sex, marriage, and social convention, centering on a wholly original love sto"
-  },
-  {
-   "rank": 18,
    "name": "Home Alone",
    "genre": "Comedy",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video114/v4/8d/3c/95/8d3c9554-9e51-5d6b-3e22-62949d73aa68/FOX_HOME_ALONE_ENGLISH_POST_HOLIDAY_WW_ARTWORK_EN_2000x3000_2EBTV7000000NK.png/115x170bb.png",
    "url": "https://tv.apple.com/us/movie/id344796733",
    "summary": "Eight-year-old Kevin McCallister (Macaulay Culkin) has become the man of the house, overnight! Accidentally left behind "
+  },
+  {
+   "rank": 18,
+   "name": "Wicker",
+   "genre": "Comedy",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/0c/2c/22/0c2c2234-caef-ebc2-6a3a-5b6de46530b0/Wicker_MGM_Poster_2000x3000.jpg/115x170bb.png",
+   "url": "https://tv.apple.com/us/movie/id6817481148",
+   "summary": "Wicker is an audacious comedic fable about sex, marriage, and social convention, centering on a wholly original love sto"
   },
   {
    "rank": 19,
@@ -396,11 +396,11 @@
   },
   {
    "rank": 25,
-   "name": "The Man Who Would Be King",
-   "genre": "Drama",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video/eb/45/6b/mzl.iorqlzpo.jpg/115x170bb.png",
-   "url": "https://tv.apple.com/us/movie/id372185439",
-   "summary": "Academy Award-winners Sean Connery (\"Rising Sun,\" \"The Hunt for Red October\") and Michael Caine (\"Hannah and Her Sisters"
+   "name": "Get Carter (1971)",
+   "genre": "Action & Adventure",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video/70/04/ee/mzl.kmnbgpbh.jpg/115x170bb.png",
+   "url": "https://tv.apple.com/us/movie/id271869275",
+   "summary": "A small-time British gangster returns to his hometown to search for the truth behind his brother's death. In a harsh wor"
   }
  ]
 }

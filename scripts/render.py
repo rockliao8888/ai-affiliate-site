@@ -437,23 +437,65 @@ def stocks_page(ctx, d, brief):
 ETF_MIS = "https://mis.twse.com.tw/stock/various-areas/etf-price/indicator-disclosure-etf?lang=zhHant"
 
 
+def etf_reason(x):
+    """說明這檔為什麼在排行上：只描述數據，不做買賣判斷。"""
+    side = "溢價" if x["premium"] > 0 else ("折價" if x["premium"] < 0 else "平價")
+    t = "收盤 %.2f 元、淨值 %.2f 元，%s %.2f%%" % (x["close"], x["nav"], side, abs(x["premium"]))
+    if abs(x["premium"]) >= 1:
+        t += "（超過 ±1%%，%s）" % ("買進成本偏高，等價格回到淨值附近可能有額外損失" if x["premium"] > 0 else "市價低於資產價值，常見於市場恐慌或連結海外市場的時差")
+    t += "；單日成交值 %s 百萬元" % "{:,}".format(x["value_m"])
+    if x.get("accounts"):
+        t += "；定期定額 %s 戶" % "{:,}".format(x["accounts"])
+    return t
+
+
+def etf_rows(items):
+    out = []
+    for x in items:
+        k, (inst, broker) = kline_url(x["code"]), chip_urls(x["code"])
+        div = ("%.3f 元<br><small>%s 除息</small>" % (x["div_last"], x["div_date"][5:].replace("-", "/"))) if x.get("div_last") else "-"
+        yd = ("%.2f%%<br><small>已收錄 %d 次</small>" % (x["yield_12m"], x["div_n"])) if x.get("yield_12m") is not None else "-"
+        out.append(
+            '<tr><td>%s</td><td><a href="%s" target="_blank" rel="noopener" title="在 Yahoo 股市看 K 線圖">%s</a><br><small>%s・%s</small></td>'
+            '<td>%.2f</td><td>%s</td><td>%.2f</td><td><b>%s</b></td><td>%s</td><td>%s</td><td>%s</td><td>%s</td>'
+            '<td><a href="%s" target="_blank" rel="noopener">📈 K 線</a></td>'
+            '<td><a href="%s" target="_blank" rel="noopener">🏦 法人</a> <a href="%s" target="_blank" rel="noopener">🐳 主力</a></td></tr>'
+            '<tr><td colspan="12" class="mini" style="text-align:left;white-space:normal;padding:4px 6px 12px"><details><summary>📋 排行原因與相關新聞</summary>'
+            '<p style="margin:6px 0">%s</p><p style="margin:6px 0 0"><a href="https://tw.stock.yahoo.com/quote/%s.TW/news" target="_blank" rel="noopener">看這檔 ETF 的相關新聞（Yahoo 股市）→</a></p></details></td></tr>'
+            % (e(x["code"]), e(k), e(x["name"]), e(x.get("issuer") or ""), e(x.get("market") or ""), x["close"], _pct(x["chg_pct"]), x["nav"], _pct(x["premium"]),
+               div, yd, "{:,}".format(x["value_m"]), ("{:,}".format(x["accounts"]) if x.get("accounts") else "-"),
+               e(k), e(inst), e(broker), e(etf_reason(x)), quote(x["code"])))
+    return "".join(out)
+
+
 def etf_page(ctx, d, brief):
-    body = """<h1>ETF 折溢價怎麼看</h1><p class="sub">買 ETF 前，先確認市價有沒有偏離淨值太多</p>
-<div class="card"><h3>📊 查詢即時折溢價（證交所官方）</h3>
-<p>證交所「基本市況報導網站」的 ETF 專區，有每檔 ETF 的前一營業日淨值、盤中即時預估淨值與預估折溢價；預估折溢價超過 3%% 會以紅底標示。</p>
+    t = d.get("etf") or {}
+    head = ('<tr><th>代號</th><th>名稱</th><th>收盤<br><small>%s</small></th><th>漲跌</th><th>淨值</th><th>折溢價</th><th>最近配息</th>'
+            '<th>已收錄配息<br>殖利率</th><th>成交值(百萬)</th><th>定期定額戶數</th><th>K 線圖</th><th>籌碼</th></tr>' % close_badge(t.get("date", ""), ctx.now))
+    table = lambda title, sub, items: ('<h2>%s</h2><p class="sub">%s</p><div class="card tbl"><table>%s%s</table></div>' % (title, sub, head, etf_rows(items))) if items else ""
+    tables = (table("🔺 溢價排行 Top 15", "市價高於淨值最多（單日成交值 ≥ 1,000 萬元的 ETF）", t.get("top_premium", []))
+              + table("🔻 折價排行 Top 15", "市價低於淨值最多（單日成交值 ≥ 1,000 萬元的 ETF）", t.get("top_discount", []))
+              + table("🔥 成交值最大 Top 20", "當日最熱門的 ETF 與其折溢價", t.get("top_value", [])))
+    if not tables:
+        tables = '<p class="mini">今日 ETF 資料暫時無法取得，請先到證交所 ETF 淨值揭露專區查詢。</p>'
+    body = """<h1>ETF 折溢價排行</h1><p class="sub">%s 資料日期 %s｜共 %s 檔上市櫃 ETF，依「收盤價 ÷ 當日淨值 − 1」計算收盤折溢價，每日自動更新%s</p>
+<p class="note">此為依公開數據計算的排行，<b>不是買賣建議</b>。收盤折溢價使用投信公布的當日淨值，與盤中「預估」折溢價可能不同；盤中請以證交所即時資料為準。</p>
+%s
+<p class="mini">點 ETF 名稱或「📈 K 線」開啟 Yahoo 股市技術分析頁；「🏦 法人」為三大法人逐日買賣超，「🐳 主力」為買賣超前 15 名券商。配息欄位來自證交所、櫃買中心「除權除息預告表」，本站自 2026/12 起逐日累積，「已收錄配息殖利率」＝已收錄配息合計 ÷ 收盤價，累積滿一年即為近 12 個月殖利率。</p>
+<p class="mini">資料來源：中華民國證券投資信託暨顧問商業同業公會「基金淨值」（政府資料開放平臺，政府資料開放授權條款第 1 版）、臺灣證券交易所與證券櫃檯買賣中心 OpenAPI（收盤行情、除權除息預告、定期定額交易戶數）。</p>
+<div class="card"><h3>📊 盤中即時折溢價（證交所官方）</h3><p>證交所「基本市況報導網站」ETF 專區有每檔 ETF 的盤中即時預估淨值與預估折溢價；預估折溢價超過 3%% 會以紅底標示。</p>
 <a class="btn" href="%s" target="_blank" rel="noopener">前往證交所 ETF 淨值揭露專區 →</a></div>
 <h2>什麼是折溢價？</h2><div class="card"><article>
 <p><b>折溢價 =（市價 − 淨值）÷ 淨值。</b>市價是你在交易所買賣的價格，淨值是 ETF 實際持有資產的價值。</p>
 <ul><li><b>溢價</b>：市價高於淨值，等於花比較多錢買到同樣的資產。等價格回到淨值附近時，可能產生額外損失。</li>
 <li><b>折價</b>：市價低於淨值，常見於市場恐慌或流動性較差的 ETF。</li>
-<li>多數時候折溢價很小，因為發行商有申購、買回機制拉近價差；新上市、熱門題材或連結海外市場的 ETF 較容易出現大幅溢價。</li></ul>
-<p>各 ETF 發行投信的官網也會公布盤中預估淨值，可以兩邊對照。</p></article></div>
-<p class="note">本頁為一般說明，不構成投資建議。</p>""" % e(ETF_MIS)
-    # 國外 ETF：維基百科條目太少、也沒有可免費商用的折溢價資料，改導向財經頁的國外熱門股關注度
+<li>一般來說 ±1%% 以內算正常；新上市、熱門題材、槓桿型或連結海外市場的 ETF 較容易出現大幅溢價。</li></ul></article></div>%s""" % (
+        close_badge(t.get("date", ""), ctx.now), e(t.get("date", "-")), t.get("universe", "-"),
+        ("，本站更新於 " + e(t["updated"])) if t.get("updated") else "", tables, e(ETF_MIS), ad_slot(ctx) + CLOSE_BADGE_JS)
     body += ('<h2>🌍 國外 ETF</h2><p class="mini">國外 ETF 目前沒有可免費商用的成交與折溢價資料，'
              '想看國外熱門標的請到 <a href="stocks.html">財經頁的「國內外熱門股關注度」</a>。</p>')
-    return page(ctx, "etf.html", "ETF 折溢價排行｜台股 ETF 淨值與市價查詢", body, "ETF 折溢價說明與證交所即時查詢連結", aff_box(ctx, "etf", 3))
-
+    return page(ctx, "etf.html", "ETF 折溢價排行｜台股 ETF 淨值・配息・法人籌碼", body,
+                "每日台股 ETF 收盤折溢價排行：溢價、折價、成交值排行，附淨值、配息、定期定額戶數與三大法人、主力籌碼連結", aff_box(ctx, "etf", 3))
 
 def fx_page(ctx, d):
     f = d.get("fx") or {}

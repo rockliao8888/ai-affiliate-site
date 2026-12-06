@@ -9,6 +9,15 @@ y = F.fetch_youtube(); show("youtube", {k: len(v or []) for k, v in y.items()}, 
 l = F.fetch_lifestyle_videos(); show("lifestyle", {k: len(v or []) for k, v in l.items()} if l else None)
 if l: show("food_world", [x["name"][:30] for x in l.get("food_world", [])[:3]])
 t = F.fetch_wiki_trends(); show("hot_world", [(x["q"], x["views"]) for x in (t or {}).get("hot_world", [])[:5]])
+import util, json
+_c = util.config
+def cfg(name):
+    c = _c(name)
+    if name == "rankings.json":
+        c = dict(c, lists=[x for x in c["lists"] if x["key"].split("_")[0] in ("hokkien", "bucket", "stock", "etf")])
+    return c
+util.config = cfg
+util.load_json = lambda p: None
 r = F.fetch_rankings()
 for x in r["lists"]:
     if x["key"].split("_")[0] in ("hokkien", "bucket", "stock", "etf"):

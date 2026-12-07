@@ -1,6 +1,15 @@
 {
  "_說明": "url 換成你在各聯盟平台（通路王、聯盟網、博客來 AP、momo、Amazon Associates、券商推薦開戶）取得的追蹤連結。tags 用來自動配對頁面主題；pages 指定會在哪些頁面的推薦欄出現。img（選填）是商品圖片：填聯盟平台提供的圖片網址（https://…），或把圖片放到 articles/images/ 後只填檔名（例如 kobo.jpg）；請只用平台授權的推廣素材或自己拍的照片。",
  "products": [
+  {
+   "id": "pchome-travel",
+   "name": "PChome 旅遊｜訂飯店、買景點票券",
+   "desc": "國內飯店、民宿與遊樂園票券線上訂。連到 PChome 旅遊首頁（通路王推廣連結），價格與房況以 PChome 旅遊頁面為準。",
+   "url": "https://buyforfun.biz/3aqGY",
+   "tags": ["travel"],
+   "pages": ["popular", "deals", "home", "support"],
+   "cta": "到 PChome 旅遊訂房"
+  },
   {"id": "broker-account", "name": "線上券商開戶（手續費優惠）", "desc": "定期定額 ETF 低至 1 元起，開戶享手續費折扣。", "url": "https://example.com/your-broker-referral", "tags": ["finance", "etf", "stock"], "pages": ["stocks", "etf", "fx", "home"], "cta": "免費開戶"},
   {"id": "us-broker", "name": "海外券商（投資美股 ETF）", "desc": "零佣金交易美股與美國 ETF。", "url": "https://example.com/your-us-broker-referral", "tags": ["finance", "etf", "fx"], "pages": ["etf", "fx"], "cta": "了解更多"},
   {"id": "cashback-card", "name": "高回饋信用卡", "desc": "國內外消費現金回饋，綁定行動支付再加碼。", "url": "https://example.com/your-card-referral", "tags": ["finance", "life"], "pages": ["home", "fx", "blog"], "cta": "立即申辦"},

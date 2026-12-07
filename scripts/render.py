@@ -838,9 +838,9 @@ OGDL = ('資料來源：交通部觀光署「歷年國內主要觀光遊憩據�
         '<a href="https://data.gov.tw/license" target="_blank" rel="noopener">政府資料開放授權條款－第 1 版</a>使用。')
 
 
-def _yt_card(title, sub, items, empty):
-    return ('<div class="card"><h3>%s</h3><p class="mini">%s</p>%s</div>'
-            % (title, sub, _top_list(items, lambda x: "%s · %s" % (x.get("artist") or "", _views(x.get("views"))))
+def _yt_card(title, sub, items, empty, cid=""):
+    return ('<div class="card"%s><h3>%s</h3><p class="mini">%s</p>%s</div>'
+            % (' id="%s"' % cid if cid else "", title, sub, _top_list(items, lambda x: "%s · %s" % (x.get("artist") or "", _views(x.get("views"))))
                if items else '<p class="mini">%s</p>' % empty))
 
 
@@ -881,14 +881,14 @@ def popular_page(ctx, d):
             '<p class="note">影片排行來自 YouTube 公開資料（美食、旅遊為近 7 天台灣觀看次數最多的影片，運動為 YouTube 台灣運動類發燒影片），'
             '僅列標題並連結至 YouTube 觀看。目前沒有可合法商用的餐廳人氣資料，因此美食只提供影片排行。</p>'
             % ("".join(note_stale(d, k) for k in ("spots", "lifestyle")), events_html(d.get("events")), e(str(sp.get("year") or "")), spot_html, OGDL,
-               _yt_card("🍜 美食熱門影片", "近 7 天台灣觀看次數最多", lf.get("food", []), no_key),
-               _yt_card("⚽ 運動熱門影片", "YouTube 台灣運動類發燒影片", lf.get("sports", []), no_key),
-               _yt_card("🧳 旅遊熱門影片", "近 7 天台灣觀看次數最多", lf.get("travel", []), no_key),
+               _yt_card("🍜 美食熱門影片", "近 7 天台灣觀看次數最多", lf.get("food", []), no_key, "yt_food"),
+               _yt_card("⚽ 運動熱門影片", "YouTube 台灣運動類發燒影片", lf.get("sports", []), no_key, "yt_sports"),
+               _yt_card("🧳 旅遊熱門影片", "近 7 天台灣觀看次數最多", lf.get("travel", []), no_key, "yt_travel"),
                "<h2>🌍 國外熱門排行</h2>" + pv_pair(ctx, d, "mustsee").replace('<div class="grid">', '<div class="grid" id="travel_world">', 1)
                + '<div class="grid">%s%s%s</div>' % (
-                   _yt_card("🍔 國外美食熱門影片", "近 7 天美國觀看次數最多", lf.get("food_world", []), no_key),
-                   _yt_card("🏈 國外運動熱門影片", "YouTube 美國運動類發燒影片", lf.get("sports_world", []), no_key),
-                   _yt_card("🗽 國外旅遊熱門影片", "近 7 天美國觀看次數最多", lf.get("travel_world", []), no_key))
+                   _yt_card("🍔 國外美食熱門影片", "近 7 天美國觀看次數最多", lf.get("food_world", []), no_key, "yt_food_world"),
+                   _yt_card("🏈 國外運動熱門影片", "YouTube 美國運動類發燒影片", lf.get("sports_world", []), no_key, "yt_sports_world"),
+                   _yt_card("🗽 國外旅遊熱門影片", "近 7 天美國觀看次數最多", lf.get("travel_world", []), no_key, "yt_travel_world"))
                + ad_slot(ctx)))
     return page(ctx, "popular.html", "美食・運動・旅遊熱門影片與景點排行", body,
                 "台灣最熱門景點遊客人次排行，以及美食、運動、旅遊熱門影片", aff_box(ctx, "home", 2))
@@ -1077,7 +1077,7 @@ HOME_CSS = """
 .hero{max-width:1120px;margin:0 auto;padding:12px 16px 0}.hero .car{min-height:0;aspect-ratio:16/9;max-width:900px;margin:0 auto;overflow:hidden}@media(max-width:620px){.hero{padding:0}.hero .car{border-radius:0;border:0;max-width:none;aspect-ratio:auto;min-height:64vw}.hero .ov h2{font-size:19px}.hero .ov{padding:14px;padding-top:46px}.hero .car .nav{display:none}}.car{position:relative;min-height:380px}.slide{position:absolute;inset:0;opacity:0;transition:opacity .6s}.slide.on{opacity:1;z-index:1}
 .car .nav{position:absolute;top:50%;z-index:2;border:0;background:rgba(0,0,0,.45);color:#fff;width:34px;height:48px;cursor:pointer;font-size:18px}
 .car .prev{left:0;border-radius:0 8px 8px 0}.car .next{right:0;border-radius:8px 0 0 8px}
-.cgrp{position:absolute;top:10px;left:10px;right:10px;z-index:2;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}.cgrp::-webkit-scrollbar{display:none}.cgrp b{flex:none;font-size:12px;font-weight:500;padding:3px 10px;border-radius:999px;background:rgba(0,0,0,.45);color:#fff;cursor:pointer;white-space:nowrap}.cgrp b.on{background:#fff;color:#111}.ccnt{position:absolute;bottom:12px;right:16px;z-index:2;font-size:12px;color:#fff;background:rgba(0,0,0,.45);padding:2px 9px;border-radius:999px}.car .ov{padding-top:52px}.car .rk{font-size:13px;opacity:.9}.car .cta{align-self:flex-start;margin-top:8px;font-size:13px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.5);padding:3px 10px;border-radius:999px}
+.cgrp{position:absolute;top:10px;left:10px;right:10px;z-index:2;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}.cgrp::-webkit-scrollbar{display:none}.cgrp b{flex:none;font-size:12px;font-weight:500;padding:3px 10px;border-radius:999px;background:rgba(0,0,0,.45);color:#fff;cursor:pointer;white-space:nowrap}.cgrp b.on{background:#fff;color:#111}.ccnt{position:absolute;bottom:12px;right:16px;z-index:2;font-size:12px;color:#fff;background:rgba(0,0,0,.45);padding:2px 9px;border-radius:999px}.car .ov{padding-top:52px}.car .rk{font-size:13px;opacity:.9}.car .hit{position:absolute;inset:0;z-index:0}.car .ov{pointer-events:none}.car .ov a{pointer-events:auto;text-decoration:none}.car .cbtn{display:flex;gap:8px;flex-wrap:wrap}.car .cta.alt{background:rgba(0,0,0,.35)}.cgrp a,.cgrp b.lbl{flex:none;font-size:12px;padding:3px 10px;border-radius:999px;background:rgba(0,0,0,.45);color:#fff;text-decoration:none;white-space:nowrap}.cgrp b.lbl{background:rgba(255,255,255,.9);color:#111;font-weight:600;cursor:default}.cgrp a.on{background:#fff;color:#111}.car .cta{margin-top:8px;font-size:13px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.5);padding:3px 10px;border-radius:999px}
 .lst{list-style:none;margin:0;padding:0}.lst li{padding:7px 0;border-bottom:1px solid var(--line);font-size:14px;line-height:1.5}
 .lst li:last-child{border:0}.lst small{color:var(--mute);display:block;font-size:12px}
 .thumbs li{display:flex;gap:10px;align-items:center}.thumbs img{width:44px;height:44px;border-radius:8px;object-fit:cover;flex:none}
@@ -1088,14 +1088,16 @@ HOME_CSS = """
 """
 
 WX_JS = """
-(function(){var c=document.querySelector(".car");if(!c)return;var s=c.querySelectorAll(".slide"),g=c.querySelectorAll(".cgrp b"),n=c.querySelector(".ccnt"),i=0,t,hold=false;if(!s.length)return;
+(function(){var c=document.querySelector(".car");if(!c)return;var s0=[].slice.call(c.querySelectorAll(".slide")),cg=c.querySelector(".cgrp");
+for(var q=s0.length-1;q>0;q--){var r=Math.floor(Math.random()*(q+1)),tmp=s0[q];s0[q]=s0[r];s0[r]=tmp}
+s0.forEach(function(x){x.classList.remove("on");c.insertBefore(x,cg)});
+var s=c.querySelectorAll(".slide"),g=c.querySelectorAll(".cgrp a"),n=c.querySelector(".ccnt"),i=0,t,hold=false;if(!s.length)return;
 function img(k){s[(k+s.length)%s.length].querySelectorAll("img[data-src]").forEach(function(m){m.src=m.getAttribute("data-src");m.removeAttribute("data-src")})}
 function go(k){s[i].classList.remove("on");i=(k+s.length)%s.length;var x=s[i];x.classList.add("on");img(i);img(i+1);
-var gi=+x.getAttribute("data-g");g.forEach(function(b,j){b.classList.toggle("on",j===gi)});var a=g[gi];if(a&&a.scrollIntoView&&c.getBoundingClientRect().top<innerHeight)a.parentNode.scrollLeft=a.offsetLeft-20;
-if(n)n.textContent=x.getAttribute("data-n")||""}
+var gi=+x.getAttribute("data-g");g.forEach(function(b,j){b.classList.toggle("on",j===gi)});var a=g[gi];if(a){var p=a.parentNode;if(a.offsetLeft<p.scrollLeft+90||a.offsetLeft+a.offsetWidth>p.scrollLeft+p.clientWidth)p.scrollLeft=a.offsetLeft-90}
+if(n)n.textContent="隨機精選 "+(i+1)+" / "+s.length}
 function auto(){clearInterval(t);t=setInterval(function(){if(!hold&&!document.hidden)go(i+1)},5000)}
 c.querySelector(".prev").onclick=function(e){e.preventDefault();go(i-1);auto()};c.querySelector(".next").onclick=function(e){e.preventDefault();go(i+1);auto()};
-g.forEach(function(b,j){b.onclick=function(){for(var k=0;k<s.length;k++)if(+s[k].getAttribute("data-g")===j){go(k);break}auto()}});
 var sx=null;c.addEventListener("touchstart",function(e){sx=e.touches[0].clientX},{passive:true});c.addEventListener("touchend",function(e){if(sx===null)return;var dx=e.changedTouches[0].clientX-sx;sx=null;if(Math.abs(dx)>40){go(i+(dx<0?1:-1));auto()}});
 c.addEventListener("mouseenter",function(){hold=true});c.addEventListener("mouseleave",function(){hold=false});go(0);auto()})();
 """
@@ -1181,43 +1183,61 @@ def home_page(ctx, d, brief, posts):
         v = x.get("views") or 0
         return ("觀看 %s 萬次" % "{:,.0f}".format(v / 10000)) if v >= 10000 else ("觀看 {:,} 次".format(v) if v else "")
 
-    groups = [  # (分類名稱, 項目, 連結, 圖片, 副標, 按鈕文字)
-        ("YouTube 發燒影片", yt.get("videos", []), lambda x: x["url"], lambda x: ytimg(x.get("img")),
-         lambda x: " · ".join(y for y in (x.get("artist"), views(x)) if y), "在 YouTube 觀看"),
-        ("熱門音樂影片", yt.get("music", []), lambda x: x["url"], lambda x: ytimg(x.get("img")),
-         lambda x: " · ".join(y for y in (x.get("artist"), views(x)) if y), "在 YouTube 觀看"),
-        ("美食影片", ls.get("food", []), lambda x: x["url"], lambda x: ytimg(x.get("img")),
-         lambda x: " · ".join(y for y in (x.get("artist"), views(x)) if y), "在 YouTube 觀看"),
-        ("運動影片", ls.get("sports", []), lambda x: x["url"], lambda x: ytimg(x.get("img")),
-         lambda x: " · ".join(y for y in (x.get("artist"), views(x)) if y), "在 YouTube 觀看"),
-        ("旅遊影片", ls.get("travel", []), lambda x: x["url"], lambda x: ytimg(x.get("img")),
-         lambda x: " · ".join(y for y in (x.get("artist"), views(x)) if y), "在 YouTube 觀看"),
-        ("熱門電影", mv.get("items", []), lambda x: ctx.apple(tv_movie_url(x["url"])),
-         lambda x: re.sub(r"/\d+x\d+bb\.", "/800x1200bb.", x.get("img", "")),
-         lambda x: (x.get("genre") or "") + " · 付費租借／購買", "Apple TV 租借／購買"),
-        ("華語熱歌", m.get("zh", []), lambda x: ctx.apple(x["url"]), lambda x: re.sub(r"/\d+x\d+bb\.", "/800x800bb.", x.get("img") or ""),
-         lambda x: x.get("artist") or "", "Apple Music 收聽"),
-        ("Netflix 追劇", dr.get("items", []), lambda x: x["url"], lambda x: "",
-         lambda x: "%s · 上榜第 %s 週" % (x.get("season") or "", x.get("weeks") or 1), "搜尋這部劇"),
+    # 每個排行頁的 YouTube 影片放進同一個池子，挑百萬觀看以上的影片，每次開頁面隨機播放；
+    # 上方分類鈕直接連到各排行榜，引導讀者逛不同榜單。
+    srcs = [  # (分類鈕, 榜單名稱, 項目, 排行頁連結)
+        ("台灣發燒", "YouTube 台灣發燒影片", yt.get("videos", []), "top10.html#yt"),
+        ("熱門音樂", "YouTube 台灣熱門音樂", yt.get("music", []), "top10.html#ytm"),
+        ("短片", "國內熱門短片", ls.get("shorts_tw", []), "top10.html#shorts_tw"),
+        ("美食", "台灣美食熱門影片", ls.get("food", []), "popular.html#yt_food"),
+        ("運動", "台灣運動熱門影片", ls.get("sports", []), "popular.html#yt_sports"),
+        ("旅遊", "台灣旅遊熱門影片", ls.get("travel", []), "popular.html#yt_travel"),
+        ("英文學習", "英文學習影片排行", ls.get("english", []), "top10.html#english"),
+        ("國外發燒", "YouTube 美國發燒影片", yt.get("videos_world", []), "top10.html#yt_world"),
+        ("國外音樂", "YouTube 美國熱門音樂", yt.get("music_world", []), "top10.html#ytm_world"),
+        ("國外短片", "國外熱門短片", ls.get("shorts_world", []), "top10.html#shorts_world"),
+        ("國外美食", "國外美食熱門影片", ls.get("food_world", []), "popular.html#yt_food_world"),
+        ("國外運動", "國外運動熱門影片", ls.get("sports_world", []), "popular.html#yt_sports_world"),
+        ("國外旅遊", "國外旅遊熱門影片", ls.get("travel_world", []), "popular.html#yt_travel_world"),
     ]
-    slides, gnames, grads = [], [], ["g1", "g3", "g2", "g5", "g4"]
-    for name, items, link, pic, sub, cta in groups:
-        items = [x for x in items if x.get("name") and x.get("url")][:10]
-        if not items:
-            continue
-        gi = len(gnames)
-        gnames.append(name)
+    grads = ["g1", "g3", "g2", "g5", "g4"]
+    seen, pool = {}, []
+    for gi, (chip, label, items, href) in enumerate(srcs):
         for x in items:
-            yt_ = "ytimg.com" in (x.get("img") or "")
-            slides.append(_slide(grads[x["rank"] % len(grads)], link(x) or "#", name, x["name"], sub(x), pic(x) or None, True,
-                                 gi, "%s %d / %d" % (name, x["rank"], len(items)), cta, lazy=bool(slides), rk="第 %d 名" % x["rank"],
-                                 fb=ytfb(x.get("img")) if yt_ else "", fit=bool(pic(x)) and not yt_))
+            if not (x.get("name") and x.get("url") and "ytimg.com" in (x.get("img") or "")):
+                continue
+            k = x["url"]
+            if k in seen and (seen[k][0].get("views") or 0) >= (x.get("views") or 0):
+                continue  # 同一支影片出現在多個榜單，只放一次
+            seen[k] = (x, gi, label, href)
+    allv = sorted(seen.values(), key=lambda z: -(z[0].get("views") or 0))
+    pool = []
+    for gi in range(len(srcs)):  # 每個榜單最多取 4 支百萬觀看影片，讓各榜單都有機會出現
+        pool += [z for z in allv if z[1] == gi and (z[0].get("views") or 0) >= 1000000][:4]
+    if len(pool) < 12:  # 百萬觀看影片太少時，用觀看次數最高的補足
+        pool += [z for z in allv if z not in pool][:12 - len(pool)]
+    used = sorted({z[1] for z in pool})
+    gmap = {g: j for j, g in enumerate(used)}
+    gnames = [(srcs[g][0], srcs[g][3]) for g in used]
+    slides = []
+    for n, (x, gi, label, href) in enumerate(pool):
+        im = ytimg(x["img"])
+        fba = ' data-fb="%s" onload="%s" onerror="%s"' % (e(ytfb(x["img"])), IMG_FB, IMG_FB)
+        slides.append(
+            '<div class="slide %s" data-g="%d"><img class="bgimg" alt="" %s="%s"%s>'
+            '<a class="hit" href="%s" target="_blank" rel="noopener" aria-label="%s"></a>'
+            '<div class="ov"><a class="tag" href="%s" style="color:#fff;border-color:rgba(255,255,255,.5)">%s 第 %d 名 ›</a>'
+            '<h2>%s</h2><small>%s</small><div class="cbtn"><a class="cta" href="%s" target="_blank" rel="noopener">在 YouTube 觀看 →</a>'
+            '<a class="cta alt" href="%s">看完整榜單 →</a></div></div></div>'
+            % (grads[n % len(grads)], gmap[gi], "data-src" if n else "src", e(im), fba, e(x["url"]), e(x["name"]),
+               e(href), e(label), x["rank"], e(x["name"]), e(" · ".join(y for y in (x.get("artist"), views(x)) if y)),
+               e(x["url"]), e(href)))
     if not slides:  # 影音資料都抓不到時，退回網站內容
         slides.append(_slide("g2", "etf.html", "ETF 小提醒", "買 ETF 前先看折溢價", "市價高於淨值時買進，可能多付錢；看證交所即時查詢"))
-        gnames.append("精選")
-    carousel = ('<div class="tile span2 car">%s<div class="cgrp">%s</div><button class="nav prev" aria-label="上一則">‹</button>'
+        gnames.append(("精選", "etf.html"))
+    carousel = ('<div class="tile span2 car" data-total="%d">%s<div class="cgrp"><b class="lbl">🎲 百萬觀看</b>%s</div><button class="nav prev" aria-label="上一則">‹</button>'
                 '<button class="nav next" aria-label="下一則">›</button><div class="ccnt"></div></div>'
-                % ("".join(slides), "".join("<b>%s</b>" % e(n) for n in gnames)))
+                % (len(slides), "".join(slides), "".join('<a href="%s">%s</a>' % (e(h), e(n)) for n, h in gnames)))
     carousel = carousel.replace('class="slide ', 'class="slide on ', 1)
 
     def thumbs(items, link, sub, k=5):

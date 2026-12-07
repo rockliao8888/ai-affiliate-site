@@ -34,11 +34,11 @@
   },
   {
    "rank": 5,
-   "name": "燕子",
-   "artist": "徐佳瑩",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/51/38/e9/5138e99a-5a56-3c55-4304-29fde4a47dff/4711720353227.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/%E7%87%95%E5%AD%90/6835774178?i=6835774183",
-   "genre": "華語流行樂"
+   "name": "Good Goodbye",
+   "artist": "HWASA",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7c/bd/f4/7cbdf4a9-50e6-ec52-7e54-644c80e6b86d/cover_KM0023526_1.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/good-goodbye/1843518967?i=1843518968",
+   "genre": "韓國流行樂"
   },
   {
    "rank": 6,
@@ -50,14 +50,6 @@
   },
   {
    "rank": 7,
-   "name": "Love is Blind (feat. Jung Kook)",
-   "artist": "CODE KUNST",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5b/7d/f8/5b7df8d8-091e-748c-f992-5994f9650738/FrontCoverImage_1.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/love-is-blind-feat-jung-kook/6841269747?i=6841269754",
-   "genre": "韓國流行樂"
-  },
-  {
-   "rank": 8,
    "name": "不該 (with 張惠妹)",
    "artist": "周杰倫",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/58/28/f4/5828f491-62ab-61b6-25b4-23838e4f1dcf/dj.sxbqzong.jpg/200x200bb.jpg",
@@ -65,12 +57,20 @@
    "genre": "華語流行樂"
   },
   {
-   "rank": 9,
-   "name": "Good Goodbye",
-   "artist": "HWASA",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7c/bd/f4/7cbdf4a9-50e6-ec52-7e54-644c80e6b86d/cover_KM0023526_1.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/good-goodbye/1843518967?i=1843518968",
+   "rank": 8,
+   "name": "BAD",
+   "artist": "ATEEZ",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/15/5e/a0/155ea070-3f0d-84ae-7883-128ecd9ed5bf/196874257944.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/bad/6770401924?i=6770401926",
    "genre": "韓國流行樂"
+  },
+  {
+   "rank": 9,
+   "name": "燕子",
+   "artist": "徐佳瑩",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/51/38/e9/5138e99a-5a56-3c55-4304-29fde4a47dff/4711720353227.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/%E7%87%95%E5%AD%90/6835774178?i=6835774183",
+   "genre": "華語流行樂"
   },
   {
    "rank": 10,
@@ -98,19 +98,19 @@
   },
   {
    "rank": 13,
+   "name": "Love is Blind (feat. Jung Kook)",
+   "artist": "CODE KUNST",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5b/7d/f8/5b7df8d8-091e-748c-f992-5994f9650738/FrontCoverImage_1.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/love-is-blind-feat-jung-kook/6841269747?i=6841269754",
+   "genre": "韓國流行樂"
+  },
+  {
+   "rank": 14,
    "name": "晴天",
    "artist": "周杰倫",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/45/8a/e4/458ae484-dc8b-5683-ce04-8d2948346462/JAY.jpg/100x109bb.jpg",
    "url": "https://music.apple.com/tw/album/%E6%99%B4%E5%A4%A9/535824731?i=535824738",
    "genre": "華語流行樂"
-  },
-  {
-   "rank": 14,
-   "name": "BAD",
-   "artist": "ATEEZ",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/15/5e/a0/155ea070-3f0d-84ae-7883-128ecd9ed5bf/196874257944.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/bad/6770401924?i=6770401926",
-   "genre": "韓國流行樂"
   },
   {
    "rank": 15,
@@ -138,14 +138,6 @@
   },
   {
    "rank": 18,
-   "name": "百年好合",
-   "artist": "徐佳瑩",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/51/38/e9/5138e99a-5a56-3c55-4304-29fde4a47dff/4711720353227.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/%E7%99%BE%E5%B9%B4%E5%A5%BD%E5%90%88/6835774178?i=6835774366",
-   "genre": "華語流行樂"
-  },
-  {
-   "rank": 19,
    "name": "海嶼你",
    "artist": "馬也_Crabbit & Cole先生",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/45/7d/82/457d82fa-8193-6c46-f01f-28d7adf4cd48/150006421.jpg/200x200bb.jpg",
@@ -153,15 +145,15 @@
    "genre": "華語流行樂"
   },
   {
-   "rank": 20,
-   "name": "我不難過",
-   "artist": "孫燕姿",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/24/fc/1d/24fc1d3e-b37f-968f-3d21-880edc8f8d79/mzi.ybwydvjn.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/%E6%88%91%E4%B8%8D%E9%9B%A3%E9%81%8E/255920420?i=255921025",
+   "rank": 19,
+   "name": "百年好合",
+   "artist": "徐佳瑩",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/51/38/e9/5138e99a-5a56-3c55-4304-29fde4a47dff/4711720353227.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/%E7%99%BE%E5%B9%B4%E5%A5%BD%E5%90%88/6835774178?i=6835774366",
    "genre": "華語流行樂"
   },
   {
-   "rank": 21,
+   "rank": 20,
    "name": "給我一首歌的時間",
    "artist": "周杰倫",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/1b/63/9e/1b639e5b-f8ca-a6e1-8612-6396bc9ff0eb/4711448407424.jpg/100x134bb.jpg",
@@ -169,23 +161,7 @@
    "genre": "華語流行樂"
   },
   {
-   "rank": 22,
-   "name": "如果雨之後",
-   "artist": "周興哲",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e9/7f/5c/e97f5cd3-b170-62d8-5695-57054dcafe54/886446853208.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/%E5%A6%82%E6%9E%9C%E9%9B%A8%E4%B9%8B%E5%BE%8C/1321295182?i=1321295662",
-   "genre": "華語流行樂"
-  },
-  {
-   "rank": 23,
-   "name": "K21 Cypher: 饒舌歌",
-   "artist": "蛋堡, 國蛋, Miss Ko 葛仲珊, 李英宏, Leo王, 春艷, 李權哲, PUZZLEMAN, DJ MR. GIN, 陳嫺靜, 趙翊帆 & 方品融",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7f/a4/8b/7fa48b7f-a005-cb60-ef39-0b40c24db3b1/4712862000918.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/k21-cypher-%E9%A5%92%E8%88%8C%E6%AD%8C/6839103264?i=6839103265",
-   "genre": "音樂"
-  },
-  {
-   "rank": 24,
+   "rank": 21,
    "name": "Golden",
    "artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI & KPop Demon Hunters Cast",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e1/15/42/e1154273-8ecd-5702-e6e6-597f28001681/25UMGIM82363.rgb.jpg/200x200bb.jpg",
@@ -193,12 +169,36 @@
    "genre": "韓國流行樂"
   },
   {
-   "rank": 25,
+   "rank": 22,
+   "name": "我不難過",
+   "artist": "孫燕姿",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/24/fc/1d/24fc1d3e-b37f-968f-3d21-880edc8f8d79/mzi.ybwydvjn.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/%E6%88%91%E4%B8%8D%E9%9B%A3%E9%81%8E/255920420?i=255921025",
+   "genre": "華語流行樂"
+  },
+  {
+   "rank": 23,
+   "name": "如果雨之後",
+   "artist": "周興哲",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e9/7f/5c/e97f5cd3-b170-62d8-5695-57054dcafe54/886446853208.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/%E5%A6%82%E6%9E%9C%E9%9B%A8%E4%B9%8B%E5%BE%8C/1321295182?i=1321295662",
+   "genre": "華語流行樂"
+  },
+  {
+   "rank": 24,
    "name": "告白氣球",
    "artist": "周杰倫",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/58/28/f4/5828f491-62ab-61b6-25b4-23838e4f1dcf/dj.sxbqzong.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/tw/album/%E5%91%8A%E7%99%BD%E6%B0%A3%E7%90%83/1118757859?i=1118757877",
    "genre": "華語流行樂"
+  },
+  {
+   "rank": 25,
+   "name": "Beauty and a Beat (feat. Nicki Minaj)",
+   "artist": "Justin Bieber",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/73/08/1a/73081a96-0f7c-b5f8-2757-5c17fb714323/12UMGIM31899.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/beauty-and-a-beat-feat-nicki-minaj/1440650852?i=1440650961",
+   "genre": "流行樂"
   }
  ],
  "en": [
@@ -220,14 +220,6 @@
   },
   {
    "rank": 3,
-   "name": "CENTERSTAGE",
-   "artist": "Don Toliver",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/centerstage/6842594048?i=6842594051",
-   "genre": "Hip-Hop/Rap"
-  },
-  {
-   "rank": 4,
    "name": "Jingle Bell Rock",
    "artist": "Bobby Helms",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e8/18/6b/e8186bf9-5696-e721-b273-a5f173caf8c1/18UMGIM07062.rgb.jpg/200x200bb.jpg",
@@ -235,20 +227,28 @@
    "genre": "Holiday"
   },
   {
-   "rank": 5,
-   "name": "MSG (feat. SZA)",
-   "artist": "Don Toliver",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/msg-feat-sza/6842594048?i=6842594061",
-   "genre": "Hip-Hop/Rap"
-  },
-  {
-   "rank": 6,
+   "rank": 4,
    "name": "Underneath the Tree",
    "artist": "Kelly Clarkson",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d8/e3/a5/d8e3a5f3-9296-07cc-9714-26069c01fd44/886448741190.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/us/album/underneath-the-tree/1537216364?i=1537216368",
    "genre": "Holiday"
+  },
+  {
+   "rank": 5,
+   "name": "CENTERSTAGE",
+   "artist": "Don Toliver",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/centerstage/6842594048?i=6842594051",
+   "genre": "Hip-Hop/Rap"
+  },
+  {
+   "rank": 6,
+   "name": "MSG (feat. SZA)",
+   "artist": "Don Toliver",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/msg-feat-sza/6842594048?i=6842594061",
+   "genre": "Hip-Hop/Rap"
   },
   {
    "rank": 7,
@@ -260,14 +260,6 @@
   },
   {
    "rank": 8,
-   "name": "NEW LIFE (feat. Ye)",
-   "artist": "Don Toliver",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/new-life-feat-ye/6842594048?i=6842594056",
-   "genre": "Hip-Hop/Rap"
-  },
-  {
-   "rank": 9,
    "name": "Choosin' Texas",
    "artist": "Ella Langley",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/91/4d/e2914d0a-7f1d-f04c-fbf4-c50b38548838/196873638690.jpg/200x200bb.jpg",
@@ -275,7 +267,23 @@
    "genre": "Country"
   },
   {
+   "rank": 9,
+   "name": "NEW LIFE (feat. Ye)",
+   "artist": "Don Toliver",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/new-life-feat-ye/6842594048?i=6842594056",
+   "genre": "Hip-Hop/Rap"
+  },
+  {
    "rank": 10,
+   "name": "Sleigh Ride",
+   "artist": "The Ronettes",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2e/92/5f/2e925fa4-6a4e-a15e-7cfc-bb3f13f053e1/mzi.ermvbetx.jpg/100x99bb.jpg",
+   "url": "https://music.apple.com/us/album/sleigh-ride/336036941?i=336037282",
+   "genre": "Music"
+  },
+  {
+   "rank": 11,
    "name": "Crème Brûlée (feat. YoungBoy Never Broke Again)",
    "artist": "Don Toliver",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
@@ -283,19 +291,11 @@
    "genre": "Hip-Hop/Rap"
   },
   {
-   "rank": 11,
+   "rank": 12,
    "name": "DONCHELLA",
    "artist": "Don Toliver",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/us/album/donchella/6842594048?i=6842594063",
-   "genre": "Hip-Hop/Rap"
-  },
-  {
-   "rank": 12,
-   "name": "Are You In Love?",
-   "artist": "Don Toliver",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/are-you-in-love/6842594048?i=6842594062",
    "genre": "Hip-Hop/Rap"
   },
   {
@@ -308,46 +308,6 @@
   },
   {
    "rank": 14,
-   "name": "Sleigh Ride",
-   "artist": "The Ronettes",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2e/92/5f/2e925fa4-6a4e-a15e-7cfc-bb3f13f053e1/mzi.ermvbetx.jpg/100x99bb.jpg",
-   "url": "https://music.apple.com/us/album/sleigh-ride/336036941?i=336037282",
-   "genre": "Music"
-  },
-  {
-   "rank": 15,
-   "name": "Headache",
-   "artist": "Don Toliver",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/headache/6842594048?i=6842594064",
-   "genre": "Hip-Hop/Rap"
-  },
-  {
-   "rank": 16,
-   "name": "SURREAL (feat. SAILORR)",
-   "artist": "Don Toliver",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/surreal-feat-sailorr/6842594048?i=6842594072",
-   "genre": "Hip-Hop/Rap"
-  },
-  {
-   "rank": 17,
-   "name": "War Hero",
-   "artist": "Don Toliver",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/war-hero/6842594048?i=6842594075",
-   "genre": "Hip-Hop/Rap"
-  },
-  {
-   "rank": 18,
-   "name": "Company Pt. 4 (feat. USHER)",
-   "artist": "Don Toliver",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/company-pt-4-feat-usher/6842594048?i=6842594073",
-   "genre": "Hip-Hop/Rap"
-  },
-  {
-   "rank": 19,
    "name": "Rockin' Around the Christmas Tree (Single)",
    "artist": "Brenda Lee",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d4/ea/6b/d4ea6b89-f9ac-f476-270d-66931315bc4c/06UMGIM02727.rgb.jpg/100x99bb.jpg",
@@ -355,15 +315,15 @@
    "genre": "Holiday"
   },
   {
-   "rank": 20,
-   "name": "Party With The Boys",
+   "rank": 15,
+   "name": "Are You In Love?",
    "artist": "Don Toliver",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/party-with-the-boys/6842594048?i=6842594067",
+   "url": "https://music.apple.com/us/album/are-you-in-love/6842594048?i=6842594062",
    "genre": "Hip-Hop/Rap"
   },
   {
-   "rank": 21,
+   "rank": 16,
    "name": "Last Christmas (Single Version)",
    "artist": "Wham!",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/200x200bb.jpg",
@@ -371,15 +331,7 @@
    "genre": "Holiday"
   },
   {
-   "rank": 22,
-   "name": "Like It's Christmas",
-   "artist": "Jonas Brothers",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/27/9d/df/279ddfe1-74db-1929-b48e-8faade18e3a1/19UMGIM98457.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/like-its-christmas/1485796557?i=1485796558",
-   "genre": "Holiday"
-  },
-  {
-   "rank": 23,
+   "rank": 17,
    "name": "It's the Most Wonderful Time of the Year",
    "artist": "Andy Williams",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d9/84/16/d98416a4-d960-4602-8f2c-4f03165d434d/mzi.hohpjzfa.jpg/200x200bb.jpg",
@@ -387,7 +339,23 @@
    "genre": "Music"
   },
   {
-   "rank": 24,
+   "rank": 18,
+   "name": "Like It's Christmas",
+   "artist": "Jonas Brothers",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/27/9d/df/279ddfe1-74db-1929-b48e-8faade18e3a1/19UMGIM98457.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/like-its-christmas/1485796557?i=1485796558",
+   "genre": "Holiday"
+  },
+  {
+   "rank": 19,
+   "name": "The Christmas Song (Merry Christmas to You)",
+   "artist": "Nat \"King\" Cole",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0f/19/eb/0f19eb0e-1d72-9b00-6e3b-4a8a6fca817d/18UMGIM52342.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/the-christmas-song-merry-christmas-to-you/1435551048?i=1435551062",
+   "genre": "Holiday"
+  },
+  {
+   "rank": 20,
    "name": "Santa Tell Me",
    "artist": "Ariana Grande",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/60/c8/2b/60c82b22-cd58-cdcd-5b51-6fad7a8b7055/14UMGIM55455.rgb.jpg/200x200bb.jpg",
@@ -395,11 +363,43 @@
    "genre": "Holiday"
   },
   {
+   "rank": 21,
+   "name": "Let It Snow! Let It Snow! Let It Snow!",
+   "artist": "Dean Martin",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/87/ee/3a/87ee3ae8-dc96-e287-6f1e-2332d4ae4c1d/13UAEIM07388.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/let-it-snow-let-it-snow-let-it-snow/1440830105?i=1440830243",
+   "genre": "Music"
+  },
+  {
+   "rank": 22,
+   "name": "Headache",
+   "artist": "Don Toliver",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/headache/6842594048?i=6842594064",
+   "genre": "Hip-Hop/Rap"
+  },
+  {
+   "rank": 23,
+   "name": "It's Beginning To Look a Lot Like Christmas",
+   "artist": "Michael Bublé",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/37/2d/6e/372d6e16-7a32-91f0-1a03-0f2d9dbe389e/093624942788.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/its-beginning-to-look-a-lot-like-christmas/669854820?i=669854831",
+   "genre": "Holiday"
+  },
+  {
+   "rank": 24,
+   "name": "SURREAL (feat. SAILORR)",
+   "artist": "Don Toliver",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/surreal-feat-sailorr/6842594048?i=6842594072",
+   "genre": "Hip-Hop/Rap"
+  },
+  {
    "rank": 25,
-   "name": "Janice STFU",
-   "artist": "Drake",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/35/b9/06/35b90629-a873-14f8-4789-ffc324960038/26UMGIM63614.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/janice-stfu/6769568449?i=6769568596",
+   "name": "Company Pt. 4 (feat. USHER)",
+   "artist": "Don Toliver",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/company-pt-4-feat-usher/6842594048?i=6842594073",
    "genre": "Hip-Hop/Rap"
   }
  ]

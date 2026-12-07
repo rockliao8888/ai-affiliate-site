@@ -1071,10 +1071,10 @@ HOME_CSS = """
 .tile .pad{padding:14px}.tile h3{margin:0 0 10px;font-size:16px}
 .ov{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;padding:18px;color:#fff;background:linear-gradient(transparent 30%,rgba(0,0,0,.82))}
 .ov a,.ov h2{color:#fff}.ov .tag{align-self:flex-start}.ov h2{font-size:24px;margin:6px 0;line-height:1.35}.ov small{opacity:.85}
-.bgimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.bgimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.bgimg.blur{filter:blur(28px) brightness(.55);transform:scale(1.15)}.fgimg{position:absolute;top:0;bottom:0;right:6%;height:100%;width:auto;max-width:60%;object-fit:contain}
 .g1{background:linear-gradient(135deg,#0f766e,#164e63)}.g2{background:linear-gradient(135deg,#7c2d12,#be123c)}
 .g3{background:linear-gradient(135deg,#312e81,#6d28d9)}.g4{background:linear-gradient(135deg,#854d0e,#ca8a04)}.g5{background:linear-gradient(135deg,#1e3a8a,#0284c7)}
-.hero{max-width:1120px;margin:0 auto;padding:12px 16px 0}.hero .car{min-height:clamp(240px,52vw,420px)}@media(max-width:620px){.hero{padding:0}.hero .car{border-radius:0;border:0;min-height:62vw}.hero .ov h2{font-size:19px}.hero .ov{padding:14px;padding-top:46px}.hero .car .nav{display:none}}.car{position:relative;min-height:380px}.slide{position:absolute;inset:0;opacity:0;transition:opacity .6s}.slide.on{opacity:1;z-index:1}
+.hero{max-width:1120px;margin:0 auto;padding:12px 16px 0}.hero .car{min-height:0;aspect-ratio:16/9;max-width:900px;margin:0 auto;overflow:hidden}@media(max-width:620px){.hero{padding:0}.hero .car{border-radius:0;border:0;max-width:none;aspect-ratio:auto;min-height:64vw}.hero .ov h2{font-size:19px}.hero .ov{padding:14px;padding-top:46px}.hero .car .nav{display:none}}.car{position:relative;min-height:380px}.slide{position:absolute;inset:0;opacity:0;transition:opacity .6s}.slide.on{opacity:1;z-index:1}
 .car .nav{position:absolute;top:50%;z-index:2;border:0;background:rgba(0,0,0,.45);color:#fff;width:34px;height:48px;cursor:pointer;font-size:18px}
 .car .prev{left:0;border-radius:0 8px 8px 0}.car .next{right:0;border-radius:8px 0 0 8px}
 .cgrp{position:absolute;top:10px;left:10px;right:10px;z-index:2;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}.cgrp::-webkit-scrollbar{display:none}.cgrp b{flex:none;font-size:12px;font-weight:500;padding:3px 10px;border-radius:999px;background:rgba(0,0,0,.45);color:#fff;cursor:pointer;white-space:nowrap}.cgrp b.on{background:#fff;color:#111}.ccnt{position:absolute;bottom:12px;right:16px;z-index:2;font-size:12px;color:#fff;background:rgba(0,0,0,.45);padding:2px 9px;border-radius:999px}.car .ov{padding-top:52px}.car .rk{font-size:13px;opacity:.9}.car .cta{align-self:flex-start;margin-top:8px;font-size:13px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.5);padding:3px 10px;border-radius:999px}
@@ -1089,7 +1089,7 @@ HOME_CSS = """
 
 WX_JS = """
 (function(){var c=document.querySelector(".car");if(!c)return;var s=c.querySelectorAll(".slide"),g=c.querySelectorAll(".cgrp b"),n=c.querySelector(".ccnt"),i=0,t,hold=false;if(!s.length)return;
-function img(k){var m=s[(k+s.length)%s.length].querySelector("img[data-src]");if(m){m.src=m.getAttribute("data-src");m.removeAttribute("data-src")}}
+function img(k){s[(k+s.length)%s.length].querySelectorAll("img[data-src]").forEach(function(m){m.src=m.getAttribute("data-src");m.removeAttribute("data-src")})}
 function go(k){s[i].classList.remove("on");i=(k+s.length)%s.length;var x=s[i];x.classList.add("on");img(i);img(i+1);
 var gi=+x.getAttribute("data-g");g.forEach(function(b,j){b.classList.toggle("on",j===gi)});var a=g[gi];if(a&&a.scrollIntoView&&c.getBoundingClientRect().top<innerHeight)a.parentNode.scrollLeft=a.offsetLeft-20;
 if(n)n.textContent=x.getAttribute("data-n")||""}
@@ -1112,9 +1112,20 @@ def _shortcuts(ctx):
     return '<div class="shortcuts">%s</div>' % "".join(out)
 
 
-def _slide(cls, href, tag, title, sub, img=None, ext=False, grp=0, num="", cta="", lazy=False, rk=""):
+IMG_FB = ("var i=this,f=i.dataset.fb;if(f&&(event.type=='error'||i.naturalWidth<=120)){var a=f.split('|');"
+          "i.src=a.shift();i.dataset.fb=a.join('|')}")  # maxres 不存在時 YouTube 回 120x90 灰圖 → 改用下一個
+
+
+def _slide(cls, href, tag, title, sub, img=None, ext=False, grp=0, num="", cta="", lazy=False, rk="", fb="", fit=False):
     tgt = ' target="_blank" rel="noopener"' if ext else ""
-    bg = ('<img class="bgimg" alt="" %s="%s">' % ("data-src" if lazy else "src", e(img))) if img else ""
+    src = "data-src" if lazy else "src"
+    if img and fit:  # 直式海報／方形封面：模糊底圖填滿，前景完整顯示不裁切、不放大過頭
+        bg = ('<img class="bgimg blur" alt="" %s="%s"><img class="fgimg" alt="" %s="%s">' % (src, e(img), src, e(img)))
+    elif img:
+        fba = (' data-fb="%s" onload="%s" onerror="%s"' % (e(fb), IMG_FB, IMG_FB)) if fb else ""
+        bg = '<img class="bgimg" alt="" %s="%s"%s>' % (src, e(img), fba)
+    else:
+        bg = ""
     return ('<a class="slide %s" data-g="%d" data-n="%s" href="%s"%s>%s<div class="ov"><span class="tag" style="color:#fff;border-color:rgba(255,255,255,.5)">%s</span>'
             '%s<h2>%s</h2><small>%s</small>%s</div></a>'
             % (cls, grp, e(num), e(href), tgt, bg, e(tag), ('<span class="rk">%s</span>' % e(rk)) if rk else "", e(title), e(sub),
@@ -1159,8 +1170,12 @@ def home_page(ctx, d, brief, posts):
     # ---- 輪播大圖：各類熱門影音依序輪播，每一類從第 1 名播到最後一名，再換下一類 ----
     yt, ls, dr = (d.get(k) or {} for k in ("youtube", "lifestyle", "drama"))
 
-    def ytimg(u):  # YouTube 縮圖換成較大的 hqdefault（480x360，每支影片都有）
-        return (u or "").replace("/mqdefault.jpg", "/hqdefault.jpg")
+    def ytimg(u):  # YouTube 縮圖用 1280x720 原生 16:9 大圖；不存在時依序退回 640x480、480x360
+        return re.sub(r"/(mq|hq|sd|maxres)?default\.jpg$", "/maxresdefault.jpg", u or "")
+
+    def ytfb(u):
+        b = re.sub(r"/(mq|hq|sd|maxres)?default\.jpg$", "", u or "")
+        return ("%s/sddefault.jpg|%s/hqdefault.jpg" % (b, b)) if b and b != u else ""
 
     def views(x):
         v = x.get("views") or 0
@@ -1178,9 +1193,9 @@ def home_page(ctx, d, brief, posts):
         ("旅遊影片", ls.get("travel", []), lambda x: x["url"], lambda x: ytimg(x.get("img")),
          lambda x: " · ".join(y for y in (x.get("artist"), views(x)) if y), "在 YouTube 觀看"),
         ("熱門電影", mv.get("items", []), lambda x: ctx.apple(tv_movie_url(x["url"])),
-         lambda x: re.sub(r"/\d+x\d+bb\.", "/600x900bb.", x.get("img", "")),
+         lambda x: re.sub(r"/\d+x\d+bb\.", "/800x1200bb.", x.get("img", "")),
          lambda x: (x.get("genre") or "") + " · 付費租借／購買", "Apple TV 租借／購買"),
-        ("華語熱歌", m.get("zh", []), lambda x: ctx.apple(x["url"]), lambda x: (x.get("img") or "").replace("200x200", "600x600"),
+        ("華語熱歌", m.get("zh", []), lambda x: ctx.apple(x["url"]), lambda x: re.sub(r"/\d+x\d+bb\.", "/800x800bb.", x.get("img") or ""),
          lambda x: x.get("artist") or "", "Apple Music 收聽"),
         ("Netflix 追劇", dr.get("items", []), lambda x: x["url"], lambda x: "",
          lambda x: "%s · 上榜第 %s 週" % (x.get("season") or "", x.get("weeks") or 1), "搜尋這部劇"),
@@ -1193,8 +1208,10 @@ def home_page(ctx, d, brief, posts):
         gi = len(gnames)
         gnames.append(name)
         for x in items:
+            yt_ = "ytimg.com" in (x.get("img") or "")
             slides.append(_slide(grads[x["rank"] % len(grads)], link(x) or "#", name, x["name"], sub(x), pic(x) or None, True,
-                                 gi, "%s %d / %d" % (name, x["rank"], len(items)), cta, lazy=bool(slides), rk="第 %d 名" % x["rank"]))
+                                 gi, "%s %d / %d" % (name, x["rank"], len(items)), cta, lazy=bool(slides), rk="第 %d 名" % x["rank"],
+                                 fb=ytfb(x.get("img")) if yt_ else "", fit=bool(pic(x)) and not yt_))
     if not slides:  # 影音資料都抓不到時，退回網站內容
         slides.append(_slide("g2", "etf.html", "ETF 小提醒", "買 ETF 前先看折溢價", "市價高於淨值時買進，可能多付錢；看證交所即時查詢"))
         gnames.append("精選")

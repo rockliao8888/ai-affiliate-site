@@ -10,18 +10,18 @@
   },
   {
    "rank": 2,
-   "name": "通知紀錄",
-   "artist": "minruei chen",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/99/ee/00/99ee0066-21f1-04f4-64aa-8cf23719ce22/AppIcon-0-0-1x_U007epad-0-1-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/%E9%80%9A%E7%9F%A5%E7%B4%80%E9%8C%84/id6818814431",
-   "genre": ""
-  },
-  {
-   "rank": 3,
    "name": "Meta AI",
    "artist": "Meta Platforms, Inc.",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5e/53/65/5e5365d4-5e0b-a4e4-921d-a1597bd35705/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/200x200bb.png",
    "url": "https://apps.apple.com/tw/app/meta-ai/id1558240027",
+   "genre": ""
+  },
+  {
+   "rank": 3,
+   "name": "通知紀錄",
+   "artist": "minruei chen",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/99/ee/00/99ee0066-21f1-04f4-64aa-8cf23719ce22/AppIcon-0-0-1x_U007epad-0-1-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/%E9%80%9A%E7%9F%A5%E7%B4%80%E9%8C%84/id6818814431",
    "genre": ""
   },
   {
@@ -50,22 +50,14 @@
   },
   {
    "rank": 7,
-   "name": "Threads",
-   "artist": "Instagram, Inc.",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7d/a0/95/7da09558-b065-df5f-6d00-2d75f7e1b1cd/Prod-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/threads/id6446901002",
+   "name": "拍什麼都ok",
+   "artist": "CHENG YI",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fd/55/ba/fd55baad-96d3-27bd-8306-c60e3d263352/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/%E6%8B%8D%E4%BB%80%E9%BA%BC%E9%83%BDok/id6820618041",
    "genre": ""
   },
   {
    "rank": 8,
-   "name": "YouBike微笑單車 官方版",
-   "artist": "YouBike Co., Ltd",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b5/6d/7c/b56d7c4f-1f07-545d-e24e-d42ed22e47c5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/youbike%E5%BE%AE%E7%AC%91%E5%96%AE%E8%BB%8A-%E5%AE%98%E6%96%B9%E7%89%88/id1483423095",
-   "genre": ""
-  },
-  {
-   "rank": 9,
    "name": "Claude by Anthropic",
    "artist": "Anthropic PBC",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a5/38/01/a5380188-5d6b-e765-4625-ae037eadb389/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/200x200bb.png",
@@ -73,28 +65,36 @@
    "genre": ""
   },
   {
+   "rank": 9,
+   "name": "雄獅旅遊 - 機票、訂房、團體旅遊專屬優惠",
+   "artist": "Lion Travel 雄獅旅遊",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b0/a2/2d/b0a22da8-b020-aaf3-7c03-00eac9908a59/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/%E9%9B%84%E7%8D%85%E6%97%85%E9%81%8A-%E6%A9%9F%E7%A5%A8-%E8%A8%82%E6%88%BF-%E5%9C%98%E9%AB%94%E6%97%85%E9%81%8A%E5%B0%88%E5%B1%AC%E5%84%AA%E6%83%A0/id1462125487",
+   "genre": ""
+  },
+  {
    "rank": 10,
-   "name": "(Not Boring) Camera",
-   "artist": "Not Boring Software LLC",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/76/6e/d2/766ed26d-57df-a9b1-693b-cecd68e1d2d3/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/not-boring-camera/id6737783441",
+   "name": "Threads",
+   "artist": "Instagram, Inc.",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7d/a0/95/7da09558-b065-df5f-6d00-2d75f7e1b1cd/Prod-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/threads/id6446901002",
    "genre": ""
   },
   {
    "rank": 11,
-   "name": "bilibili-追番追劇彈幕",
-   "artist": "BILIBILI SINGAPORE PTE. LTD.",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0e/24/4f/0e244f2d-60e2-3359-4720-f7777617cb83/appicon-inter-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/bilibili-%E8%BF%BD%E7%95%AA%E8%BF%BD%E5%8A%87%E5%BD%88%E5%B9%95/id1517062289",
-   "genre": "娛樂"
-  },
-  {
-   "rank": 12,
    "name": "Google Gemini",
    "artist": "Google",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/07/ef/4b/07ef4b11-a0a3-c1ef-8fb0-0b3c7700926d/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/200x200bb.png",
    "url": "https://apps.apple.com/tw/app/google-gemini/id6477489729",
    "genre": "生產力工具"
+  },
+  {
+   "rank": 12,
+   "name": "YouBike微笑單車 官方版",
+   "artist": "YouBike Co., Ltd",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b5/6d/7c/b56d7c4f-1f07-545d-e24e-d42ed22e47c5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/youbike%E5%BE%AE%E7%AC%91%E5%96%AE%E8%BB%8A-%E5%AE%98%E6%96%B9%E7%89%88/id1483423095",
+   "genre": "旅遊"
   },
   {
    "rank": 13,
@@ -106,19 +106,19 @@
   },
   {
    "rank": 14,
-   "name": "麥當勞APP",
-   "artist": "McDonald's Global Markets LLC",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fc/92/0b/fc920b44-c045-5927-5391-13d06fdfcf05/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/%E9%BA%A5%E7%95%B6%E5%8B%9Eapp/id1217507712",
-   "genre": "美食佳飲"
+   "name": "(Not Boring) Camera",
+   "artist": "Not Boring Software LLC",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/76/6e/d2/766ed26d-57df-a9b1-693b-cecd68e1d2d3/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/not-boring-camera/id6737783441",
+   "genre": "照片和影片"
   },
   {
    "rank": 15,
-   "name": "嗒奇：機械鍵盤",
-   "artist": "Paulus (KR)",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fc/34/19/fc341939-e2a6-f5aa-d4b3-d8460bb324ed/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/%E5%97%92%E5%A5%87-%E6%A9%9F%E6%A2%B0%E9%8D%B5%E7%9B%A4/id6790016733",
-   "genre": "工具程式"
+   "name": "bilibili-追番追劇彈幕",
+   "artist": "BILIBILI SINGAPORE PTE. LTD.",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0e/24/4f/0e244f2d-60e2-3359-4720-f7777617cb83/appicon-inter-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/bilibili-%E8%BF%BD%E7%95%AA%E8%BF%BD%E5%8A%87%E5%BD%88%E5%B9%95/id1517062289",
+   "genre": "娛樂"
   },
   {
    "rank": 16,
@@ -130,27 +130,27 @@
   },
   {
    "rank": 17,
-   "name": "EPIK - AI照片&影片編輯",
-   "artist": "SNOW Corporation",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4e/16/f7/4e16f77c-edca-3b19-f30e-b0934a000b1e/AppIcon-0-0-1x_U007emarketing-0-0-0-8-0-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/epik-ai%E7%85%A7%E7%89%87-%E5%BD%B1%E7%89%87%E7%B7%A8%E8%BC%AF/id1577705074",
-   "genre": "照片和影片"
+   "name": "麥當勞APP",
+   "artist": "McDonald's Global Markets LLC",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fc/92/0b/fc920b44-c045-5927-5391-13d06fdfcf05/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/%E9%BA%A5%E7%95%B6%E5%8B%9Eapp/id1217507712",
+   "genre": "美食佳飲"
   },
   {
    "rank": 18,
-   "name": "Spotify - 音樂和 Podcast",
-   "artist": "Spotify",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/64/cd/17/64cd17f1-38e2-34d0-4c84-2237462a742c/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/spotify-%E9%9F%B3%E6%A8%82%E5%92%8C-podcast/id324684580",
-   "genre": "音樂"
+   "name": "嗒奇：機械鍵盤",
+   "artist": "Paulus (KR)",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fc/34/19/fc341939-e2a6-f5aa-d4b3-d8460bb324ed/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/%E5%97%92%E5%A5%87-%E6%A9%9F%E6%A2%B0%E9%8D%B5%E7%9B%A4/id6790016733",
+   "genre": "工具程式"
   },
   {
    "rank": 19,
-   "name": "台灣壽司郎",
-   "artist": "株式会社あきんどスシロー",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/93/43/78/934378b8-7126-28ec-8371-772cc842e3b4/AppIcon-PRD-TW-0-0-1x_U007emarketing-0-6-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/%E5%8F%B0%E7%81%A3%E5%A3%BD%E5%8F%B8%E9%83%8E/id1353326612",
-   "genre": "美食佳飲"
+   "name": "Cardena: 心率與脈搏量測",
+   "artist": "Branchlab LLC DOO",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/23/f1/63/23f16358-1dd5-3b2b-c068-435b6effdb12/AppIcon-0-0-1x_U007emarketing-0-7-0-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/cardena-%E5%BF%83%E7%8E%87%E8%88%87%E8%84%88%E6%90%8F%E9%87%8F%E6%B8%AC/id6781656667",
+   "genre": "健康與健身"
   },
   {
    "rank": 20,
@@ -162,14 +162,22 @@
   },
   {
    "rank": 21,
-   "name": "Cardena: 心率與脈搏量測",
-   "artist": "Branchlab LLC DOO",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/23/f1/63/23f16358-1dd5-3b2b-c068-435b6effdb12/AppIcon-0-0-1x_U007emarketing-0-7-0-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/cardena-%E5%BF%83%E7%8E%87%E8%88%87%E8%84%88%E6%90%8F%E9%87%8F%E6%B8%AC/id6781656667",
-   "genre": "健康與健身"
+   "name": "Spotify - 音樂和 Podcast",
+   "artist": "Spotify",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/64/cd/17/64cd17f1-38e2-34d0-4c84-2237462a742c/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/spotify-%E9%9F%B3%E6%A8%82%E5%92%8C-podcast/id324684580",
+   "genre": "音樂"
   },
   {
    "rank": 22,
+   "name": "統一發票兌獎",
+   "artist": "財政部",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/01/8a/11/018a1153-3746-0674-6111-6d66395936eb/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/%E7%B5%B1%E4%B8%80%E7%99%BC%E7%A5%A8%E5%85%8C%E7%8D%8E/id1445981329",
+   "genre": "生活風格"
+  },
+  {
+   "rank": 23,
    "name": "發票載具：統一發票救星+雲端對獎+消費生活夥伴",
    "artist": "KINGWAY MEDIA CO., LTD.",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e5/de/98/e5de989f-c5ef-f5f5-7720-9bf0434d3a19/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/200x200bb.png",
@@ -177,41 +185,25 @@
    "genre": "財經"
   },
   {
-   "rank": 23,
-   "name": "Disney+",
-   "artist": "Disney",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/13/dc/aa/13dcaa23-7e06-6e7c-072e-710a2a31b88b/AppIcon-0-0-1x_U007emarketing-0-8-0-0-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/disney/id1446075923",
-   "genre": "娛樂"
-  },
-  {
    "rank": 24,
-   "name": "umiolog",
-   "artist": "NAKANO FUMIAKI",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c4/69/6a/c4696a85-190c-aafd-fa4f-20f0f67f3d91/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/umiolog/id6812090756",
-   "genre": "照片和影片"
-  },
-  {
-   "rank": 25,
    "name": "LINE Pay - 支付體驗 煥然一新",
    "artist": "LINE Pay Taiwan Limited",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/31/be/cf/31becfab-d3a3-2b1d-a24a-3e0e8b2da590/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/200x200bb.png",
    "url": "https://apps.apple.com/tw/app/line-pay-%E6%94%AF%E4%BB%98%E9%AB%94%E9%A9%97-%E7%85%A5%E7%84%B6%E4%B8%80%E6%96%B0/id1563230455",
    "genre": "財經"
+  },
+  {
+   "rank": 25,
+   "name": "AHEALTH(原MoneyWalk）賺錢的健康習慣",
+   "artist": "Gravity Labs Co., Ltd.",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f8/e8/4d/f8e84dae-87a6-2bcf-71b3-67b17a75265c/AHEALTH-0-0-1x_U007ephone-0-1-sRGB-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/ahealth-%E5%8E%9Fmoneywalk-%E8%B3%BA%E9%8C%A2%E7%9A%84%E5%81%A5%E5%BA%B7%E7%BF%92%E6%85%A3/id1638253339",
+   "genre": "健康與健身"
   }
  ],
  "podcasts": [
   {
    "rank": 1,
-   "name": "豬探長推理故事集",
-   "artist": "如果兒童劇團",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/d4/1a/88/d41a8874-2bcb-3c64-c8cf-618a53329edf/mza_5862029093459577032.jpg/200x200bb.png",
-   "url": "https://podcasts.apple.com/tw/podcast/%E8%B1%AC%E6%8E%A2%E9%95%B7%E6%8E%A8%E7%90%86%E6%95%85%E4%BA%8B%E9%9B%86/id1559480667",
-   "genre": "兒童與家庭"
-  },
-  {
-   "rank": 2,
    "name": "Gooaye 股癌",
    "artist": "謝孟恭",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/04/b5/eb/04b5ebdf-7072-21fc-5876-e5feb5ba3dac/mza_7653733142335128691.jpeg/200x200bb.png",
@@ -219,20 +211,28 @@
    "genre": "商業"
   },
   {
-   "rank": 3,
-   "name": "從前從前",
-   "artist": "童話阿姨",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts114/v4/c6/d9/61/c6d9616f-99eb-4bd8-5443-f7b9cd81ec6b/mza_14493183628631760195.png/200x200bb.png",
-   "url": "https://podcasts.apple.com/tw/podcast/%E5%BE%9E%E5%89%8D%E5%BE%9E%E5%89%8D/id1535319502",
+   "rank": 2,
+   "name": "豬探長推理故事集",
+   "artist": "如果兒童劇團",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/d4/1a/88/d41a8874-2bcb-3c64-c8cf-618a53329edf/mza_5862029093459577032.jpg/200x200bb.png",
+   "url": "https://podcasts.apple.com/tw/podcast/%E8%B1%AC%E6%8E%A2%E9%95%B7%E6%8E%A8%E7%90%86%E6%95%85%E4%BA%8B%E9%9B%86/id1559480667",
    "genre": "兒童與家庭"
   },
   {
-   "rank": 4,
+   "rank": 3,
    "name": "好味小姐開束縛我還你原形",
    "artist": "好味小姐",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts124/v4/84/4a/ef/844aefba-e78b-0094-b833-cff2d909e0df/mza_11212217927980159612.jpeg/200x200bb.png",
    "url": "https://podcasts.apple.com/tw/podcast/%E5%A5%BD%E5%91%B3%E5%B0%8F%E5%A7%90%E9%96%8B%E6%9D%9F%E7%B8%9B%E6%88%91%E9%82%84%E4%BD%A0%E5%8E%9F%E5%BD%A2/id1522773953",
    "genre": "社會與文化"
+  },
+  {
+   "rank": 4,
+   "name": "從前從前",
+   "artist": "童話阿姨",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts114/v4/c6/d9/61/c6d9616f-99eb-4bd8-5443-f7b9cd81ec6b/mza_14493183628631760195.png/200x200bb.png",
+   "url": "https://podcasts.apple.com/tw/podcast/%E5%BE%9E%E5%89%8D%E5%BE%9E%E5%89%8D/id1535319502",
+   "genre": "兒童與家庭"
   },
   {
    "rank": 5,
@@ -244,6 +244,14 @@
   },
   {
    "rank": 6,
+   "name": "百靈果 News",
+   "artist": "Bailingguo News",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/42/e6/9b/42e69b29-8267-28a0-89d1-6a8a27d2c42e/mza_17512456390832780230.jpg/200x200bb.png",
+   "url": "https://podcasts.apple.com/tw/podcast/%E7%99%BE%E9%9D%88%E6%9E%9C-news/id1106847606",
+   "genre": "喜劇"
+  },
+  {
+   "rank": 7,
    "name": "台灣通勤第一品牌",
    "artist": "台灣通勤第一品牌",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts123/v4/02/4c/58/024c58d2-5b90-84a2-4861-f052b147e1d6/mza_3950128602506399095.jpg/200x200bb.png",
@@ -251,20 +259,12 @@
    "genre": "社會與文化"
   },
   {
-   "rank": 7,
+   "rank": 8,
    "name": "兆華與股惑仔",
    "artist": "李兆華",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/e6/bf/26/e6bf2637-71f1-afff-e109-c3673c3c6eca/mza_7783278422903404291.jpeg/200x200bb.png",
    "url": "https://podcasts.apple.com/tw/podcast/%E5%85%86%E8%8F%AF%E8%88%87%E8%82%A1%E6%83%91%E4%BB%94/id1590806478",
    "genre": "商業"
-  },
-  {
-   "rank": 8,
-   "name": "百靈果 News",
-   "artist": "Bailingguo News",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/42/e6/9b/42e69b29-8267-28a0-89d1-6a8a27d2c42e/mza_17512456390832780230.jpg/200x200bb.png",
-   "url": "https://podcasts.apple.com/tw/podcast/%E7%99%BE%E9%9D%88%E6%9E%9C-news/id1106847606",
-   "genre": "喜劇"
   },
   {
    "rank": 9,
@@ -276,6 +276,14 @@
   },
   {
    "rank": 10,
+   "name": "游庭皓的財經皓角",
+   "artist": "游庭皓的財經皓角",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts114/v4/7b/2e/cb/7b2ecb25-3220-c23b-0697-019030c70e22/mza_14488366477964175379.jpg/200x200bb.png",
+   "url": "https://podcasts.apple.com/tw/podcast/%E6%B8%B8%E5%BA%AD%E7%9A%93%E7%9A%84%E8%B2%A1%E7%B6%93%E7%9A%93%E8%A7%92/id1488295306",
+   "genre": "商業"
+  },
+  {
+   "rank": 11,
    "name": "一起說故事",
    "artist": "一起說故事",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c9/85/f8/c985f800-a8de-3b21-7cd7-eb003fb246ed/mza_4970855239979059402.jpg/200x200bb.png",
@@ -283,36 +291,28 @@
    "genre": "兒童與家庭"
   },
   {
-   "rank": 11,
-   "name": "水獺媽媽巧巧話｜聽巧慧說故事學台語！",
-   "artist": "蘇巧慧",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/cd/fa/39/cdfa39fc-d8aa-ce4e-3775-017eff265c12/mza_6463128021884643891.jpg/200x200bb.png",
-   "url": "https://podcasts.apple.com/tw/podcast/%E6%B0%B4%E7%8D%BA%E5%AA%BD%E5%AA%BD%E5%B7%A7%E5%B7%A7%E8%A9%B1-%E8%81%BD%E5%B7%A7%E6%85%A7%E8%AA%AA%E6%95%85%E4%BA%8B%E5%AD%B8%E5%8F%B0%E8%AA%9E/id1525687063",
-   "genre": "兒童與家庭"
+   "rank": 12,
+   "name": "聽天下：天下雜誌Podcast",
+   "artist": "天下雜誌",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/ac/10/47/ac104761-d34f-0695-8fe1-4c879065b2f6/mza_10424860706799849966.jpg/200x200bb.png",
+   "url": "https://podcasts.apple.com/tw/podcast/%E8%81%BD%E5%A4%A9%E4%B8%8B-%E5%A4%A9%E4%B8%8B%E9%9B%9C%E8%AA%8Cpodcast/id1486227803",
+   "genre": "新聞"
   },
   {
-   "rank": 12,
+   "rank": 13,
+   "name": "紫砂歐娜",
+   "artist": "歐娜",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/fa/cc/96/facc9654-963d-5a8f-e45d-5b1af8311409/mza_5928727195645747256.jpeg/200x200bb.png",
+   "url": "https://podcasts.apple.com/tw/podcast/%E7%B4%AB%E7%A0%82%E6%AD%90%E5%A8%9C/id1549121203",
+   "genre": "喜劇"
+  },
+  {
+   "rank": 14,
    "name": "唐陽雞酒屋",
    "artist": "唐綺陽",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts122/v4/2e/d9/c0/2ed9c06b-2e98-4be3-9b31-ddff2e877160/mza_5281959019959189785.jpg/200x200bb.png",
    "url": "https://podcasts.apple.com/tw/podcast/%E5%94%90%E9%99%BD%E9%9B%9E%E9%85%92%E5%B1%8B/id1536374746",
    "genre": "社會與文化"
-  },
-  {
-   "rank": 13,
-   "name": "佳佳老師說故事",
-   "artist": "佳佳老師",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/74/9c/88/749c884e-ce03-f3bb-518c-67b048206f4d/mza_6315209606875176362.jpg/200x200bb.png",
-   "url": "https://podcasts.apple.com/tw/podcast/%E4%BD%B3%E4%BD%B3%E8%80%81%E5%B8%AB%E8%AA%AA%E6%95%85%E4%BA%8B/id1565512053",
-   "genre": "兒童與家庭"
-  },
-  {
-   "rank": 14,
-   "name": "游庭皓的財經皓角",
-   "artist": "游庭皓的財經皓角",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts114/v4/7b/2e/cb/7b2ecb25-3220-c23b-0697-019030c70e22/mza_14488366477964175379.jpg/200x200bb.png",
-   "url": "https://podcasts.apple.com/tw/podcast/%E6%B8%B8%E5%BA%AD%E7%9A%93%E7%9A%84%E8%B2%A1%E7%B6%93%E7%9A%93%E8%A7%92/id1488295306",
-   "genre": "商業"
   },
   {
    "rank": 15,
@@ -324,19 +324,19 @@
   },
   {
    "rank": 16,
-   "name": "紫砂歐娜",
-   "artist": "歐娜",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/fa/cc/96/facc9654-963d-5a8f-e45d-5b1af8311409/mza_5928727195645747256.jpeg/200x200bb.png",
-   "url": "https://podcasts.apple.com/tw/podcast/%E7%B4%AB%E7%A0%82%E6%AD%90%E5%A8%9C/id1549121203",
-   "genre": "喜劇"
+   "name": "水獺媽媽巧巧話｜聽巧慧說故事學台語！",
+   "artist": "蘇巧慧",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/cd/fa/39/cdfa39fc-d8aa-ce4e-3775-017eff265c12/mza_6463128021884643891.jpg/200x200bb.png",
+   "url": "https://podcasts.apple.com/tw/podcast/%E6%B0%B4%E7%8D%BA%E5%AA%BD%E5%AA%BD%E5%B7%A7%E5%B7%A7%E8%A9%B1-%E8%81%BD%E5%B7%A7%E6%85%A7%E8%AA%AA%E6%95%85%E4%BA%8B%E5%AD%B8%E5%8F%B0%E8%AA%9E/id1525687063",
+   "genre": "兒童與家庭"
   },
   {
    "rank": 17,
-   "name": "我們家的睡前故事",
-   "artist": "我們家的睡前故事",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts114/v4/4a/68/9b/4a689bc3-0fec-ffbe-2496-d6aa443860c5/mza_12973787599216441331.jpeg/200x200bb.png",
-   "url": "https://podcasts.apple.com/tw/podcast/%E6%88%91%E5%80%91%E5%AE%B6%E7%9A%84%E7%9D%A1%E5%89%8D%E6%95%85%E4%BA%8B/id1532755821",
-   "genre": "兒童與家庭"
+   "name": "您好，我是宅女小紅",
+   "artist": "宅女小紅",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/71/fa/48/71fa484a-9d84-cf90-20e7-3a2865c3da29/mza_14021683428701630040.jpg/200x200bb.png",
+   "url": "https://podcasts.apple.com/tw/podcast/%E6%82%A8%E5%A5%BD-%E6%88%91%E6%98%AF%E5%AE%85%E5%A5%B3%E5%B0%8F%E7%B4%85/id1560266097",
+   "genre": "休閒"
   },
   {
    "rank": 18,
@@ -348,10 +348,10 @@
   },
   {
    "rank": 19,
-   "name": "強哥為你說故事",
-   "artist": "如果兒童劇團",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/13/ba/4c/13ba4c47-ca1e-568f-aa84-2dce7d65f281/mza_9486349238835027597.jpg/200x200bb.png",
-   "url": "https://podcasts.apple.com/tw/podcast/%E5%BC%B7%E5%93%A5%E7%82%BA%E4%BD%A0%E8%AA%AA%E6%95%85%E4%BA%8B/id1669389484",
+   "name": "佳佳老師說故事",
+   "artist": "佳佳老師",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/74/9c/88/749c884e-ce03-f3bb-518c-67b048206f4d/mza_6315209606875176362.jpg/200x200bb.png",
+   "url": "https://podcasts.apple.com/tw/podcast/%E4%BD%B3%E4%BD%B3%E8%80%81%E5%B8%AB%E8%AA%AA%E6%95%85%E4%BA%8B/id1565512053",
    "genre": "兒童與家庭"
   },
   {
@@ -364,10 +364,10 @@
   },
   {
    "rank": 21,
-   "name": "聽天下：天下雜誌Podcast",
-   "artist": "天下雜誌",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/ac/10/47/ac104761-d34f-0695-8fe1-4c879065b2f6/mza_10424860706799849966.jpg/200x200bb.png",
-   "url": "https://podcasts.apple.com/tw/podcast/%E8%81%BD%E5%A4%A9%E4%B8%8B-%E5%A4%A9%E4%B8%8B%E9%9B%9C%E8%AA%8Cpodcast/id1486227803",
+   "name": "敏迪選讀",
+   "artist": "敏迪",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts114/v4/2a/59/46/2a5946cc-7521-0dc4-5b03-9f0c46b81eef/mza_4964299199116822710.jpg/200x200bb.png",
+   "url": "https://podcasts.apple.com/tw/podcast/%E6%95%8F%E8%BF%AA%E9%81%B8%E8%AE%80/id1475418379",
    "genre": "新聞"
   },
   {
@@ -380,26 +380,26 @@
   },
   {
    "rank": 23,
-   "name": "時間的女兒：八卦歷史",
-   "artist": "Hazel",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/0f/d9/20/0fd920ea-091a-42ae-26e7-3a6ed3d9ddce/mza_8592376328360292724.jpeg/200x200bb.png",
-   "url": "https://podcasts.apple.com/tw/podcast/%E6%99%82%E9%96%93%E7%9A%84%E5%A5%B3%E5%85%92-%E5%85%AB%E5%8D%A6%E6%AD%B7%E5%8F%B2/id1549521834",
-   "genre": "歷史"
+   "name": "強哥為你說故事",
+   "artist": "如果兒童劇團",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/13/ba/4c/13ba4c47-ca1e-568f-aa84-2dce7d65f281/mza_9486349238835027597.jpg/200x200bb.png",
+   "url": "https://podcasts.apple.com/tw/podcast/%E5%BC%B7%E5%93%A5%E7%82%BA%E4%BD%A0%E8%AA%AA%E6%95%85%E4%BA%8B/id1669389484",
+   "genre": "兒童與家庭"
   },
   {
    "rank": 24,
-   "name": "博音",
-   "artist": "曾博恩",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/0a/00/9c/0a009c77-b5f6-14c2-3b35-27dd28fb6c78/mza_3744957792196445553.jpg/200x200bb.png",
-   "url": "https://podcasts.apple.com/tw/podcast/%E5%8D%9A%E9%9F%B3/id1605731163",
-   "genre": "喜劇"
+   "name": "大人的Small Talk",
+   "artist": "大人學",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/e6/95/d3/e695d318-cf53-c958-00db-469e24db5320/mza_12371573070380247547.jpeg/200x200bb.png",
+   "url": "https://podcasts.apple.com/tw/podcast/%E5%A4%A7%E4%BA%BA%E7%9A%84small-talk/id1452688611",
+   "genre": "教育"
   },
   {
    "rank": 25,
-   "name": "馬克信箱 (Dear Marcy)",
-   "artist": "上班可以聽",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/cc/8c/b2/cc8cb286-d119-6739-fb02-2abc93c6af93/mza_17919426717271122269.jpg/200x200bb.png",
-   "url": "https://podcasts.apple.com/tw/podcast/%E9%A6%AC%E5%85%8B%E4%BF%A1%E7%AE%B1-dear-marcy/id1474007441",
+   "name": "跳脫Do式圈",
+   "artist": "The DoDo Men - 嘟嘟人",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/23/b5/b2/23b5b2c9-9bdb-b8aa-1ac4-e9900cb3ca0f/mza_5213694531270045165.jpeg/200x200bb.png",
+   "url": "https://podcasts.apple.com/tw/podcast/%E8%B7%B3%E8%84%ABdo%E5%BC%8F%E5%9C%88/id1681464862",
    "genre": "社會與文化"
   }
  ],
@@ -478,10 +478,10 @@
   },
   {
    "rank": 10,
-   "name": "ReelShort - Stream Drama & TV",
-   "artist": "NewLeaf Publishing",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/41/d5/c1/41d5c184-935e-0040-b565-a9dedfeccbb5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/reelshort-stream-drama-tv/id1636235979",
+   "name": "Google Gemini",
+   "artist": "Google",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/07/ef/4b/07ef4b11-a0a3-c1ef-8fb0-0b3c7700926d/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/google-gemini/id6477489729",
    "genre": ""
   },
   {
@@ -494,14 +494,6 @@
   },
   {
    "rank": 12,
-   "name": "Google Gemini",
-   "artist": "Google",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/07/ef/4b/07ef4b11-a0a3-c1ef-8fb0-0b3c7700926d/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/google-gemini/id6477489729",
-   "genre": "Productivity"
-  },
-  {
-   "rank": 13,
    "name": "(Not Boring) Camera",
    "artist": "Not Boring Software LLC",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/76/6e/d2/766ed26d-57df-a9b1-693b-cecd68e1d2d3/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/200x200bb.png",
@@ -509,28 +501,36 @@
    "genre": "Photo & Video"
   },
   {
+   "rank": 13,
+   "name": "ReelShort - Stream Drama & TV",
+   "artist": "NewLeaf Publishing",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/41/d5/c1/41d5c184-935e-0040-b565-a9dedfeccbb5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/reelshort-stream-drama-tv/id1636235979",
+   "genre": "Entertainment"
+  },
+  {
    "rank": 14,
+   "name": "Netflix Game Controller",
+   "artist": "Netflix, Inc.",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/eb/c8/f8/ebc8f82e-e60b-8a43-3001-ee89ff7273d3/AppIcon-0-0-1x_U007epad-0-1-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/netflix-game-controller/id6447582581",
+   "genre": "Entertainment"
+  },
+  {
+   "rank": 15,
+   "name": "GoWish - Your Digital Wishlist",
+   "artist": "Onskeskyen ApS",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/10/35/02/103502fd-2d11-d50a-b239-6bd08646cc99/AppIcon-0-0-1x_U007epad-0-1-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/gowish-your-digital-wishlist/id1605170923",
+   "genre": "Lifestyle"
+  },
+  {
+   "rank": 16,
    "name": "CapCut: Video & Photo Editor",
    "artist": "Bytedance Pte. Ltd",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/00/b0/77/00b07769-a2d1-9d29-488c-4f6523e6528d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.png",
    "url": "https://apps.apple.com/us/app/capcut-video-photo-editor/id1500855883",
    "genre": "Photo & Video"
-  },
-  {
-   "rank": 15,
-   "name": "TikTok - Videos, Shop & LIVE",
-   "artist": "TikTok Ltd.",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e6/77/89/e67789c8-c97f-af69-019c-499f2f0454be/TikTok_AppIcon26-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/tiktok-videos-shop-live/id835599320",
-   "genre": "Entertainment"
-  },
-  {
-   "rank": 16,
-   "name": "Google",
-   "artist": "Google",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/94/cd/32/94cd32d1-0249-b241-d493-617b6f03853c/SuperG_ios26-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/google/id284815942",
-   "genre": "Utilities"
   },
   {
    "rank": 17,
@@ -542,19 +542,19 @@
   },
   {
    "rank": 18,
-   "name": "Netflix Game Controller",
-   "artist": "Netflix, Inc.",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/eb/c8/f8/ebc8f82e-e60b-8a43-3001-ee89ff7273d3/AppIcon-0-0-1x_U007epad-0-1-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/netflix-game-controller/id6447582581",
-   "genre": "Entertainment"
+   "name": "Google",
+   "artist": "Google",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/94/cd/32/94cd32d1-0249-b241-d493-617b6f03853c/SuperG_ios26-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/google/id284815942",
+   "genre": "Utilities"
   },
   {
    "rank": 19,
-   "name": "GoWish - Your Digital Wishlist",
-   "artist": "Onskeskyen ApS",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/10/35/02/103502fd-2d11-d50a-b239-6bd08646cc99/AppIcon-0-0-1x_U007epad-0-1-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/gowish-your-digital-wishlist/id1605170923",
-   "genre": "Lifestyle"
+   "name": "TikTok - Videos, Shop & LIVE",
+   "artist": "TikTok Ltd.",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e6/77/89/e67789c8-c97f-af69-019c-499f2f0454be/TikTok_AppIcon26-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/tiktok-videos-shop-live/id835599320",
+   "genre": "Entertainment"
   },
   {
    "rank": 20,
@@ -566,14 +566,30 @@
   },
   {
    "rank": 21,
-   "name": "YouTube",
-   "artist": "Google",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6c/4b/03/6c4b03a5-e5ed-bc74-e71f-e9f2bb3ec97b/logo_youtube_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/youtube/id544007664",
-   "genre": "Photo & Video"
+   "name": "Whatnot: Shop, Sell, Connect",
+   "artist": "Whatnot Inc.",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9a/af/91/9aaf9186-c4aa-ffdd-c185-b80905cbb130/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/whatnot-shop-sell-connect/id1488269261",
+   "genre": "Shopping"
   },
   {
    "rank": 22,
+   "name": "Walmart: Shopping & Savings",
+   "artist": "Walmart",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7a/77/ab/7a77ab3e-828c-2f89-eb69-b03012015553/AppIconHolidays-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/walmart-shopping-savings/id338137227",
+   "genre": "Shopping"
+  },
+  {
+   "rank": 23,
+   "name": "DoorDash: Food, Grocery, More",
+   "artist": "DoorDash, Inc.",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8d/cd/8d/8dcd8dd7-1cec-65da-9801-7a2e610ef3a8/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/doordash-food-grocery-more/id719972451",
+   "genre": "Food & Drink"
+  },
+  {
+   "rank": 24,
    "name": "WhatsApp",
    "artist": "WhatsApp Inc.",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/23/c1/a9/23c1a9a9-5980-dc41-9a9b-95db89558dc2/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/200x200bb.png",
@@ -581,28 +597,12 @@
    "genre": "Social Networking"
   },
   {
-   "rank": 23,
-   "name": "Threads",
-   "artist": "Instagram, Inc.",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7d/a0/95/7da09558-b065-df5f-6d00-2d75f7e1b1cd/Prod-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/threads/id6446901002",
-   "genre": "Social Networking"
-  },
-  {
-   "rank": 24,
-   "name": "Gmail - Email by Google",
-   "artist": "Google",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cb/47/1e/cb471efb-8524-326a-a998-25cba0085c4d/gmail_2026_ios-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/gmail-email-by-google/id422689480",
-   "genre": "Productivity"
-  },
-  {
    "rank": 25,
-   "name": "Google Maps",
+   "name": "YouTube",
    "artist": "Google",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/21/8f/d1/218fd144-77c9-b26d-fe24-5bc172909c65/maps_2025-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/google-maps/id585027354",
-   "genre": "Navigation"
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6c/4b/03/6c4b03a5-e5ed-bc74-e71f-e9f2bb3ec97b/logo_youtube_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/youtube/id544007664",
+   "genre": "Photo & Video"
   }
  ],
  "podcasts_world": [
@@ -632,14 +632,6 @@
   },
   {
    "rank": 4,
-   "name": "Dateline NBC",
-   "artist": "NBC News",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/8c/00/7a/8c007a42-e550-0214-d4cb-b59cd7edf194/mza_5305664083935674472.jpeg/200x200bb.png",
-   "url": "https://podcasts.apple.com/us/podcast/dateline-nbc/id1464919521",
-   "genre": "True Crime"
-  },
-  {
-   "rank": 5,
    "name": "Pod Save America",
    "artist": "Pod Save America",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/44/dc/61/44dc6141-25e9-5bb3-e19e-a2337233d19e/mza_5506771870755587769.jpg/200x200bb.png",
@@ -647,15 +639,15 @@
    "genre": "News"
   },
   {
-   "rank": 6,
-   "name": "Up First from NPR",
-   "artist": "NPR",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/0e/35/25/0e352569-e694-81d9-ea55-5f935981c15a/mza_1788275989855583986.png/200x200bb.png",
-   "url": "https://podcasts.apple.com/us/podcast/up-first-from-npr/id1222114325",
-   "genre": "News"
+   "rank": 5,
+   "name": "Dateline NBC",
+   "artist": "NBC News",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/8c/00/7a/8c007a42-e550-0214-d4cb-b59cd7edf194/mza_5305664083935674472.jpeg/200x200bb.png",
+   "url": "https://podcasts.apple.com/us/podcast/dateline-nbc/id1464919521",
+   "genre": "True Crime"
   },
   {
-   "rank": 7,
+   "rank": 6,
    "name": "Morbid",
    "artist": "Ash Kelley & Alaina Urquhart",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/78/e9/0e/78e90ee0-567d-1ad8-17a0-17d7c988c4bd/mza_8425901783365617933.jpg/200x200bb.png",
@@ -663,7 +655,23 @@
    "genre": "True Crime"
   },
   {
+   "rank": 7,
+   "name": "Up First from NPR",
+   "artist": "NPR",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/0e/35/25/0e352569-e694-81d9-ea55-5f935981c15a/mza_1788275989855583986.png/200x200bb.png",
+   "url": "https://podcasts.apple.com/us/podcast/up-first-from-npr/id1222114325",
+   "genre": "News"
+  },
+  {
    "rank": 8,
+   "name": "The Rest Is History",
+   "artist": "Goalhanger",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/12/e4/4e/12e44e6e-f250-0621-75c4-668fda6c48a3/mza_9347628783012573828.jpg/200x200bb.png",
+   "url": "https://podcasts.apple.com/us/podcast/the-rest-is-history/id1537788786",
+   "genre": "History"
+  },
+  {
+   "rank": 9,
    "name": "Wait Wait... Don't Tell Me!",
    "artist": "NPR",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e9/94/fe/e994fed6-50a1-6519-9b84-b0beaa205242/mza_2290751556169099993.jpg/200x200bb.png",
@@ -671,20 +679,12 @@
    "genre": "Comedy"
   },
   {
-   "rank": 9,
+   "rank": 10,
    "name": "20/20",
    "artist": "ABC News",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/81/6c/5d/816c5d57-7c3f-3df9-1557-08e17469dfe4/mza_1433648970787567135.jpg/200x200bb.png",
    "url": "https://podcasts.apple.com/us/podcast/20-20/id987967575",
    "genre": "True Crime"
-  },
-  {
-   "rank": 10,
-   "name": "The Bill Simmons Podcast",
-   "artist": "The Ringer",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cc/80/7a/cc807ada-eefc-d962-fb19-514a729249ce/mza_4622982796810028676.jpg/200x200bb.png",
-   "url": "https://podcasts.apple.com/us/podcast/the-bill-simmons-podcast/id1043699613",
-   "genre": "Sports"
   },
   {
    "rank": 11,
@@ -696,11 +696,11 @@
   },
   {
    "rank": 12,
-   "name": "The Rest Is History",
-   "artist": "Goalhanger",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/12/e4/4e/12e44e6e-f250-0621-75c4-668fda6c48a3/mza_9347628783012573828.jpg/200x200bb.png",
-   "url": "https://podcasts.apple.com/us/podcast/the-rest-is-history/id1537788786",
-   "genre": "History"
+   "name": "The Bill Simmons Podcast",
+   "artist": "The Ringer",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cc/80/7a/cc807ada-eefc-d962-fb19-514a729249ce/mza_4622982796810028676.jpg/200x200bb.png",
+   "url": "https://podcasts.apple.com/us/podcast/the-bill-simmons-podcast/id1043699613",
+   "genre": "Sports"
   },
   {
    "rank": 13,
@@ -712,14 +712,6 @@
   },
   {
    "rank": 14,
-   "name": "Pardon My Take",
-   "artist": "Barstool Sports",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/35/74/6a/35746a0c-7687-7dde-ff04-338d93e78303/mza_10377078556009223546.jpg/200x200bb.png",
-   "url": "https://podcasts.apple.com/us/podcast/pardon-my-take/id1089022756",
-   "genre": "Sports"
-  },
-  {
-   "rank": 15,
    "name": "The Mel Robbins Podcast",
    "artist": "Mel Robbins",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ab/66/a5/ab66a5f5-b52b-c70a-227b-0721bd9dc660/mza_13546984924981879479.jpg/200x200bb.png",
@@ -727,12 +719,20 @@
    "genre": "Education"
   },
   {
-   "rank": 16,
+   "rank": 15,
    "name": "The MeidasTouch Podcast",
    "artist": "MeidasTouch Network",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts122/v4/73/32/80/733280d2-330a-2f24-c600-bc1088f9f899/mza_17833502176263457882.jpeg/200x200bb.png",
    "url": "https://podcasts.apple.com/us/podcast/the-meidastouch-podcast/id1510240831",
    "genre": "News"
+  },
+  {
+   "rank": 16,
+   "name": "Pardon My Take",
+   "artist": "Barstool Sports",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/35/74/6a/35746a0c-7687-7dde-ff04-338d93e78303/mza_10377078556009223546.jpg/200x200bb.png",
+   "url": "https://podcasts.apple.com/us/podcast/pardon-my-take/id1089022756",
+   "genre": "Sports"
   },
   {
    "rank": 17,
@@ -752,14 +752,6 @@
   },
   {
    "rank": 19,
-   "name": "Fresh Air",
-   "artist": "NPR",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/68/35/32/683532c0-dd91-676a-eeef-3ace951cd6e9/mza_6896198885971355473.jpg/200x200bb.png",
-   "url": "https://podcasts.apple.com/us/podcast/fresh-air/id214089682",
-   "genre": "Arts"
-  },
-  {
-   "rank": 20,
    "name": "Snapped: Women Who Murder",
    "artist": "Oxygen",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/d4/ef/ff/d4efff91-8a69-ba8a-b5a8-634c029af6ff/mza_14265882527940743554.jpeg/200x200bb.png",
@@ -767,15 +759,7 @@
    "genre": "True Crime"
   },
   {
-   "rank": 21,
-   "name": "The Bible in a Year (with Fr. Mike Schmitz)",
-   "artist": "Ascension",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/ca/87/e0/ca87e07d-9d97-a433-1dc9-55dcfbd54f17/mza_9875864189557480350.jpg/200x200bb.png",
-   "url": "https://podcasts.apple.com/us/podcast/the-bible-in-a-year-with-fr-mike-schmitz/id1539568321",
-   "genre": "Religion & Spirituality"
-  },
-  {
-   "rank": 22,
+   "rank": 20,
    "name": "Armchair Expert with Dax Shepard",
    "artist": "Armchair Umbrella",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f0/13/8f/f0138f4b-8bc3-0a64-2c11-ef566840f60f/mza_3062409012210474882.jpeg/200x200bb.png",
@@ -783,28 +767,44 @@
    "genre": "Comedy"
   },
   {
-   "rank": 23,
-   "name": "NPR News Now",
+   "rank": 21,
+   "name": "Fresh Air",
    "artist": "NPR",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/27/a0/ab/27a0abb7-817f-d80c-4fed-6fd04d424333/mza_16804553558295235422.jpg/200x200bb.png",
-   "url": "https://podcasts.apple.com/us/podcast/npr-news-now/id121493675",
-   "genre": "News"
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/68/35/32/683532c0-dd91-676a-eeef-3ace951cd6e9/mza_6896198885971355473.jpg/200x200bb.png",
+   "url": "https://podcasts.apple.com/us/podcast/fresh-air/id214089682",
+   "genre": "Arts"
   },
   {
-   "rank": 24,
-   "name": "All-In with Chamath, Jason, Sacks & Friedberg",
-   "artist": "All-In Podcast, LLC",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts124/v4/c7/d2/92/c7d292ea-44b3-47ff-2f5e-74fa5b23db6c/mza_7005270671777648882.png/200x200bb.png",
-   "url": "https://podcasts.apple.com/us/podcast/all-in-with-chamath-jason-sacks-friedberg/id1502871393",
-   "genre": "Technology"
-  },
-  {
-   "rank": 25,
+   "rank": 22,
    "name": "My Favorite Murder with Karen Kilgariff and Georgia Hardstark",
    "artist": "Exactly Right and iHeartPodcasts",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/1b/80/b1/1b80b146-8608-f76f-97e7-7a2317549c35/mza_14115126871478479568.jpg/200x200bb.png",
    "url": "https://podcasts.apple.com/us/podcast/my-favorite-murder-with-karen-kilgariff-and/id1074507850",
    "genre": "True Crime"
+  },
+  {
+   "rank": 23,
+   "name": "Good Hang with Amy Poehler",
+   "artist": "The Ringer",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/2b/94/bb/2b94bb6e-44f1-9d57-7748-b7456072806d/mza_1064202164981856225.jpg/200x200bb.png",
+   "url": "https://podcasts.apple.com/us/podcast/good-hang-with-amy-poehler/id1795483480",
+   "genre": "Comedy"
+  },
+  {
+   "rank": 24,
+   "name": "The Bible in a Year (with Fr. Mike Schmitz)",
+   "artist": "Ascension",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/ca/87/e0/ca87e07d-9d97-a433-1dc9-55dcfbd54f17/mza_9875864189557480350.jpg/200x200bb.png",
+   "url": "https://podcasts.apple.com/us/podcast/the-bible-in-a-year-with-fr-mike-schmitz/id1539568321",
+   "genre": "Religion & Spirituality"
+  },
+  {
+   "rank": 25,
+   "name": "All-In with Chamath, Jason, Sacks & Friedberg",
+   "artist": "All-In Podcast, LLC",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts124/v4/c7/d2/92/c7d292ea-44b3-47ff-2f5e-74fa5b23db6c/mza_7005270671777648882.png/200x200bb.png",
+   "url": "https://podcasts.apple.com/us/podcast/all-in-with-chamath-jason-sacks-friedberg/id1502871393",
+   "genre": "Technology"
   }
  ]
 }

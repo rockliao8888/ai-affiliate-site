@@ -2,6 +2,16 @@
  "_說明": "url 換成你在各聯盟平台（通路王、聯盟網、博客來 AP、momo、Amazon Associates、券商推薦開戶）取得的追蹤連結。tags 用來自動配對頁面主題；pages 指定會在哪些頁面的推薦欄出現。img（選填）是商品圖片：填聯盟平台提供的圖片網址（https://…），或把圖片放到 articles/images/ 後只填檔名（例如 kobo.jpg）；請只用平台授權的推廣素材或自己拍的照片。",
  "products": [
   {
+   "id": "pchome-travel-tickets",
+   "name": "PChome 旅遊｜熱門景點、樂園票券",
+   "desc": "遊樂園、景點門票、住宿套票線上買。連到 PChome 旅遊「熱門票券」活動頁（通路王推廣連結），價格與庫存以 PChome 旅遊頁面為準。",
+   "url": "https://ibestfun.net/3aqGs",
+   "img": "https://img.oeya.com/images/202103/1616576445558962468.jpg",
+   "tags": ["travel"],
+   "pages": ["popular", "deals", "support"],
+   "cta": "看熱門票券"
+  },
+  {
    "id": "pchome-travel",
    "name": "PChome 旅遊｜訂飯店、買景點票券",
    "desc": "國內飯店、民宿與遊樂園票券線上訂。連到 PChome 旅遊首頁（通路王推廣連結），價格與房況以 PChome 旅遊頁面為準。",

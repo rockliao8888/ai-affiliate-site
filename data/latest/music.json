@@ -58,19 +58,19 @@
   },
   {
    "rank": 8,
-   "name": "燕子",
-   "artist": "徐佳瑩",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/51/38/e9/5138e99a-5a56-3c55-4304-29fde4a47dff/4711720353227.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/%E7%87%95%E5%AD%90/6835774178?i=6835774183",
-   "genre": "華語流行樂"
-  },
-  {
-   "rank": 9,
    "name": "SWIM",
    "artist": "防彈少年團",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/83/cb/bc/83cbbc49-cfad-aeaf-3292-0dd428290d81/198704942365_Cover.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/tw/album/swim/1868862375?i=1868862384",
    "genre": "流行樂"
+  },
+  {
+   "rank": 9,
+   "name": "燕子",
+   "artist": "徐佳瑩",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/51/38/e9/5138e99a-5a56-3c55-4304-29fde4a47dff/4711720353227.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/%E7%87%95%E5%AD%90/6835774178?i=6835774183",
+   "genre": "華語流行樂"
   },
   {
    "rank": 10,
@@ -82,6 +82,14 @@
   },
   {
    "rank": 11,
+   "name": "You’re Under Arrest",
+   "artist": "ILLIT",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b9/40/bf/b940bf84-9f10-15e6-423f-3cdca2bbdd21/823375411949_Cover.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/youre-under-arrest/6818511623?i=6818511627",
+   "genre": "韓國流行樂"
+  },
+  {
+   "rank": 12,
    "name": "聲音的隱喻",
    "artist": "徐佳瑩",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/51/38/e9/5138e99a-5a56-3c55-4304-29fde4a47dff/4711720353227.jpg/200x200bb.jpg",
@@ -89,19 +97,11 @@
    "genre": "華語流行樂"
   },
   {
-   "rank": 12,
+   "rank": 13,
    "name": "Love is Blind",
    "artist": "CODE KUNST & Jung Kook",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5b/7d/f8/5b7df8d8-091e-748c-f992-5994f9650738/FrontCoverImage_1.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/tw/album/love-is-blind/6841269747?i=6841269754",
-   "genre": "韓國流行樂"
-  },
-  {
-   "rank": 13,
-   "name": "You’re Under Arrest",
-   "artist": "ILLIT",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b9/40/bf/b940bf84-9f10-15e6-423f-3cdca2bbdd21/823375411949_Cover.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/youre-under-arrest/6818511623?i=6818511627",
    "genre": "韓國流行樂"
   },
   {
@@ -162,11 +162,11 @@
   },
   {
    "rank": 21,
-   "name": "如果雨之後",
-   "artist": "周興哲",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e9/7f/5c/e97f5cd3-b170-62d8-5695-57054dcafe54/886446853208.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/%E5%A6%82%E6%9E%9C%E9%9B%A8%E4%B9%8B%E5%BE%8C/1321295182?i=1321295662",
-   "genre": "華語流行樂"
+   "name": "Heavy Serenade",
+   "artist": "NMIXX",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d4/4b/ad/d44bad0b-9d7b-f68c-f6d7-3eca7036036d/8809928958262_Cover.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/heavy-serenade/1892154305?i=1892154309",
+   "genre": "韓國流行樂"
   },
   {
    "rank": 22,
@@ -178,6 +178,14 @@
   },
   {
    "rank": 23,
+   "name": "如果雨之後",
+   "artist": "周興哲",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e9/7f/5c/e97f5cd3-b170-62d8-5695-57054dcafe54/886446853208.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/%E5%A6%82%E6%9E%9C%E9%9B%A8%E4%B9%8B%E5%BE%8C/1321295182?i=1321295662",
+   "genre": "華語流行樂"
+  },
+  {
+   "rank": 24,
    "name": "Golden",
    "artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI & KPop Demon Hunters Cast",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e1/15/42/e1154273-8ecd-5702-e6e6-597f28001681/25UMGIM82363.rgb.jpg/200x200bb.jpg",
@@ -185,20 +193,12 @@
    "genre": "韓國流行樂"
   },
   {
-   "rank": 24,
-   "name": "Heavy Serenade",
-   "artist": "NMIXX",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d4/4b/ad/d44bad0b-9d7b-f68c-f6d7-3eca7036036d/8809928958262_Cover.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/heavy-serenade/1892154305?i=1892154309",
-   "genre": "韓國流行樂"
-  },
-  {
    "rank": 25,
-   "name": "告白氣球",
-   "artist": "周杰倫",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/58/28/f4/5828f491-62ab-61b6-25b4-23838e4f1dcf/dj.sxbqzong.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/%E5%91%8A%E7%99%BD%E6%B0%A3%E7%90%83/1118757859?i=1118757877",
-   "genre": "華語流行樂"
+   "name": "REDRED",
+   "artist": "CORTIS",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9b/5f/47/9b5f4711-dc78-2dea-6721-d06709ea5121/198704992810_Cover.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/redred/1887671065?i=1887671067",
+   "genre": "韓國流行樂"
   }
  ],
  "en": [
@@ -284,14 +284,6 @@
   },
   {
    "rank": 11,
-   "name": "Sleigh Ride",
-   "artist": "The Ronettes",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2e/92/5f/2e925fa4-6a4e-a15e-7cfc-bb3f13f053e1/mzi.ermvbetx.jpg/100x99bb.jpg",
-   "url": "https://music.apple.com/us/album/sleigh-ride/336036941?i=336037282",
-   "genre": "Music"
-  },
-  {
-   "rank": 12,
    "name": "DONCHELLA",
    "artist": "Don Toliver",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
@@ -299,19 +291,27 @@
    "genre": "Hip-Hop/Rap"
   },
   {
-   "rank": 13,
-   "name": "2 MUCH $ (feat. THE-DREAM)",
-   "artist": "Don Toliver",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/2-much-%24-feat-the-dream/6842594048?i=6842594070",
-   "genre": "Hip-Hop/Rap"
+   "rank": 12,
+   "name": "Sleigh Ride",
+   "artist": "The Ronettes",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2e/92/5f/2e925fa4-6a4e-a15e-7cfc-bb3f13f053e1/mzi.ermvbetx.jpg/100x99bb.jpg",
+   "url": "https://music.apple.com/us/album/sleigh-ride/336036941?i=336037282",
+   "genre": "Music"
   },
   {
-   "rank": 14,
+   "rank": 13,
    "name": "Are You In Love?",
    "artist": "Don Toliver",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/us/album/are-you-in-love/6842594048?i=6842594062",
+   "genre": "Hip-Hop/Rap"
+  },
+  {
+   "rank": 14,
+   "name": "2 MUCH $ (feat. THE-DREAM)",
+   "artist": "Don Toliver",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/2-much-%24-feat-the-dream/6842594048?i=6842594070",
    "genre": "Hip-Hop/Rap"
   },
   {
@@ -348,22 +348,6 @@
   },
   {
    "rank": 19,
-   "name": "Like It's Christmas",
-   "artist": "Jonas Brothers",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/27/9d/df/279ddfe1-74db-1929-b48e-8faade18e3a1/19UMGIM98457.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/like-its-christmas/1485796557?i=1485796558",
-   "genre": "Holiday"
-  },
-  {
-   "rank": 20,
-   "name": "Santa Tell Me",
-   "artist": "Ariana Grande",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/60/c8/2b/60c82b22-cd58-cdcd-5b51-6fad7a8b7055/14UMGIM55455.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/santa-tell-me/1444319981?i=1444319982",
-   "genre": "Holiday"
-  },
-  {
-   "rank": 21,
    "name": "SURREAL (feat. SAILORR)",
    "artist": "Don Toliver",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
@@ -371,12 +355,28 @@
    "genre": "Hip-Hop/Rap"
   },
   {
-   "rank": 22,
+   "rank": 20,
+   "name": "Like It's Christmas",
+   "artist": "Jonas Brothers",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/27/9d/df/279ddfe1-74db-1929-b48e-8faade18e3a1/19UMGIM98457.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/like-its-christmas/1485796557?i=1485796558",
+   "genre": "Holiday"
+  },
+  {
+   "rank": 21,
    "name": "Company Pt. 4 (feat. USHER)",
    "artist": "Don Toliver",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/us/album/company-pt-4-feat-usher/6842594048?i=6842594073",
    "genre": "Hip-Hop/Rap"
+  },
+  {
+   "rank": 22,
+   "name": "Santa Tell Me",
+   "artist": "Ariana Grande",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/60/c8/2b/60c82b22-cd58-cdcd-5b51-6fad7a8b7055/14UMGIM55455.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/santa-tell-me/1444319981?i=1444319982",
+   "genre": "Holiday"
   },
   {
    "rank": 23,

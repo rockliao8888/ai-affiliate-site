@@ -90,19 +90,19 @@
   },
   {
    "rank": 12,
-   "name": "私刑教育2",
-   "genre": "動作與歷險",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video128/v4/64/42/06/64420669-fd63-53e7-810f-f80c7d67a85b/SPE_EQLZR2_FINAL_TW_ARTWORK_CMN-HANT_2000x3000_1AUF3F00001NE8.lsr/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id1406533645",
-   "summary": "《私刑教育2》為丹佐華盛頓從影以來首次演出的電影續集，這次他將再次飾演隱身在平民間的勞勃麥考，對抗更棘手的犯罪組織。他堅定貫徹自己的意志，為受到不義者與受壓迫暗地伸張正義，特別當對象是為了他重要之人時，他的私刑正義更無極限。"
-  },
-  {
-   "rank": 13,
    "name": "真愛每一天 About Time (2013)",
    "genre": "喜劇",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video6/v4/ea/1d/8b/ea1d8bba-9b1c-0119-ffb7-3821eaa3a2d6/05681_MLPA_AboutTime_1400x2100.jpg/115x170bb.png",
    "url": "https://tv.apple.com/tw/movie/id771605287",
    "summary": "21歲時提姆雷克（多姆納爾格里森飾）發現他能穿越時空…又度過大失所望的新年派對，那晚提姆的父親（比爾奈伊飾）告訴他的兒子他家族的男性都擁有穿越時空的能力。提姆不能改變過去，但他能改變未來和他自己的人生，於是他決定讓他的人生變得更美好…交女朋"
+  },
+  {
+   "rank": 13,
+   "name": "私刑教育2",
+   "genre": "動作與歷險",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video128/v4/64/42/06/64420669-fd63-53e7-810f-f80c7d67a85b/SPE_EQLZR2_FINAL_TW_ARTWORK_CMN-HANT_2000x3000_1AUF3F00001NE8.lsr/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id1406533645",
+   "summary": "《私刑教育2》為丹佐華盛頓從影以來首次演出的電影續集，這次他將再次飾演隱身在平民間的勞勃麥考，對抗更棘手的犯罪組織。他堅定貫徹自己的意志，為受到不義者與受壓迫暗地伸張正義，特別當對象是為了他重要之人時，他的私刑正義更無極限。"
   },
   {
    "rank": 14,
@@ -194,11 +194,11 @@
   },
   {
    "rank": 25,
-   "name": "蜘蛛人：無家日",
-   "genre": "動作與歷險",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/b0/66/f6/b066f6d1-a36d-2e60-555b-f4bcb5b8cb94/DP_10275982_SpiderManNoWayHome_2000x3000_TW.jpg/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id1598961641",
-   "summary": "彼得帕克的蜘蛛人身分曝光，甚至被控殺害了神秘法師，讓他個人生活被超級英雄的身分大受影響，再也無法回到原本平凡的生活。他向奇異博士史傳奇尋求幫助，讓他重新回到沒有人知道他是蜘蛛人的時刻，竟意外的打開了多元宇宙，讓狀況變的更加危險，逼得彼得帕克"
+   "name": "潛行者",
+   "genre": "劇情片",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/0f/1a/45/0f1a45f7-177c-55af-58fb-cfce4a8e3f9f/stalker_poster_p3.jpg/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id1476013143",
+   "summary": "塔可夫斯基經典之作，榮獲坎城影展天主教人道精神獎。傳說二十年前有一顆隕石墜落在俄羅斯一個村落，造成大量死傷而逐漸荒蕪，這個恐怖地區被人稱為「密室」，聽說進入密室能滿足人們潛意式最深層的意願和慾望。於是，一名極欲尋求靈感的作家及一個尋求真相的"
   }
  ],
  "world": [
@@ -252,19 +252,19 @@
   },
   {
    "rank": 7,
-   "name": "Primetime",
-   "genre": "Thriller",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/80/61/85/80618575-5bd7-88d9-1a2f-3be8bc13ea39/A24-Primetime-Transactional-Movies-Cover.jpg/115x170bb.png",
-   "url": "https://tv.apple.com/us/movie/id6817876384",
-   "summary": "Inspired by true events in 2006, To Catch a Predator host Chris Hansen (Robert Pattinson) sets out to make television hi"
-  },
-  {
-   "rank": 8,
    "name": "Whalefall",
    "genre": "Thriller",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/a9/e3/85/a9e385b3-e5de-97c1-7285-06a45cc17c07/Whalefall_Apple_CoverArt_2000x3000.png/115x170bb.png",
    "url": "https://tv.apple.com/us/movie/id6831481164",
    "summary": "Following the death of his father (Josh Brolin), Jay Gardiner (Austin Abrams) goes diving off the central Coast of Calif"
+  },
+  {
+   "rank": 8,
+   "name": "Primetime",
+   "genre": "Thriller",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/80/61/85/80618575-5bd7-88d9-1a2f-3be8bc13ea39/A24-Primetime-Transactional-Movies-Cover.jpg/115x170bb.png",
+   "url": "https://tv.apple.com/us/movie/id6817876384",
+   "summary": "Inspired by true events in 2006, To Catch a Predator host Chris Hansen (Robert Pattinson) sets out to make television hi"
   },
   {
    "rank": 9,

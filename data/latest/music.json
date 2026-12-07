@@ -50,11 +50,11 @@
   },
   {
    "rank": 7,
-   "name": "Good Goodbye",
-   "artist": "HWASA",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7c/bd/f4/7cbdf4a9-50e6-ec52-7e54-644c80e6b86d/cover_KM0023526_1.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/good-goodbye/1843518967?i=1843518968",
-   "genre": "韓國流行樂"
+   "name": "不該 (with 張惠妹)",
+   "artist": "周杰倫",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/58/28/f4/5828f491-62ab-61b6-25b4-23838e4f1dcf/dj.sxbqzong.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/%E4%B8%8D%E8%A9%B2-with-%E5%BC%B5%E6%83%A0%E5%A6%B9/1118757859?i=1118757873",
+   "genre": "華語流行樂"
   },
   {
    "rank": 8,
@@ -66,11 +66,11 @@
   },
   {
    "rank": 9,
-   "name": "不該 (with 張惠妹)",
-   "artist": "周杰倫",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/58/28/f4/5828f491-62ab-61b6-25b4-23838e4f1dcf/dj.sxbqzong.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/%E4%B8%8D%E8%A9%B2-with-%E5%BC%B5%E6%83%A0%E5%A6%B9/1118757859?i=1118757873",
-   "genre": "華語流行樂"
+   "name": "Good Goodbye",
+   "artist": "HWASA",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7c/bd/f4/7cbdf4a9-50e6-ec52-7e54-644c80e6b86d/cover_KM0023526_1.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/good-goodbye/1843518967?i=1843518968",
+   "genre": "韓國流行樂"
   },
   {
    "rank": 10,
@@ -82,19 +82,19 @@
   },
   {
    "rank": 11,
-   "name": "SWIM",
-   "artist": "防彈少年團",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/83/cb/bc/83cbbc49-cfad-aeaf-3292-0dd428290d81/198704942365_Cover.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/swim/1868862375?i=1868862384",
-   "genre": "流行樂"
-  },
-  {
-   "rank": 12,
    "name": "聲音的隱喻",
    "artist": "徐佳瑩",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/51/38/e9/5138e99a-5a56-3c55-4304-29fde4a47dff/4711720353227.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/tw/album/%E8%81%B2%E9%9F%B3%E7%9A%84%E9%9A%B1%E5%96%BB/6835774178?i=6835774365",
    "genre": "華語流行樂"
+  },
+  {
+   "rank": 12,
+   "name": "SWIM",
+   "artist": "防彈少年團",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/83/cb/bc/83cbbc49-cfad-aeaf-3292-0dd428290d81/198704942365_Cover.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/swim/1868862375?i=1868862384",
+   "genre": "流行樂"
   },
   {
    "rank": 13,
@@ -194,11 +194,11 @@
   },
   {
    "rank": 25,
-   "name": "REDRED",
-   "artist": "CORTIS",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9b/5f/47/9b5f4711-dc78-2dea-6721-d06709ea5121/198704992810_Cover.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/redred/1887671065?i=1887671067",
-   "genre": "韓國流行樂"
+   "name": "告白氣球",
+   "artist": "周杰倫",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/58/28/f4/5828f491-62ab-61b6-25b4-23838e4f1dcf/dj.sxbqzong.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/%E5%91%8A%E7%99%BD%E6%B0%A3%E7%90%83/1118757859?i=1118757877",
+   "genre": "華語流行樂"
   }
  ],
  "en": [
@@ -212,10 +212,10 @@
   },
   {
    "rank": 2,
-   "name": "VOGUE (feat. FKA twigs & Tame Impala)",
+   "name": "VOGUE (feat. Tame Impala & FKA twigs)",
    "artist": "Don Toliver",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/vogue-feat-fka-twigs-tame-impala/6842594048?i=6842594052",
+   "url": "https://music.apple.com/us/album/vogue-feat-tame-impala-fka-twigs/6842594048?i=6842594052",
    "genre": "Hip-Hop/Rap"
   },
   {

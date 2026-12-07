@@ -19,19 +19,19 @@
   },
   {
    "rank": 3,
-   "name": "Pride and Prejudice",
-   "artist": "Jane Austen",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/c2/d3/13/c2d3135e-89c9-d032-12e3-46be81d32f50/BKS-WW-ABC-Pride_and_Prejudice-Jane_Austen.png/100x156bb.png",
-   "url": "https://books.apple.com/tw/book/pride-and-prejudice/id395534643",
-   "genre": "小說與文學"
-  },
-  {
-   "rank": 4,
    "name": "道德經",
    "artist": "老子",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/e2/a1/98/e2a1986f-e6b3-80d6-d032-1565e6a57849/coverArt.aa427f.jpg/100x148bb.png",
    "url": "https://books.apple.com/tw/book/%E9%81%93%E5%BE%B7%E7%B6%93/id880958138",
    "genre": "哲學"
+  },
+  {
+   "rank": 4,
+   "name": "Pride and Prejudice",
+   "artist": "Jane Austen",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/c2/d3/13/c2d3135e-89c9-d032-12e3-46be81d32f50/BKS-WW-ABC-Pride_and_Prejudice-Jane_Austen.png/100x156bb.png",
+   "url": "https://books.apple.com/tw/book/pride-and-prejudice/id395534643",
+   "genre": "小說與文學"
   },
   {
    "rank": 5,
@@ -139,6 +139,14 @@
   },
   {
    "rank": 18,
+   "name": "臺灣外紀",
+   "artist": "江日昇",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/91/76/ee/9176eea5-ec81-a494-892d-74f1d6095ace/coverArt.54b2f9.jpg/100x148bb.png",
+   "url": "https://books.apple.com/tw/book/%E8%87%BA%E7%81%A3%E5%A4%96%E7%B4%80/id881922214",
+   "genre": "亞洲史"
+  },
+  {
+   "rank": 19,
    "name": "辛棄疾詞選",
    "artist": "辛棄疾",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/45/d5/28/45d52872-57ac-cc69-ba2c-f24c98f84f79/coverArt.d8a94e.jpg/100x148bb.png",
@@ -146,7 +154,7 @@
    "genre": "小說與文學"
   },
   {
-   "rank": 19,
+   "rank": 20,
    "name": "阿Q正传",
    "artist": "魯迅",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication6/v4/0c/e1/47/0ce147f5-3b7b-e418-7ba3-50c254a84d11/50279.jpg/100x154bb.png",
@@ -154,7 +162,7 @@
    "genre": "小說與文學"
   },
   {
-   "rank": 20,
+   "rank": 21,
    "name": "iPhone 使用手冊(iOS 8.1 適用)",
    "artist": "Apple Inc.",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/7b/4a/14/7b4a14d0-ff40-051f-dac2-802130c1f1a8/ePubCoveriPhone.png/100x145bb.png",
@@ -162,7 +170,7 @@
    "genre": "電腦"
   },
   {
-   "rank": 21,
+   "rank": 22,
    "name": "山海经",
    "artist": "無名氏",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication3/v4/bd/d6/89/bdd6898c-2f7e-5d63-465e-ab5b238a2770/50061.jpg/100x154bb.png",
@@ -170,7 +178,7 @@
    "genre": "亞洲旅遊"
   },
   {
-   "rank": 22,
+   "rank": 23,
    "name": "搜神記",
    "artist": "干寶",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/dc/04/4e/dc044ef6-6a38-04b9-d7af-39f0c2a67913/coverArt.746504.jpg/100x148bb.png",
@@ -178,19 +186,11 @@
    "genre": "社會科學"
   },
   {
-   "rank": 23,
+   "rank": 24,
    "name": "詩經",
    "artist": "無名氏",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/e6/b5/9a/e6b59a36-3efa-0e14-e20c-48e23195b601/coverArt.9d709b.jpg/100x148bb.png",
    "url": "https://books.apple.com/tw/book/%E8%A9%A9%E7%B6%93/id883570175",
-   "genre": "詩歌"
-  },
-  {
-   "rank": 24,
-   "name": "唐诗三百首",
-   "artist": "蘅塘退士",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/e4/f2/36/e4f23662-a9a1-41fd-e7cc-d3a71f9164b2/coverArt.25e98f.jpg/100x148bb.png",
-   "url": "https://books.apple.com/tw/book/%E5%94%90%E8%AF%97%E4%B8%89%E7%99%BE%E9%A6%96/id891299235",
    "genre": "詩歌"
   }
  ],
@@ -213,62 +213,6 @@
   },
   {
    "rank": 3,
-   "name": "The Nickel Boys (Winner 2020 Pulitzer Prize for Fiction)",
-   "artist": "Colson Whitehead",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f6/db/cd/f6dbcd81-fb80-77e4-354e-d935285945aa/9780385537087.d.jpg/100x154bb.png",
-   "url": "https://books.apple.com/us/book/the-nickel-boys-winner-2020-pulitzer-prize-for-fiction/id1438662248",
-   "genre": "Historical Fiction"
-  },
-  {
-   "rank": 4,
-   "name": "All In",
-   "artist": "David Baldacci",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/21/e4/2a/21e42a29-cff4-ff45-e0e9-e5e8194e05e3/9781538758090.jpg/100x151bb.png",
-   "url": "https://books.apple.com/us/book/all-in/id6759938865",
-   "genre": "Mysteries & Thrillers"
-  },
-  {
-   "rank": 5,
-   "name": "In Every Future, It's Us: Reese's Book Club",
-   "artist": "Katie Naymon",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/03/51/c0/0351c009-7beb-f0cd-4ee8-2efd767fcb52/9798217189953.d.jpg/100x154bb.png",
-   "url": "https://books.apple.com/us/book/in-every-future-its-us-reeses-book-club/id6759895892",
-   "genre": "Romance"
-  },
-  {
-   "rank": 6,
-   "name": "The Murder Trial",
-   "artist": "James Patterson & Nancy Allen",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/06/88/cf/0688cfb3-47ab-c6e0-04e7-7aeeac2fea12/9781538758533.jpg/100x151bb.png",
-   "url": "https://books.apple.com/us/book/the-murder-trial/id6758604349",
-   "genre": "Mysteries & Thrillers"
-  },
-  {
-   "rank": 7,
-   "name": "Chain Reaction",
-   "artist": "Lee Child & Andrew Child",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/83/4d/88/834d8835-dce4-e1bc-5203-7eee79bea52d/9798217375165.d.jpg/100x152bb.png",
-   "url": "https://books.apple.com/us/book/chain-reaction/id6758229442",
-   "genre": "Mysteries & Thrillers"
-  },
-  {
-   "rank": 8,
-   "name": "Mad Mabel",
-   "artist": "Sally Hepworth",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/20/be/b6/20beb6c3-8be8-779f-b6d8-74ec78bd3ce9/9781250284556.jpg/100x152bb.png",
-   "url": "https://books.apple.com/us/book/mad-mabel/id6744894807",
-   "genre": "Fiction & Literature"
-  },
-  {
-   "rank": 9,
-   "name": "The Wedding People",
-   "artist": "Alison Espach",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f6/e7/7d/f6e77d30-6f03-8017-0063-d0bf90963d5d/9781250899569.jpg/100x153bb.png",
-   "url": "https://books.apple.com/us/book/the-wedding-people/id6475686362",
-   "genre": "Fiction & Literature"
-  },
-  {
-   "rank": 10,
    "name": "Lucky You",
    "artist": "Carl Hiaasen",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication3/v4/11/98/a6/1198a671-8319-2b92-9e76-e4aaa51ad0d0/9780307767431.jpg/100x142bb.png",
@@ -276,20 +220,76 @@
    "genre": "Fiction & Literature"
   },
   {
-   "rank": 11,
-   "name": "The Hunger Games (Hunger Games, Book One)",
-   "artist": "Suzanne Collins",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication128/v4/fc/4b/cc/fc4bcc5b-0883-2f17-cf92-f0f94aa6c909/9780545229937.jpg/100x150bb.png",
-   "url": "https://books.apple.com/us/book/the-hunger-games-hunger-games-book-one/id739209702",
-   "genre": "Dystopian Fiction for Young Adults"
+   "rank": 4,
+   "name": "The Nickel Boys (Winner 2020 Pulitzer Prize for Fiction)",
+   "artist": "Colson Whitehead",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f6/db/cd/f6dbcd81-fb80-77e4-354e-d935285945aa/9780385537087.d.jpg/100x154bb.png",
+   "url": "https://books.apple.com/us/book/the-nickel-boys-winner-2020-pulitzer-prize-for-fiction/id1438662248",
+   "genre": "Historical Fiction"
   },
   {
-   "rank": 12,
+   "rank": 5,
+   "name": "The Murder Trial",
+   "artist": "James Patterson & Nancy Allen",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/06/88/cf/0688cfb3-47ab-c6e0-04e7-7aeeac2fea12/9781538758533.jpg/100x151bb.png",
+   "url": "https://books.apple.com/us/book/the-murder-trial/id6758604349",
+   "genre": "Mysteries & Thrillers"
+  },
+  {
+   "rank": 6,
+   "name": "In Every Future, It's Us: Reese's Book Club",
+   "artist": "Katie Naymon",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/03/51/c0/0351c009-7beb-f0cd-4ee8-2efd767fcb52/9798217189953.d.jpg/100x154bb.png",
+   "url": "https://books.apple.com/us/book/in-every-future-its-us-reeses-book-club/id6759895892",
+   "genre": "Romance"
+  },
+  {
+   "rank": 7,
+   "name": "All In",
+   "artist": "David Baldacci",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/21/e4/2a/21e42a29-cff4-ff45-e0e9-e5e8194e05e3/9781538758090.jpg/100x151bb.png",
+   "url": "https://books.apple.com/us/book/all-in/id6759938865",
+   "genre": "Mysteries & Thrillers"
+  },
+  {
+   "rank": 8,
+   "name": "Chain Reaction",
+   "artist": "Lee Child & Andrew Child",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/83/4d/88/834d8835-dce4-e1bc-5203-7eee79bea52d/9798217375165.d.jpg/100x152bb.png",
+   "url": "https://books.apple.com/us/book/chain-reaction/id6758229442",
+   "genre": "Mysteries & Thrillers"
+  },
+  {
+   "rank": 9,
+   "name": "Mad Mabel",
+   "artist": "Sally Hepworth",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/20/be/b6/20beb6c3-8be8-779f-b6d8-74ec78bd3ce9/9781250284556.jpg/100x152bb.png",
+   "url": "https://books.apple.com/us/book/mad-mabel/id6744894807",
+   "genre": "Fiction & Literature"
+  },
+  {
+   "rank": 10,
    "name": "The French Illusion",
    "artist": "John Grisham",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/98/75/fe/9875fece-5c92-f168-a676-a891ffe1492b/9780385550550.d.jpg/100x152bb.png",
    "url": "https://books.apple.com/us/book/the-french-illusion/id6759477110",
    "genre": "Mysteries & Thrillers"
+  },
+  {
+   "rank": 11,
+   "name": "The Wedding People",
+   "artist": "Alison Espach",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f6/e7/7d/f6e77d30-6f03-8017-0063-d0bf90963d5d/9781250899569.jpg/100x153bb.png",
+   "url": "https://books.apple.com/us/book/the-wedding-people/id6475686362",
+   "genre": "Fiction & Literature"
+  },
+  {
+   "rank": 12,
+   "name": "The Hunger Games (Hunger Games, Book One)",
+   "artist": "Suzanne Collins",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication128/v4/fc/4b/cc/fc4bcc5b-0883-2f17-cf92-f0f94aa6c909/9780545229937.jpg/100x150bb.png",
+   "url": "https://books.apple.com/us/book/the-hunger-games-hunger-games-book-one/id739209702",
+   "genre": "Dystopian Fiction for Young Adults"
   },
   {
    "rank": 13,
@@ -309,19 +309,19 @@
   },
   {
    "rank": 15,
-   "name": "Fruit Fly",
-   "artist": "Josh Silver",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/f9/c5/ea/f9c5eae4-0966-96ca-7ef4-1246e2d96987/9798892426381.d.jpg/100x150bb.png",
-   "url": "https://books.apple.com/us/book/fruit-fly/id6756508842",
-   "genre": "LGBTQIA+ Fiction"
-  },
-  {
-   "rank": 16,
    "name": "The Hollow",
    "artist": "Michael Connelly",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/81/0e/a6/810ea6fe-9596-285f-b404-6e658c6bb19d/9780316563888.jpg/100x160bb.png",
    "url": "https://books.apple.com/us/book/the-hollow/id6759150786",
    "genre": "Mysteries & Thrillers"
+  },
+  {
+   "rank": 16,
+   "name": "Fruit Fly",
+   "artist": "Josh Silver",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/f9/c5/ea/f9c5eae4-0966-96ca-7ef4-1246e2d96987/9798892426381.d.jpg/100x150bb.png",
+   "url": "https://books.apple.com/us/book/fruit-fly/id6756508842",
+   "genre": "LGBTQIA+ Fiction"
   },
   {
    "rank": 17,
@@ -349,14 +349,6 @@
   },
   {
    "rank": 20,
-   "name": "All His Pretty Girls",
-   "artist": "Charly Cox",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/87/20/fb/8720fba4-0ab5-db35-7492-e24ac021efb5/9798217258062.d.jpg/100x153bb.png",
-   "url": "https://books.apple.com/us/book/all-his-pretty-girls/id6753300555",
-   "genre": "Mysteries & Thrillers"
-  },
-  {
-   "rank": 21,
    "name": "Red Rising",
    "artist": "Pierce Brown",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/10/1f/b7/101fb78b-a06b-3427-8876-773ed9bc8351/9780345539793.jpg/100x151bb.png",
@@ -364,12 +356,20 @@
    "genre": "Adventure Sci-Fi"
   },
   {
+   "rank": 21,
+   "name": "All His Pretty Girls",
+   "artist": "Charly Cox",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/87/20/fb/8720fba4-0ab5-db35-7492-e24ac021efb5/9798217258062.d.jpg/100x153bb.png",
+   "url": "https://books.apple.com/us/book/all-his-pretty-girls/id6753300555",
+   "genre": "Mysteries & Thrillers"
+  },
+  {
    "rank": 22,
-   "name": "Birth of the Witch",
-   "artist": "Nora Roberts",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/2e/5b/e3/2e5be399-31bb-01b3-5855-9d274479a8eb/9781250431370.jpg/100x149bb.png",
-   "url": "https://books.apple.com/us/book/birth-of-the-witch/id6756577330",
-   "genre": "Paranormal Romance"
+   "name": "Pirate Alley",
+   "artist": "Stephen Coonts",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/b0/d1/2c/b0d12c4b-3312-c0fd-2b80-bf37b9af3b75/1063047045.jpg/100x182bb.png",
+   "url": "https://books.apple.com/us/book/pirate-alley/id6755739726",
+   "genre": "Mysteries & Thrillers"
   },
   {
    "rank": 23,
@@ -389,11 +389,11 @@
   },
   {
    "rank": 25,
-   "name": "Pirate Alley",
-   "artist": "Stephen Coonts",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/b0/d1/2c/b0d12c4b-3312-c0fd-2b80-bf37b9af3b75/1063047045.jpg/100x182bb.png",
-   "url": "https://books.apple.com/us/book/pirate-alley/id6755739726",
-   "genre": "Mysteries & Thrillers"
+   "name": "Birth of the Witch",
+   "artist": "Nora Roberts",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/2e/5b/e3/2e5be399-31bb-01b3-5855-9d274479a8eb/9781250431370.jpg/100x149bb.png",
+   "url": "https://books.apple.com/us/book/birth-of-the-witch/id6756577330",
+   "genre": "Paranormal Romance"
   }
  ]
 }

@@ -234,6 +234,16 @@ def support_page(ctx):
     return page(ctx, "support.html", "支持本站・營運商品｜好物推薦", body, "本站精選好物推薦，透過聯盟連結購買可支持網站營運，不增加您的購買價格")
 
 
+# GA4 自訂事件：只記錄「點了哪個連結、在網站哪一區」，不記錄任何讀者個人資料
+GA_EVENTS_JS = """<script>document.addEventListener("click",function(ev){var a=ev.target.closest&&ev.target.closest("a[href]");if(!a||!window.gtag)return;
+var h=a.href,r=(a.getAttribute("rel")||"").toLowerCase(),t=((a.getAttribute("aria-label")||a.textContent||"").replace(/\\s+/g," ").trim()).slice(0,100),
+z=a.closest(".car")?"置頂輪播":a.closest(".tick,.ticker")?"跑馬燈":a.closest(".shortcuts")?"快捷列":a.closest(".tile")?"首頁區塊":a.closest(".card")?"內容卡片":"其他",
+host=a.hostname||"";
+if(r.indexOf("sponsored")>-1)gtag("event","affiliate_click",{link_text:t,link_domain:host,area:z});
+else if(/(^|\\.)(youtube\\.com|youtu\\.be)$/.test(host))gtag("event","video_click",{video_title:t,area:z});
+else if(a.closest(".car")&&host===location.hostname)gtag("event","ranking_click",{list:(a.pathname.split("/").pop()||"")+(a.hash||""),area:z})},true)</script>"""
+
+
 def page(ctx, path, title, body, desc="", side="", top=""):
     depth = path.count("/")
     pre = "../" * depth
@@ -250,7 +260,7 @@ def page(ctx, path, title, body, desc="", side="", top=""):
         g = e(site["ga4_id"])
         head_extra += ('<script async src="https://www.googletagmanager.com/gtag/js?id=%s"></script><script>'
                        'window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}'
-                       'gtag("js",new Date());gtag("config","%s");</script>' % (g, g))
+                       'gtag("js",new Date());gtag("config","%s");</script>' % (g, g)) + GA_EVENTS_JS
     brand = site_brand(site)  # 例如「熱門資訊排行榜 Your News」，讓搜尋網站英文名稱也找得到
     full_title = "%s｜%s" % (title, brand) if title != site["name"] else "%s｜%s" % (brand, site.get("seo_title") or site["tagline"])
     canonical = page_url(site, path)

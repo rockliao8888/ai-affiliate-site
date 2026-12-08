@@ -74,6 +74,14 @@
   },
   {
    "rank": 10,
+   "name": "Love is Blind",
+   "artist": "CODE KUNST & Jung Kook",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5b/7d/f8/5b7df8d8-091e-748c-f992-5994f9650738/FrontCoverImage_1.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/love-is-blind/6841269747?i=6841269754",
+   "genre": "韓國流行樂"
+  },
+  {
+   "rank": 11,
    "name": "You’re Under Arrest",
    "artist": "ILLIT",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b9/40/bf/b940bf84-9f10-15e6-423f-3cdca2bbdd21/823375411949_Cover.jpg/200x200bb.jpg",
@@ -81,7 +89,7 @@
    "genre": "韓國流行樂"
   },
   {
-   "rank": 11,
+   "rank": 12,
    "name": "聲音的隱喻",
    "artist": "徐佳瑩",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/51/38/e9/5138e99a-5a56-3c55-4304-29fde4a47dff/4711720353227.jpg/200x200bb.jpg",
@@ -89,20 +97,12 @@
    "genre": "華語流行樂"
   },
   {
-   "rank": 12,
+   "rank": 13,
    "name": "SWIM",
    "artist": "防彈少年團",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/83/cb/bc/83cbbc49-cfad-aeaf-3292-0dd428290d81/198704942365_Cover.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/tw/album/swim/1868862375?i=1868862384",
    "genre": "流行樂"
-  },
-  {
-   "rank": 13,
-   "name": "Love is Blind",
-   "artist": "CODE KUNST & Jung Kook",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5b/7d/f8/5b7df8d8-091e-748c-f992-5994f9650738/FrontCoverImage_1.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/love-is-blind/6841269747?i=6841269754",
-   "genre": "韓國流行樂"
   },
   {
    "rank": 14,
@@ -300,19 +300,19 @@
   },
   {
    "rank": 13,
-   "name": "Sleigh Ride",
-   "artist": "The Ronettes",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2e/92/5f/2e925fa4-6a4e-a15e-7cfc-bb3f13f053e1/mzi.ermvbetx.jpg/100x99bb.jpg",
-   "url": "https://music.apple.com/us/album/sleigh-ride/336036941?i=336037282",
-   "genre": "Music"
-  },
-  {
-   "rank": 14,
    "name": "2 MUCH $ (feat. THE-DREAM)",
    "artist": "Don Toliver",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/us/album/2-much-%24-feat-the-dream/6842594048?i=6842594070",
    "genre": "Hip-Hop/Rap"
+  },
+  {
+   "rank": 14,
+   "name": "Sleigh Ride",
+   "artist": "The Ronettes",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2e/92/5f/2e925fa4-6a4e-a15e-7cfc-bb3f13f053e1/mzi.ermvbetx.jpg/100x99bb.jpg",
+   "url": "https://music.apple.com/us/album/sleigh-ride/336036941?i=336037282",
+   "genre": "Music"
   },
   {
    "rank": 15,
@@ -332,14 +332,6 @@
   },
   {
    "rank": 17,
-   "name": "It's the Most Wonderful Time of the Year",
-   "artist": "Andy Williams",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d9/84/16/d98416a4-d960-4602-8f2c-4f03165d434d/mzi.hohpjzfa.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/its-the-most-wonderful-time-of-the-year/171434474?i=171434594",
-   "genre": "Music"
-  },
-  {
-   "rank": 18,
    "name": "SURREAL (feat. SAILORR)",
    "artist": "Don Toliver",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
@@ -347,15 +339,7 @@
    "genre": "Hip-Hop/Rap"
   },
   {
-   "rank": 19,
-   "name": "Like It's Christmas",
-   "artist": "Jonas Brothers",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/27/9d/df/279ddfe1-74db-1929-b48e-8faade18e3a1/19UMGIM98457.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/like-its-christmas/1485796557?i=1485796558",
-   "genre": "Holiday"
-  },
-  {
-   "rank": 20,
+   "rank": 18,
    "name": "Headache",
    "artist": "Don Toliver",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
@@ -363,7 +347,15 @@
    "genre": "Hip-Hop/Rap"
   },
   {
-   "rank": 21,
+   "rank": 19,
+   "name": "It's the Most Wonderful Time of the Year",
+   "artist": "Andy Williams",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d9/84/16/d98416a4-d960-4602-8f2c-4f03165d434d/mzi.hohpjzfa.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/its-the-most-wonderful-time-of-the-year/171434474?i=171434594",
+   "genre": "Music"
+  },
+  {
+   "rank": 20,
    "name": "Company Pt. 4 (feat. USHER)",
    "artist": "Don Toliver",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
@@ -371,12 +363,20 @@
    "genre": "Hip-Hop/Rap"
   },
   {
-   "rank": 22,
-   "name": "The Christmas Song (Merry Christmas to You)",
-   "artist": "Nat \"King\" Cole",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0f/19/eb/0f19eb0e-1d72-9b00-6e3b-4a8a6fca817d/18UMGIM52342.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/the-christmas-song-merry-christmas-to-you/1435551048?i=1435551062",
+   "rank": 21,
+   "name": "Like It's Christmas",
+   "artist": "Jonas Brothers",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/27/9d/df/279ddfe1-74db-1929-b48e-8faade18e3a1/19UMGIM98457.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/like-its-christmas/1485796557?i=1485796558",
    "genre": "Holiday"
+  },
+  {
+   "rank": 22,
+   "name": "War Hero",
+   "artist": "Don Toliver",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/war-hero/6842594048?i=6842594075",
+   "genre": "Hip-Hop/Rap"
   },
   {
    "rank": 23,
@@ -388,19 +388,19 @@
   },
   {
    "rank": 24,
-   "name": "War Hero",
-   "artist": "Don Toliver",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/war-hero/6842594048?i=6842594075",
-   "genre": "Hip-Hop/Rap"
-  },
-  {
-   "rank": 25,
    "name": "Party With The Boys",
    "artist": "Don Toliver",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/us/album/party-with-the-boys/6842594048?i=6842594067",
    "genre": "Hip-Hop/Rap"
+  },
+  {
+   "rank": 25,
+   "name": "The Christmas Song (Merry Christmas to You)",
+   "artist": "Nat \"King\" Cole",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0f/19/eb/0f19eb0e-1d72-9b00-6e3b-4a8a6fca817d/18UMGIM52342.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/the-christmas-song-merry-christmas-to-you/1435551048?i=1435551062",
+   "genre": "Holiday"
   }
  ]
 }

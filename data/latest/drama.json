@@ -81,5 +81,108 @@
    "img": "",
    "url": "https://www.google.com/search?q=Fool%20Night%20Netflix"
   }
+ ],
+ "global_week": "2026-11-29",
+ "global_items": [
+  {
+   "rank": 1,
+   "name": "The Trials of Karen Read",
+   "season": "The Trials of Karen Read: Season 1",
+   "weeks": 1,
+   "img": "",
+   "lang": "英語",
+   "views": 13000000,
+   "url": "https://www.google.com/search?q=The%20Trials%20of%20Karen%20Read%20Netflix"
+  },
+  {
+   "rank": 2,
+   "name": "The Body",
+   "season": "The Body: Season 1",
+   "weeks": 3,
+   "img": "",
+   "lang": "英語",
+   "views": 5700000,
+   "url": "https://www.google.com/search?q=The%20Body%20Netflix"
+  },
+  {
+   "rank": 3,
+   "name": "From",
+   "season": "From: Season 1",
+   "weeks": 3,
+   "img": "",
+   "lang": "英語",
+   "views": 4400000,
+   "url": "https://www.google.com/search?q=From%20Netflix"
+  },
+  {
+   "rank": 4,
+   "name": "The Hunting Wives",
+   "season": "The Hunting Wives: Season 2",
+   "weeks": 1,
+   "img": "",
+   "lang": "英語",
+   "views": 4200000,
+   "url": "https://www.google.com/search?q=The%20Hunting%20Wives%20Netflix"
+  },
+  {
+   "rank": 5,
+   "name": "Nate Bargatze: Good For Nathan",
+   "season": "",
+   "weeks": 1,
+   "img": "",
+   "lang": "英語",
+   "views": 3900000,
+   "url": "https://www.google.com/search?q=Nate%20Bargatze%3A%20Good%20For%20Nathan%20Netflix"
+  },
+  {
+   "rank": 6,
+   "name": "Salish's 12 Games of Christmas",
+   "season": "Salish's 12 Games of Christmas: Season 1",
+   "weeks": 1,
+   "img": "",
+   "lang": "英語",
+   "views": 3600000,
+   "url": "https://www.google.com/search?q=Salish%27s%2012%20Games%20of%20Christmas%20Netflix"
+  },
+  {
+   "rank": 7,
+   "name": "The Blue Road",
+   "season": "The Blue Road: Limited Series",
+   "weeks": 2,
+   "img": "",
+   "lang": "非英語",
+   "views": 3600000,
+   "url": "https://www.google.com/search?q=The%20Blue%20Road%20Netflix"
+  },
+  {
+   "rank": 8,
+   "name": "Danny Go!",
+   "season": "Danny Go!: Season 3",
+   "weeks": 1,
+   "img": "",
+   "lang": "英語",
+   "views": 2800000,
+   "url": "https://www.google.com/search?q=Danny%20Go%21%20Netflix"
+  },
+  {
+   "rank": 9,
+   "name": "The Law of Beasts",
+   "season": "The Law of Beasts: Season 1",
+   "weeks": 2,
+   "img": "",
+   "lang": "非英語",
+   "views": 2500000,
+   "url": "https://www.google.com/search?q=The%20Law%20of%20Beasts%20Netflix"
+  },
+  {
+   "rank": 10,
+   "name": "Mark Rober's CrunchLabs",
+   "season": "Mark Rober's CrunchLabs: Season 6",
+   "weeks": 1,
+   "img": "",
+   "lang": "英語",
+   "views": 2400000,
+   "url": "https://www.google.com/search?q=Mark%20Rober%27s%20CrunchLabs%20Netflix"
+  }
  ]
 }

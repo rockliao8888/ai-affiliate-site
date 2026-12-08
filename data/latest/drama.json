@@ -1,188 +1,188 @@
 {
- "week": "2026-11-29",
+ "week": "2026-12-06",
  "items": [
   {
    "rank": 1,
-   "name": "The Blue Road",
-   "season": "The Blue Road: Limited Series",
-   "weeks": 2,
+   "name": "Our Blues",
+   "season": "Our Blues: Season 1",
+   "weeks": 1,
    "img": "",
-   "url": "https://www.google.com/search?q=The%20Blue%20Road%20Netflix"
+   "url": "https://www.google.com/search?q=Our%20Blues%20Netflix"
   },
   {
    "rank": 2,
+   "name": "Fool Night",
+   "season": "Fool Night: Season 1",
+   "weeks": 2,
+   "img": "",
+   "url": "https://www.google.com/search?q=Fool%20Night%20Netflix"
+  },
+  {
+   "rank": 3,
    "name": "River of No Return",
    "season": "River of No Return: Season 1",
-   "weeks": 1,
+   "weeks": 2,
    "img": "",
    "url": "https://www.google.com/search?q=River%20of%20No%20Return%20Netflix"
   },
   {
-   "rank": 3,
-   "name": "Miracles of the ER",
-   "season": "Miracles of the ER: Season 1",
-   "weeks": 3,
-   "img": "",
-   "url": "https://www.google.com/search?q=Miracles%20of%20the%20ER%20Netflix"
-  },
-  {
    "rank": 4,
-   "name": "Sunshine Through the Rain",
-   "season": "Sunshine Through the Rain: Season 1",
-   "weeks": 4,
-   "img": "",
-   "url": "https://www.google.com/search?q=Sunshine%20Through%20the%20Rain%20Netflix"
-  },
-  {
-   "rank": 5,
-   "name": "Doctor X: Mafia in White",
-   "season": "Doctor X: Mafia in White: Limited Series",
-   "weeks": 8,
-   "img": "",
-   "url": "https://www.google.com/search?q=Doctor%20X%3A%20Mafia%20in%20White%20Netflix"
-  },
-  {
-   "rank": 6,
    "name": "100 Days of Deception",
    "season": "100 Days of Deception: Limited Series",
-   "weeks": 7,
+   "weeks": 8,
    "img": "",
    "url": "https://www.google.com/search?q=100%20Days%20of%20Deception%20Netflix"
   },
   {
-   "rank": 7,
-   "name": "Where the Mask Ends",
-   "season": "Where the Mask Ends: Season 1",
-   "weeks": 7,
+   "rank": 5,
+   "name": "The Blue Road",
+   "season": "The Blue Road: Limited Series",
+   "weeks": 3,
    "img": "",
-   "url": "https://www.google.com/search?q=Where%20the%20Mask%20Ends%20Netflix"
+   "url": "https://www.google.com/search?q=The%20Blue%20Road%20Netflix"
+  },
+  {
+   "rank": 6,
+   "name": "Miracles of the ER",
+   "season": "Miracles of the ER: Season 1",
+   "weeks": 4,
+   "img": "",
+   "url": "https://www.google.com/search?q=Miracles%20of%20the%20ER%20Netflix"
+  },
+  {
+   "rank": 7,
+   "name": "The Story Untold",
+   "season": "The Story Untold: Season 1",
+   "weeks": 1,
+   "img": "",
+   "url": "https://www.google.com/search?q=The%20Story%20Untold%20Netflix"
   },
   {
    "rank": 8,
-   "name": "The Devil's Plan",
-   "season": "The Devil's Plan: Season 3",
-   "weeks": 3,
+   "name": "Sunshine Through the Rain",
+   "season": "Sunshine Through the Rain: Season 1",
+   "weeks": 5,
    "img": "",
-   "url": "https://www.google.com/search?q=The%20Devil%27s%20Plan%20Netflix"
+   "url": "https://www.google.com/search?q=Sunshine%20Through%20the%20Rain%20Netflix"
   },
   {
    "rank": 9,
    "name": "The Apothecary Diaries",
    "season": "The Apothecary Diaries: Season 3",
-   "weeks": 8,
+   "weeks": 9,
    "img": "",
    "url": "https://www.google.com/search?q=The%20Apothecary%20Diaries%20Netflix"
   },
   {
    "rank": 10,
-   "name": "Fool Night",
-   "season": "Fool Night: Season 1",
-   "weeks": 1,
+   "name": "Doctor X: Mafia in White",
+   "season": "Doctor X: Mafia in White: Limited Series",
+   "weeks": 9,
    "img": "",
-   "url": "https://www.google.com/search?q=Fool%20Night%20Netflix"
+   "url": "https://www.google.com/search?q=Doctor%20X%3A%20Mafia%20in%20White%20Netflix"
   }
  ],
- "global_week": "2026-11-29",
+ "global_week": "2026-12-06",
  "global_items": [
   {
    "rank": 1,
-   "name": "The Trials of Karen Read",
-   "season": "The Trials of Karen Read: Season 1",
+   "name": "Trinity",
+   "season": "Trinity: Season 1",
    "weeks": 1,
    "img": "",
    "lang": "英語",
-   "views": 13000000,
-   "url": "https://www.google.com/search?q=The%20Trials%20of%20Karen%20Read%20Netflix"
+   "views": 13500000,
+   "url": "https://www.google.com/search?q=Trinity%20Netflix"
   },
   {
    "rank": 2,
-   "name": "The Body",
-   "season": "The Body: Season 1",
-   "weeks": 3,
+   "name": "Pride and Prejudice",
+   "season": "Pride and Prejudice: Limited Series",
+   "weeks": 1,
    "img": "",
    "lang": "英語",
-   "views": 5700000,
-   "url": "https://www.google.com/search?q=The%20Body%20Netflix"
+   "views": 7000000,
+   "url": "https://www.google.com/search?q=Pride%20and%20Prejudice%20Netflix"
   },
   {
    "rank": 3,
-   "name": "From",
-   "season": "From: Season 1",
-   "weeks": 3,
-   "img": "",
-   "lang": "英語",
-   "views": 4400000,
-   "url": "https://www.google.com/search?q=From%20Netflix"
-  },
-  {
-   "rank": 4,
    "name": "The Hunting Wives",
    "season": "The Hunting Wives: Season 2",
-   "weeks": 1,
+   "weeks": 2,
    "img": "",
    "lang": "英語",
-   "views": 4200000,
+   "views": 6600000,
    "url": "https://www.google.com/search?q=The%20Hunting%20Wives%20Netflix"
   },
   {
-   "rank": 5,
-   "name": "Nate Bargatze: Good For Nathan",
-   "season": "",
-   "weeks": 1,
-   "img": "",
-   "lang": "英語",
-   "views": 3900000,
-   "url": "https://www.google.com/search?q=Nate%20Bargatze%3A%20Good%20For%20Nathan%20Netflix"
-  },
-  {
-   "rank": 6,
+   "rank": 4,
    "name": "Salish's 12 Games of Christmas",
    "season": "Salish's 12 Games of Christmas: Season 1",
-   "weeks": 1,
+   "weeks": 2,
    "img": "",
    "lang": "英語",
-   "views": 3600000,
+   "views": 5000000,
    "url": "https://www.google.com/search?q=Salish%27s%2012%20Games%20of%20Christmas%20Netflix"
   },
   {
-   "rank": 7,
-   "name": "The Blue Road",
-   "season": "The Blue Road: Limited Series",
+   "rank": 5,
+   "name": "The Hunting Wives",
+   "season": "The Hunting Wives: Season 1",
+   "weeks": 6,
+   "img": "",
+   "lang": "英語",
+   "views": 4600000,
+   "url": "https://www.google.com/search?q=The%20Hunting%20Wives%20Netflix"
+  },
+  {
+   "rank": 6,
+   "name": "The Trials of Karen Read",
+   "season": "The Trials of Karen Read: Season 1",
    "weeks": 2,
    "img": "",
-   "lang": "非英語",
-   "views": 3600000,
-   "url": "https://www.google.com/search?q=The%20Blue%20Road%20Netflix"
+   "lang": "英語",
+   "views": 4200000,
+   "url": "https://www.google.com/search?q=The%20Trials%20of%20Karen%20Read%20Netflix"
+  },
+  {
+   "rank": 7,
+   "name": "The Body",
+   "season": "The Body: Season 1",
+   "weeks": 4,
+   "img": "",
+   "lang": "英語",
+   "views": 3900000,
+   "url": "https://www.google.com/search?q=The%20Body%20Netflix"
   },
   {
    "rank": 8,
-   "name": "Danny Go!",
-   "season": "Danny Go!: Season 3",
-   "weeks": 1,
-   "img": "",
-   "lang": "英語",
-   "views": 2800000,
-   "url": "https://www.google.com/search?q=Danny%20Go%21%20Netflix"
-  },
-  {
-   "rank": 9,
-   "name": "The Law of Beasts",
-   "season": "The Law of Beasts: Season 1",
+   "name": "Toos: The Van der Valk Kidnapping",
+   "season": "Toos: The Van der Valk Kidnapping: Limited Series",
    "weeks": 2,
    "img": "",
    "lang": "非英語",
-   "views": 2500000,
-   "url": "https://www.google.com/search?q=The%20Law%20of%20Beasts%20Netflix"
+   "views": 3900000,
+   "url": "https://www.google.com/search?q=Toos%3A%20The%20Van%20der%20Valk%20Kidnapping%20Netflix"
+  },
+  {
+   "rank": 9,
+   "name": "From",
+   "season": "From: Season 1",
+   "weeks": 4,
+   "img": "",
+   "lang": "英語",
+   "views": 3200000,
+   "url": "https://www.google.com/search?q=From%20Netflix"
   },
   {
    "rank": 10,
-   "name": "Mark Rober's CrunchLabs",
-   "season": "Mark Rober's CrunchLabs: Season 6",
+   "name": "World War II: Behind Enemy Lines",
+   "season": "World War II: Behind Enemy Lines: Season 1",
    "weeks": 1,
    "img": "",
    "lang": "英語",
-   "views": 2400000,
-   "url": "https://www.google.com/search?q=Mark%20Rober%27s%20CrunchLabs%20Netflix"
+   "views": 3200000,
+   "url": "https://www.google.com/search?q=World%20War%20II%3A%20Behind%20Enemy%20Lines%20Netflix"
   }
  ]
 }

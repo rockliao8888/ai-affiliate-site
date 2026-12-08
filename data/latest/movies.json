@@ -2,6 +2,14 @@
  "items": [
   {
    "rank": 1,
+   "name": "飢餓遊戲：自由幻夢 I",
+   "genre": "動作與歷險",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video114/v4/f3/49/f6/f349f63b-45b9-b59e-4e9d-5ffdbfa9e21e/pr_source.lsr/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id1449438153",
+   "summary": "「燃燒的女孩」凱妮絲·艾佛丁（珍妮佛·勞倫斯 飾）在大旬祭上被反抗軍救走，比德（喬許·哈契遜 飾）卻不幸落入都城手裡。\n凱妮絲被帶到傳說中已成廢墟的第13區，在反抗軍領袖柯茵（茱莉安·摩爾 飾）和戰友支持下，銜命成為革命的象徵，領導施惠國各"
+  },
+  {
+   "rank": 2,
    "name": "飢餓遊戲：星火燎原",
    "genre": "動作與歷險",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video114/v4/27/17/3e/27173ebc-5ecf-ab35-e113-7050f9aa1389/pr_source.lsr/115x170bb.png",
@@ -9,20 +17,12 @@
    "summary": "在【飢餓遊戲：星火燎原】中，一開始凱妮絲·艾佛丁在贏得第74屆飢餓遊戲後，跟同鄉貢品比德·梅爾拉克一起安全返家，不過獲勝也表示他們又要再度離開親友，到各區展開「勝利者巡禮」。在途中，凱妮絲感覺到叛亂似乎到一觸即發，但是都城仍大權在握，接著史"
   },
   {
-   "rank": 2,
+   "rank": 3,
    "name": "奧德賽",
    "genre": "動作與歷險",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/af/da/5c/afda5c05-d2d9-473e-d1ec-285e4b98f322/tns.dpozmzyn.jpg/115x170bb.png",
    "url": "https://tv.apple.com/tw/movie/id6822007631",
    "summary": "克里斯多福·諾蘭將荷馬這部英雄、神祇與怪物的經典巨作搬上大銀幕，打造出一部橫跨全球取景的神話動作史詩。《奧德賽》是一樁無與倫比的影壇盛事，由麥特·戴蒙、湯姆·霍蘭德、安妮·海瑟薇、羅伯·派汀森、露琵塔·尼詠歐及珊曼莎·莫頓領銜主演，並由千黛"
-  },
-  {
-   "rank": 3,
-   "name": "飢餓遊戲：自由幻夢 I",
-   "genre": "動作與歷險",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video114/v4/f3/49/f6/f349f63b-45b9-b59e-4e9d-5ffdbfa9e21e/pr_source.lsr/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id1449438153",
-   "summary": "「燃燒的女孩」凱妮絲·艾佛丁（珍妮佛·勞倫斯 飾）在大旬祭上被反抗軍救走，比德（喬許·哈契遜 飾）卻不幸落入都城手裡。\n凱妮絲被帶到傳說中已成廢墟的第13區，在反抗軍領袖柯茵（茱莉安·摩爾 飾）和戰友支持下，銜命成為革命的象徵，領導施惠國各"
   },
   {
    "rank": 4,
@@ -50,19 +50,19 @@
   },
   {
    "rank": 7,
-   "name": "飢餓遊戲：鳴鳥與游蛇之歌",
-   "genre": "動作與歷險",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video112/v4/af/c6/70/afc6707f-5f66-decc-caaf-125bd870a664/GPitTW24036_PosterArt_tw.png/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id1733210853",
-   "summary": "《飢餓遊戲：鳴鳥與游蛇之歌》背景設定於《飢餓遊戲系列》數十年前，故事聚焦在年輕的「史諾總統」科利奧蘭納斯史諾身上，曾經輝煌的史諾家族在戰後家道中落，十八歲的史諾成為振興落魄家族的最後希望。為了維持生計，史諾不得不接受指派，擔任第十屆飢餓遊戲"
-  },
-  {
-   "rank": 8,
    "name": "從前，有個好萊塢",
    "genre": "劇情片",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/e2/3f/ed/e23fed41-1f38-0da9-4e94-ae5b07afd163/pr_source.lsr/115x170bb.png",
    "url": "https://tv.apple.com/tw/movie/id1474599272",
    "summary": "大導昆汀·塔倫提諾的最新強片【從前，有個好萊塢】，故事在1969年瞬息萬變的洛杉磯展開，電視明星瑞克·達爾頓(李奧納多·狄卡皮歐 飾演)與他長期合作替身搭檔克里夫·布茲(布萊德·彼特 飾演)如何在逐漸陌生的娛樂圈裡，找到自己的一席之地。昆汀"
+  },
+  {
+   "rank": 8,
+   "name": "飢餓遊戲：鳴鳥與游蛇之歌",
+   "genre": "動作與歷險",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video112/v4/af/c6/70/afc6707f-5f66-decc-caaf-125bd870a664/GPitTW24036_PosterArt_tw.png/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id1733210853",
+   "summary": "《飢餓遊戲：鳴鳥與游蛇之歌》背景設定於《飢餓遊戲系列》數十年前，故事聚焦在年輕的「史諾總統」科利奧蘭納斯史諾身上，曾經輝煌的史諾家族在戰後家道中落，十八歲的史諾成為振興落魄家族的最後希望。為了維持生計，史諾不得不接受指派，擔任第十屆飢餓遊戲"
   },
   {
    "rank": 9,
@@ -106,22 +106,6 @@
   },
   {
    "rank": 14,
-   "name": "私刑教育2",
-   "genre": "動作與歷險",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video128/v4/64/42/06/64420669-fd63-53e7-810f-f80c7d67a85b/SPE_EQLZR2_FINAL_TW_ARTWORK_CMN-HANT_2000x3000_1AUF3F00001NE8.lsr/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id1406533645",
-   "summary": "《私刑教育2》為丹佐華盛頓從影以來首次演出的電影續集，這次他將再次飾演隱身在平民間的勞勃麥考，對抗更棘手的犯罪組織。他堅定貫徹自己的意志，為受到不義者與受壓迫暗地伸張正義，特別當對象是為了他重要之人時，他的私刑正義更無極限。"
-  },
-  {
-   "rank": 15,
-   "name": "銀翼殺手2049 (Blade Runner 2049)",
-   "genre": "科幻與奇幻片",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video128/v4/d9/42/11/d94211da-5fd9-d176-48f4-ed56cf9b7286/contsched.sgcskeor.lsr/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id1287369934",
-   "summary": "故事描述在未來2049年時，複製人奴隸已成為文明躍進過程的關鍵，儘管掌權者試圖築起高牆以區分人種，但人造人與真實人類的界線卻越趨模糊、真假難分，引發正反兩面的一連串影響。"
-  },
-  {
-   "rank": 16,
    "name": "愛你致死不渝",
    "genre": "恐怖片",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/e2/4d/97/e24d9774-8cc1-d970-8778-7e9850571fd6/OBS_Digital_Keyart_APP_2000x3000_TW_ZH-T_XYi.jpg/115x170bb.png",
@@ -129,7 +113,7 @@
    "summary": "一名無可救藥的浪漫主義者，為了贏得暗戀對象的芳心而折斷神祕的「一願柳」。他確實得償所願，但他很快就發現，有些渴望會要人付出黑暗而邪惡的代價。"
   },
   {
-   "rank": 17,
+   "rank": 15,
    "name": "真愛每一天 About Time (2013)",
    "genre": "喜劇",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video6/v4/ea/1d/8b/ea1d8bba-9b1c-0119-ffb7-3821eaa3a2d6/05681_MLPA_AboutTime_1400x2100.jpg/115x170bb.png",
@@ -137,12 +121,28 @@
    "summary": "21歲時提姆雷克（多姆納爾格里森飾）發現他能穿越時空…又度過大失所望的新年派對，那晚提姆的父親（比爾奈伊飾）告訴他的兒子他家族的男性都擁有穿越時空的能力。提姆不能改變過去，但他能改變未來和他自己的人生，於是他決定讓他的人生變得更美好…交女朋"
   },
   {
-   "rank": 18,
-   "name": "偷天盜日 Caught Stealing",
+   "rank": 16,
+   "name": "銀翼殺手2049 (Blade Runner 2049)",
+   "genre": "科幻與奇幻片",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video128/v4/d9/42/11/d94211da-5fd9-d176-48f4-ed56cf9b7286/contsched.sgcskeor.lsr/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id1287369934",
+   "summary": "故事描述在未來2049年時，複製人奴隸已成為文明躍進過程的關鍵，儘管掌權者試圖築起高牆以區分人種，但人造人與真實人類的界線卻越趨模糊、真假難分，引發正反兩面的一連串影響。"
+  },
+  {
+   "rank": 17,
+   "name": "私刑教育2",
    "genre": "動作與歷險",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/03/b1/da/03b1da6a-c516-534d-bfad-a752283e6d3f/SPE_CAUGHT_STEALING_TH_ITUNES_TW_ARTWORK_CMN-HANT_2000x3000_3U6QFC00000JLB.lsr/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id1833584132",
-   "summary": "曾是棒球天才的漢克湯普森（奧斯汀巴特勒飾）現在在紐約的酒吧當酒保，有個超棒的女友（柔伊克拉維茲飾），所在的球隊也有爭奪冠軍的機會。鄰居羅斯（馬特史密斯飾）拜託漢克照顧他的貓，卻讓他被一群危險的歹徒盯上。毫無頭緒的漢克只能一邊想盡辦法逃跑一邊"
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video128/v4/64/42/06/64420669-fd63-53e7-810f-f80c7d67a85b/SPE_EQLZR2_FINAL_TW_ARTWORK_CMN-HANT_2000x3000_1AUF3F00001NE8.lsr/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id1406533645",
+   "summary": "《私刑教育2》為丹佐華盛頓從影以來首次演出的電影續集，這次他將再次飾演隱身在平民間的勞勃麥考，對抗更棘手的犯罪組織。他堅定貫徹自己的意志，為受到不義者與受壓迫暗地伸張正義，特別當對象是為了他重要之人時，他的私刑正義更無極限。"
+  },
+  {
+   "rank": 18,
+   "name": "鬼魅浮生",
+   "genre": "劇情片",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video118/v4/da/79/5e/da795e3a-b5df-4645-a8dc-b4c1e817de51/pr_source.lsr/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id1348081482",
+   "summary": "富有遠見的導演大衛·羅利（《險路謎情》、《尋龍傳說》）打造一套令人難以忘懷的美麗原創作品，是對愛情、悲傷和記憶的反思。金像獎得主凱西·艾佛列克飾演逝世不久的男子，死後化成了被白床單覆蓋著的幽靈，回到自己心愛的家中，以安慰悲傷的妻子（金像獎提"
   },
   {
    "rank": 19,
@@ -154,19 +154,19 @@
   },
   {
    "rank": 20,
+   "name": "偷天盜日 Caught Stealing",
+   "genre": "動作與歷險",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/03/b1/da/03b1da6a-c516-534d-bfad-a752283e6d3f/SPE_CAUGHT_STEALING_TH_ITUNES_TW_ARTWORK_CMN-HANT_2000x3000_3U6QFC00000JLB.lsr/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id1833584132",
+   "summary": "曾是棒球天才的漢克湯普森（奧斯汀巴特勒飾）現在在紐約的酒吧當酒保，有個超棒的女友（柔伊克拉維茲飾），所在的球隊也有爭奪冠軍的機會。鄰居羅斯（馬特史密斯飾）拜託漢克照顧他的貓，卻讓他被一群危險的歹徒盯上。毫無頭緒的漢克只能一邊想盡辦法逃跑一邊"
+  },
+  {
+   "rank": 21,
    "name": "暴戾夜",
    "genre": "動作與歷險",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/27/e0/04/27e00409-007a-978e-ddec-4d6100420bf1/ViolentNight_2000x3000_tw_zh-t_keyart_full_digital_artwork_RGB_V1_sprk.lsr/115x170bb.png",
    "url": "https://tv.apple.com/tw/movie/id1656146669",
    "summary": "「去他的\"靜享天賜安眠\"。」【無名弒】、【捍衛任務】、【極凍之城】、【死侍2】以及【玩命關頭：特別行動】製作公司87North，精心打造這部精采刺激的聖誕佳節驚悚片《暴戾夜》，讓兩道白眉毛、白髮白鬍鬚的紅衣紅帽聖誕老人帶來一個血腥的聖誕夜。"
-  },
-  {
-   "rank": 21,
-   "name": "鬼魅浮生",
-   "genre": "劇情片",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video118/v4/da/79/5e/da795e3a-b5df-4645-a8dc-b4c1e817de51/pr_source.lsr/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id1348081482",
-   "summary": "富有遠見的導演大衛·羅利（《險路謎情》、《尋龍傳說》）打造一套令人難以忘懷的美麗原創作品，是對愛情、悲傷和記憶的反思。金像獎得主凱西·艾佛列克飾演逝世不久的男子，死後化成了被白床單覆蓋著的幽靈，回到自己心愛的家中，以安慰悲傷的妻子（金像獎提"
   },
   {
    "rank": 22,
@@ -276,6 +276,14 @@
   },
   {
    "rank": 10,
+   "name": "Verity",
+   "genre": "Thriller",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/f3/a5/a9/f3a5a9b6-a6c2-ae0b-347f-f1833e7973ff/2000x3000_Verity.jpg/115x170bb.png",
+   "url": "https://tv.apple.com/us/movie/id6808034868",
+   "summary": "Ghostwriting for Verity Crawford, writer Lowen Ashleigh discovers a chilling autobiography and disturbing confessions th"
+  },
+  {
+   "rank": 11,
    "name": "Rudolph the Red-Nosed Reindeer",
    "genre": "Kids & Family",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/5f/11/45/5f114526-b88c-3f5a-cda9-94a3b3b9d864/15B58_MLNA.jpg/115x170bb.png",
@@ -283,20 +291,12 @@
    "summary": "Have a holly jolly Christmas with the most famous reindeer of all in the original holiday special, Rudolph the Red-Nosed"
   },
   {
-   "rank": 11,
+   "rank": 12,
    "name": "Primetime",
    "genre": "Thriller",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/80/61/85/80618575-5bd7-88d9-1a2f-3be8bc13ea39/A24-Primetime-Transactional-Movies-Cover.jpg/115x170bb.png",
    "url": "https://tv.apple.com/us/movie/id6817876384",
    "summary": "Inspired by true events in 2006, To Catch a Predator host Chris Hansen (Robert Pattinson) sets out to make television hi"
-  },
-  {
-   "rank": 12,
-   "name": "Verity",
-   "genre": "Thriller",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/f3/a5/a9/f3a5a9b6-a6c2-ae0b-347f-f1833e7973ff/2000x3000_Verity.jpg/115x170bb.png",
-   "url": "https://tv.apple.com/us/movie/id6808034868",
-   "summary": "Ghostwriting for Verity Crawford, writer Lowen Ashleigh discovers a chilling autobiography and disturbing confessions th"
   },
   {
    "rank": 13,
@@ -308,19 +308,19 @@
   },
   {
    "rank": 14,
-   "name": "Coyote vs. Acme",
-   "genre": "Comedy",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/9e/b9/1a/9eb91a5c-41b5-d06a-f053-809d77037bd8/COYOTE_VS_ACME__Apple_poster_art_2000x3000.png/115x170bb.png",
-   "url": "https://tv.apple.com/us/movie/id6805025142",
-   "summary": "After ACME products fail Wile E. Coyote one too many times in his pursuit of the Roadrunner, Wile E. Coyote decides to h"
-  },
-  {
-   "rank": 15,
    "name": "Wildwood",
    "genre": "Action & Adventure",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/55/09/54/55095453-24d1-d810-aa82-9ab84cd058a7/Wildwood_iTunes_BoxArt_2000x3000.jpg/115x170bb.png",
    "url": "https://tv.apple.com/us/movie/id6819998893",
    "summary": "Wildwood is a handcrafted epic fantasy that transports audiences into a secret, dangerously alive world. A girl's desper"
+  },
+  {
+   "rank": 15,
+   "name": "Coyote vs. Acme",
+   "genre": "Comedy",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/9e/b9/1a/9eb91a5c-41b5-d06a-f053-809d77037bd8/COYOTE_VS_ACME__Apple_poster_art_2000x3000.png/115x170bb.png",
+   "url": "https://tv.apple.com/us/movie/id6805025142",
+   "summary": "After ACME products fail Wile E. Coyote one too many times in his pursuit of the Roadrunner, Wile E. Coyote decides to h"
   },
   {
    "rank": 16,
@@ -380,6 +380,14 @@
   },
   {
    "rank": 23,
+   "name": "Masters of the Universe",
+   "genre": "Action & Adventure",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/c8/c9/26/c8c926c8-5bf4-ac36-e6ef-37b82cc88223/2000x3000_MastersOfTheUniverse.jpg/115x170bb.png",
+   "url": "https://tv.apple.com/us/movie/id6823322910",
+   "summary": "After tracking down the Sword of Power, Prince Adam returns to Eternia to face Skeletor and embrace his destiny as He-Ma"
+  },
+  {
+   "rank": 24,
    "name": "Wicker",
    "genre": "Comedy",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/0c/2c/22/0c2c2234-caef-ebc2-6a3a-5b6de46530b0/Wicker_MGM_Poster_2000x3000.jpg/115x170bb.png",
@@ -387,20 +395,12 @@
    "summary": "Wicker is an audacious comedic fable about sex, marriage, and social convention, centering on a wholly original love sto"
   },
   {
-   "rank": 24,
+   "rank": 25,
    "name": "Elf (2003)",
    "genre": "Comedy",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video112/v4/cd/f1/29/cdf129c7-04ec-ddb0-bdde-b366295d3194/pr_source.lsr/115x170bb.png",
    "url": "https://tv.apple.com/us/movie/id287917512",
    "summary": "One Christmas Eve a long time ago, a baby crawled into Santa's bag of toys... Raised as an elf, Buddy grows into an adul"
-  },
-  {
-   "rank": 25,
-   "name": "Home Alone 2: Lost In New York",
-   "genre": "Comedy",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video124/v4/da/2d/95/da2d9531-f63a-50e8-7fcc-631c82980fa6/FOX_HOME_ALONE_2_ENGLISH_POST_HOLIDAY_WW_ARTWORK_EN_2000x3000_2K36LY000000LP.png/115x170bb.png",
-   "url": "https://tv.apple.com/us/movie/id581019360",
-   "summary": "Great news – Kevin McCallister (Macaulay Culkin) is spending the holidays in New York City! Bad news – his parents are s"
   }
  ]
 }

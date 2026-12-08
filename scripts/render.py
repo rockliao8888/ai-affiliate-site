@@ -67,6 +67,7 @@ class Ctx(object):
         self.deals = deals or []
         self.anime = []
         self.health_links = []
+        self.quotes = {}
         self.visits = None
         self.aff = site.get("affiliate", {})
 
@@ -607,6 +608,33 @@ def health_links_html(ctx):
             '本站只提供連結，每天自動檢查連結是否有效。</p>%s' % "".join(out))
 
 
+def quote_of_day(ctx, kind, back=0):
+    """每日一句：依台灣日期輪替（同一天整天都是同一句）；back＝往前幾天。"""
+    xs = (getattr(ctx, "quotes", None) or {}).get(kind) or []
+    if not xs:
+        return None
+    n = ctx.now.date().toordinal() - back
+    return xs[n % len(xs)]
+
+
+def quote_html(ctx, full=True):
+    """每日一句區塊：中華經典＋世界名言各一句，附出處與白話解釋。"""
+    z, w = quote_of_day(ctx, "zh"), quote_of_day(ctx, "world")
+    if not (z or w):
+        return ""
+    out = []
+    if z:
+        out.append('<div class="qt"><span class="qk">%s</span><p class="qx">「%s」</p><p class="qs">—— %s</p><p class="qm">%s</p></div>'
+                   % (e(z.get("kind") or "中華經典"), e(z["text"]), e(z["src"]), e(z["mean"])))
+    if w:
+        out.append('<div class="qt"><span class="qk">世界名言</span><p class="qx">%s</p><p class="qz">%s</p><p class="qs">—— %s</p>%s</div>'
+                   % (e(w["text"]), e(w["zh"]), e(w["src"]), '<p class="qm">%s</p>' % e(w["mean"]) if full else ""))
+    return ('<style>.qt{padding:6px 0 10px;border-bottom:1px dashed var(--line)}.qt:last-child{border-bottom:0}'
+            '.qk{display:inline-block;font-size:12px;padding:1px 8px;border-radius:999px;background:#e7f5f1;color:#0f766e}'
+            '.qx{font-size:17px;font-weight:600;margin:6px 0 2px;line-height:1.6}.qz{margin:0 0 2px}.qs{font-size:13px;color:#6b7280;margin:0 0 4px}'
+            '.qm{font-size:14px;margin:0;line-height:1.7}</style>' + "".join(out))
+
+
 def health_page(ctx, posts):
     hp = [p for p in posts if p.get("cat") == "health"]
     chips = "".join('<a class="chip" href="rankings.html#%s">%s</a>' % (k, t) for k, t in (
@@ -615,7 +643,13 @@ def health_page(ctx, posts):
     rank = ('<div class="card"><h3>📊 健康生活大小事排行榜</h3><p class="mini">國內外大家最關心的健康話題、養生食材、運動、飲食法與紓壓方式，每天更新</p>'
             '<div class="chips" style="display:flex;flex-wrap:wrap;gap:8px">%s<a class="chip" href="rankings.html#g-health">看全部國內外排行 →</a></div></div>'
             '<style>.chip{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:14px;color:var(--ink)}</style>' % chips)
-    body = ('<h1>健康小百科</h1><p class="sub">日常保健知識與醫院、政府的官方衛教資源</p>' + rank + '%s'
+    qa = ""
+    if quote_html(ctx):
+        prev = [quote_of_day(ctx, "zh", k) for k in range(1, 7)]
+        qa = ('<div class="card" id="quote"><h3>📜 每日一句・生活座右銘</h3><p class="mini">古聖先賢名句、詩詞、諺語與世界名言，每天更新</p>%s'
+              '<details style="margin-top:8px"><summary class="mini">前幾天的名句</summary><ul class="lst">%s</ul></details></div>'
+              % (quote_html(ctx), "".join('<li>「%s」<small>%s・%s</small></li>' % (e(q["text"]), e(q["src"]), e(q["mean"])) for q in prev if q)))
+    body = ('<h1>健康小百科</h1><p class="sub">日常保健知識與醫院、政府的官方衛教資源</p>' + qa + rank + '%s'
             '%s<p class="note">本區內容為一般衛教資訊，不能取代醫師診斷；如有身體不適請諮詢醫師。</p>'
             % (health_links_html(ctx), ('<h2>本站健康文章</h2><div class="grid">%s</div>' % "".join(post_card(p) for p in hp)) if hp else ""))
     return page(ctx, "health.html", "健康小百科｜飲食營養・醫院衛教資訊", body, "日常保健、睡眠、飲食與運動小知識", aff_box(ctx, "health", 3))
@@ -1281,6 +1315,7 @@ def home_page(ctx, d, brief, posts):
     gcls = ["g4", "g3", "g1", "g2", "g5"]
 
     tiles = [
+        _tile("📜 每日一句", "health.html#quote", quote_html(ctx, full=False)) if quote_html(ctx) else "",
         _tile("🔥 熱門話題", "trends.html", hot_list(tr.get("hot", []), 10)) if tr.get("hot") else "",
         _tile("💡 你知道嗎？冷知識", "trends.html", faq_list(tr.get("faq", []), 4)) if tr.get("faq") else "",
         _tile("📈 AI 潛力觀察股", "stocks.html", stock_li + CLOSE_BADGE_JS),

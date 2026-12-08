@@ -237,6 +237,7 @@ def main():
     ctx.visits = d.get("visits")
     ctx.news = d.get("news")
     ctx.anime = (config("anime.json") or {}).get("items", [])
+    ctx.quotes = config("daily_quotes.json") or {}
     ctx.health_links = deals_mod.health_links(now_tw(), do_network=not args.no_fetch)
     # 每日社群貼文（Threads 等）：存 data/latest/social.json 給報表用，並產生 share.html 方便手機複製
     sposts = social_posts.compose(site, d, ctx.deals, now_tw().date())

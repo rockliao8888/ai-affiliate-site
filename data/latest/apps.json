@@ -656,14 +656,6 @@
   },
   {
    "rank": 7,
-   "name": "The Bill Simmons Podcast",
-   "artist": "The Ringer",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cc/80/7a/cc807ada-eefc-d962-fb19-514a729249ce/mza_4622982796810028676.jpg/200x200bb.png",
-   "url": "https://podcasts.apple.com/us/podcast/the-bill-simmons-podcast/id1043699613",
-   "genre": "Sports"
-  },
-  {
-   "rank": 8,
    "name": "Morbid",
    "artist": "Ash Kelley & Alaina Urquhart",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/78/e9/0e/78e90ee0-567d-1ad8-17a0-17d7c988c4bd/mza_8425901783365617933.jpg/200x200bb.png",
@@ -671,20 +663,28 @@
    "genre": "True Crime"
   },
   {
-   "rank": 9,
-   "name": "Pod Save America",
-   "artist": "Pod Save America",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/44/dc/61/44dc6141-25e9-5bb3-e19e-a2337233d19e/mza_5506771870755587769.jpg/200x200bb.png",
-   "url": "https://podcasts.apple.com/us/podcast/pod-save-america/id1192761536",
-   "genre": "News"
+   "rank": 8,
+   "name": "The Bill Simmons Podcast",
+   "artist": "The Ringer",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cc/80/7a/cc807ada-eefc-d962-fb19-514a729249ce/mza_4622982796810028676.jpg/200x200bb.png",
+   "url": "https://podcasts.apple.com/us/podcast/the-bill-simmons-podcast/id1043699613",
+   "genre": "Sports"
   },
   {
-   "rank": 10,
+   "rank": 9,
    "name": "This American Life",
    "artist": "This American Life",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ed/6b/9c/ed6b9cf4-9448-e93e-acd2-687c1994b503/mza_4768193153303004634.png/200x200bb.png",
    "url": "https://podcasts.apple.com/us/podcast/this-american-life/id201671138",
    "genre": "Society & Culture"
+  },
+  {
+   "rank": 10,
+   "name": "Pod Save America",
+   "artist": "Pod Save America",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/44/dc/61/44dc6141-25e9-5bb3-e19e-a2337233d19e/mza_5506771870755587769.jpg/200x200bb.png",
+   "url": "https://podcasts.apple.com/us/podcast/pod-save-america/id1192761536",
+   "genre": "News"
   },
   {
    "rank": 11,
@@ -712,14 +712,6 @@
   },
   {
    "rank": 14,
-   "name": "The Mel Robbins Podcast",
-   "artist": "Mel Robbins",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ab/66/a5/ab66a5f5-b52b-c70a-227b-0721bd9dc660/mza_13546984924981879479.jpg/200x200bb.png",
-   "url": "https://podcasts.apple.com/us/podcast/the-mel-robbins-podcast/id1646101002",
-   "genre": "Education"
-  },
-  {
-   "rank": 15,
    "name": "The Toast",
    "artist": "Dear Media",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/4e/3d/5e/4e3d5eb1-5b47-8723-f3c0-8ecf7e25d198/mza_14233415616171199300.jpeg/200x200bb.png",
@@ -727,15 +719,15 @@
    "genre": "Comedy"
   },
   {
-   "rank": 16,
-   "name": "The Bible in a Year (with Fr. Mike Schmitz)",
-   "artist": "Ascension",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/ca/87/e0/ca87e07d-9d97-a433-1dc9-55dcfbd54f17/mza_9875864189557480350.jpg/200x200bb.png",
-   "url": "https://podcasts.apple.com/us/podcast/the-bible-in-a-year-with-fr-mike-schmitz/id1539568321",
-   "genre": "Religion & Spirituality"
+   "rank": 15,
+   "name": "The Mel Robbins Podcast",
+   "artist": "Mel Robbins",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ab/66/a5/ab66a5f5-b52b-c70a-227b-0721bd9dc660/mza_13546984924981879479.jpg/200x200bb.png",
+   "url": "https://podcasts.apple.com/us/podcast/the-mel-robbins-podcast/id1646101002",
+   "genre": "Education"
   },
   {
-   "rank": 17,
+   "rank": 16,
    "name": "Armchair Expert with Dax Shepard",
    "artist": "Armchair Umbrella",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f0/13/8f/f0138f4b-8bc3-0a64-2c11-ef566840f60f/mza_3062409012210474882.jpeg/200x200bb.png",
@@ -743,12 +735,20 @@
    "genre": "Comedy"
   },
   {
-   "rank": 18,
+   "rank": 17,
    "name": "My Favorite Murder with Karen Kilgariff and Georgia Hardstark",
    "artist": "Exactly Right and iHeartPodcasts",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/1b/80/b1/1b80b146-8608-f76f-97e7-7a2317549c35/mza_14115126871478479568.jpg/200x200bb.png",
    "url": "https://podcasts.apple.com/us/podcast/my-favorite-murder-with-karen-kilgariff-and/id1074507850",
    "genre": "True Crime"
+  },
+  {
+   "rank": 18,
+   "name": "The Bible in a Year (with Fr. Mike Schmitz)",
+   "artist": "Ascension",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/ca/87/e0/ca87e07d-9d97-a433-1dc9-55dcfbd54f17/mza_9875864189557480350.jpg/200x200bb.png",
+   "url": "https://podcasts.apple.com/us/podcast/the-bible-in-a-year-with-fr-mike-schmitz/id1539568321",
+   "genre": "Religion & Spirituality"
   },
   {
    "rank": 19,
@@ -768,14 +768,22 @@
   },
   {
    "rank": 21,
-   "name": "NPR News Now",
-   "artist": "NPR",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/27/a0/ab/27a0abb7-817f-d80c-4fed-6fd04d424333/mza_16804553558295235422.jpg/200x200bb.png",
-   "url": "https://podcasts.apple.com/us/podcast/npr-news-now/id121493675",
+   "name": "The Megyn Kelly Show",
+   "artist": "SiriusXM",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/3e/9f/c1/3e9fc13c-8030-b57e-f29e-0f14dc8db10d/mza_602213930944272333.jpg/200x200bb.png",
+   "url": "https://podcasts.apple.com/us/podcast/the-megyn-kelly-show/id1532976305",
    "genre": "News"
   },
   {
    "rank": 22,
+   "name": "The Ramsey Show",
+   "artist": "Ramsey Network",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/52/5a/58/525a5881-56d7-af3a-b134-5917b08d6d0f/mza_1355546972903263890.jpg/200x200bb.png",
+   "url": "https://podcasts.apple.com/us/podcast/the-ramsey-show/id77001367",
+   "genre": "Business"
+  },
+  {
+   "rank": 23,
    "name": "MrBallen Podcast: Strange, Dark & Mysterious Stories",
    "artist": "Ballen Studios",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a5/9c/8a/a59c8a0a-0cb2-9862-e0d6-7b5ee4e9e157/mza_12554888833857337425.jpg/200x200bb.png",
@@ -783,28 +791,20 @@
    "genre": "True Crime"
   },
   {
-   "rank": 23,
-   "name": "Stuff You Should Know",
-   "artist": "iHeartPodcasts",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/aa/82/91/aa82912f-23ee-6f6a-583c-a4e993164d0e/mza_12111158076643383507.jpg/200x200bb.png",
-   "url": "https://podcasts.apple.com/us/podcast/stuff-you-should-know/id278981407",
-   "genre": "Society & Culture"
-  },
-  {
    "rank": 24,
-   "name": "This Past Weekend w/ Theo Von",
-   "artist": "Theo Von",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/9c/f6/5a/9cf65abb-f8db-fb7b-984f-b4276a1e8c85/mza_2107148709996282347.jpg/200x200bb.png",
-   "url": "https://podcasts.apple.com/us/podcast/this-past-weekend-w-theo-von/id1190981360",
-   "genre": "Comedy"
+   "name": "NPR News Now",
+   "artist": "NPR",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/27/a0/ab/27a0abb7-817f-d80c-4fed-6fd04d424333/mza_16804553558295235422.jpg/200x200bb.png",
+   "url": "https://podcasts.apple.com/us/podcast/npr-news-now/id121493675",
+   "genre": "News"
   },
   {
    "rank": 25,
-   "name": "The Ramsey Show",
-   "artist": "Ramsey Network",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/52/5a/58/525a5881-56d7-af3a-b134-5917b08d6d0f/mza_1355546972903263890.jpg/200x200bb.png",
-   "url": "https://podcasts.apple.com/us/podcast/the-ramsey-show/id77001367",
-   "genre": "Business"
+   "name": "The Shawn Ryan Show",
+   "artist": "Shawn Ryan",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/d0/b3/2d/d0b32d7f-ab2d-5791-83b0-854f698a9184/mza_13561258173056659752.jpg/200x200bb.png",
+   "url": "https://podcasts.apple.com/us/podcast/the-shawn-ryan-show/id1492492083",
+   "genre": "Society & Culture"
   }
  ]
 }

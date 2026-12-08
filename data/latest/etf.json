@@ -1,7 +1,7 @@
 {
  "date": "2026-12-07",
- "updated": "2026-12-08 07:42",
- "universe": 130,
+ "updated": "2026-12-08 09:08",
+ "universe": 132,
  "top_premium": [
   {
    "code": "00686R",
@@ -29,6 +29,22 @@
    "nav": 39.99,
    "premium": 0.88,
    "value_m": 95,
+   "div_last": null,
+   "div_date": null,
+   "div_n": 0,
+   "yield_12m": null,
+   "accounts": null
+  },
+  {
+   "code": "00402A",
+   "name": "主動安聯美國科技",
+   "issuer": "安聯投信",
+   "market": "上市",
+   "close": 8.46,
+   "chg_pct": -1.63,
+   "nav": 8.39,
+   "premium": 0.83,
+   "value_m": 28,
    "div_last": null,
    "div_date": null,
    "div_n": 0,
@@ -226,22 +242,6 @@
    "div_n": 0,
    "yield_12m": null,
    "accounts": 118520
-  },
-  {
-   "code": "00401A",
-   "name": "主動摩根台灣鑫收",
-   "issuer": "摩根投信",
-   "market": "上市",
-   "close": 11.09,
-   "chg_pct": -4.15,
-   "nav": 11.05,
-   "premium": 0.36,
-   "value_m": 115,
-   "div_last": null,
-   "div_date": null,
-   "div_n": 0,
-   "yield_12m": null,
-   "accounts": null
   }
  ],
  "top_discount": [

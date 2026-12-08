@@ -50,22 +50,6 @@
   },
   {
    "rank": 7,
-   "name": "七里香",
-   "artist": "周杰倫",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/29/c1/2d/29c12de6-54b4-f549-9d9f-07d8a04221ea/JAY.jpg/100x111bb.jpg",
-   "url": "https://music.apple.com/tw/album/%E4%B8%83%E9%87%8C%E9%A6%99/536114662?i=536115195",
-   "genre": "華語流行樂"
-  },
-  {
-   "rank": 8,
-   "name": "SWIM",
-   "artist": "防彈少年團",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/83/cb/bc/83cbbc49-cfad-aeaf-3292-0dd428290d81/198704942365_Cover.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/swim/1868862375?i=1868862384",
-   "genre": "流行樂"
-  },
-  {
-   "rank": 9,
    "name": "You’re Under Arrest",
    "artist": "ILLIT",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b9/40/bf/b940bf84-9f10-15e6-423f-3cdca2bbdd21/823375411949_Cover.jpg/200x200bb.jpg",
@@ -73,12 +57,28 @@
    "genre": "韓國流行樂"
   },
   {
-   "rank": 10,
+   "rank": 8,
+   "name": "七里香",
+   "artist": "周杰倫",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/29/c1/2d/29c12de6-54b4-f549-9d9f-07d8a04221ea/JAY.jpg/100x111bb.jpg",
+   "url": "https://music.apple.com/tw/album/%E4%B8%83%E9%87%8C%E9%A6%99/536114662?i=536115195",
+   "genre": "華語流行樂"
+  },
+  {
+   "rank": 9,
    "name": "不該 (with 張惠妹)",
    "artist": "周杰倫",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/58/28/f4/5828f491-62ab-61b6-25b4-23838e4f1dcf/dj.sxbqzong.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/tw/album/%E4%B8%8D%E8%A9%B2-with-%E5%BC%B5%E6%83%A0%E5%A6%B9/1118757859?i=1118757873",
    "genre": "華語流行樂"
+  },
+  {
+   "rank": 10,
+   "name": "SWIM",
+   "artist": "防彈少年團",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/83/cb/bc/83cbbc49-cfad-aeaf-3292-0dd428290d81/198704942365_Cover.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/swim/1868862375?i=1868862384",
+   "genre": "流行樂"
   },
   {
    "rank": 11,
@@ -98,19 +98,19 @@
   },
   {
    "rank": 13,
-   "name": "聲音的隱喻",
-   "artist": "徐佳瑩",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/51/38/e9/5138e99a-5a56-3c55-4304-29fde4a47dff/4711720353227.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/%E8%81%B2%E9%9F%B3%E7%9A%84%E9%9A%B1%E5%96%BB/6835774178?i=6835774365",
-   "genre": "華語流行樂"
-  },
-  {
-   "rank": 14,
    "name": "Heavy Serenade",
    "artist": "NMIXX",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d4/4b/ad/d44bad0b-9d7b-f68c-f6d7-3eca7036036d/8809928958262_Cover.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/tw/album/heavy-serenade/1892154305?i=1892154309",
    "genre": "韓國流行樂"
+  },
+  {
+   "rank": 14,
+   "name": "聲音的隱喻",
+   "artist": "徐佳瑩",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/51/38/e9/5138e99a-5a56-3c55-4304-29fde4a47dff/4711720353227.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/%E8%81%B2%E9%9F%B3%E7%9A%84%E9%9A%B1%E5%96%BB/6835774178?i=6835774365",
+   "genre": "華語流行樂"
   },
   {
    "rank": 15,
@@ -122,18 +122,18 @@
   },
   {
    "rank": 16,
-   "name": "稻香",
-   "artist": "周杰倫",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/1b/63/9e/1b639e5b-f8ca-a6e1-8612-6396bc9ff0eb/4711448407424.jpg/100x134bb.jpg",
-   "url": "https://music.apple.com/tw/album/%E7%A8%BB%E9%A6%99/1624000713?i=1624001324",
-   "genre": "華語流行樂"
-  },
-  {
-   "rank": 17,
    "name": "太陽與地球",
    "artist": "盧廣仲",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ee/85/8f/ee858f39-7c88-5390-4061-6f2de8c43279/4711508138732.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/tw/album/%E5%A4%AA%E9%99%BD%E8%88%87%E5%9C%B0%E7%90%83/1839368226?i=1839368232",
+   "genre": "華語流行樂"
+  },
+  {
+   "rank": 17,
+   "name": "稻香",
+   "artist": "周杰倫",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/1b/63/9e/1b639e5b-f8ca-a6e1-8612-6396bc9ff0eb/4711448407424.jpg/100x134bb.jpg",
+   "url": "https://music.apple.com/tw/album/%E7%A8%BB%E9%A6%99/1624000713?i=1624001324",
    "genre": "華語流行樂"
   },
   {
@@ -154,10 +154,10 @@
   },
   {
    "rank": 20,
-   "name": "給我一首歌的時間",
-   "artist": "周杰倫",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/1b/63/9e/1b639e5b-f8ca-a6e1-8612-6396bc9ff0eb/4711448407424.jpg/100x134bb.jpg",
-   "url": "https://music.apple.com/tw/album/%E7%B5%A6%E6%88%91%E4%B8%80%E9%A6%96%E6%AD%8C%E7%9A%84%E6%99%82%E9%96%93/1624000713?i=1624000715",
+   "name": "我不難過",
+   "artist": "孫燕姿",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/24/fc/1d/24fc1d3e-b37f-968f-3d21-880edc8f8d79/mzi.ybwydvjn.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/%E6%88%91%E4%B8%8D%E9%9B%A3%E9%81%8E/255920420?i=255921025",
    "genre": "華語流行樂"
   },
   {
@@ -170,10 +170,10 @@
   },
   {
    "rank": 22,
-   "name": "我不難過",
-   "artist": "孫燕姿",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/24/fc/1d/24fc1d3e-b37f-968f-3d21-880edc8f8d79/mzi.ybwydvjn.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/%E6%88%91%E4%B8%8D%E9%9B%A3%E9%81%8E/255920420?i=255921025",
+   "name": "給我一首歌的時間",
+   "artist": "周杰倫",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/1b/63/9e/1b639e5b-f8ca-a6e1-8612-6396bc9ff0eb/4711448407424.jpg/100x134bb.jpg",
+   "url": "https://music.apple.com/tw/album/%E7%B5%A6%E6%88%91%E4%B8%80%E9%A6%96%E6%AD%8C%E7%9A%84%E6%99%82%E9%96%93/1624000713?i=1624000715",
    "genre": "華語流行樂"
   },
   {
@@ -204,19 +204,19 @@
  "en": [
   {
    "rank": 1,
-   "name": "VOGUE (feat. Tame Impala & FKA twigs)",
-   "artist": "Don Toliver",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/vogue-feat-tame-impala-fka-twigs/6842594048?i=6842594052",
-   "genre": "Hip-Hop/Rap"
-  },
-  {
-   "rank": 2,
    "name": "All I Want for Christmas Is You",
    "artist": "Mariah Carey",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/us/album/all-i-want-for-christmas-is-you/585972750?i=585972803",
    "genre": "Music"
+  },
+  {
+   "rank": 2,
+   "name": "VOGUE (feat. Tame Impala & FKA twigs)",
+   "artist": "Don Toliver",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/vogue-feat-tame-impala-fka-twigs/6842594048?i=6842594052",
+   "genre": "Hip-Hop/Rap"
   },
   {
    "rank": 3,
@@ -244,19 +244,19 @@
   },
   {
    "rank": 6,
-   "name": "$100,000,000",
-   "artist": "Don Toliver",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0f/3e/c1/0f3ec178-a800-8770-1321-42c12bbec400/075679541666.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/%24100-000-000/6842660821?i=6842660844",
-   "genre": "Hip-Hop/Rap"
-  },
-  {
-   "rank": 7,
    "name": "Underneath the Tree",
    "artist": "Kelly Clarkson",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d8/e3/a5/d8e3a5f3-9296-07cc-9714-26069c01fd44/886448741190.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/us/album/underneath-the-tree/1537216364?i=1537216368",
    "genre": "Holiday"
+  },
+  {
+   "rank": 7,
+   "name": "$100,000,000",
+   "artist": "Don Toliver",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/%24100-000-000/6842594048?i=6842594054",
+   "genre": "Hip-Hop/Rap"
   },
   {
    "rank": 8,
@@ -268,30 +268,6 @@
   },
   {
    "rank": 9,
-   "name": "DONCHELLA",
-   "artist": "Don Toliver",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/donchella/6842594048?i=6842594063",
-   "genre": "Hip-Hop/Rap"
-  },
-  {
-   "rank": 10,
-   "name": "Choosin' Texas",
-   "artist": "Ella Langley",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/91/4d/e2914d0a-7f1d-f04c-fbf4-c50b38548838/196873638690.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/choosin-texas/1844932149?i=1844932150",
-   "genre": "Country"
-  },
-  {
-   "rank": 11,
-   "name": "2 MUCH $ (feat. THE-DREAM)",
-   "artist": "Don Toliver",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/2-much-%24-feat-the-dream/6842594048?i=6842594070",
-   "genre": "Hip-Hop/Rap"
-  },
-  {
-   "rank": 12,
    "name": "Crème Brûlée (feat. YoungBoy Never Broke Again)",
    "artist": "Don Toliver",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
@@ -299,19 +275,43 @@
    "genre": "Hip-Hop/Rap"
   },
   {
-   "rank": 13,
-   "name": "Are You In Love?",
+   "rank": 10,
+   "name": "DONCHELLA",
    "artist": "Don Toliver",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0f/3e/c1/0f3ec178-a800-8770-1321-42c12bbec400/075679541666.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/are-you-in-love/6842660821?i=6842661080",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/donchella/6842594048?i=6842594063",
    "genre": "Hip-Hop/Rap"
   },
   {
-   "rank": 14,
+   "rank": 11,
+   "name": "Choosin' Texas",
+   "artist": "Ella Langley",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/91/4d/e2914d0a-7f1d-f04c-fbf4-c50b38548838/196873638690.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/choosin-texas/1844932149?i=1844932150",
+   "genre": "Country"
+  },
+  {
+   "rank": 12,
    "name": "Party With The Boys",
    "artist": "Don Toliver",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8f/a4/0c/8fa40cc9-4fcd-2b1c-5d9a-718917370a71/075679549983.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/us/album/party-with-the-boys/6834158209?i=6834158434",
+   "genre": "Hip-Hop/Rap"
+  },
+  {
+   "rank": 13,
+   "name": "2 MUCH $ (feat. THE-DREAM)",
+   "artist": "Don Toliver",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/2-much-%24-feat-the-dream/6842594048?i=6842594070",
+   "genre": "Hip-Hop/Rap"
+  },
+  {
+   "rank": 14,
+   "name": "Are You In Love?",
+   "artist": "Don Toliver",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/are-you-in-love/6842594048?i=6842594062",
    "genre": "Hip-Hop/Rap"
   },
   {
@@ -324,14 +324,6 @@
   },
   {
    "rank": 16,
-   "name": "Company Pt. 4 (feat. USHER)",
-   "artist": "Don Toliver",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/company-pt-4-feat-usher/6842594048?i=6842594073",
-   "genre": "Hip-Hop/Rap"
-  },
-  {
-   "rank": 17,
    "name": "Sleigh Ride",
    "artist": "The Ronettes",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2e/92/5f/2e925fa4-6a4e-a15e-7cfc-bb3f13f053e1/mzi.ermvbetx.jpg/100x99bb.jpg",
@@ -339,15 +331,15 @@
    "genre": "Music"
   },
   {
-   "rank": 18,
-   "name": "War Hero",
+   "rank": 17,
+   "name": "Company Pt. 4 (feat. USHER)",
    "artist": "Don Toliver",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/war-hero/6842594048?i=6842594075",
+   "url": "https://music.apple.com/us/album/company-pt-4-feat-usher/6842594048?i=6842594073",
    "genre": "Hip-Hop/Rap"
   },
   {
-   "rank": 19,
+   "rank": 18,
    "name": "Rockin' Around the Christmas Tree (Single)",
    "artist": "Brenda Lee",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d4/ea/6b/d4ea6b89-f9ac-f476-270d-66931315bc4c/06UMGIM02727.rgb.jpg/100x99bb.jpg",
@@ -355,11 +347,19 @@
    "genre": "Holiday"
   },
   {
-   "rank": 20,
+   "rank": 19,
    "name": "Headache",
    "artist": "Don Toliver",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/us/album/headache/6842594048?i=6842594064",
+   "genre": "Hip-Hop/Rap"
+  },
+  {
+   "rank": 20,
+   "name": "War Hero",
+   "artist": "Don Toliver",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/war-hero/6842594048?i=6842594075",
    "genre": "Hip-Hop/Rap"
   },
   {
@@ -380,11 +380,11 @@
   },
   {
    "rank": 23,
-   "name": "BbY WOW",
-   "artist": "KAROL G, Judeline & rusowsky",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2b/66/b2/2b66b26c-ab23-faa1-c4ee-06fa2cce8f76/26UM1IM00558.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/bby-wow/6796864741?i=6796864754",
-   "genre": "Music"
+   "name": "Last Thing You Need",
+   "artist": "Morgan Wallen",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/last-thing-you-need/6812476961?i=6812477290",
+   "genre": "Country"
   },
   {
    "rank": 24,
@@ -396,11 +396,11 @@
   },
   {
    "rank": 25,
-   "name": "Leave This Moment (feat. Malcolm Todd)",
-   "artist": "Don Toliver",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/leave-this-moment-feat-malcolm-todd/6842594048?i=6842594076",
-   "genre": "Hip-Hop/Rap"
+   "name": "Santa Tell Me",
+   "artist": "Ariana Grande",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/60/c8/2b/60c82b22-cd58-cdcd-5b51-6fad7a8b7055/14UMGIM55455.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/santa-tell-me/1444319981?i=1444319982",
+   "genre": "Holiday"
   }
  ]
 }

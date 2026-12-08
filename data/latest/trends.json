@@ -21,7 +21,7 @@
    "rank": 3,
    "q": "张国清",
    "views": 122166,
-   "desc": "中共二十届中央政治局委员，国务院副总理、党组成员",
+   "desc": "第二十届中共中央政治局委员，国务院副总理、党组成员",
    "url": "https://zh.wikipedia.org/zh-tw/%E5%BC%A0%E5%9B%BD%E6%B8%85",
    "rising": true
   },
@@ -69,7 +69,7 @@
    "rank": 9,
    "q": "我們的藍調時光",
    "views": 19773,
-   "desc": "2022年韓國電視劇",
+   "desc": "2022年韓國電視連續劇",
    "url": "https://zh.wikipedia.org/zh-tw/%E6%88%91%E5%80%91%E7%9A%84%E8%97%8D%E8%AA%BF%E6%99%82%E5%85%89",
    "rising": false
   },
@@ -77,7 +77,7 @@
    "rank": 10,
    "q": "陈吉宁",
    "views": 18865,
-   "desc": "中共中央政治局委員、原上海市委書記",
+   "desc": "中国政治人物",
    "url": "https://zh.wikipedia.org/zh-tw/%E9%99%88%E5%90%89%E5%AE%81",
    "rising": false
   },
@@ -85,7 +85,7 @@
    "rank": 11,
    "q": "兰香如故",
    "views": 15161,
-   "desc": "2026年中國戲劇",
+   "desc": "2026年中国戏剧",
    "url": "https://zh.wikipedia.org/zh-tw/%E5%85%B0%E9%A6%99%E5%A6%82%E6%95%85",
    "rising": false
   },
@@ -117,7 +117,7 @@
    "rank": 15,
    "q": "习近平",
    "views": 9656,
-   "desc": "中國共產黨中央委員會總書記（2012年至今）",
+   "desc": "中国共产党中央委员会总书记（2012年至今）",
    "url": "https://zh.wikipedia.org/zh-tw/%E4%B9%A0%E8%BF%91%E5%B9%B3",
    "rising": false
   },
@@ -125,7 +125,7 @@
    "rank": 16,
    "q": "六四事件",
    "views": 9232,
-   "desc": "1989年4月開始的中華人民共和國抗議示威活動，當年6月4日始遭到中國人民解放軍武力鎮壓",
+   "desc": "1989年4月开始的中华人民共和国抗议示威活动，当年6月4日始遭到中国人民解放军武力镇压",
    "url": "https://zh.wikipedia.org/zh-tw/%E5%85%AD%E5%9B%9B%E4%BA%8B%E4%BB%B6",
    "rising": false
   },
@@ -141,7 +141,7 @@
    "rank": 18,
    "q": "兩京十五日",
    "views": 7786,
-   "desc": "2026年中國電視劇",
+   "desc": "2026年中国电视剧",
    "url": "https://zh.wikipedia.org/zh-tw/%E5%85%A9%E4%BA%AC%E5%8D%81%E4%BA%94%E6%97%A5",
    "rising": false
   },
@@ -163,6 +163,18 @@
   }
  ],
  "faq": [
+  {
+   "q": "如果兩個概念都有無窮多個對象，只能用能否一一對應來判斷數量是否相等，這依據的是什麼原則？",
+   "url": "https://zh.wikipedia.org/zh-tw/%E4%BC%91%E8%B0%9F%E5%8E%9F%E5%88%99"
+  },
+  {
+   "q": "天津法租界工部局的哪位偵探長辭職後創辦了《新天津報》？",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%88%98%E9%AB%AF%E5%85%AC"
+  },
+  {
+   "q": "哪種鳥類因叫聲像金屬敲擊，在開曼群島被稱為「Ching-ching」？",
+   "url": "https://zh.wikipedia.org/zh-tw/%E9%BB%91%E6%8B%9F%E5%85%AB%E5%93%A5"
+  },
   {
    "q": "哪一位美國記者於2012年8月在敘利亞採訪時遭到綁架，若其仍在世，將成為美國歷史上遭拘留時間最長的記者？",
    "url": "https://zh.wikipedia.org/zh-tw/%E5%A5%A7%E6%96%AF%E6%B1%80%C2%B7%E6%B3%B0%E6%96%AF"
@@ -270,45 +282,33 @@
   {
    "q": "哪一種已滅絕的寒武紀節肢動物曾被推測以仰泳姿勢游動？",
    "url": "https://zh.wikipedia.org/zh-tw/%E5%B8%9A%E5%B0%BE%E8%9F%B2%E5%B1%AC"
-  },
-  {
-   "q": "日本哪一個藩是美濃大垣藩的支藩？",
-   "url": "https://zh.wikipedia.org/zh-tw/%E9%87%8E%E6%9D%91%E8%97%A9"
-  },
-  {
-   "q": "哪張英國搖滾專輯使用法國男星亞蘭·德倫的影照作為封面，並被《新音樂快遞》評為史上最佳專輯？",
-   "url": "https://zh.wikipedia.org/zh-tw/%E5%A5%B3%E7%8E%8B%E5%B7%B2%E6%AD%BB"
-  },
-  {
-   "q": "哪些考古景觀於2018年6月30日與長崎與天草地方的潛伏基督徒相關遺產、山寺，韓國的山中寺院、孟買維多利亞歌德式和裝飾藝術風格建築羣一併獲列為世界遺產？",
-   "url": "https://zh.wikipedia.org/zh-tw/%E6%B3%95%E6%96%AF%E5%9C%B0%E5%8D%80%E7%9A%84%E8%96%A9%E7%8F%8A%E8%80%83%E5%8F%A4%E6%99%AF%E8%A7%80"
   }
  ],
  "onthisday": [
   {
    "year": 2005,
-   "text": "日本女子偶像團體AKB48於東京進行出道公演，之後獲得金氏世界紀錄認證為世界上最多成員的流行音樂團體。",
+   "text": "日本女子偶像团体AKB48于东京进行出道公演，之后获得金氏世界纪录认证为世界上最多成员的流行音乐团体。",
    "url": "https://zh.wikipedia.org/zh-tw/AKB48"
   },
   {
    "year": 1991,
-   "text": "白俄羅斯、俄羅斯和烏克蘭領導人簽訂協議，同意解散蘇聯，並建立繼承權利的獨立國家國協。",
+   "text": "白俄罗斯、俄罗斯和乌克兰领导人签订协议，同意解散苏联，并建立继承权利的独立国家联合体。",
    "url": "https://zh.wikipedia.org/zh-tw/%E5%88%A5%E6%B4%9B%E9%9F%8B%E6%97%A5%E5%8D%94%E8%AD%B0"
   },
   {
    "year": 1987,
-   "text": "一輛以色列運兵車於北加沙省的檢查站附近壓死四名巴勒斯坦難民，引發巴勒斯坦人長達數年的大規模抗議及暴動。",
+   "text": "一辆以色列运兵车于北加沙省的检查站附近压死四名巴勒斯坦难民，引发巴勒斯坦人长达数年的大规模抗议及暴动。",
    "url": "https://zh.wikipedia.org/zh-tw/%E5%8C%97%E5%8A%A0%E6%B2%99%E7%9C%81"
   },
   {
    "year": 1980,
-   "text": "英國披頭四樂團前成員約翰·藍儂於紐約達科他公寓自宅外遭歌迷馬克·大衛·查普曼槍殺身亡。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E9%81%94%E7%A7%91%E4%BB%96%E5%85%AC%E5%AF%93"
+   "text": "英国披头士乐队前成员约翰·列侬（图）于纽约达科他公寓自宅外遭歌迷马克·大卫·查普曼枪杀身亡。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E7%BA%A6%E7%BF%B0%C2%B7%E5%88%97%E4%BE%AC"
   },
   {
    "year": 1941,
-   "text": "大日本帝國軍隊向香港、菲律賓、關島等地發動大規模攻勢，美國、英國及大英國協成員國向大日本帝國宣戰。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E5%AE%A3%E6%88%B0"
+   "text": "大日本帝国军队向香港、菲律宾、关岛等地发动大规模攻势，美国、英国及大英国协成员国向大日本帝国宣战。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E6%97%A5%E6%9C%AC%E5%86%9B"
   }
  ],
  "hot_world": [

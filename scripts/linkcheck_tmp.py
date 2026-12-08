@@ -1,23 +1,15 @@
-import urllib.request,re,collections
-U="""https://gilded-kulfi-8520d9.netlify.app
-https://superlative-faun-a1ffbd.netlify.app
-https://serene-dieffenbachia-9d4fb8.netlify.app
-https://lifestyle1208promotion.netlify.app
-https://lifestyle1212promotion.netlify.app/?v=5
-https://shopeefashion2612prehype.netlify.app
-https://shopeefashion2612spike.netlify.app
-https://cozy-rugelach-d9f3e7.netlify.app/
-https://vermillion-manatee-58a124.netlify.app/""".split()
-for u in U:
-    try:
-        r=urllib.request.urlopen(urllib.request.Request(u,headers={"User-Agent":"Mozilla/5.0"}),timeout=30);h=r.read().decode("utf-8","ignore")
-    except Exception as ex: print("[link] ERR",u,str(ex)[:80]);continue
-    t=re.findall(r"<title[^>]*>(.*?)</title>",h,re.S)
-    links=re.findall(r"href=[\"']([^\"']+)",h)
-    hosts=collections.Counter(re.sub(r"^https?://([^/]+).*",r"\1",l) for l in links if l.startswith("http"))
-    txt=re.sub(r"<script.*?</script>|<style.*?</style>","",h,flags=re.S);txt=re.sub(r"<[^>]+>"," ",txt);txt=re.sub(r"\s+"," ",txt)
-    scripts=re.findall(r"<script[^>]*src=[\"']([^\"']+)",h)
-    print("[link]",r.status,u,"| title",t[:1],"| len",len(h))
-    print("[link]   hosts",dict(hosts.most_common(6)),"| scripts",scripts[:5])
-    print("[link]   shopee sample",[l for l in links if "shopee" in l or "shp.ee" in l][:3])
-    print("[link]   text",txt[:400])
+import json,sys,os,base64,gzip
+sys.path.insert(0,"scripts")
+cfg=json.load(open("config/rankings.json"))
+cfg["lists"]=[x for x in cfg["lists"] if x["key"].startswith("health_")]
+want={x["key"]:len(x["items"]) for x in cfg["lists"]}
+json.dump(cfg,open("config/rankings.json","w"),ensure_ascii=False)
+if os.path.exists("data/latest/rankings.json"): os.remove("data/latest/rankings.json")
+import fetchers
+r=fetchers.fetch_rankings()
+got={x["key"]:x for x in (r or {}).get("lists",[])}
+for k,n in want.items():
+    x=got.get(k)
+    print("[link]",k,"candidates",n,"->", "MISSING" if not x else " / ".join("%s:%d"%(i["name"],i["views"]) for i in x["items"][:10]))
+s=base64.b64encode(gzip.compress(json.dumps(r,ensure_ascii=False).encode())).decode()
+for i in range(0,len(s),3000): print("[blob]",s[i:i+3000])

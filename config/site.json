@@ -28,6 +28,7 @@
   {"name": "momo", "url": "https://www.momoshop.com.tw/", "domain": "momoshop.com.tw", "sponsored": true},
   {"name": "博客來", "url": "https://www.books.com.tw/", "domain": "books.com.tw", "sponsored": true},
   {"name": "PChome", "url": "https://24h.pchome.com.tw/", "domain": "pchome.com.tw", "sponsored": true},
+  {"name": "PChome 旅遊", "url": "https://buyforfun.biz/3aqGY", "domain": "pchometravel.com", "sponsored": true},
   {"name": "Booking.com", "url": "https://www.booking.com/", "domain": "booking.com", "sponsored": true},
   {"name": "Agoda", "url": "https://www.agoda.com/zh-tw/", "domain": "agoda.com", "sponsored": true},
   {"name": "Trip.com", "url": "https://tw.trip.com/", "domain": "trip.com", "sponsored": true},

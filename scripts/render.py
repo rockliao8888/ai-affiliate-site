@@ -234,6 +234,16 @@ def support_page(ctx):
     return page(ctx, "support.html", "支持本站・營運商品｜好物推薦", body, "本站精選好物推薦，透過聯盟連結購買可支持網站營運，不增加您的購買價格")
 
 
+# GA4 自訂事件：只記錄「點了哪個連結、在網站哪一區」，不記錄任何讀者個人資料
+GA_EVENTS_JS = """<script>document.addEventListener("click",function(ev){var a=ev.target.closest&&ev.target.closest("a[href]");if(!a||!window.gtag)return;
+var h=a.href,r=(a.getAttribute("rel")||"").toLowerCase(),t=((a.getAttribute("aria-label")||a.textContent||"").replace(/\\s+/g," ").trim()).slice(0,100),
+z=a.closest(".car")?"置頂輪播":a.closest(".tick,.ticker")?"跑馬燈":a.closest(".shortcuts")?"快捷列":a.closest(".tile")?"首頁區塊":a.closest(".card")?"內容卡片":"其他",
+host=a.hostname||"";
+if(r.indexOf("sponsored")>-1)gtag("event","affiliate_click",{link_text:t,link_domain:host,area:z});
+else if(/(^|\\.)(youtube\\.com|youtu\\.be)$/.test(host))gtag("event","video_click",{video_title:t,area:z});
+else if(a.closest(".car")&&host===location.hostname)gtag("event","ranking_click",{list:(a.pathname.split("/").pop()||"")+(a.hash||""),area:z})},true)</script>"""
+
+
 def page(ctx, path, title, body, desc="", side="", top=""):
     depth = path.count("/")
     pre = "../" * depth
@@ -250,7 +260,7 @@ def page(ctx, path, title, body, desc="", side="", top=""):
         g = e(site["ga4_id"])
         head_extra += ('<script async src="https://www.googletagmanager.com/gtag/js?id=%s"></script><script>'
                        'window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}'
-                       'gtag("js",new Date());gtag("config","%s");</script>' % (g, g))
+                       'gtag("js",new Date());gtag("config","%s");</script>' % (g, g)) + GA_EVENTS_JS
     brand = site_brand(site)  # 例如「熱門資訊排行榜 Your News」，讓搜尋網站英文名稱也找得到
     full_title = "%s｜%s" % (title, brand) if title != site["name"] else "%s｜%s" % (brand, site.get("seo_title") or site["tagline"])
     canonical = page_url(site, path)
@@ -437,23 +447,65 @@ def stocks_page(ctx, d, brief):
 ETF_MIS = "https://mis.twse.com.tw/stock/various-areas/etf-price/indicator-disclosure-etf?lang=zhHant"
 
 
+def etf_reason(x):
+    """說明這檔為什麼在排行上：只描述數據，不做買賣判斷。"""
+    side = "溢價" if x["premium"] > 0 else ("折價" if x["premium"] < 0 else "平價")
+    t = "收盤 %.2f 元、淨值 %.2f 元，%s %.2f%%" % (x["close"], x["nav"], side, abs(x["premium"]))
+    if abs(x["premium"]) >= 1:
+        t += "（超過 ±1%%，%s）" % ("買進成本偏高，等價格回到淨值附近可能有額外損失" if x["premium"] > 0 else "市價低於資產價值，常見於市場恐慌或連結海外市場的時差")
+    t += "；單日成交值 %s 百萬元" % "{:,}".format(x["value_m"])
+    if x.get("accounts"):
+        t += "；定期定額 %s 戶" % "{:,}".format(x["accounts"])
+    return t
+
+
+def etf_rows(items):
+    out = []
+    for x in items:
+        k, (inst, broker) = kline_url(x["code"]), chip_urls(x["code"])
+        div = ("%.3f 元<br><small>%s 除息</small>" % (x["div_last"], x["div_date"][5:].replace("-", "/"))) if x.get("div_last") else "-"
+        yd = ("%.2f%%<br><small>已收錄 %d 次</small>" % (x["yield_12m"], x["div_n"])) if x.get("yield_12m") is not None else "-"
+        out.append(
+            '<tr><td>%s</td><td><a href="%s" target="_blank" rel="noopener" title="在 Yahoo 股市看 K 線圖">%s</a><br><small>%s・%s</small></td>'
+            '<td>%.2f</td><td>%s</td><td>%.2f</td><td><b>%s</b></td><td>%s</td><td>%s</td><td>%s</td><td>%s</td>'
+            '<td><a href="%s" target="_blank" rel="noopener">📈 K 線</a></td>'
+            '<td><a href="%s" target="_blank" rel="noopener">🏦 法人</a> <a href="%s" target="_blank" rel="noopener">🐳 主力</a></td></tr>'
+            '<tr><td colspan="12" class="mini" style="text-align:left;white-space:normal;padding:4px 6px 12px"><details><summary>📋 排行原因與相關新聞</summary>'
+            '<p style="margin:6px 0">%s</p><p style="margin:6px 0 0"><a href="https://tw.stock.yahoo.com/quote/%s.TW/news" target="_blank" rel="noopener">看這檔 ETF 的相關新聞（Yahoo 股市）→</a></p></details></td></tr>'
+            % (e(x["code"]), e(k), e(x["name"]), e(x.get("issuer") or ""), e(x.get("market") or ""), x["close"], _pct(x["chg_pct"]), x["nav"], _pct(x["premium"]),
+               div, yd, "{:,}".format(x["value_m"]), ("{:,}".format(x["accounts"]) if x.get("accounts") else "-"),
+               e(k), e(inst), e(broker), e(etf_reason(x)), quote(x["code"])))
+    return "".join(out)
+
+
 def etf_page(ctx, d, brief):
-    body = """<h1>ETF 折溢價怎麼看</h1><p class="sub">買 ETF 前，先確認市價有沒有偏離淨值太多</p>
-<div class="card"><h3>📊 查詢即時折溢價（證交所官方）</h3>
-<p>證交所「基本市況報導網站」的 ETF 專區，有每檔 ETF 的前一營業日淨值、盤中即時預估淨值與預估折溢價；預估折溢價超過 3%% 會以紅底標示。</p>
+    t = d.get("etf") or {}
+    head = ('<tr><th>代號</th><th>名稱</th><th>收盤<br><small>%s</small></th><th>漲跌</th><th>淨值</th><th>折溢價</th><th>最近配息</th>'
+            '<th>已收錄配息<br>殖利率</th><th>成交值(百萬)</th><th>定期定額戶數</th><th>K 線圖</th><th>籌碼</th></tr>' % close_badge(t.get("date", ""), ctx.now))
+    table = lambda title, sub, items: ('<h2>%s</h2><p class="sub">%s</p><div class="card tbl"><table>%s%s</table></div>' % (title, sub, head, etf_rows(items))) if items else ""
+    tables = (table("🔺 溢價排行 Top 15", "市價高於淨值最多（單日成交值 ≥ 1,000 萬元的 ETF）", t.get("top_premium", []))
+              + table("🔻 折價排行 Top 15", "市價低於淨值最多（單日成交值 ≥ 1,000 萬元的 ETF）", t.get("top_discount", []))
+              + table("🔥 成交值最大 Top 20", "當日最熱門的 ETF 與其折溢價", t.get("top_value", [])))
+    if not tables:
+        tables = '<p class="mini">今日 ETF 資料暫時無法取得，請先到證交所 ETF 淨值揭露專區查詢。</p>'
+    body = """<h1>ETF 折溢價排行</h1><p class="sub">%s 資料日期 %s｜共 %s 檔上市櫃 ETF，依「收盤價 ÷ 當日淨值 − 1」計算收盤折溢價，每日自動更新%s</p>
+<p class="note">此為依公開數據計算的排行，<b>不是買賣建議</b>。收盤折溢價使用投信公布的當日淨值，與盤中「預估」折溢價可能不同；盤中請以證交所即時資料為準。</p>
+%s
+<p class="mini">點 ETF 名稱或「📈 K 線」開啟 Yahoo 股市技術分析頁；「🏦 法人」為三大法人逐日買賣超，「🐳 主力」為買賣超前 15 名券商。配息欄位來自證交所、櫃買中心「除權除息預告表」，本站自 2026/12 起逐日累積，「已收錄配息殖利率」＝已收錄配息合計 ÷ 收盤價，累積滿一年即為近 12 個月殖利率。</p>
+<p class="mini">資料來源：中華民國證券投資信託暨顧問商業同業公會「基金淨值」（政府資料開放平臺，政府資料開放授權條款第 1 版）、臺灣證券交易所與證券櫃檯買賣中心 OpenAPI（收盤行情、除權除息預告、定期定額交易戶數）。</p>
+<div class="card"><h3>📊 盤中即時折溢價（證交所官方）</h3><p>證交所「基本市況報導網站」ETF 專區有每檔 ETF 的盤中即時預估淨值與預估折溢價；預估折溢價超過 3%% 會以紅底標示。</p>
 <a class="btn" href="%s" target="_blank" rel="noopener">前往證交所 ETF 淨值揭露專區 →</a></div>
 <h2>什麼是折溢價？</h2><div class="card"><article>
 <p><b>折溢價 =（市價 − 淨值）÷ 淨值。</b>市價是你在交易所買賣的價格，淨值是 ETF 實際持有資產的價值。</p>
 <ul><li><b>溢價</b>：市價高於淨值，等於花比較多錢買到同樣的資產。等價格回到淨值附近時，可能產生額外損失。</li>
 <li><b>折價</b>：市價低於淨值，常見於市場恐慌或流動性較差的 ETF。</li>
-<li>多數時候折溢價很小，因為發行商有申購、買回機制拉近價差；新上市、熱門題材或連結海外市場的 ETF 較容易出現大幅溢價。</li></ul>
-<p>各 ETF 發行投信的官網也會公布盤中預估淨值，可以兩邊對照。</p></article></div>
-<p class="note">本頁為一般說明，不構成投資建議。</p>""" % e(ETF_MIS)
-    pp = pv_pair(ctx, d, "etf")
-    if pp:
-        body += '<h2>🌍 國內外熱門 ETF 關注度</h2>' + pp
-    return page(ctx, "etf.html", "ETF 折溢價排行｜台股 ETF 淨值與市價查詢", body, "ETF 折溢價說明與證交所即時查詢連結", aff_box(ctx, "etf", 3))
-
+<li>一般來說 ±1%% 以內算正常；新上市、熱門題材、槓桿型或連結海外市場的 ETF 較容易出現大幅溢價。</li></ul></article></div>%s""" % (
+        close_badge(t.get("date", ""), ctx.now), e(t.get("date", "-")), t.get("universe", "-"),
+        ("，本站更新於 " + e(t["updated"])) if t.get("updated") else "", tables, e(ETF_MIS), ad_slot(ctx) + CLOSE_BADGE_JS)
+    body += ('<h2>🌍 國外 ETF</h2><p class="mini">國外 ETF 目前沒有可免費商用的成交與折溢價資料，'
+             '想看國外熱門標的請到 <a href="stocks.html">財經頁的「國內外熱門股關注度」</a>。</p>')
+    return page(ctx, "etf.html", "ETF 折溢價排行｜台股 ETF 淨值・配息・法人籌碼", body,
+                "每日台股 ETF 收盤折溢價排行：溢價、折價、成交值排行，附淨值、配息、定期定額戶數與三大法人、主力籌碼連結", aff_box(ctx, "etf", 3))
 
 def fx_page(ctx, d):
     f = d.get("fx") or {}
@@ -796,9 +848,9 @@ OGDL = ('資料來源：交通部觀光署「歷年國內主要觀光遊憩據�
         '<a href="https://data.gov.tw/license" target="_blank" rel="noopener">政府資料開放授權條款－第 1 版</a>使用。')
 
 
-def _yt_card(title, sub, items, empty):
-    return ('<div class="card"><h3>%s</h3><p class="mini">%s</p>%s</div>'
-            % (title, sub, _top_list(items, lambda x: "%s · %s" % (x.get("artist") or "", _views(x.get("views"))))
+def _yt_card(title, sub, items, empty, cid=""):
+    return ('<div class="card"%s><h3>%s</h3><p class="mini">%s</p>%s</div>'
+            % (' id="%s"' % cid if cid else "", title, sub, _top_list(items, lambda x: "%s · %s" % (x.get("artist") or "", _views(x.get("views"))))
                if items else '<p class="mini">%s</p>' % empty))
 
 
@@ -831,20 +883,22 @@ def popular_page(ctx, d):
     body = ('<style>.mlinks{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;margin-top:2px}</style>'
             '<h1>美食・運動・旅遊熱門排行</h1><p class="sub">每日自動更新｜點標題前往原平台</p>%s'
             '<div class="grid">'
-            '<div class="card" id="events"><h3>🎉 近期國內外假日熱門活動</h3><p class="mini">國內：交通部觀光署活動資料（30 天內開始或進行中）；國外：本站整理官方公告。日期以主辦單位公告為準</p>%s</div>'
+            '<div class="card" id="events"><h3>🎉 近期國內外假日熱門活動</h3><p class="mini">國內：交通部觀光署活動資料（30 天內開始或進行中）；國外：本站整理官方公告。日期以主辦單位公告為準</p>%s'
+            '<p class="mini" style="margin-top:8px">🏨 要去國內活動順便過夜？<a href="https://buyforfun.biz/3aqGY" target="_blank" rel="sponsored nofollow noopener">到 PChome 旅遊找飯店、景點票券 →</a>'
+            ' <span class="tag">贊助連結</span>（前往 PChome 旅遊首頁，價格與房況以該站為準）</p></div>'
             '<div class="card" id="travel"><h3>✈️ 台灣最熱門景點 Top 10</h3><p class="mini">%s 年全年遊客人次，交通部觀光署統計，每年更新</p>%s<p class="mini">%s</p></div>'
             '%s%s%s</div>%s'
             '<p class="note">影片排行來自 YouTube 公開資料（美食、旅遊為近 7 天台灣觀看次數最多的影片，運動為 YouTube 台灣運動類發燒影片），'
             '僅列標題並連結至 YouTube 觀看。目前沒有可合法商用的餐廳人氣資料，因此美食只提供影片排行。</p>'
             % ("".join(note_stale(d, k) for k in ("spots", "lifestyle")), events_html(d.get("events")), e(str(sp.get("year") or "")), spot_html, OGDL,
-               _yt_card("🍜 美食熱門影片", "近 7 天台灣觀看次數最多", lf.get("food", []), no_key),
-               _yt_card("⚽ 運動熱門影片", "YouTube 台灣運動類發燒影片", lf.get("sports", []), no_key),
-               _yt_card("🧳 旅遊熱門影片", "近 7 天台灣觀看次數最多", lf.get("travel", []), no_key),
+               _yt_card("🍜 美食熱門影片", "近 7 天台灣觀看次數最多", lf.get("food", []), no_key, "yt_food"),
+               _yt_card("⚽ 運動熱門影片", "YouTube 台灣運動類發燒影片", lf.get("sports", []), no_key, "yt_sports"),
+               _yt_card("🧳 旅遊熱門影片", "近 7 天台灣觀看次數最多", lf.get("travel", []), no_key, "yt_travel"),
                "<h2>🌍 國外熱門排行</h2>" + pv_pair(ctx, d, "mustsee").replace('<div class="grid">', '<div class="grid" id="travel_world">', 1)
                + '<div class="grid">%s%s%s</div>' % (
-                   _yt_card("🍔 國外美食熱門影片", "近 7 天美國觀看次數最多", lf.get("food_world", []), no_key),
-                   _yt_card("🏈 國外運動熱門影片", "YouTube 美國運動類發燒影片", lf.get("sports_world", []), no_key),
-                   _yt_card("🗽 國外旅遊熱門影片", "近 7 天美國觀看次數最多", lf.get("travel_world", []), no_key))
+                   _yt_card("🍔 國外美食熱門影片", "近 7 天美國觀看次數最多", lf.get("food_world", []), no_key, "yt_food_world"),
+                   _yt_card("🏈 國外運動熱門影片", "YouTube 美國運動類發燒影片", lf.get("sports_world", []), no_key, "yt_sports_world"),
+                   _yt_card("🗽 國外旅遊熱門影片", "近 7 天美國觀看次數最多", lf.get("travel_world", []), no_key, "yt_travel_world"))
                + ad_slot(ctx)))
     return page(ctx, "popular.html", "美食・運動・旅遊熱門影片與景點排行", body,
                 "台灣最熱門景點遊客人次排行，以及美食、運動、旅遊熱門影片", aff_box(ctx, "home", 2))
@@ -1027,13 +1081,13 @@ HOME_CSS = """
 .tile .pad{padding:14px}.tile h3{margin:0 0 10px;font-size:16px}
 .ov{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;padding:18px;color:#fff;background:linear-gradient(transparent 30%,rgba(0,0,0,.82))}
 .ov a,.ov h2{color:#fff}.ov .tag{align-self:flex-start}.ov h2{font-size:24px;margin:6px 0;line-height:1.35}.ov small{opacity:.85}
-.bgimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.bgimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.bgimg.blur{filter:blur(28px) brightness(.55);transform:scale(1.15)}.fgimg{position:absolute;top:0;bottom:0;right:6%;height:100%;width:auto;max-width:60%;object-fit:contain}
 .g1{background:linear-gradient(135deg,#0f766e,#164e63)}.g2{background:linear-gradient(135deg,#7c2d12,#be123c)}
 .g3{background:linear-gradient(135deg,#312e81,#6d28d9)}.g4{background:linear-gradient(135deg,#854d0e,#ca8a04)}.g5{background:linear-gradient(135deg,#1e3a8a,#0284c7)}
-.hero{max-width:1120px;margin:0 auto;padding:12px 16px 0}.hero .car{min-height:clamp(240px,52vw,420px)}@media(max-width:620px){.hero{padding:0}.hero .car{border-radius:0;border:0;min-height:62vw}.hero .ov h2{font-size:19px}.hero .ov{padding:14px;padding-top:46px}.hero .car .nav{display:none}}.car{position:relative;min-height:380px}.slide{position:absolute;inset:0;opacity:0;transition:opacity .6s}.slide.on{opacity:1;z-index:1}
+.hero{max-width:1120px;margin:0 auto;padding:12px 16px 0}.hero .car{min-height:0;aspect-ratio:16/9;max-width:900px;margin:0 auto;overflow:hidden}@media(max-width:620px){.hero{padding:0}.hero .car{border-radius:0;border:0;max-width:none;aspect-ratio:auto;min-height:64vw}.hero .ov h2{font-size:19px}.hero .ov{padding:14px;padding-top:46px}.hero .car .nav{display:none}}.car{position:relative;min-height:380px}.slide{position:absolute;inset:0;opacity:0;transition:opacity .6s}.slide.on{opacity:1;z-index:1}
 .car .nav{position:absolute;top:50%;z-index:2;border:0;background:rgba(0,0,0,.45);color:#fff;width:34px;height:48px;cursor:pointer;font-size:18px}
 .car .prev{left:0;border-radius:0 8px 8px 0}.car .next{right:0;border-radius:8px 0 0 8px}
-.cgrp{position:absolute;top:10px;left:10px;right:10px;z-index:2;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}.cgrp::-webkit-scrollbar{display:none}.cgrp b{flex:none;font-size:12px;font-weight:500;padding:3px 10px;border-radius:999px;background:rgba(0,0,0,.45);color:#fff;cursor:pointer;white-space:nowrap}.cgrp b.on{background:#fff;color:#111}.ccnt{position:absolute;bottom:12px;right:16px;z-index:2;font-size:12px;color:#fff;background:rgba(0,0,0,.45);padding:2px 9px;border-radius:999px}.car .ov{padding-top:52px}.car .rk{font-size:13px;opacity:.9}.car .cta{align-self:flex-start;margin-top:8px;font-size:13px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.5);padding:3px 10px;border-radius:999px}
+.cgrp{position:absolute;top:10px;left:10px;right:10px;z-index:2;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}.cgrp::-webkit-scrollbar{display:none}.cgrp b{flex:none;font-size:12px;font-weight:500;padding:3px 10px;border-radius:999px;background:rgba(0,0,0,.45);color:#fff;cursor:pointer;white-space:nowrap}.cgrp b.on{background:#fff;color:#111}.ccnt{position:absolute;bottom:12px;right:16px;z-index:2;font-size:12px;color:#fff;background:rgba(0,0,0,.45);padding:2px 9px;border-radius:999px}.car .ov{padding-top:52px}.car .rk{font-size:13px;opacity:.9}.car .hit{position:absolute;inset:0;z-index:0}.car .ov{pointer-events:none}.car .ov a{pointer-events:auto;text-decoration:none}.car .cbtn{display:flex;gap:8px;flex-wrap:wrap}.car .cta.alt{background:rgba(0,0,0,.35)}.cgrp a,.cgrp b.lbl{flex:none;font-size:12px;padding:3px 10px;border-radius:999px;background:rgba(0,0,0,.45);color:#fff;text-decoration:none;white-space:nowrap}.cgrp b.lbl{background:rgba(255,255,255,.9);color:#111;font-weight:600;cursor:default}.cgrp a.on{background:#fff;color:#111}.car .cta{margin-top:8px;font-size:13px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.5);padding:3px 10px;border-radius:999px}
 .lst{list-style:none;margin:0;padding:0}.lst li{padding:7px 0;border-bottom:1px solid var(--line);font-size:14px;line-height:1.5}
 .lst li:last-child{border:0}.lst small{color:var(--mute);display:block;font-size:12px}
 .thumbs li{display:flex;gap:10px;align-items:center}.thumbs img{width:44px;height:44px;border-radius:8px;object-fit:cover;flex:none}
@@ -1044,14 +1098,16 @@ HOME_CSS = """
 """
 
 WX_JS = """
-(function(){var c=document.querySelector(".car");if(!c)return;var s=c.querySelectorAll(".slide"),g=c.querySelectorAll(".cgrp b"),n=c.querySelector(".ccnt"),i=0,t,hold=false;if(!s.length)return;
-function img(k){var m=s[(k+s.length)%s.length].querySelector("img[data-src]");if(m){m.src=m.getAttribute("data-src");m.removeAttribute("data-src")}}
+(function(){var c=document.querySelector(".car");if(!c)return;var s0=[].slice.call(c.querySelectorAll(".slide")),cg=c.querySelector(".cgrp");
+for(var q=s0.length-1;q>0;q--){var r=Math.floor(Math.random()*(q+1)),tmp=s0[q];s0[q]=s0[r];s0[r]=tmp}
+s0.forEach(function(x){x.classList.remove("on");c.insertBefore(x,cg)});
+var s=c.querySelectorAll(".slide"),g=c.querySelectorAll(".cgrp a"),n=c.querySelector(".ccnt"),i=0,t,hold=false;if(!s.length)return;
+function img(k){s[(k+s.length)%s.length].querySelectorAll("img[data-src]").forEach(function(m){m.src=m.getAttribute("data-src");m.removeAttribute("data-src")})}
 function go(k){s[i].classList.remove("on");i=(k+s.length)%s.length;var x=s[i];x.classList.add("on");img(i);img(i+1);
-var gi=+x.getAttribute("data-g");g.forEach(function(b,j){b.classList.toggle("on",j===gi)});var a=g[gi];if(a&&a.scrollIntoView&&c.getBoundingClientRect().top<innerHeight)a.parentNode.scrollLeft=a.offsetLeft-20;
-if(n)n.textContent=x.getAttribute("data-n")||""}
+var gi=+x.getAttribute("data-g");g.forEach(function(b,j){b.classList.toggle("on",j===gi)});var a=g[gi];if(a){var p=a.parentNode;if(a.offsetLeft<p.scrollLeft+90||a.offsetLeft+a.offsetWidth>p.scrollLeft+p.clientWidth)p.scrollLeft=a.offsetLeft-90}
+if(n)n.textContent="隨機精選 "+(i+1)+" / "+s.length}
 function auto(){clearInterval(t);t=setInterval(function(){if(!hold&&!document.hidden)go(i+1)},5000)}
 c.querySelector(".prev").onclick=function(e){e.preventDefault();go(i-1);auto()};c.querySelector(".next").onclick=function(e){e.preventDefault();go(i+1);auto()};
-g.forEach(function(b,j){b.onclick=function(){for(var k=0;k<s.length;k++)if(+s[k].getAttribute("data-g")===j){go(k);break}auto()}});
 var sx=null;c.addEventListener("touchstart",function(e){sx=e.touches[0].clientX},{passive:true});c.addEventListener("touchend",function(e){if(sx===null)return;var dx=e.changedTouches[0].clientX-sx;sx=null;if(Math.abs(dx)>40){go(i+(dx<0?1:-1));auto()}});
 c.addEventListener("mouseenter",function(){hold=true});c.addEventListener("mouseleave",function(){hold=false});go(0);auto()})();
 """
@@ -1068,9 +1124,20 @@ def _shortcuts(ctx):
     return '<div class="shortcuts">%s</div>' % "".join(out)
 
 
-def _slide(cls, href, tag, title, sub, img=None, ext=False, grp=0, num="", cta="", lazy=False, rk=""):
+IMG_FB = ("var i=this,f=i.dataset.fb;if(f&&(event.type=='error'||i.naturalWidth<=120)){var a=f.split('|');"
+          "i.src=a.shift();i.dataset.fb=a.join('|')}")  # maxres 不存在時 YouTube 回 120x90 灰圖 → 改用下一個
+
+
+def _slide(cls, href, tag, title, sub, img=None, ext=False, grp=0, num="", cta="", lazy=False, rk="", fb="", fit=False):
     tgt = ' target="_blank" rel="noopener"' if ext else ""
-    bg = ('<img class="bgimg" alt="" %s="%s">' % ("data-src" if lazy else "src", e(img))) if img else ""
+    src = "data-src" if lazy else "src"
+    if img and fit:  # 直式海報／方形封面：模糊底圖填滿，前景完整顯示不裁切、不放大過頭
+        bg = ('<img class="bgimg blur" alt="" %s="%s"><img class="fgimg" alt="" %s="%s">' % (src, e(img), src, e(img)))
+    elif img:
+        fba = (' data-fb="%s" onload="%s" onerror="%s"' % (e(fb), IMG_FB, IMG_FB)) if fb else ""
+        bg = '<img class="bgimg" alt="" %s="%s"%s>' % (src, e(img), fba)
+    else:
+        bg = ""
     return ('<a class="slide %s" data-g="%d" data-n="%s" href="%s"%s>%s<div class="ov"><span class="tag" style="color:#fff;border-color:rgba(255,255,255,.5)">%s</span>'
             '%s<h2>%s</h2><small>%s</small>%s</div></a>'
             % (cls, grp, e(num), e(href), tgt, bg, e(tag), ('<span class="rk">%s</span>' % e(rk)) if rk else "", e(title), e(sub),
@@ -1115,48 +1182,72 @@ def home_page(ctx, d, brief, posts):
     # ---- 輪播大圖：各類熱門影音依序輪播，每一類從第 1 名播到最後一名，再換下一類 ----
     yt, ls, dr = (d.get(k) or {} for k in ("youtube", "lifestyle", "drama"))
 
-    def ytimg(u):  # YouTube 縮圖換成較大的 hqdefault（480x360，每支影片都有）
-        return (u or "").replace("/mqdefault.jpg", "/hqdefault.jpg")
+    def ytimg(u):  # YouTube 縮圖用 1280x720 原生 16:9 大圖；不存在時依序退回 640x480、480x360
+        return re.sub(r"/(mq|hq|sd|maxres)?default\.jpg$", "/maxresdefault.jpg", u or "")
+
+    def ytfb(u):
+        b = re.sub(r"/(mq|hq|sd|maxres)?default\.jpg$", "", u or "")
+        return ("%s/sddefault.jpg|%s/hqdefault.jpg" % (b, b)) if b and b != u else ""
 
     def views(x):
         v = x.get("views") or 0
         return ("觀看 %s 萬次" % "{:,.0f}".format(v / 10000)) if v >= 10000 else ("觀看 {:,} 次".format(v) if v else "")
 
-    groups = [  # (分類名稱, 項目, 連結, 圖片, 副標, 按鈕文字)
-        ("YouTube 發燒影片", yt.get("videos", []), lambda x: x["url"], lambda x: ytimg(x.get("img")),
-         lambda x: " · ".join(y for y in (x.get("artist"), views(x)) if y), "在 YouTube 觀看"),
-        ("熱門音樂影片", yt.get("music", []), lambda x: x["url"], lambda x: ytimg(x.get("img")),
-         lambda x: " · ".join(y for y in (x.get("artist"), views(x)) if y), "在 YouTube 觀看"),
-        ("美食影片", ls.get("food", []), lambda x: x["url"], lambda x: ytimg(x.get("img")),
-         lambda x: " · ".join(y for y in (x.get("artist"), views(x)) if y), "在 YouTube 觀看"),
-        ("運動影片", ls.get("sports", []), lambda x: x["url"], lambda x: ytimg(x.get("img")),
-         lambda x: " · ".join(y for y in (x.get("artist"), views(x)) if y), "在 YouTube 觀看"),
-        ("旅遊影片", ls.get("travel", []), lambda x: x["url"], lambda x: ytimg(x.get("img")),
-         lambda x: " · ".join(y for y in (x.get("artist"), views(x)) if y), "在 YouTube 觀看"),
-        ("熱門電影", mv.get("items", []), lambda x: ctx.apple(tv_movie_url(x["url"])),
-         lambda x: re.sub(r"/\d+x\d+bb\.", "/600x900bb.", x.get("img", "")),
-         lambda x: (x.get("genre") or "") + " · 付費租借／購買", "Apple TV 租借／購買"),
-        ("華語熱歌", m.get("zh", []), lambda x: ctx.apple(x["url"]), lambda x: (x.get("img") or "").replace("200x200", "600x600"),
-         lambda x: x.get("artist") or "", "Apple Music 收聽"),
-        ("Netflix 追劇", dr.get("items", []), lambda x: x["url"], lambda x: "",
-         lambda x: "%s · 上榜第 %s 週" % (x.get("season") or "", x.get("weeks") or 1), "搜尋這部劇"),
+    # 每個排行頁的 YouTube 影片放進同一個池子，挑百萬觀看以上的影片，每次開頁面隨機播放；
+    # 上方分類鈕直接連到各排行榜，引導讀者逛不同榜單。
+    srcs = [  # (分類鈕, 榜單名稱, 項目, 排行頁連結)
+        ("台灣發燒", "YouTube 台灣發燒影片", yt.get("videos", []), "top10.html#yt"),
+        ("熱門音樂", "YouTube 台灣熱門音樂", yt.get("music", []), "top10.html#ytm"),
+        ("短片", "國內熱門短片", ls.get("shorts_tw", []), "top10.html#shorts_tw"),
+        ("美食", "台灣美食熱門影片", ls.get("food", []), "popular.html#yt_food"),
+        ("運動", "台灣運動熱門影片", ls.get("sports", []), "popular.html#yt_sports"),
+        ("旅遊", "台灣旅遊熱門影片", ls.get("travel", []), "popular.html#yt_travel"),
+        ("英文學習", "英文學習影片排行", ls.get("english", []), "top10.html#english"),
+        ("國外發燒", "YouTube 美國發燒影片", yt.get("videos_world", []), "top10.html#yt_world"),
+        ("國外音樂", "YouTube 美國熱門音樂", yt.get("music_world", []), "top10.html#ytm_world"),
+        ("國外短片", "國外熱門短片", ls.get("shorts_world", []), "top10.html#shorts_world"),
+        ("國外美食", "國外美食熱門影片", ls.get("food_world", []), "popular.html#yt_food_world"),
+        ("國外運動", "國外運動熱門影片", ls.get("sports_world", []), "popular.html#yt_sports_world"),
+        ("國外旅遊", "國外旅遊熱門影片", ls.get("travel_world", []), "popular.html#yt_travel_world"),
     ]
-    slides, gnames, grads = [], [], ["g1", "g3", "g2", "g5", "g4"]
-    for name, items, link, pic, sub, cta in groups:
-        items = [x for x in items if x.get("name") and x.get("url")][:10]
-        if not items:
-            continue
-        gi = len(gnames)
-        gnames.append(name)
+    grads = ["g1", "g3", "g2", "g5", "g4"]
+    seen, pool = {}, []
+    for gi, (chip, label, items, href) in enumerate(srcs):
         for x in items:
-            slides.append(_slide(grads[x["rank"] % len(grads)], link(x) or "#", name, x["name"], sub(x), pic(x) or None, True,
-                                 gi, "%s %d / %d" % (name, x["rank"], len(items)), cta, lazy=bool(slides), rk="第 %d 名" % x["rank"]))
+            if not (x.get("name") and x.get("url") and "ytimg.com" in (x.get("img") or "")):
+                continue
+            k = x["url"]
+            if k in seen and (seen[k][0].get("views") or 0) >= (x.get("views") or 0):
+                continue  # 同一支影片出現在多個榜單，只放一次
+            seen[k] = (x, gi, label, href)
+    allv = sorted(seen.values(), key=lambda z: -(z[0].get("views") or 0))
+    pool = []
+    for gi in range(len(srcs)):  # 每個榜單最多取 4 支百萬觀看影片，讓各榜單都有機會出現
+        pool += [z for z in allv if z[1] == gi and (z[0].get("views") or 0) >= 1000000][:4]
+    if len(pool) < 12:  # 百萬觀看影片太少時，用觀看次數最高的補足
+        pool += [z for z in allv if z not in pool][:12 - len(pool)]
+    used = sorted({z[1] for z in pool})
+    gmap = {g: j for j, g in enumerate(used)}
+    gnames = [(srcs[g][0], srcs[g][3]) for g in used]
+    slides = []
+    for n, (x, gi, label, href) in enumerate(pool):
+        im = ytimg(x["img"])
+        fba = ' data-fb="%s" onload="%s" onerror="%s"' % (e(ytfb(x["img"])), IMG_FB, IMG_FB)
+        slides.append(
+            '<div class="slide %s" data-g="%d"><img class="bgimg" alt="" %s="%s"%s>'
+            '<a class="hit" href="%s" target="_blank" rel="noopener" aria-label="%s"></a>'
+            '<div class="ov"><a class="tag" href="%s" style="color:#fff;border-color:rgba(255,255,255,.5)">%s 第 %d 名 ›</a>'
+            '<h2>%s</h2><small>%s</small><div class="cbtn"><a class="cta" href="%s" target="_blank" rel="noopener">在 YouTube 觀看 →</a>'
+            '<a class="cta alt" href="%s">看完整榜單 →</a></div></div></div>'
+            % (grads[n % len(grads)], gmap[gi], "data-src" if n else "src", e(im), fba, e(x["url"]), e(x["name"]),
+               e(href), e(label), x["rank"], e(x["name"]), e(" · ".join(y for y in (x.get("artist"), views(x)) if y)),
+               e(x["url"]), e(href)))
     if not slides:  # 影音資料都抓不到時，退回網站內容
         slides.append(_slide("g2", "etf.html", "ETF 小提醒", "買 ETF 前先看折溢價", "市價高於淨值時買進，可能多付錢；看證交所即時查詢"))
-        gnames.append("精選")
-    carousel = ('<div class="tile span2 car">%s<div class="cgrp">%s</div><button class="nav prev" aria-label="上一則">‹</button>'
+        gnames.append(("精選", "etf.html"))
+    carousel = ('<div class="tile span2 car" data-total="%d">%s<div class="cgrp"><b class="lbl">🎲 百萬觀看</b>%s</div><button class="nav prev" aria-label="上一則">‹</button>'
                 '<button class="nav next" aria-label="下一則">›</button><div class="ccnt"></div></div>'
-                % ("".join(slides), "".join("<b>%s</b>" % e(n) for n in gnames)))
+                % (len(slides), "".join(slides), "".join('<a href="%s">%s</a>' % (e(h), e(n)) for n, h in gnames)))
     carousel = carousel.replace('class="slide ', 'class="slide on ', 1)
 
     def thumbs(items, link, sub, k=5):

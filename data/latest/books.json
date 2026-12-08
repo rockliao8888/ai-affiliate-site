@@ -221,11 +221,11 @@
   },
   {
    "rank": 4,
-   "name": "Hos in this House",
-   "artist": "Lani Lynn Vale",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/20/b1/fe/20b1fecc-d9f7-f8c1-5fa5-3b0229e772c0/0bd24275-c825-427e-84da-ad19c877a1e4_cover_image.jpg/100x150bb.png",
-   "url": "https://books.apple.com/us/book/hos-in-this-house/id6758960278",
-   "genre": "Romance"
+   "name": "The Remains of the Day",
+   "artist": "Kazuo Ishiguro",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication124/v4/46/e5/53/46e553d6-3306-de5b-1d25-c055c93baa95/9780307576187.d.jpg/100x154bb.png",
+   "url": "https://books.apple.com/us/book/the-remains-of-the-day/id420546943",
+   "genre": "Literary Fiction"
   },
   {
    "rank": 5,
@@ -237,22 +237,14 @@
   },
   {
    "rank": 6,
-   "name": "The Remains of the Day",
-   "artist": "Kazuo Ishiguro",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication124/v4/46/e5/53/46e553d6-3306-de5b-1d25-c055c93baa95/9780307576187.d.jpg/100x154bb.png",
-   "url": "https://books.apple.com/us/book/the-remains-of-the-day/id420546943",
-   "genre": "Literary Fiction"
+   "name": "Hos in this House",
+   "artist": "Lani Lynn Vale",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/20/b1/fe/20b1fecc-d9f7-f8c1-5fa5-3b0229e772c0/0bd24275-c825-427e-84da-ad19c877a1e4_cover_image.jpg/100x150bb.png",
+   "url": "https://books.apple.com/us/book/hos-in-this-house/id6758960278",
+   "genre": "Romance"
   },
   {
    "rank": 7,
-   "name": "Lucky You",
-   "artist": "Carl Hiaasen",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication3/v4/11/98/a6/1198a671-8319-2b92-9e76-e4aaa51ad0d0/9780307767431.jpg/100x142bb.png",
-   "url": "https://books.apple.com/us/book/lucky-you/id419916141",
-   "genre": "Fiction & Literature"
-  },
-  {
-   "rank": 8,
    "name": "Chain Reaction",
    "artist": "Lee Child & Andrew Child",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/83/4d/88/834d8835-dce4-e1bc-5203-7eee79bea52d/9798217375165.d.jpg/100x152bb.png",
@@ -260,20 +252,28 @@
    "genre": "Mysteries & Thrillers"
   },
   {
-   "rank": 9,
-   "name": "Mad Mabel",
-   "artist": "Sally Hepworth",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/20/be/b6/20beb6c3-8be8-779f-b6d8-74ec78bd3ce9/9781250284556.jpg/100x152bb.png",
-   "url": "https://books.apple.com/us/book/mad-mabel/id6744894807",
+   "rank": 8,
+   "name": "Lucky You",
+   "artist": "Carl Hiaasen",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication3/v4/11/98/a6/1198a671-8319-2b92-9e76-e4aaa51ad0d0/9780307767431.jpg/100x142bb.png",
+   "url": "https://books.apple.com/us/book/lucky-you/id419916141",
    "genre": "Fiction & Literature"
   },
   {
-   "rank": 10,
+   "rank": 9,
    "name": "All In",
    "artist": "David Baldacci",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/21/e4/2a/21e42a29-cff4-ff45-e0e9-e5e8194e05e3/9781538758090.jpg/100x151bb.png",
    "url": "https://books.apple.com/us/book/all-in/id6759938865",
    "genre": "Mysteries & Thrillers"
+  },
+  {
+   "rank": 10,
+   "name": "Mad Mabel",
+   "artist": "Sally Hepworth",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/20/be/b6/20beb6c3-8be8-779f-b6d8-74ec78bd3ce9/9781250284556.jpg/100x152bb.png",
+   "url": "https://books.apple.com/us/book/mad-mabel/id6744894807",
+   "genre": "Fiction & Literature"
   },
   {
    "rank": 11,
@@ -285,30 +285,6 @@
   },
   {
    "rank": 12,
-   "name": "Frieren: Beyond Journey’s End, Vol. 15",
-   "artist": "Kanehito Yamada",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/9c/6a/de/9c6ade8e-7543-03f0-34ad-691a4a300cdb/9781974771240.jpg/100x150bb.png",
-   "url": "https://books.apple.com/us/book/frieren-beyond-journeys-end-vol-15/id6759584468",
-   "genre": "Manga"
-  },
-  {
-   "rank": 13,
-   "name": "Double Tap",
-   "artist": "Vince Flynn & Don Bentley",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/52/87/2a/52872a55-dda9-6707-d419-6438117d4907/9781668045947.jpg/100x152bb.png",
-   "url": "https://books.apple.com/us/book/double-tap/id6758857069",
-   "genre": "Mysteries & Thrillers"
-  },
-  {
-   "rank": 14,
-   "name": "The Hunger Games (Hunger Games, Book One)",
-   "artist": "Suzanne Collins",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication128/v4/fc/4b/cc/fc4bcc5b-0883-2f17-cf92-f0f94aa6c909/9780545229937.jpg/100x150bb.png",
-   "url": "https://books.apple.com/us/book/the-hunger-games-hunger-games-book-one/id739209702",
-   "genre": "Dystopian Fiction for Young Adults"
-  },
-  {
-   "rank": 15,
    "name": "The French Illusion",
    "artist": "John Grisham",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/98/75/fe/9875fece-5c92-f168-a676-a891ffe1492b/9780385550550.d.jpg/100x152bb.png",
@@ -316,15 +292,31 @@
    "genre": "Mysteries & Thrillers"
   },
   {
-   "rank": 16,
-   "name": "Tom Clancy The Coldest War",
-   "artist": "M.P. Woodward",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/19/a7/31/19a73164-883c-5869-ca27-efe945c006c7/9798217183364.d.jpg/100x151bb.png",
-   "url": "https://books.apple.com/us/book/tom-clancy-the-coldest-war/id6759635583",
+   "rank": 13,
+   "name": "The Hunger Games (Hunger Games, Book One)",
+   "artist": "Suzanne Collins",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication128/v4/fc/4b/cc/fc4bcc5b-0883-2f17-cf92-f0f94aa6c909/9780545229937.jpg/100x150bb.png",
+   "url": "https://books.apple.com/us/book/the-hunger-games-hunger-games-book-one/id739209702",
+   "genre": "Dystopian Fiction for Young Adults"
+  },
+  {
+   "rank": 14,
+   "name": "Double Tap",
+   "artist": "Vince Flynn & Don Bentley",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/52/87/2a/52872a55-dda9-6707-d419-6438117d4907/9781668045947.jpg/100x152bb.png",
+   "url": "https://books.apple.com/us/book/double-tap/id6758857069",
    "genre": "Mysteries & Thrillers"
   },
   {
-   "rank": 17,
+   "rank": 15,
+   "name": "Frieren: Beyond Journey’s End, Vol. 15",
+   "artist": "Kanehito Yamada",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/9c/6a/de/9c6ade8e-7543-03f0-34ad-691a4a300cdb/9781974771240.jpg/100x150bb.png",
+   "url": "https://books.apple.com/us/book/frieren-beyond-journeys-end-vol-15/id6759584468",
+   "genre": "Manga"
+  },
+  {
+   "rank": 16,
    "name": "The Hollow",
    "artist": "Michael Connelly",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/81/0e/a6/810ea6fe-9596-285f-b404-6e658c6bb19d/9780316563888.jpg/100x160bb.png",
@@ -332,20 +324,28 @@
    "genre": "Mysteries & Thrillers"
   },
   {
+   "rank": 17,
+   "name": "Tom Clancy The Coldest War",
+   "artist": "M.P. Woodward",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/19/a7/31/19a73164-883c-5869-ca27-efe945c006c7/9798217183364.d.jpg/100x151bb.png",
+   "url": "https://books.apple.com/us/book/tom-clancy-the-coldest-war/id6759635583",
+   "genre": "Mysteries & Thrillers"
+  },
+  {
    "rank": 18,
+   "name": "Theo of Golden",
+   "artist": "Allen Levi",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/fe/24/06/fe2406e0-733e-0813-d035-2ebcade8bea3/9781668236536.jpg/100x155bb.png",
+   "url": "https://books.apple.com/us/book/theo-of-golden/id6753592922",
+   "genre": "Fiction & Literature"
+  },
+  {
+   "rank": 19,
    "name": "The Nickel Boys (Winner 2020 Pulitzer Prize for Fiction)",
    "artist": "Colson Whitehead",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f6/db/cd/f6dbcd81-fb80-77e4-354e-d935285945aa/9780385537087.d.jpg/100x154bb.png",
    "url": "https://books.apple.com/us/book/the-nickel-boys-winner-2020-pulitzer-prize-for-fiction/id1438662248",
    "genre": "Historical Fiction"
-  },
-  {
-   "rank": 19,
-   "name": "The Wedding People",
-   "artist": "Alison Espach",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f6/e7/7d/f6e77d30-6f03-8017-0063-d0bf90963d5d/9781250899569.jpg/100x153bb.png",
-   "url": "https://books.apple.com/us/book/the-wedding-people/id6475686362",
-   "genre": "Fiction & Literature"
   },
   {
    "rank": 20,
@@ -357,22 +357,14 @@
   },
   {
    "rank": 21,
-   "name": "Theo of Golden",
-   "artist": "Allen Levi",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/fe/24/06/fe2406e0-733e-0813-d035-2ebcade8bea3/9781668236536.jpg/100x155bb.png",
-   "url": "https://books.apple.com/us/book/theo-of-golden/id6753592922",
+   "name": "The Wedding People",
+   "artist": "Alison Espach",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f6/e7/7d/f6e77d30-6f03-8017-0063-d0bf90963d5d/9781250899569.jpg/100x153bb.png",
+   "url": "https://books.apple.com/us/book/the-wedding-people/id6475686362",
    "genre": "Fiction & Literature"
   },
   {
    "rank": 22,
-   "name": "A Holly Jolly Hitman",
-   "artist": "Katie Reus",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/16/fb/d8/16fbd82f-6372-0c18-dbfa-be4678418299/76abbb30-cfb7-443f-a4c3-f65d9cc274f2_cover_image.jpg/100x150bb.png",
-   "url": "https://books.apple.com/us/book/a-holly-jolly-hitman/id6756587468",
-   "genre": "Romantic Comedies"
-  },
-  {
-   "rank": 23,
    "name": "Red Rising",
    "artist": "Pierce Brown",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/10/1f/b7/101fb78b-a06b-3427-8876-773ed9bc8351/9780345539793.jpg/100x151bb.png",
@@ -380,20 +372,28 @@
    "genre": "Adventure Sci-Fi"
   },
   {
+   "rank": 23,
+   "name": "Cold Zero",
+   "artist": "Brad Thor",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/1f/ea/11/1fea1112-e36f-98a9-182a-98fd99677650/9781668066423.jpg/100x153bb.png",
+   "url": "https://books.apple.com/us/book/cold-zero/id6747035573",
+   "genre": "Mysteries & Thrillers"
+  },
+  {
    "rank": 24,
-   "name": "Wildflower",
-   "artist": "LeAnn Ashers",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/1c/26/e8/1c26e835-f405-287c-ecef-097fc6268893/0004453781.jpg/100x150bb.png",
-   "url": "https://books.apple.com/us/book/wildflower/id6819794847",
-   "genre": "Romantic Suspense"
+   "name": "A Holly Jolly Hitman",
+   "artist": "Katie Reus",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/16/fb/d8/16fbd82f-6372-0c18-dbfa-be4678418299/76abbb30-cfb7-443f-a4c3-f65d9cc274f2_cover_image.jpg/100x150bb.png",
+   "url": "https://books.apple.com/us/book/a-holly-jolly-hitman/id6756587468",
+   "genre": "Romantic Comedies"
   },
   {
    "rank": 25,
-   "name": "The Believers (1)",
-   "artist": "Witness Lee",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/4a/39/3a/4a393aff-0ebc-9200-a8f2-cabaa73c3741/4bb72145-107d-4092-94b6-5728812eb274_cover_image.png/100x155bb.png",
-   "url": "https://books.apple.com/us/book/the-believers-1/id6822977446",
-   "genre": "Bible Studies"
+   "name": "Hollow Bones",
+   "artist": "Jodi Picoult",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f6/a3/34/f6a33418-a7d9-6ba7-e2a4-c6881b883ed6/9780593726266.d.jpg/100x151bb.png",
+   "url": "https://books.apple.com/us/book/hollow-bones/id6756904796",
+   "genre": "Fiction & Literature"
   }
  ]
 }

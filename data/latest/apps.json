@@ -60,7 +60,7 @@
    "rank": 8,
    "name": "嗒奇：機械鍵盤",
    "artist": "Paulus (KR)",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/da/0c/64/da0c64ed-8787-885e-70df-acd671bdc48d/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/40/3a/15/403a15b4-8747-a156-bfbb-306fd3863930/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
    "url": "https://apps.apple.com/tw/app/%E5%97%92%E5%A5%87-%E6%A9%9F%E6%A2%B0%E9%8D%B5%E7%9B%A4/id6790016733",
    "genre": ""
   },
@@ -82,19 +82,19 @@
   },
   {
    "rank": 11,
-   "name": "PolarPop - 復古底片與地圖足跡",
-   "artist": "琦 汪",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9a/c6/06/9ac606c2-5e91-a789-e1a7-b54493a66f76/AppIcon-0-0-1x_U007emarketing-0-8-0-P3-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/polarpop-%E5%BE%A9%E5%8F%A4%E5%BA%95%E7%89%87%E8%88%87%E5%9C%B0%E5%9C%96%E8%B6%B3%E8%B7%A1/id6776255464",
-   "genre": "照片和影片"
-  },
-  {
-   "rank": 12,
    "name": "bilibili-追番追劇彈幕",
    "artist": "BILIBILI SINGAPORE PTE. LTD.",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0e/24/4f/0e244f2d-60e2-3359-4720-f7777617cb83/appicon-inter-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/200x200bb.png",
    "url": "https://apps.apple.com/tw/app/bilibili-%E8%BF%BD%E7%95%AA%E8%BF%BD%E5%8A%87%E5%BD%88%E5%B9%95/id1517062289",
    "genre": "娛樂"
+  },
+  {
+   "rank": 12,
+   "name": "PolarPop - 復古底片與地圖足跡",
+   "artist": "琦 汪",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9a/c6/06/9ac606c2-5e91-a789-e1a7-b54493a66f76/AppIcon-0-0-1x_U007emarketing-0-8-0-P3-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/polarpop-%E5%BE%A9%E5%8F%A4%E5%BA%95%E7%89%87%E8%88%87%E5%9C%B0%E5%9C%96%E8%B6%B3%E8%B7%A1/id6776255464",
+   "genre": "照片和影片"
   },
   {
    "rank": 13,
@@ -114,6 +114,14 @@
   },
   {
    "rank": 15,
+   "name": "Telegram Messenger",
+   "artist": "Telegram FZ-LLC",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/56/ac/ad/56acad2f-4fe5-20f6-3ef3-e6a4f7de6a30/Telegram-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/telegram-messenger/id686449807",
+   "genre": "社交"
+  },
+  {
+   "rank": 16,
    "name": "萬家福 PROSPERiTY PLAZA",
    "artist": "Uni-Prosperity Lifestyle Corp.",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/db/6c/e2/db6ce284-38ea-454c-8f63-362a77319fb7/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
@@ -121,7 +129,7 @@
    "genre": "購物"
   },
   {
-   "rank": 16,
+   "rank": 17,
    "name": "Microsoft Authenticator",
    "artist": "Microsoft Corporation",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7b/9e/2c/7b9e2cc2-0b2f-2e9b-c686-cc4da73779ed/AppIcon-0-1x_U007emarketing-0-11-0-sRGB-85-220-0.png/200x200bb.png",
@@ -129,7 +137,7 @@
    "genre": "生產力工具"
   },
   {
-   "rank": 17,
+   "rank": 18,
    "name": "Trip.com - 酒店機票高鐵預訂平台",
    "artist": "Trip.com Travel Singapore Pte. Ltd.",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a9/97/e7/a997e772-80d9-485f-a5d2-b627793cc3c5/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/200x200bb.png",
@@ -137,7 +145,7 @@
    "genre": "旅遊"
   },
   {
-   "rank": 18,
+   "rank": 19,
    "name": "麥當勞APP",
    "artist": "McDonald's Global Markets LLC",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fc/92/0b/fc920b44-c045-5927-5391-13d06fdfcf05/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/200x200bb.png",
@@ -145,7 +153,7 @@
    "genre": "美食佳飲"
   },
   {
-   "rank": 19,
+   "rank": 20,
    "name": "WhatsApp",
    "artist": "WhatsApp Inc.",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/23/c1/a9/23c1a9a9-5980-dc41-9a9b-95db89558dc2/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/200x200bb.png",
@@ -153,20 +161,12 @@
    "genre": "社交"
   },
   {
-   "rank": 20,
+   "rank": 21,
    "name": "Tabelog Japan－日本餐廳探索、訂位與評價",
    "artist": "Kakaku.com, Inc.",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/51/c9/e7/51c9e715-a7e3-6d03-4d03-e37d35bc7362/Inbound-AppIcon-iOS-0-0-1x_U007ephone-0-1-85-220.png/200x200bb.png",
    "url": "https://apps.apple.com/tw/app/tabelog-japan-%E6%97%A5%E6%9C%AC%E9%A4%90%E5%BB%B3%E6%8E%A2%E7%B4%A2-%E8%A8%82%E4%BD%8D%E8%88%87%E8%A9%95%E5%83%B9/id6752922875",
    "genre": "美食佳飲"
-  },
-  {
-   "rank": 21,
-   "name": "Telegram Messenger",
-   "artist": "Telegram FZ-LLC",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/56/ac/ad/56acad2f-4fe5-20f6-3ef3-e6a4f7de6a30/Telegram-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/telegram-messenger/id686449807",
-   "genre": "社交"
   },
   {
    "rank": 22,
@@ -186,19 +186,19 @@
   },
   {
    "rank": 24,
-   "name": "統一發票兌獎",
-   "artist": "財政部",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/01/8a/11/018a1153-3746-0674-6111-6d66395936eb/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/%E7%B5%B1%E4%B8%80%E7%99%BC%E7%A5%A8%E5%85%8C%E7%8D%8E/id1445981329",
-   "genre": "生活風格"
-  },
-  {
-   "rank": 25,
    "name": "多鄰國 - 極速學外語",
    "artist": "Duolingo",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/af/06/41/af06418d-cf1f-f8df-b7c9-a4be01124b42/AppIcon-0-0-1x_U007epad-0-1-85-220.png/200x200bb.png",
    "url": "https://apps.apple.com/tw/app/%E5%A4%9A%E9%84%B0%E5%9C%8B-%E6%A5%B5%E9%80%9F%E5%AD%B8%E5%A4%96%E8%AA%9E/id570060128",
    "genre": "教育"
+  },
+  {
+   "rank": 25,
+   "name": "統一發票兌獎",
+   "artist": "財政部",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/01/8a/11/018a1153-3746-0674-6111-6d66395936eb/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/%E7%B5%B1%E4%B8%80%E7%99%BC%E7%A5%A8%E5%85%8C%E7%8D%8E/id1445981329",
+   "genre": "生活風格"
   }
  ],
  "podcasts": [
@@ -356,6 +356,14 @@
   },
   {
    "rank": 20,
+   "name": "茫DAY不錄",
+   "artist": "Sky & 鴨肉",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/e2/b4/c8/e2b4c8a2-c5e3-67e8-746e-4187267d8c1d/mza_5641655129356067639.jpg/200x200bb.png",
+   "url": "https://podcasts.apple.com/tw/podcast/%E8%8C%ABday%E4%B8%8D%E9%8C%84/id1528877811",
+   "genre": "喜劇"
+  },
+  {
+   "rank": 21,
    "name": "水獺媽媽巧巧話｜聽巧慧說故事學台語！",
    "artist": "蘇巧慧",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/cd/fa/39/cdfa39fc-d8aa-ce4e-3775-017eff265c12/mza_6463128021884643891.jpg/200x200bb.png",
@@ -363,20 +371,12 @@
    "genre": "兒童與家庭"
   },
   {
-   "rank": 21,
+   "rank": 22,
    "name": "跳脫Do式圈",
    "artist": "The DoDo Men - 嘟嘟人",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/23/b5/b2/23b5b2c9-9bdb-b8aa-1ac4-e9900cb3ca0f/mza_5213694531270045165.jpeg/200x200bb.png",
    "url": "https://podcasts.apple.com/tw/podcast/%E8%B7%B3%E8%84%ABdo%E5%BC%8F%E5%9C%88/id1681464862",
    "genre": "社會與文化"
-  },
-  {
-   "rank": 22,
-   "name": "茫DAY不錄",
-   "artist": "Sky & 鴨肉",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/e2/b4/c8/e2b4c8a2-c5e3-67e8-746e-4187267d8c1d/mza_5641655129356067639.jpg/200x200bb.png",
-   "url": "https://podcasts.apple.com/tw/podcast/%E8%8C%ABday%E4%B8%8D%E9%8C%84/id1528877811",
-   "genre": "喜劇"
   },
   {
    "rank": 23,
@@ -414,18 +414,18 @@
   },
   {
    "rank": 2,
-   "name": "TikTok Pro - Events",
-   "artist": "TikTok Ltd.",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e6/78/57/e6785707-66a7-9f13-5995-80bd32b372c1/AppIcon_TikTok-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/tiktok-pro-events/id6741796873",
-   "genre": ""
-  },
-  {
-   "rank": 3,
    "name": "Muse from Meta",
    "artist": "Meta Platforms, Inc.",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/98/93/70/9893709d-04d2-8f3f-783e-3c4120bdaaf6/HatchAppIconPublic-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/200x200bb.png",
    "url": "https://apps.apple.com/us/app/muse-from-meta/id6760173601",
+   "genre": ""
+  },
+  {
+   "rank": 3,
+   "name": "TikTok Pro - Events",
+   "artist": "TikTok Ltd.",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e6/78/57/e6785707-66a7-9f13-5995-80bd32b372c1/AppIcon_TikTok-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/tiktok-pro-events/id6741796873",
    "genre": ""
   },
   {
@@ -462,6 +462,14 @@
   },
   {
    "rank": 8,
+   "name": "Telegram Messenger",
+   "artist": "Telegram FZ-LLC",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/56/ac/ad/56acad2f-4fe5-20f6-3ef3-e6a4f7de6a30/Telegram-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/telegram-messenger/id686449807",
+   "genre": ""
+  },
+  {
+   "rank": 9,
    "name": "Revolut: send, spend, and save",
    "artist": "Revolut Ltd",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f3/4a/8b/f34a8b33-934e-54da-0632-b5dc51fdb231/AppIcon-Production-0-0-1x_U007epad-0-1-85-220.png/200x200bb.png",
@@ -469,7 +477,7 @@
    "genre": ""
   },
   {
-   "rank": 9,
+   "rank": 10,
    "name": "Shop: Track, Pay, Discover",
    "artist": "Shopify Inc.",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/64/1a/43/641a43e8-b329-4145-53a8-aa101dc3b9a6/AppIconProduction-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/200x200bb.png",
@@ -477,55 +485,23 @@
    "genre": ""
   },
   {
-   "rank": 10,
+   "rank": 11,
    "name": "PineDrama - Short Dramas",
    "artist": "TikTok Ltd.",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4f/af/57/4faf57a7-e1b7-3355-2a50-20bd42354c13/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
    "url": "https://apps.apple.com/us/app/pinedrama-short-dramas/id6754134922",
-   "genre": ""
-  },
-  {
-   "rank": 11,
-   "name": "Telegram Messenger",
-   "artist": "Telegram FZ-LLC",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/56/ac/ad/56acad2f-4fe5-20f6-3ef3-e6a4f7de6a30/Telegram-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/telegram-messenger/id686449807",
-   "genre": "Social Networking"
+   "genre": "Entertainment"
   },
   {
    "rank": 12,
    "name": "Google Gemini",
    "artist": "Google",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/07/ef/4b/07ef4b11-a0a3-c1ef-8fb0-0b3c7700926d/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/200x200bb.png",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/89/75/58/8975586a-b562-d4bd-f875-1f5da6b7f6cb/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/200x200bb.png",
    "url": "https://apps.apple.com/us/app/google-gemini/id6477489729",
    "genre": "Productivity"
   },
   {
    "rank": 13,
-   "name": "Google",
-   "artist": "Google",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fd/98/b4/fd98b4f4-39d5-d967-afb4-ce3260dc77c7/SuperG_ios26-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/google/id284815942",
-   "genre": "Utilities"
-  },
-  {
-   "rank": 14,
-   "name": "CapCut: Video & Photo Editor",
-   "artist": "Bytedance Pte. Ltd",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7f/c5/66/7fc56613-c1c3-14ed-f12d-645c2593b29e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/capcut-video-photo-editor/id1500855883",
-   "genre": "Photo & Video"
-  },
-  {
-   "rank": 15,
-   "name": "TikTok - Videos, Shop & LIVE",
-   "artist": "TikTok Ltd.",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7e/8b/cb/7e8bcba5-8ac4-49f1-9935-652ef16899e1/TikTok_AppIcon26-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/tiktok-videos-shop-live/id835599320",
-   "genre": "Entertainment"
-  },
-  {
-   "rank": 16,
    "name": "Health100",
    "artist": "Health100 LLC",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e7/fb/af/e7fbaf38-e36a-273f-aee0-1e07eca3e9b8/H100AppIcon-0-0-1x_U007ephone-0-1-0-0-sRGB-85-220.png/200x200bb.png",
@@ -533,12 +509,36 @@
    "genre": "Medical"
   },
   {
+   "rank": 14,
+   "name": "Google",
+   "artist": "Google",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fd/98/b4/fd98b4f4-39d5-d967-afb4-ce3260dc77c7/SuperG_ios26-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/google/id284815942",
+   "genre": "Utilities"
+  },
+  {
+   "rank": 15,
+   "name": "CapCut: Video & Photo Editor",
+   "artist": "Bytedance Pte. Ltd",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7f/c5/66/7fc56613-c1c3-14ed-f12d-645c2593b29e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/capcut-video-photo-editor/id1500855883",
+   "genre": "Photo & Video"
+  },
+  {
+   "rank": 16,
+   "name": "Microsoft Authenticator",
+   "artist": "Microsoft Corporation",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7b/9e/2c/7b9e2cc2-0b2f-2e9b-c686-cc4da73779ed/AppIcon-0-1x_U007emarketing-0-11-0-sRGB-85-220-0.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/microsoft-authenticator/id983156458",
+   "genre": "Productivity"
+  },
+  {
    "rank": 17,
-   "name": "Temu: Shop Like a Billionaire",
-   "artist": "Temu",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5b/61/ab/5b61abad-d17d-4a0c-63fe-2f3f962d9b9f/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/temu-shop-like-a-billionaire/id1641486558",
-   "genre": "Shopping"
+   "name": "TikTok - Videos, Shop & LIVE",
+   "artist": "TikTok Ltd.",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7e/8b/cb/7e8bcba5-8ac4-49f1-9935-652ef16899e1/TikTok_AppIcon26-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/tiktok-videos-shop-live/id835599320",
+   "genre": "Entertainment"
   },
   {
    "rank": 18,
@@ -558,11 +558,11 @@
   },
   {
    "rank": 20,
-   "name": "Microsoft Authenticator",
-   "artist": "Microsoft Corporation",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7b/9e/2c/7b9e2cc2-0b2f-2e9b-c686-cc4da73779ed/AppIcon-0-1x_U007emarketing-0-11-0-sRGB-85-220-0.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/microsoft-authenticator/id983156458",
-   "genre": "Productivity"
+   "name": "Temu: Shop Like a Billionaire",
+   "artist": "Temu",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5b/61/ab/5b61abad-d17d-4a0c-63fe-2f3f962d9b9f/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/temu-shop-like-a-billionaire/id1641486558",
+   "genre": "Shopping"
   },
   {
    "rank": 21,
@@ -574,22 +574,6 @@
   },
   {
    "rank": 22,
-   "name": "Instagram",
-   "artist": "Instagram, Inc.",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/74/e2/c2/74e2c225-72f6-7f03-8348-7170809c3e88/Prod-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/instagram/id389801252",
-   "genre": "Photo & Video"
-  },
-  {
-   "rank": 23,
-   "name": "YouTube",
-   "artist": "Google",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6c/4b/03/6c4b03a5-e5ed-bc74-e71f-e9f2bb3ec97b/logo_youtube_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/youtube/id544007664",
-   "genre": "Photo & Video"
-  },
-  {
-   "rank": 24,
    "name": "Google Chrome",
    "artist": "Google",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5e/76/4e/5e764e10-747b-7e2f-009c-15d2e7d5c3f1/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/200x200bb.png",
@@ -597,12 +581,28 @@
    "genre": "Utilities"
   },
   {
-   "rank": 25,
+   "rank": 23,
+   "name": "Instagram",
+   "artist": "Instagram, Inc.",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/74/e2/c2/74e2c225-72f6-7f03-8348-7170809c3e88/Prod-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/instagram/id389801252",
+   "genre": "Photo & Video"
+  },
+  {
+   "rank": 24,
    "name": "Whatnot: Shop, Sell, Connect",
    "artist": "Whatnot Inc.",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5f/20/57/5f205772-5c5d-1268-53dd-39d4ba3e1798/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/200x200bb.png",
    "url": "https://apps.apple.com/us/app/whatnot-shop-sell-connect/id1488269261",
    "genre": "Shopping"
+  },
+  {
+   "rank": 25,
+   "name": "YouTube",
+   "artist": "Google",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6c/4b/03/6c4b03a5-e5ed-bc74-e71f-e9f2bb3ec97b/logo_youtube_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/youtube/id544007664",
+   "genre": "Photo & Video"
   }
  ],
  "podcasts_world": [
@@ -672,19 +672,19 @@
   },
   {
    "rank": 9,
-   "name": "The Bill Simmons Podcast",
-   "artist": "The Ringer",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cc/80/7a/cc807ada-eefc-d962-fb19-514a729249ce/mza_4622982796810028676.jpg/200x200bb.png",
-   "url": "https://podcasts.apple.com/us/podcast/the-bill-simmons-podcast/id1043699613",
-   "genre": "Sports"
-  },
-  {
-   "rank": 10,
    "name": "Good Hang with Amy Poehler",
    "artist": "The Ringer",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/2b/94/bb/2b94bb6e-44f1-9d57-7748-b7456072806d/mza_1064202164981856225.jpg/200x200bb.png",
    "url": "https://podcasts.apple.com/us/podcast/good-hang-with-amy-poehler/id1795483480",
    "genre": "Comedy"
+  },
+  {
+   "rank": 10,
+   "name": "The Bill Simmons Podcast",
+   "artist": "The Ringer",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cc/80/7a/cc807ada-eefc-d962-fb19-514a729249ce/mza_4622982796810028676.jpg/200x200bb.png",
+   "url": "https://podcasts.apple.com/us/podcast/the-bill-simmons-podcast/id1043699613",
+   "genre": "Sports"
   },
   {
    "rank": 11,
@@ -704,6 +704,14 @@
   },
   {
    "rank": 13,
+   "name": "The Toast",
+   "artist": "Dear Media",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/4e/3d/5e/4e3d5eb1-5b47-8723-f3c0-8ecf7e25d198/mza_14233415616171199300.jpeg/200x200bb.png",
+   "url": "https://podcasts.apple.com/us/podcast/the-toast/id1368081567",
+   "genre": "Comedy"
+  },
+  {
+   "rank": 14,
    "name": "This American Life",
    "artist": "This American Life",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/b7/73/47/b773474c-0534-4e80-480c-b00aa32f25d4/mza_3756570108403768713.png/200x200bb.png",
@@ -711,7 +719,7 @@
    "genre": "Society & Culture"
   },
   {
-   "rank": 14,
+   "rank": 15,
    "name": "The Rest Is History",
    "artist": "Goalhanger",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/12/e4/4e/12e44e6e-f250-0621-75c4-668fda6c48a3/mza_9347628783012573828.jpg/200x200bb.png",
@@ -719,20 +727,12 @@
    "genre": "History"
   },
   {
-   "rank": 15,
+   "rank": 16,
    "name": "The Megyn Kelly Show",
    "artist": "SiriusXM",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/3e/9f/c1/3e9fc13c-8030-b57e-f29e-0f14dc8db10d/mza_602213930944272333.jpg/200x200bb.png",
    "url": "https://podcasts.apple.com/us/podcast/the-megyn-kelly-show/id1532976305",
    "genre": "News"
-  },
-  {
-   "rank": 16,
-   "name": "The Toast",
-   "artist": "Dear Media",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/4e/3d/5e/4e3d5eb1-5b47-8723-f3c0-8ecf7e25d198/mza_14233415616171199300.jpeg/200x200bb.png",
-   "url": "https://podcasts.apple.com/us/podcast/the-toast/id1368081567",
-   "genre": "Comedy"
   },
   {
    "rank": 17,
@@ -752,22 +752,6 @@
   },
   {
    "rank": 19,
-   "name": "The Mel Robbins Podcast",
-   "artist": "Mel Robbins",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ab/66/a5/ab66a5f5-b52b-c70a-227b-0721bd9dc660/mza_13546984924981879479.jpg/200x200bb.png",
-   "url": "https://podcasts.apple.com/us/podcast/the-mel-robbins-podcast/id1646101002",
-   "genre": "Education"
-  },
-  {
-   "rank": 20,
-   "name": "Armchair Expert with Dax Shepard",
-   "artist": "Armchair Umbrella",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f0/13/8f/f0138f4b-8bc3-0a64-2c11-ef566840f60f/mza_3062409012210474882.jpeg/200x200bb.png",
-   "url": "https://podcasts.apple.com/us/podcast/armchair-expert-with-dax-shepard/id1345682353",
-   "genre": "Comedy"
-  },
-  {
-   "rank": 21,
    "name": "The Ramsey Show",
    "artist": "Ramsey Network",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/52/5a/58/525a5881-56d7-af3a-b134-5917b08d6d0f/mza_1355546972903263890.jpg/200x200bb.png",
@@ -775,28 +759,44 @@
    "genre": "Business"
   },
   {
+   "rank": 20,
+   "name": "The Mel Robbins Podcast",
+   "artist": "Mel Robbins",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ab/66/a5/ab66a5f5-b52b-c70a-227b-0721bd9dc660/mza_13546984924981879479.jpg/200x200bb.png",
+   "url": "https://podcasts.apple.com/us/podcast/the-mel-robbins-podcast/id1646101002",
+   "genre": "Education"
+  },
+  {
+   "rank": 21,
+   "name": "Armchair Expert with Dax Shepard",
+   "artist": "Armchair Umbrella",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f0/13/8f/f0138f4b-8bc3-0a64-2c11-ef566840f60f/mza_3062409012210474882.jpeg/200x200bb.png",
+   "url": "https://podcasts.apple.com/us/podcast/armchair-expert-with-dax-shepard/id1345682353",
+   "genre": "Comedy"
+  },
+  {
    "rank": 22,
+   "name": "The Dan Le Batard Show",
+   "artist": "Dan Le Batard",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/57/d7/d9/57d7d9e0-cf27-7928-0650-578623e80c29/mza_14930160221470262963.jpg/200x200bb.png",
+   "url": "https://podcasts.apple.com/us/podcast/the-dan-le-batard-show/id934820588",
+   "genre": "Sports"
+  },
+  {
+   "rank": 23,
+   "name": "Pivot",
+   "artist": "New York Magazine",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/13/22/39/1322397a-976e-3c8f-7764-91cc38d0dd70/mza_12130189257448841692.jpeg/200x200bb.png",
+   "url": "https://podcasts.apple.com/us/podcast/pivot/id1073226719",
+   "genre": "News"
+  },
+  {
+   "rank": 24,
    "name": "Stuff You Should Know",
    "artist": "iHeartPodcasts",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/aa/82/91/aa82912f-23ee-6f6a-583c-a4e993164d0e/mza_12111158076643383507.jpg/200x200bb.png",
    "url": "https://podcasts.apple.com/us/podcast/stuff-you-should-know/id278981407",
    "genre": "Society & Culture"
-  },
-  {
-   "rank": 23,
-   "name": "NPR News Now",
-   "artist": "NPR",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/27/a0/ab/27a0abb7-817f-d80c-4fed-6fd04d424333/mza_16804553558295235422.jpg/200x200bb.png",
-   "url": "https://podcasts.apple.com/us/podcast/npr-news-now/id121493675",
-   "genre": "News"
-  },
-  {
-   "rank": 24,
-   "name": "My Favorite Murder with Karen Kilgariff and Georgia Hardstark",
-   "artist": "Exactly Right and iHeartPodcasts",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/1b/80/b1/1b80b146-8608-f76f-97e7-7a2317549c35/mza_14115126871478479568.jpg/200x200bb.png",
-   "url": "https://podcasts.apple.com/us/podcast/my-favorite-murder-with-karen-kilgariff-and/id1074507850",
-   "genre": "True Crime"
   },
   {
    "rank": 25,

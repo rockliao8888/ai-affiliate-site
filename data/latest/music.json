@@ -74,18 +74,18 @@
   },
   {
    "rank": 10,
-   "name": "SWIM",
-   "artist": "防彈少年團",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/83/cb/bc/83cbbc49-cfad-aeaf-3292-0dd428290d81/198704942365_Cover.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/swim/1868862375?i=1868862384",
-   "genre": "流行樂"
-  },
-  {
-   "rank": 11,
    "name": "Love is Blind",
    "artist": "CODE KUNST & Jung Kook",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5b/7d/f8/5b7df8d8-091e-748c-f992-5994f9650738/FrontCoverImage_1.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/tw/album/love-is-blind/6841269747?i=6841269754",
+   "genre": "韓國流行樂"
+  },
+  {
+   "rank": 11,
+   "name": "Heavy Serenade",
+   "artist": "NMIXX",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d4/4b/ad/d44bad0b-9d7b-f68c-f6d7-3eca7036036d/8809928958262_Cover.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/heavy-serenade/1892154305?i=1892154309",
    "genre": "韓國流行樂"
   },
   {
@@ -98,11 +98,11 @@
   },
   {
    "rank": 13,
-   "name": "Heavy Serenade",
-   "artist": "NMIXX",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d4/4b/ad/d44bad0b-9d7b-f68c-f6d7-3eca7036036d/8809928958262_Cover.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/heavy-serenade/1892154305?i=1892154309",
-   "genre": "韓國流行樂"
+   "name": "SWIM",
+   "artist": "防彈少年團",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/83/cb/bc/83cbbc49-cfad-aeaf-3292-0dd428290d81/198704942365_Cover.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/swim/1868862375?i=1868862384",
+   "genre": "流行樂"
   },
   {
    "rank": 14,
@@ -186,19 +186,19 @@
   },
   {
    "rank": 24,
-   "name": "Golden",
-   "artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI & KPop Demon Hunters Cast",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e1/15/42/e1154273-8ecd-5702-e6e6-597f28001681/25UMGIM82363.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/golden/1820264137?i=1820264150",
-   "genre": "韓國流行樂"
-  },
-  {
-   "rank": 25,
    "name": "It's Me",
    "artist": "ILLIT",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/db/56/04/db5604ab-c7f4-b982-8c76-98ee766ac294/823375069195_Cover.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/tw/album/its-me/1887194024?i=1887194026",
    "genre": "韓國流行樂"
+  },
+  {
+   "rank": 25,
+   "name": "告白氣球",
+   "artist": "周杰倫",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/58/28/f4/5828f491-62ab-61b6-25b4-23838e4f1dcf/dj.sxbqzong.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/%E5%91%8A%E7%99%BD%E6%B0%A3%E7%90%83/1118757859?i=1118757877",
+   "genre": "華語流行樂"
   }
  ],
  "en": [
@@ -260,11 +260,11 @@
   },
   {
    "rank": 8,
-   "name": "NEW LIFE (feat. Ye)",
-   "artist": "Don Toliver",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/new-life-feat-ye/6842594048?i=6842594056",
-   "genre": "Hip-Hop/Rap"
+   "name": "Choosin' Texas",
+   "artist": "Ella Langley",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/91/4d/e2914d0a-7f1d-f04c-fbf4-c50b38548838/196873638690.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/choosin-texas/1844932149?i=1844932150",
+   "genre": "Country"
   },
   {
    "rank": 9,
@@ -284,11 +284,11 @@
   },
   {
    "rank": 11,
-   "name": "Choosin' Texas",
-   "artist": "Ella Langley",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/91/4d/e2914d0a-7f1d-f04c-fbf4-c50b38548838/196873638690.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/choosin-texas/1844932149?i=1844932150",
-   "genre": "Country"
+   "name": "NEW LIFE (feat. Ye)",
+   "artist": "Don Toliver",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/new-life-feat-ye/6842594048?i=6842594056",
+   "genre": "Hip-Hop/Rap"
   },
   {
    "rank": 12,
@@ -316,14 +316,6 @@
   },
   {
    "rank": 15,
-   "name": "SURREAL (feat. SAILORR)",
-   "artist": "Don Toliver",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/surreal-feat-sailorr/6842594048?i=6842594072",
-   "genre": "Hip-Hop/Rap"
-  },
-  {
-   "rank": 16,
    "name": "Sleigh Ride",
    "artist": "The Ronettes",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2e/92/5f/2e925fa4-6a4e-a15e-7cfc-bb3f13f053e1/mzi.ermvbetx.jpg/100x99bb.jpg",
@@ -331,20 +323,28 @@
    "genre": "Music"
   },
   {
-   "rank": 17,
-   "name": "Company Pt. 4 (feat. USHER)",
+   "rank": 16,
+   "name": "SURREAL (feat. SAILORR)",
    "artist": "Don Toliver",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/company-pt-4-feat-usher/6842594048?i=6842594073",
+   "url": "https://music.apple.com/us/album/surreal-feat-sailorr/6842594048?i=6842594072",
    "genre": "Hip-Hop/Rap"
   },
   {
-   "rank": 18,
+   "rank": 17,
    "name": "Rockin' Around the Christmas Tree (Single)",
    "artist": "Brenda Lee",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d4/ea/6b/d4ea6b89-f9ac-f476-270d-66931315bc4c/06UMGIM02727.rgb.jpg/100x99bb.jpg",
    "url": "https://music.apple.com/us/album/rockin-around-the-christmas-tree-single/1444032014?i=1444032015",
    "genre": "Holiday"
+  },
+  {
+   "rank": 18,
+   "name": "Company Pt. 4 (feat. USHER)",
+   "artist": "Don Toliver",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/company-pt-4-feat-usher/6842594048?i=6842594073",
+   "genre": "Hip-Hop/Rap"
   },
   {
    "rank": 19,
@@ -372,11 +372,11 @@
   },
   {
    "rank": 22,
-   "name": "Janice STFU",
-   "artist": "Drake",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/35/b9/06/35b90629-a873-14f8-4789-ffc324960038/26UMGIM63614.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/janice-stfu/6769568449?i=6769568596",
-   "genre": "Hip-Hop/Rap"
+   "name": "It's the Most Wonderful Time of the Year",
+   "artist": "Andy Williams",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d9/84/16/d98416a4-d960-4602-8f2c-4f03165d434d/mzi.hohpjzfa.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/its-the-most-wonderful-time-of-the-year/171434474?i=171434594",
+   "genre": "Music"
   },
   {
    "rank": 23,
@@ -388,11 +388,11 @@
   },
   {
    "rank": 24,
-   "name": "It's the Most Wonderful Time of the Year",
-   "artist": "Andy Williams",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d9/84/16/d98416a4-d960-4602-8f2c-4f03165d434d/mzi.hohpjzfa.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/its-the-most-wonderful-time-of-the-year/171434474?i=171434594",
-   "genre": "Music"
+   "name": "Like It's Christmas",
+   "artist": "Jonas Brothers",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/27/9d/df/279ddfe1-74db-1929-b48e-8faade18e3a1/19UMGIM98457.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/like-its-christmas/1485796557?i=1485796558",
+   "genre": "Holiday"
   },
   {
    "rank": 25,

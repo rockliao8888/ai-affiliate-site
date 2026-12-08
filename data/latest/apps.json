@@ -18,18 +18,18 @@
   },
   {
    "rank": 3,
-   "name": "拍什麼都ok",
-   "artist": "CHENG YI",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fd/55/ba/fd55baad-96d3-27bd-8306-c60e3d263352/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/%E6%8B%8D%E4%BB%80%E9%BA%BC%E9%83%BDok/id6820618041",
-   "genre": ""
-  },
-  {
-   "rank": 4,
    "name": "Meta AI",
    "artist": "Meta Platforms, Inc.",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5e/53/65/5e5365d4-5e0b-a4e4-921d-a1597bd35705/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/200x200bb.png",
    "url": "https://apps.apple.com/tw/app/meta-ai/id1558240027",
+   "genre": ""
+  },
+  {
+   "rank": 4,
+   "name": "拍什麼都ok",
+   "artist": "CHENG YI",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fd/55/ba/fd55baad-96d3-27bd-8306-c60e3d263352/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/%E6%8B%8D%E4%BB%80%E9%BA%BC%E9%83%BDok/id6820618041",
    "genre": ""
   },
   {
@@ -98,6 +98,14 @@
   },
   {
    "rank": 13,
+   "name": "HealthGO 健康夠",
+   "artist": "Bureau Health Promotion, Depart of Health R.O.C.",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/33/0f/a9/330fa917-8a9d-2c33-e02a-79f169494ed3/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/healthgo-%E5%81%A5%E5%BA%B7%E5%A4%A0/id6752989877",
+   "genre": "健康與健身"
+  },
+  {
+   "rank": 14,
    "name": "YouBike微笑單車 官方版",
    "artist": "YouBike Co., Ltd",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b5/6d/7c/b56d7c4f-1f07-545d-e24e-d42ed22e47c5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.png",
@@ -105,20 +113,12 @@
    "genre": "旅遊"
   },
   {
-   "rank": 14,
+   "rank": 15,
    "name": "麥當勞APP",
    "artist": "McDonald's Global Markets LLC",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fc/92/0b/fc920b44-c045-5927-5391-13d06fdfcf05/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/200x200bb.png",
    "url": "https://apps.apple.com/tw/app/%E9%BA%A5%E7%95%B6%E5%8B%9Eapp/id1217507712",
    "genre": "美食佳飲"
-  },
-  {
-   "rank": 15,
-   "name": "HealthGO 健康夠",
-   "artist": "Bureau Health Promotion, Depart of Health R.O.C.",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/33/0f/a9/330fa917-8a9d-2c33-e02a-79f169494ed3/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/healthgo-%E5%81%A5%E5%BA%B7%E5%A4%A0/id6752989877",
-   "genre": "健康與健身"
   },
   {
    "rank": 16,
@@ -130,19 +130,19 @@
   },
   {
    "rank": 17,
-   "name": "萬家福 PROSPERiTY PLAZA",
-   "artist": "Uni-Prosperity Lifestyle Corp.",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3f/5a/19/3f5a1926-0954-bc35-2138-805365359b5b/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/%E8%90%AC%E5%AE%B6%E7%A6%8F-prosperity-plaza/id6761046326",
-   "genre": "購物"
-  },
-  {
-   "rank": 18,
    "name": "Tabelog Japan－日本餐廳探索、訂位與評價",
    "artist": "Kakaku.com, Inc.",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ec/21/0a/ec210af1-496c-4a30-57d6-9a018a61be4c/Inbound-AppIcon-iOS-0-0-1x_U007ephone-0-1-85-220.png/200x200bb.png",
    "url": "https://apps.apple.com/tw/app/tabelog-japan-%E6%97%A5%E6%9C%AC%E9%A4%90%E5%BB%B3%E6%8E%A2%E7%B4%A2-%E8%A8%82%E4%BD%8D%E8%88%87%E8%A9%95%E5%83%B9/id6752922875",
    "genre": "美食佳飲"
+  },
+  {
+   "rank": 18,
+   "name": "萬家福 PROSPERiTY PLAZA",
+   "artist": "Uni-Prosperity Lifestyle Corp.",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3f/5a/19/3f5a1926-0954-bc35-2138-805365359b5b/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/%E8%90%AC%E5%AE%B6%E7%A6%8F-prosperity-plaza/id6761046326",
+   "genre": "購物"
   },
   {
    "rank": 19,
@@ -154,14 +154,6 @@
   },
   {
    "rank": 20,
-   "name": "EZ WAY 易利委",
-   "artist": "Trade-Van Information Services Co.",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1a/90/cd/1a90cd0e-0939-157a-c79d-d7590eee1364/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/ez-way-%E6%98%93%E5%88%A9%E5%A7%94/id1127781971",
-   "genre": "商業"
-  },
-  {
-   "rank": 21,
    "name": "Cardena: 心率與脈搏量測",
    "artist": "Branchlab LLC DOO",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/23/f1/63/23f16358-1dd5-3b2b-c068-435b6effdb12/AppIcon-0-0-1x_U007emarketing-0-7-0-0-85-220.png/200x200bb.png",
@@ -169,15 +161,15 @@
    "genre": "健康與健身"
   },
   {
-   "rank": 22,
-   "name": "For Reel 福瑞爾 - 照片自動變Vlog",
-   "artist": "Dongwoo Ha",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/97/64/f4/9764f4d6-c692-e470-9999-d8286ddc81b6/AppIcon-0-0-1x_U007epad-0-1-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/for-reel-%E7%A6%8F%E7%91%9E%E7%88%BE-%E7%85%A7%E7%89%87%E8%87%AA%E5%8B%95%E8%AE%8Avlog/id6809392871",
-   "genre": "照片和影片"
+   "rank": 21,
+   "name": "EZ WAY 易利委",
+   "artist": "Trade-Van Information Services Co.",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1a/90/cd/1a90cd0e-0939-157a-c79d-d7590eee1364/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/ez-way-%E6%98%93%E5%88%A9%E5%A7%94/id1127781971",
+   "genre": "商業"
   },
   {
-   "rank": 23,
+   "rank": 22,
    "name": "Trip.com - 酒店機票高鐵預訂平台",
    "artist": "Trip.com Travel Singapore Pte. Ltd.",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a9/97/e7/a997e772-80d9-485f-a5d2-b627793cc3c5/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/200x200bb.png",
@@ -185,12 +177,20 @@
    "genre": "旅遊"
   },
   {
-   "rank": 24,
+   "rank": 23,
    "name": "LINE Pay - 支付體驗 煥然一新",
    "artist": "LINE Pay Taiwan Limited",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/31/be/cf/31becfab-d3a3-2b1d-a24a-3e0e8b2da590/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/200x200bb.png",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/57/71/8b/57718be3-395e-fbef-da9e-5582f53df27b/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/200x200bb.png",
    "url": "https://apps.apple.com/tw/app/line-pay-%E6%94%AF%E4%BB%98%E9%AB%94%E9%A9%97-%E7%85%A5%E7%84%B6%E4%B8%80%E6%96%B0/id1563230455",
    "genre": "財經"
+  },
+  {
+   "rank": 24,
+   "name": "For Reel 福瑞爾 - 照片自動變Vlog",
+   "artist": "Dongwoo Ha",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/97/64/f4/9764f4d6-c692-e470-9999-d8286ddc81b6/AppIcon-0-0-1x_U007epad-0-1-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/for-reel-%E7%A6%8F%E7%91%9E%E7%88%BE-%E7%85%A7%E7%89%87%E8%87%AA%E5%8B%95%E8%AE%8Avlog/id6809392871",
+   "genre": "照片和影片"
   },
   {
    "rank": 25,
@@ -332,6 +332,14 @@
   },
   {
    "rank": 17,
+   "name": "財經一路發",
+   "artist": "News98",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/81/68/d4/8168d4ec-2e4d-28d6-ddad-46cf504b0205/mza_13598036567493261393.jpg/200x200bb.png",
+   "url": "https://podcasts.apple.com/tw/podcast/%E8%B2%A1%E7%B6%93%E4%B8%80%E8%B7%AF%E7%99%BC/id1531106786",
+   "genre": "商業"
+  },
+  {
+   "rank": 18,
    "name": "您好，我是宅女小紅",
    "artist": "宅女小紅",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/71/fa/48/71fa484a-9d84-cf90-20e7-3a2865c3da29/mza_14021683428701630040.jpg/200x200bb.png",
@@ -339,20 +347,12 @@
    "genre": "休閒"
   },
   {
-   "rank": 18,
+   "rank": 19,
    "name": "跳脫Do式圈",
    "artist": "The DoDo Men - 嘟嘟人",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/23/b5/b2/23b5b2c9-9bdb-b8aa-1ac4-e9900cb3ca0f/mza_5213694531270045165.jpeg/200x200bb.png",
    "url": "https://podcasts.apple.com/tw/podcast/%E8%B7%B3%E8%84%ABdo%E5%BC%8F%E5%9C%88/id1681464862",
    "genre": "社會與文化"
-  },
-  {
-   "rank": 19,
-   "name": "財經一路發",
-   "artist": "News98",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/81/68/d4/8168d4ec-2e4d-28d6-ddad-46cf504b0205/mza_13598036567493261393.jpg/200x200bb.png",
-   "url": "https://podcasts.apple.com/tw/podcast/%E8%B2%A1%E7%B6%93%E4%B8%80%E8%B7%AF%E7%99%BC/id1531106786",
-   "genre": "商業"
   },
   {
    "rank": 20,
@@ -372,6 +372,14 @@
   },
   {
    "rank": 22,
+   "name": "聽天下：天下雜誌Podcast",
+   "artist": "天下雜誌",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/ac/10/47/ac104761-d34f-0695-8fe1-4c879065b2f6/mza_10424860706799849966.jpg/200x200bb.png",
+   "url": "https://podcasts.apple.com/tw/podcast/%E8%81%BD%E5%A4%A9%E4%B8%8B-%E5%A4%A9%E4%B8%8B%E9%9B%9C%E8%AA%8Cpodcast/id1486227803",
+   "genre": "新聞"
+  },
+  {
+   "rank": 23,
    "name": "禎甄要chat內",
    "artist": "胡小禎 & 李佩甄",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ba/c9/a1/bac9a19a-3912-d24f-cc46-99baaa5f019c/mza_7034104805922289403.jpeg/200x200bb.png",
@@ -379,7 +387,7 @@
    "genre": "社會與文化"
   },
   {
-   "rank": 23,
+   "rank": 24,
    "name": "敏迪選讀",
    "artist": "敏迪",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts114/v4/2a/59/46/2a5946cc-7521-0dc4-5b03-9f0c46b81eef/mza_4964299199116822710.jpg/200x200bb.png",
@@ -387,37 +395,29 @@
    "genre": "新聞"
   },
   {
-   "rank": 24,
+   "rank": 25,
    "name": "佳佳老師說故事",
    "artist": "佳佳老師",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/74/9c/88/749c884e-ce03-f3bb-518c-67b048206f4d/mza_6315209606875176362.jpg/200x200bb.png",
    "url": "https://podcasts.apple.com/tw/podcast/%E4%BD%B3%E4%BD%B3%E8%80%81%E5%B8%AB%E8%AA%AA%E6%95%85%E4%BA%8B/id1565512053",
    "genre": "兒童與家庭"
-  },
-  {
-   "rank": 25,
-   "name": "聽天下：天下雜誌Podcast",
-   "artist": "天下雜誌",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/ac/10/47/ac104761-d34f-0695-8fe1-4c879065b2f6/mza_10424860706799849966.jpg/200x200bb.png",
-   "url": "https://podcasts.apple.com/tw/podcast/%E8%81%BD%E5%A4%A9%E4%B8%8B-%E5%A4%A9%E4%B8%8B%E9%9B%9C%E8%AA%8Cpodcast/id1486227803",
-   "genre": "新聞"
   }
  ],
  "apps_world": [
   {
    "rank": 1,
-   "name": "TikTok Pro - Events",
-   "artist": "TikTok Ltd.",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e6/78/57/e6785707-66a7-9f13-5995-80bd32b372c1/AppIcon_TikTok-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/tiktok-pro-events/id6741796873",
-   "genre": ""
-  },
-  {
-   "rank": 2,
    "name": "frenzy - friends only",
    "artist": "Fire Apps Ltd",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/66/25/3f/66253fbe-aea1-bbe4-2b51-e76818a59c44/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/200x200bb.png",
    "url": "https://apps.apple.com/us/app/frenzy-friends-only/id6753807741",
+   "genre": ""
+  },
+  {
+   "rank": 2,
+   "name": "TikTok Pro - Events",
+   "artist": "TikTok Ltd.",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e6/78/57/e6785707-66a7-9f13-5995-80bd32b372c1/AppIcon_TikTok-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/tiktok-pro-events/id6741796873",
    "genre": ""
   },
   {
@@ -494,19 +494,19 @@
   },
   {
    "rank": 12,
-   "name": "ReelShort - Stream Drama & TV",
-   "artist": "NewLeaf Publishing",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/41/d5/c1/41d5c184-935e-0040-b565-a9dedfeccbb5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/reelshort-stream-drama-tv/id1636235979",
-   "genre": "Entertainment"
-  },
-  {
-   "rank": 13,
    "name": "CapCut: Video & Photo Editor",
    "artist": "Bytedance Pte. Ltd",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/00/b0/77/00b07769-a2d1-9d29-488c-4f6523e6528d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.png",
    "url": "https://apps.apple.com/us/app/capcut-video-photo-editor/id1500855883",
    "genre": "Photo & Video"
+  },
+  {
+   "rank": 13,
+   "name": "ReelShort - Stream Drama & TV",
+   "artist": "NewLeaf Publishing",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/85/2c/54/852c5426-8eb6-dc63-4a53-a1bd8dccf7ff/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/reelshort-stream-drama-tv/id1636235979",
+   "genre": "Entertainment"
   },
   {
    "rank": 14,
@@ -518,22 +518,6 @@
   },
   {
    "rank": 15,
-   "name": "Microsoft Authenticator",
-   "artist": "Microsoft Corporation",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7b/9e/2c/7b9e2cc2-0b2f-2e9b-c686-cc4da73779ed/AppIcon-0-1x_U007emarketing-0-11-0-sRGB-85-220-0.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/microsoft-authenticator/id983156458",
-   "genre": "Productivity"
-  },
-  {
-   "rank": 16,
-   "name": "Threads",
-   "artist": "Instagram, Inc.",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d1/5d/5f/d15d5fd2-d1a8-80f1-d19f-19cc11e2435b/Prod-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/threads/id6446901002",
-   "genre": "Social Networking"
-  },
-  {
-   "rank": 17,
    "name": "Health100",
    "artist": "Health100 LLC",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/18/62/09/18620933-4298-632b-3d1a-9f1222168c44/H100AppIcon-0-0-1x_U007ephone-0-1-0-0-sRGB-85-220.png/200x200bb.png",
@@ -541,20 +525,36 @@
    "genre": "Medical"
   },
   {
-   "rank": 18,
-   "name": "Kalshi: Trade Sports & Events",
-   "artist": "KalshiEX LLC",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0f/ed/33/0fed33a1-4955-8579-54a7-807b78749088/AppIcon-0-0-1x_U007epad-0-1-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/kalshi-trade-sports-events/id1632713844",
-   "genre": "Finance"
+   "rank": 16,
+   "name": "Microsoft Authenticator",
+   "artist": "Microsoft Corporation",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7b/9e/2c/7b9e2cc2-0b2f-2e9b-c686-cc4da73779ed/AppIcon-0-1x_U007emarketing-0-11-0-sRGB-85-220-0.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/microsoft-authenticator/id983156458",
+   "genre": "Productivity"
   },
   {
-   "rank": 19,
+   "rank": 17,
+   "name": "Threads",
+   "artist": "Instagram, Inc.",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d1/5d/5f/d15d5fd2-d1a8-80f1-d19f-19cc11e2435b/Prod-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/threads/id6446901002",
+   "genre": "Social Networking"
+  },
+  {
+   "rank": 18,
    "name": "GoWish - Your Digital Wishlist",
    "artist": "Onskeskyen ApS",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/10/35/02/103502fd-2d11-d50a-b239-6bd08646cc99/AppIcon-0-0-1x_U007epad-0-1-85-220.png/200x200bb.png",
    "url": "https://apps.apple.com/us/app/gowish-your-digital-wishlist/id1605170923",
    "genre": "Lifestyle"
+  },
+  {
+   "rank": 19,
+   "name": "Kalshi: Trade Sports & Events",
+   "artist": "KalshiEX LLC",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0f/ed/33/0fed33a1-4955-8579-54a7-807b78749088/AppIcon-0-0-1x_U007epad-0-1-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/kalshi-trade-sports-events/id1632713844",
+   "genre": "Finance"
   },
   {
    "rank": 20,
@@ -582,27 +582,27 @@
   },
   {
    "rank": 23,
-   "name": "TikTok - Videos, Shop & LIVE",
-   "artist": "TikTok Ltd.",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e6/77/89/e67789c8-c97f-af69-019c-499f2f0454be/TikTok_AppIcon26-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/tiktok-videos-shop-live/id835599320",
-   "genre": "Entertainment"
+   "name": "Walmart: Shopping & Savings",
+   "artist": "Walmart",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7a/77/ab/7a77ab3e-828c-2f89-eb69-b03012015553/AppIconHolidays-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/walmart-shopping-savings/id338137227",
+   "genre": "Shopping"
   },
   {
    "rank": 24,
-   "name": "(Not Boring) Camera",
-   "artist": "Not Boring Software LLC",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ec/cd/4b/eccd4b94-ed90-6da8-1ac8-daf1ad933953/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/not-boring-camera/id6737783441",
-   "genre": "Photo & Video"
-  },
-  {
-   "rank": 25,
    "name": "WhatsApp",
    "artist": "WhatsApp Inc.",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/23/c1/a9/23c1a9a9-5980-dc41-9a9b-95db89558dc2/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/200x200bb.png",
    "url": "https://apps.apple.com/us/app/whatsapp/id310633997",
    "genre": "Social Networking"
+  },
+  {
+   "rank": 25,
+   "name": "TikTok - Videos, Shop & LIVE",
+   "artist": "TikTok Ltd.",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7e/8b/cb/7e8bcba5-8ac4-49f1-9935-652ef16899e1/TikTok_AppIcon26-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/tiktok-videos-shop-live/id835599320",
+   "genre": "Entertainment"
   }
  ],
  "podcasts_world": [

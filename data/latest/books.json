@@ -19,19 +19,19 @@
   },
   {
    "rank": 3,
-   "name": "道德經",
-   "artist": "老子",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/e2/a1/98/e2a1986f-e6b3-80d6-d032-1565e6a57849/coverArt.aa427f.jpg/100x148bb.png",
-   "url": "https://books.apple.com/tw/book/%E9%81%93%E5%BE%B7%E7%B6%93/id880958138",
-   "genre": "哲學"
-  },
-  {
-   "rank": 4,
    "name": "Pride and Prejudice",
    "artist": "Jane Austen",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/c2/d3/13/c2d3135e-89c9-d032-12e3-46be81d32f50/BKS-WW-ABC-Pride_and_Prejudice-Jane_Austen.png/100x156bb.png",
    "url": "https://books.apple.com/tw/book/pride-and-prejudice/id395534643",
    "genre": "小說與文學"
+  },
+  {
+   "rank": 4,
+   "name": "道德經",
+   "artist": "老子",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/e2/a1/98/e2a1986f-e6b3-80d6-d032-1565e6a57849/coverArt.aa427f.jpg/100x148bb.png",
+   "url": "https://books.apple.com/tw/book/%E9%81%93%E5%BE%B7%E7%B6%93/id880958138",
+   "genre": "哲學"
   },
   {
    "rank": 5,
@@ -75,6 +75,14 @@
   },
   {
    "rank": 10,
+   "name": "A Tale of Two Cities",
+   "artist": "查爾斯·狄更斯",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/ae/cc/4f/aecc4ffc-dc34-6267-a87f-bdde12966509/cover.png/100x150bb.png",
+   "url": "https://books.apple.com/tw/book/a-tale-of-two-cities/id395547695",
+   "genre": "小說與文學"
+  },
+  {
+   "rank": 11,
    "name": "易經",
    "artist": "無名氏",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/d7/6c/69/d76c69bb-0cd1-da61-b60f-72b584c1e272/coverArt.bcbc69.jpg/100x148bb.png",
@@ -82,7 +90,7 @@
    "genre": "宗教與靈修"
   },
   {
-   "rank": 11,
+   "rank": 12,
    "name": "Make Something Wonderful",
    "artist": "Steve Jobs",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/a6/57/5c/a6575c00-5ccf-b4ea-80d3-0cc784ab8e76/416ff6f6-5579-4387-980e-c17beeca30ba_cover_image.jpg/100x159bb.png",
@@ -90,20 +98,12 @@
    "genre": "傳記與回憶錄"
   },
   {
-   "rank": 12,
+   "rank": 13,
    "name": "三国演义",
    "artist": "羅貫中",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication42/v4/36/65/41/3665419e-2811-4ab4-61da-db05cbd642c4/mzm.xttpmapb.jpg/100x154bb.png",
    "url": "https://books.apple.com/tw/book/%E4%B8%89%E5%9B%BD%E6%BC%94%E4%B9%89/id893482961",
    "genre": "歷史創作"
-  },
-  {
-   "rank": 13,
-   "name": "A Tale of Two Cities",
-   "artist": "查爾斯·狄更斯",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/ae/cc/4f/aecc4ffc-dc34-6267-a87f-bdde12966509/cover.png/100x150bb.png",
-   "url": "https://books.apple.com/tw/book/a-tale-of-two-cities/id395547695",
-   "genre": "小說與文學"
   },
   {
    "rank": 14,
@@ -115,6 +115,14 @@
   },
   {
    "rank": 15,
+   "name": "山海经",
+   "artist": "無名氏",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication3/v4/bd/d6/89/bdd6898c-2f7e-5d63-465e-ab5b238a2770/50061.jpg/100x154bb.png",
+   "url": "https://books.apple.com/tw/book/%E5%B1%B1%E6%B5%B7%E7%BB%8F/id894594034",
+   "genre": "亞洲旅遊"
+  },
+  {
+   "rank": 16,
    "name": "西游记",
    "artist": "吳承恩",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication6/v4/66/cf/26/66cf2672-83b0-fa17-eaa5-ebdfbb36f757/50171.jpg/100x154bb.png",
@@ -122,7 +130,7 @@
    "genre": "童話、神話與寓言"
   },
   {
-   "rank": 16,
+   "rank": 17,
    "name": "红楼梦",
    "artist": "曹雪芹",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication6/v4/c3/24/b5/c324b5c4-1e00-24b7-214c-1a587bb5ccab/50139.jpg/100x154bb.png",
@@ -130,7 +138,7 @@
    "genre": "歷史創作"
   },
   {
-   "rank": 17,
+   "rank": 18,
    "name": "古文观止",
    "artist": "吴乘权",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication6/v4/a5/5f/06/a55f0635-1b78-8614-1818-c1699b9df79f/50060.jpg/100x154bb.png",
@@ -138,7 +146,7 @@
    "genre": "小說與文學"
   },
   {
-   "rank": 18,
+   "rank": 19,
    "name": "臺灣外紀",
    "artist": "江日昇",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/91/76/ee/9176eea5-ec81-a494-892d-74f1d6095ace/coverArt.54b2f9.jpg/100x148bb.png",
@@ -146,7 +154,7 @@
    "genre": "亞洲史"
   },
   {
-   "rank": 19,
+   "rank": 20,
    "name": "辛棄疾詞選",
    "artist": "辛棄疾",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/45/d5/28/45d52872-57ac-cc69-ba2c-f24c98f84f79/coverArt.d8a94e.jpg/100x148bb.png",
@@ -154,7 +162,7 @@
    "genre": "小說與文學"
   },
   {
-   "rank": 20,
+   "rank": 21,
    "name": "阿Q正传",
    "artist": "魯迅",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication6/v4/0c/e1/47/0ce147f5-3b7b-e418-7ba3-50c254a84d11/50279.jpg/100x154bb.png",
@@ -162,20 +170,12 @@
    "genre": "小說與文學"
   },
   {
-   "rank": 21,
+   "rank": 22,
    "name": "iPhone 使用手冊(iOS 8.1 適用)",
    "artist": "Apple Inc.",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/7b/4a/14/7b4a14d0-ff40-051f-dac2-802130c1f1a8/ePubCoveriPhone.png/100x145bb.png",
    "url": "https://books.apple.com/tw/book/iphone-%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8A-ios-8-1-%E9%81%A9%E7%94%A8/id931104809",
    "genre": "電腦"
-  },
-  {
-   "rank": 22,
-   "name": "山海经",
-   "artist": "無名氏",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication3/v4/bd/d6/89/bdd6898c-2f7e-5d63-465e-ab5b238a2770/50061.jpg/100x154bb.png",
-   "url": "https://books.apple.com/tw/book/%E5%B1%B1%E6%B5%B7%E7%BB%8F/id894594034",
-   "genre": "亞洲旅遊"
   },
   {
    "rank": 23,
@@ -221,11 +221,11 @@
   },
   {
    "rank": 4,
-   "name": "The Nickel Boys (Winner 2020 Pulitzer Prize for Fiction)",
-   "artist": "Colson Whitehead",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f6/db/cd/f6dbcd81-fb80-77e4-354e-d935285945aa/9780385537087.d.jpg/100x154bb.png",
-   "url": "https://books.apple.com/us/book/the-nickel-boys-winner-2020-pulitzer-prize-for-fiction/id1438662248",
-   "genre": "Historical Fiction"
+   "name": "All In",
+   "artist": "David Baldacci",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/21/e4/2a/21e42a29-cff4-ff45-e0e9-e5e8194e05e3/9781538758090.jpg/100x151bb.png",
+   "url": "https://books.apple.com/us/book/all-in/id6759938865",
+   "genre": "Mysteries & Thrillers"
   },
   {
    "rank": 5,
@@ -237,27 +237,27 @@
   },
   {
    "rank": 6,
-   "name": "In Every Future, It's Us: Reese's Book Club",
-   "artist": "Katie Naymon",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/03/51/c0/0351c009-7beb-f0cd-4ee8-2efd767fcb52/9798217189953.d.jpg/100x154bb.png",
-   "url": "https://books.apple.com/us/book/in-every-future-its-us-reeses-book-club/id6759895892",
-   "genre": "Romance"
+   "name": "The Nickel Boys (Winner 2020 Pulitzer Prize for Fiction)",
+   "artist": "Colson Whitehead",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f6/db/cd/f6dbcd81-fb80-77e4-354e-d935285945aa/9780385537087.d.jpg/100x154bb.png",
+   "url": "https://books.apple.com/us/book/the-nickel-boys-winner-2020-pulitzer-prize-for-fiction/id1438662248",
+   "genre": "Historical Fiction"
   },
   {
    "rank": 7,
-   "name": "All In",
-   "artist": "David Baldacci",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/21/e4/2a/21e42a29-cff4-ff45-e0e9-e5e8194e05e3/9781538758090.jpg/100x151bb.png",
-   "url": "https://books.apple.com/us/book/all-in/id6759938865",
-   "genre": "Mysteries & Thrillers"
-  },
-  {
-   "rank": 8,
    "name": "Chain Reaction",
    "artist": "Lee Child & Andrew Child",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/83/4d/88/834d8835-dce4-e1bc-5203-7eee79bea52d/9798217375165.d.jpg/100x152bb.png",
    "url": "https://books.apple.com/us/book/chain-reaction/id6758229442",
    "genre": "Mysteries & Thrillers"
+  },
+  {
+   "rank": 8,
+   "name": "In Every Future, It's Us: Reese's Book Club",
+   "artist": "Katie Naymon",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/03/51/c0/0351c009-7beb-f0cd-4ee8-2efd767fcb52/9798217189953.d.jpg/100x154bb.png",
+   "url": "https://books.apple.com/us/book/in-every-future-its-us-reeses-book-club/id6759895892",
+   "genre": "Romance"
   },
   {
    "rank": 9,
@@ -285,14 +285,6 @@
   },
   {
    "rank": 12,
-   "name": "The Hunger Games (Hunger Games, Book One)",
-   "artist": "Suzanne Collins",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication128/v4/fc/4b/cc/fc4bcc5b-0883-2f17-cf92-f0f94aa6c909/9780545229937.jpg/100x150bb.png",
-   "url": "https://books.apple.com/us/book/the-hunger-games-hunger-games-book-one/id739209702",
-   "genre": "Dystopian Fiction for Young Adults"
-  },
-  {
-   "rank": 13,
    "name": "Tom Clancy The Coldest War",
    "artist": "M.P. Woodward",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/19/a7/31/19a73164-883c-5869-ca27-efe945c006c7/9798217183364.d.jpg/100x151bb.png",
@@ -300,20 +292,28 @@
    "genre": "Mysteries & Thrillers"
   },
   {
-   "rank": 14,
-   "name": "The Believers (1)",
-   "artist": "Witness Lee",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/4a/39/3a/4a393aff-0ebc-9200-a8f2-cabaa73c3741/4bb72145-107d-4092-94b6-5728812eb274_cover_image.png/100x155bb.png",
-   "url": "https://books.apple.com/us/book/the-believers-1/id6822977446",
-   "genre": "Bible Studies"
+   "rank": 13,
+   "name": "The Hunger Games (Hunger Games, Book One)",
+   "artist": "Suzanne Collins",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication128/v4/fc/4b/cc/fc4bcc5b-0883-2f17-cf92-f0f94aa6c909/9780545229937.jpg/100x150bb.png",
+   "url": "https://books.apple.com/us/book/the-hunger-games-hunger-games-book-one/id739209702",
+   "genre": "Dystopian Fiction for Young Adults"
   },
   {
-   "rank": 15,
+   "rank": 14,
    "name": "The Hollow",
    "artist": "Michael Connelly",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/81/0e/a6/810ea6fe-9596-285f-b404-6e658c6bb19d/9780316563888.jpg/100x160bb.png",
    "url": "https://books.apple.com/us/book/the-hollow/id6759150786",
    "genre": "Mysteries & Thrillers"
+  },
+  {
+   "rank": 15,
+   "name": "The Believers (1)",
+   "artist": "Witness Lee",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/4a/39/3a/4a393aff-0ebc-9200-a8f2-cabaa73c3741/4bb72145-107d-4092-94b6-5728812eb274_cover_image.png/100x155bb.png",
+   "url": "https://books.apple.com/us/book/the-believers-1/id6822977446",
+   "genre": "Bible Studies"
   },
   {
    "rank": 16,
@@ -365,22 +365,6 @@
   },
   {
    "rank": 22,
-   "name": "Pirate Alley",
-   "artist": "Stephen Coonts",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/b0/d1/2c/b0d12c4b-3312-c0fd-2b80-bf37b9af3b75/1063047045.jpg/100x182bb.png",
-   "url": "https://books.apple.com/us/book/pirate-alley/id6755739726",
-   "genre": "Mysteries & Thrillers"
-  },
-  {
-   "rank": 23,
-   "name": "Split Second: Thirty-Two Switcheroo",
-   "artist": "Janet Evanovich",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/cd/af/a3/cdafa353-7b36-85d7-e464-ba3b52b36ce9/9781668069738.jpg/100x152bb.png",
-   "url": "https://books.apple.com/us/book/split-second-thirty-two-switcheroo/id6759483907",
-   "genre": "Women Sleuths"
-  },
-  {
-   "rank": 24,
    "name": "Bleed",
    "artist": "Robin Cook",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/39/0f/7a/390f7a3d-d5e1-4834-feb2-6efd6147a1ee/9798217184132.d.jpg/100x151bb.png",
@@ -388,12 +372,28 @@
    "genre": "Mysteries & Thrillers"
   },
   {
-   "rank": 25,
+   "rank": 23,
    "name": "Birth of the Witch",
    "artist": "Nora Roberts",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/2e/5b/e3/2e5be399-31bb-01b3-5855-9d274479a8eb/9781250431370.jpg/100x149bb.png",
    "url": "https://books.apple.com/us/book/birth-of-the-witch/id6756577330",
    "genre": "Paranormal Romance"
+  },
+  {
+   "rank": 24,
+   "name": "Split Second: Thirty-Two Switcheroo",
+   "artist": "Janet Evanovich",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/cd/af/a3/cdafa353-7b36-85d7-e464-ba3b52b36ce9/9781668069738.jpg/100x152bb.png",
+   "url": "https://books.apple.com/us/book/split-second-thirty-two-switcheroo/id6759483907",
+   "genre": "Women Sleuths"
+  },
+  {
+   "rank": 25,
+   "name": "Pirate Alley",
+   "artist": "Stephen Coonts",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/b0/d1/2c/b0d12c4b-3312-c0fd-2b80-bf37b9af3b75/1063047045.jpg/100x182bb.png",
+   "url": "https://books.apple.com/us/book/pirate-alley/id6755739726",
+   "genre": "Mysteries & Thrillers"
   }
  ]
 }

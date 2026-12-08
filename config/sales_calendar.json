@@ -1,396 +1,485 @@
 {
- "_說明": "人工整理的百貨週年慶與量販、電商檔期。日期依 2026 年各大媒體整理之官方公告，以各館方最後公告為準；每年 9 月前更新下一年度檔期。連結一律連到官方網站。沒有 start/end 的為長期項目（例如每期 DM）。 選填 verify_url＋keyword：程式每天讀取該官方頁面，在關鍵字附近自動解讀活動期間並更新日期（標示官網確認）。週年慶結束後會依當年日期自動推估明年檔期（標示預估）；雙 11、雙 12、618 每年自動產生。設 recur: false 可關閉推估。",
- "_更新": "2026-12-03",
- "items": [
-  {
-   "cat": "anniversary",
-   "store": "新光三越",
-   "title": "新光三越 台北站前店 週年慶",
-   "region": "台北",
-   "start": "2026-11-26",
-   "end": "2026-12-13",
-   "url": "https://www.skm.com.tw/",
-   "desc": "台北・百貨週年慶，滿額贈與刷卡回饋依館方 DM"
-  },
-  {
-   "cat": "anniversary",
-   "store": "京站時尚廣場",
-   "title": "京站時尚廣場 週年慶",
-   "region": "台北",
-   "start": "2026-11-18",
-   "end": "2026-12-14",
-   "url": "https://www.qsquare.com.tw/event-list.php",
-   "desc": "台北・百貨週年慶，滿額贈與刷卡回饋依館方 DM",
-   "verify_url": "https://www.qsquare.com.tw/event-list.php",
-   "keyword": "週年慶"
-  },
-  {
-   "cat": "anniversary",
-   "store": "遠東SOGO",
-   "title": "遠東SOGO 天母店 週年慶",
-   "region": "台北",
-   "start": "2026-12-02",
-   "end": "2026-12-13",
-   "url": "https://www.sogo.com.tw/",
-   "desc": "台北・百貨週年慶，滿額贈與刷卡回饋依館方 DM"
-  },
-  {
-   "cat": "anniversary",
-   "store": "遠東SOGO",
-   "title": "遠東SOGO 新竹店 週年慶",
-   "region": "新竹",
-   "start": "2026-12-03",
-   "end": "2026-12-14",
-   "url": "https://www.sogo.com.tw/",
-   "desc": "新竹・百貨週年慶，滿額贈與刷卡回饋依館方 DM"
-  },
-  {
-   "cat": "anniversary",
-   "store": "遠百",
-   "title": "遠百 竹北店 週年慶",
-   "region": "新竹",
-   "start": "2026-11-12",
-   "end": "2026-12-06",
-   "url": "https://www.feds.com.tw/",
-   "desc": "新竹・百貨週年慶，滿額贈與刷卡回饋依館方 DM"
-  },
-  {
-   "cat": "anniversary",
-   "store": "遠東 Garden City",
-   "title": "遠東 Garden City 週年慶",
-   "region": "新北板橋",
-   "start": "2026-12-16",
-   "end": "2026-12-31",
-   "url": "https://www.feds.com.tw/",
-   "desc": "新北板橋・百貨週年慶，滿額贈與刷卡回饋依館方 DM"
-  },
-  {
-   "cat": "anniversary",
-   "store": "漢神百貨",
-   "title": "漢神百貨 高雄成功店 週年慶",
-   "region": "高雄",
-   "start": "2026-11-19",
-   "end": "2026-12-20",
-   "url": "https://www.hanshin.com.tw/",
-   "desc": "高雄・百貨週年慶，滿額贈與刷卡回饋依館方 DM"
-  },
-  {
-   "cat": "anniversary",
-   "store": "義大世界購物廣場",
-   "title": "義大世界購物廣場 週年慶",
-   "region": "高雄",
-   "start": "2026-11-27",
-   "end": "2026-12-27",
-   "url": "https://www.edamall.com.tw/",
-   "desc": "高雄・百貨週年慶，滿額贈與刷卡回饋依館方 DM"
-  },
-  {
-   "cat": "anniversary",
-   "store": "台北101購物中心",
-   "title": "台北101購物中心 週年慶",
-   "region": "台北",
-   "start": "2026-09-03",
-   "end": "2026-10-11",
-   "url": "https://www.taipei-101.com.tw/",
-   "desc": "台北・百貨週年慶，滿額贈與刷卡回饋依館方 DM"
-  },
-  {
-   "cat": "anniversary",
-   "store": "微風廣場",
-   "title": "微風廣場 週年慶",
-   "region": "台北",
-   "start": "2026-09-17",
-   "end": "2026-10-05",
-   "url": "https://www.breeze.com.tw/",
-   "desc": "台北・百貨週年慶，滿額贈與刷卡回饋依館方 DM"
-  },
-  {
-   "cat": "anniversary",
-   "store": "新光三越",
-   "title": "新光三越 台北南西店 週年慶",
-   "region": "台北",
-   "start": "2026-10-01",
-   "end": "2026-10-18",
-   "url": "https://www.skm.com.tw/",
-   "desc": "台北・百貨週年慶，滿額贈與刷卡回饋依館方 DM"
-  },
-  {
-   "cat": "anniversary",
-   "store": "新光三越",
-   "title": "新光三越 台北信義新天地 週年慶",
-   "region": "台北",
-   "start": "2026-10-15",
-   "end": "2026-11-08",
-   "url": "https://www.skm.com.tw/",
-   "desc": "台北・百貨週年慶，滿額贈與刷卡回饋依館方 DM"
-  },
-  {
-   "cat": "anniversary",
-   "store": "新光三越",
-   "title": "新光三越 台北天母店 週年慶",
-   "region": "台北",
-   "start": "2026-10-22",
-   "end": "2026-11-15",
-   "url": "https://www.skm.com.tw/",
-   "desc": "台北・百貨週年慶，滿額贈與刷卡回饋依館方 DM"
-  },
-  {
-   "cat": "anniversary",
-   "store": "遠東SOGO",
-   "title": "遠東SOGO 台北忠孝・復興・敦南店 週年慶",
-   "region": "台北",
-   "start": "2026-11-05",
-   "end": "2026-11-16",
-   "url": "https://www.sogo.com.tw/",
-   "desc": "台北・百貨週年慶，滿額贈與刷卡回饋依館方 DM"
-  },
-  {
-   "cat": "anniversary",
-   "store": "遠百",
-   "title": "遠百 信義 A13 週年慶",
-   "region": "台北",
-   "start": "2026-10-15",
-   "end": "2026-11-15",
-   "url": "https://www.feds.com.tw/",
-   "desc": "台北・百貨週年慶，滿額贈與刷卡回饋依館方 DM"
-  },
-  {
-   "cat": "anniversary",
-   "store": "大葉高島屋",
-   "title": "大葉高島屋 週年慶",
-   "region": "台北",
-   "start": "2026-10-08",
-   "end": "2026-10-27",
-   "url": "https://www.dayeh-takashimaya.com.tw/",
-   "desc": "台北・百貨週年慶，滿額贈與刷卡回饋依館方 DM"
-  },
-  {
-   "cat": "anniversary",
-   "store": "新光三越",
-   "title": "新光三越 桃園站前店 週年慶",
-   "region": "桃園",
-   "start": "2026-10-01",
-   "end": "2026-10-25",
-   "url": "https://www.skm.com.tw/",
-   "desc": "桃園・百貨週年慶，滿額贈與刷卡回饋依館方 DM"
-  },
-  {
-   "cat": "anniversary",
-   "store": "遠東SOGO",
-   "title": "遠東SOGO 中壢店 週年慶",
-   "region": "桃園",
-   "start": "2026-11-04",
-   "end": "2026-11-15",
-   "url": "https://www.sogo.com.tw/",
-   "desc": "桃園・百貨週年慶，滿額贈與刷卡回饋依館方 DM"
-  },
-  {
-   "cat": "anniversary",
-   "store": "中友百貨",
-   "title": "中友百貨 週年慶",
-   "region": "台中",
-   "start": "2026-09-17",
-   "end": "2026-10-28",
-   "url": "https://www.chungyo.com.tw/",
-   "desc": "台中・百貨週年慶，滿額贈與刷卡回饋依館方 DM"
-  },
-  {
-   "cat": "anniversary",
-   "store": "台中大遠百",
-   "title": "台中大遠百 週年慶",
-   "region": "台中",
-   "start": "2026-09-17",
-   "end": "2026-10-18",
-   "url": "https://www.feds.com.tw/",
-   "desc": "台中・百貨週年慶，滿額贈與刷卡回饋依館方 DM"
-  },
-  {
-   "cat": "anniversary",
-   "store": "廣三SOGO",
-   "title": "廣三SOGO 週年慶",
-   "region": "台中",
-   "start": "2026-09-17",
-   "end": "2026-11-11",
-   "url": "https://www.kssogo.com.tw/",
-   "desc": "台中・百貨週年慶，滿額贈與刷卡回饋依館方 DM"
-  },
-  {
-   "cat": "anniversary",
-   "store": "新光三越",
-   "title": "新光三越 台中中港店 週年慶",
-   "region": "台中",
-   "start": "2026-10-01",
-   "end": "2026-10-25",
-   "url": "https://www.skm.com.tw/",
-   "desc": "台中・百貨週年慶，滿額贈與刷卡回饋依館方 DM"
-  },
-  {
-   "cat": "anniversary",
-   "store": "LaLaport",
-   "title": "LaLaport 台中 週年慶",
-   "region": "台中",
-   "start": "2026-10-23",
-   "end": "2026-11-22",
-   "url": "https://www.mitsui-shopping-park.com.tw/lalaport/taichung/",
-   "desc": "台中・百貨週年慶，滿額贈與刷卡回饋依館方 DM"
-  },
-  {
-   "cat": "anniversary",
-   "store": "新光三越",
-   "title": "新光三越 台南中山店 週年慶",
-   "region": "台南",
-   "start": "2026-10-01",
-   "end": "2026-10-31",
-   "url": "https://www.skm.com.tw/",
-   "desc": "台南・百貨週年慶，滿額贈與刷卡回饋依館方 DM"
-  },
-  {
-   "cat": "anniversary",
-   "store": "新光三越",
-   "title": "新光三越 台南新天地 週年慶",
-   "region": "台南",
-   "start": "2026-11-05",
-   "end": "2026-11-29",
-   "url": "https://www.skm.com.tw/",
-   "desc": "台南・百貨週年慶，滿額贈與刷卡回饋依館方 DM"
-  },
-  {
-   "cat": "anniversary",
-   "store": "南紡購物中心",
-   "title": "南紡購物中心 週年慶",
-   "region": "台南",
-   "start": "2026-10-22",
-   "end": "2026-11-18",
-   "url": "https://www.tsrd.com.tw/",
-   "desc": "台南・百貨週年慶，滿額贈與刷卡回饋依館方 DM"
-  },
-  {
-   "cat": "anniversary",
-   "store": "新光三越",
-   "title": "新光三越 高雄三多店 週年慶",
-   "region": "高雄",
-   "start": "2026-10-01",
-   "end": "2026-10-25",
-   "url": "https://www.skm.com.tw/",
-   "desc": "高雄・百貨週年慶，滿額贈與刷卡回饋依館方 DM"
-  },
-  {
-   "cat": "anniversary",
-   "store": "新光三越",
-   "title": "新光三越 高雄左營店 週年慶",
-   "region": "高雄",
-   "start": "2026-11-05",
-   "end": "2026-11-29",
-   "url": "https://www.skm.com.tw/",
-   "desc": "高雄・百貨週年慶，滿額贈與刷卡回饋依館方 DM"
-  },
-  {
-   "cat": "anniversary",
-   "store": "遠東SOGO",
-   "title": "遠東SOGO 高雄店 週年慶",
-   "region": "高雄",
-   "start": "2026-10-31",
-   "end": "2026-11-15",
-   "url": "https://www.sogo.com.tw/",
-   "desc": "高雄・百貨週年慶，滿額贈與刷卡回饋依館方 DM"
-  },
-  {
-   "cat": "anniversary",
-   "store": "高雄大遠百",
-   "title": "高雄大遠百 週年慶",
-   "region": "高雄",
-   "start": "2026-10-29",
-   "end": "2026-11-29",
-   "url": "https://www.feds.com.tw/",
-   "desc": "高雄・百貨週年慶，滿額贈與刷卡回饋依館方 DM"
-  },
-  {
-   "cat": "mart",
-   "store": "好市多 Costco",
-   "title": "好市多黑色購物節",
-   "start": "2026-11-23",
-   "end": "2026-12-06",
-   "url": "https://www.costco.com.tw/",
-   "desc": "今年首度延長為 14 天，超過 500 款商品限時折扣；會員依卡別分流入場（需會員卡）"
-  },
-  {
-   "cat": "mart",
-   "store": "大全聯",
-   "title": "大全聯 12 月福利任務",
-   "start": "2026-12-01",
-   "end": "2026-12-31",
-   "url": "https://www.pxmart.com.tw/mega/campaign/latest-campaign/%202026.12%20%E7%A6%8F%E5%88%A9%E4%BB%BB%E5%8B%99",
-   "desc": "PX Pay 會員完成 App 內 3 項任務，送大全聯購物金 50 元並可參加抽獎",
-   "verify_url": "https://www.pxmart.com.tw/mega/campaign/latest-campaign/%202026.12%20%E7%A6%8F%E5%88%A9%E4%BB%BB%E5%8B%99",
-   "keyword": "活動日期"
-  },
-  {
-   "cat": "mart",
-   "store": "全聯",
-   "title": "全聯每期 DM 特價",
-   "url": "https://www.pxmart.com.tw/",
-   "desc": "每兩週更新的全聯生活誌特價與買一送一商品，以全聯官網公告為準"
-  },
-  {
-   "cat": "mart",
-   "store": "萬家福（原家樂福）",
-   "title": "萬家福線上購物網優惠",
-   "url": "https://online.uni-prosperity.com.tw/",
-   "desc": "原家樂福自 2026 年 7 月 1 日起更名為萬家福；線上購物網當期優惠與 DM"
-  },
-  {
-   "cat": "mart",
-   "store": "愛買",
-   "title": "愛買當期 DM 特價",
-   "url": "https://www.fe-amart.com.tw/",
-   "desc": "遠東集團量販店，當期特價商品與滿額活動以官網為準"
-  },
-  {
-   "cat": "online",
-   "store": "蝦皮購物",
-   "title": "蝦皮 12.12 購物節",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "url": "https://shopee.tw/",
-   "desc": "年末大促，免運券、蝦幣回饋與直播限時優惠（依蝦皮當期公告）"
-  },
-  {
-   "cat": "online",
-   "store": "momo 購物網",
-   "title": "momo 1212 年終盛典",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "url": "https://www.momoshop.com.tw/",
-   "desc": "雙 12 當日回饋與滿額登記送（依 momo 當期公告）"
-  },
-  {
-   "cat": "online",
-   "store": "PChome 24h 購物",
-   "title": "PChome 雙 12 活動",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "url": "https://24h.pchome.com.tw/",
-   "desc": "雙 12 限時優惠與折價券（依 PChome 當期公告）"
-  },
-  {
-   "cat": "intl",
-   "store": "韓國觀光公社",
-   "region": "韓國",
-   "title": "2027 Korea Grand Sale 韓國購物季",
-   "start": "2026-12-23",
-   "end": "2027-02-13",
-   "url": "https://en.koreagrandsale.co.kr/",
-   "desc": "韓國政府主辦、給外國旅客的購物觀光節：機票、住宿、美妝、餐飲折扣（以官網公告為準）"
-  },
-  {
-   "cat": "intl",
-   "store": "高島屋",
-   "region": "日本",
-   "title": "日本高島屋 2027 新春福袋",
-   "start": "2027-01-01",
-   "end": "2027-01-04",
-   "url": "https://www.takashimaya.co.jp/store/special/fukubukuro/index.html",
-   "desc": "日本百貨新年福袋，2027 新春福袋，各店抽選與販售日程以高島屋官網公告為準（日文網站）"
-  }
- ]
+  "_說明": "人工整理的百貨週年慶與量販、電商檔期。日期依 2026 年各大媒體整理之官方公告，以各館方最後公告為準；每年 9 月前更新下一年度檔期。連結一律連到官方網站。沒有 start/end 的為長期項目（例如每期 DM）。 選填 verify_url＋keyword：程式每天讀取該官方頁面，在關鍵字附近自動解讀活動期間並更新日期（標示官網確認）。週年慶結束後會依當年日期自動推估明年檔期（標示預估）；雙 11、雙 12、618 每年自動產生。設 recur: false 可關閉推估。",
+  "_更新": "2026-12-03",
+  "items": [
+    {
+      "cat": "anniversary",
+      "store": "新光三越",
+      "title": "新光三越 台北站前店 週年慶",
+      "region": "台北",
+      "start": "2026-11-26",
+      "end": "2026-12-13",
+      "url": "https://www.skm.com.tw/",
+      "desc": "台北・百貨週年慶，滿額贈與刷卡回饋依館方 DM"
+    },
+    {
+      "cat": "anniversary",
+      "store": "京站時尚廣場",
+      "title": "京站時尚廣場 週年慶",
+      "region": "台北",
+      "start": "2026-11-18",
+      "end": "2026-12-14",
+      "url": "https://www.qsquare.com.tw/event-list.php",
+      "desc": "台北・百貨週年慶，滿額贈與刷卡回饋依館方 DM",
+      "verify_url": "https://www.qsquare.com.tw/event-list.php",
+      "keyword": "週年慶"
+    },
+    {
+      "cat": "anniversary",
+      "store": "遠東SOGO",
+      "title": "遠東SOGO 天母店 週年慶",
+      "region": "台北",
+      "start": "2026-12-02",
+      "end": "2026-12-13",
+      "url": "https://www.sogo.com.tw/",
+      "desc": "台北・百貨週年慶，滿額贈與刷卡回饋依館方 DM"
+    },
+    {
+      "cat": "anniversary",
+      "store": "遠東SOGO",
+      "title": "遠東SOGO 新竹店 週年慶",
+      "region": "新竹",
+      "start": "2026-12-03",
+      "end": "2026-12-14",
+      "url": "https://www.sogo.com.tw/",
+      "desc": "新竹・百貨週年慶，滿額贈與刷卡回饋依館方 DM"
+    },
+    {
+      "cat": "anniversary",
+      "store": "遠百",
+      "title": "遠百 竹北店 週年慶",
+      "region": "新竹",
+      "start": "2026-11-12",
+      "end": "2026-12-06",
+      "url": "https://www.feds.com.tw/",
+      "desc": "新竹・百貨週年慶，滿額贈與刷卡回饋依館方 DM"
+    },
+    {
+      "cat": "anniversary",
+      "store": "遠東 Garden City",
+      "title": "遠東 Garden City 週年慶",
+      "region": "新北板橋",
+      "start": "2026-12-16",
+      "end": "2026-12-31",
+      "url": "https://www.feds.com.tw/",
+      "desc": "新北板橋・百貨週年慶，滿額贈與刷卡回饋依館方 DM"
+    },
+    {
+      "cat": "anniversary",
+      "store": "漢神百貨",
+      "title": "漢神百貨 高雄成功店 週年慶",
+      "region": "高雄",
+      "start": "2026-11-19",
+      "end": "2026-12-20",
+      "url": "https://www.hanshin.com.tw/",
+      "desc": "高雄・百貨週年慶，滿額贈與刷卡回饋依館方 DM"
+    },
+    {
+      "cat": "anniversary",
+      "store": "義大世界購物廣場",
+      "title": "義大世界購物廣場 週年慶",
+      "region": "高雄",
+      "start": "2026-11-27",
+      "end": "2026-12-27",
+      "url": "https://www.edamall.com.tw/",
+      "desc": "高雄・百貨週年慶，滿額贈與刷卡回饋依館方 DM"
+    },
+    {
+      "cat": "anniversary",
+      "store": "台北101購物中心",
+      "title": "台北101購物中心 週年慶",
+      "region": "台北",
+      "start": "2026-09-03",
+      "end": "2026-10-11",
+      "url": "https://www.taipei-101.com.tw/",
+      "desc": "台北・百貨週年慶，滿額贈與刷卡回饋依館方 DM"
+    },
+    {
+      "cat": "anniversary",
+      "store": "微風廣場",
+      "title": "微風廣場 週年慶",
+      "region": "台北",
+      "start": "2026-09-17",
+      "end": "2026-10-05",
+      "url": "https://www.breeze.com.tw/",
+      "desc": "台北・百貨週年慶，滿額贈與刷卡回饋依館方 DM"
+    },
+    {
+      "cat": "anniversary",
+      "store": "新光三越",
+      "title": "新光三越 台北南西店 週年慶",
+      "region": "台北",
+      "start": "2026-10-01",
+      "end": "2026-10-18",
+      "url": "https://www.skm.com.tw/",
+      "desc": "台北・百貨週年慶，滿額贈與刷卡回饋依館方 DM"
+    },
+    {
+      "cat": "anniversary",
+      "store": "新光三越",
+      "title": "新光三越 台北信義新天地 週年慶",
+      "region": "台北",
+      "start": "2026-10-15",
+      "end": "2026-11-08",
+      "url": "https://www.skm.com.tw/",
+      "desc": "台北・百貨週年慶，滿額贈與刷卡回饋依館方 DM"
+    },
+    {
+      "cat": "anniversary",
+      "store": "新光三越",
+      "title": "新光三越 台北天母店 週年慶",
+      "region": "台北",
+      "start": "2026-10-22",
+      "end": "2026-11-15",
+      "url": "https://www.skm.com.tw/",
+      "desc": "台北・百貨週年慶，滿額贈與刷卡回饋依館方 DM"
+    },
+    {
+      "cat": "anniversary",
+      "store": "遠東SOGO",
+      "title": "遠東SOGO 台北忠孝・復興・敦南店 週年慶",
+      "region": "台北",
+      "start": "2026-11-05",
+      "end": "2026-11-16",
+      "url": "https://www.sogo.com.tw/",
+      "desc": "台北・百貨週年慶，滿額贈與刷卡回饋依館方 DM"
+    },
+    {
+      "cat": "anniversary",
+      "store": "遠百",
+      "title": "遠百 信義 A13 週年慶",
+      "region": "台北",
+      "start": "2026-10-15",
+      "end": "2026-11-15",
+      "url": "https://www.feds.com.tw/",
+      "desc": "台北・百貨週年慶，滿額贈與刷卡回饋依館方 DM"
+    },
+    {
+      "cat": "anniversary",
+      "store": "大葉高島屋",
+      "title": "大葉高島屋 週年慶",
+      "region": "台北",
+      "start": "2026-10-08",
+      "end": "2026-10-27",
+      "url": "https://www.dayeh-takashimaya.com.tw/",
+      "desc": "台北・百貨週年慶，滿額贈與刷卡回饋依館方 DM"
+    },
+    {
+      "cat": "anniversary",
+      "store": "新光三越",
+      "title": "新光三越 桃園站前店 週年慶",
+      "region": "桃園",
+      "start": "2026-10-01",
+      "end": "2026-10-25",
+      "url": "https://www.skm.com.tw/",
+      "desc": "桃園・百貨週年慶，滿額贈與刷卡回饋依館方 DM"
+    },
+    {
+      "cat": "anniversary",
+      "store": "遠東SOGO",
+      "title": "遠東SOGO 中壢店 週年慶",
+      "region": "桃園",
+      "start": "2026-11-04",
+      "end": "2026-11-15",
+      "url": "https://www.sogo.com.tw/",
+      "desc": "桃園・百貨週年慶，滿額贈與刷卡回饋依館方 DM"
+    },
+    {
+      "cat": "anniversary",
+      "store": "中友百貨",
+      "title": "中友百貨 週年慶",
+      "region": "台中",
+      "start": "2026-09-17",
+      "end": "2026-10-28",
+      "url": "https://www.chungyo.com.tw/",
+      "desc": "台中・百貨週年慶，滿額贈與刷卡回饋依館方 DM"
+    },
+    {
+      "cat": "anniversary",
+      "store": "台中大遠百",
+      "title": "台中大遠百 週年慶",
+      "region": "台中",
+      "start": "2026-09-17",
+      "end": "2026-10-18",
+      "url": "https://www.feds.com.tw/",
+      "desc": "台中・百貨週年慶，滿額贈與刷卡回饋依館方 DM"
+    },
+    {
+      "cat": "anniversary",
+      "store": "廣三SOGO",
+      "title": "廣三SOGO 週年慶",
+      "region": "台中",
+      "start": "2026-09-17",
+      "end": "2026-11-11",
+      "url": "https://www.kssogo.com.tw/",
+      "desc": "台中・百貨週年慶，滿額贈與刷卡回饋依館方 DM"
+    },
+    {
+      "cat": "anniversary",
+      "store": "新光三越",
+      "title": "新光三越 台中中港店 週年慶",
+      "region": "台中",
+      "start": "2026-10-01",
+      "end": "2026-10-25",
+      "url": "https://www.skm.com.tw/",
+      "desc": "台中・百貨週年慶，滿額贈與刷卡回饋依館方 DM"
+    },
+    {
+      "cat": "anniversary",
+      "store": "LaLaport",
+      "title": "LaLaport 台中 週年慶",
+      "region": "台中",
+      "start": "2026-10-23",
+      "end": "2026-11-22",
+      "url": "https://www.mitsui-shopping-park.com.tw/lalaport/taichung/",
+      "desc": "台中・百貨週年慶，滿額贈與刷卡回饋依館方 DM"
+    },
+    {
+      "cat": "anniversary",
+      "store": "新光三越",
+      "title": "新光三越 台南中山店 週年慶",
+      "region": "台南",
+      "start": "2026-10-01",
+      "end": "2026-10-31",
+      "url": "https://www.skm.com.tw/",
+      "desc": "台南・百貨週年慶，滿額贈與刷卡回饋依館方 DM"
+    },
+    {
+      "cat": "anniversary",
+      "store": "新光三越",
+      "title": "新光三越 台南新天地 週年慶",
+      "region": "台南",
+      "start": "2026-11-05",
+      "end": "2026-11-29",
+      "url": "https://www.skm.com.tw/",
+      "desc": "台南・百貨週年慶，滿額贈與刷卡回饋依館方 DM"
+    },
+    {
+      "cat": "anniversary",
+      "store": "南紡購物中心",
+      "title": "南紡購物中心 週年慶",
+      "region": "台南",
+      "start": "2026-10-22",
+      "end": "2026-11-18",
+      "url": "https://www.tsrd.com.tw/",
+      "desc": "台南・百貨週年慶，滿額贈與刷卡回饋依館方 DM"
+    },
+    {
+      "cat": "anniversary",
+      "store": "新光三越",
+      "title": "新光三越 高雄三多店 週年慶",
+      "region": "高雄",
+      "start": "2026-10-01",
+      "end": "2026-10-25",
+      "url": "https://www.skm.com.tw/",
+      "desc": "高雄・百貨週年慶，滿額贈與刷卡回饋依館方 DM"
+    },
+    {
+      "cat": "anniversary",
+      "store": "新光三越",
+      "title": "新光三越 高雄左營店 週年慶",
+      "region": "高雄",
+      "start": "2026-11-05",
+      "end": "2026-11-29",
+      "url": "https://www.skm.com.tw/",
+      "desc": "高雄・百貨週年慶，滿額贈與刷卡回饋依館方 DM"
+    },
+    {
+      "cat": "anniversary",
+      "store": "遠東SOGO",
+      "title": "遠東SOGO 高雄店 週年慶",
+      "region": "高雄",
+      "start": "2026-10-31",
+      "end": "2026-11-15",
+      "url": "https://www.sogo.com.tw/",
+      "desc": "高雄・百貨週年慶，滿額贈與刷卡回饋依館方 DM"
+    },
+    {
+      "cat": "anniversary",
+      "store": "高雄大遠百",
+      "title": "高雄大遠百 週年慶",
+      "region": "高雄",
+      "start": "2026-10-29",
+      "end": "2026-11-29",
+      "url": "https://www.feds.com.tw/",
+      "desc": "高雄・百貨週年慶，滿額贈與刷卡回饋依館方 DM"
+    },
+    {
+      "cat": "mart",
+      "store": "好市多 Costco",
+      "title": "好市多黑色購物節",
+      "start": "2026-11-23",
+      "end": "2026-12-06",
+      "url": "https://www.costco.com.tw/",
+      "desc": "今年首度延長為 14 天，超過 500 款商品限時折扣；會員依卡別分流入場（需會員卡）"
+    },
+    {
+      "cat": "mart",
+      "store": "大全聯",
+      "title": "大全聯 12 月福利任務",
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "url": "https://www.pxmart.com.tw/mega/campaign/latest-campaign/%202026.12%20%E7%A6%8F%E5%88%A9%E4%BB%BB%E5%8B%99",
+      "desc": "PX Pay 會員完成 App 內 3 項任務，送大全聯購物金 50 元並可參加抽獎",
+      "verify_url": "https://www.pxmart.com.tw/mega/campaign/latest-campaign/%202026.12%20%E7%A6%8F%E5%88%A9%E4%BB%BB%E5%8B%99",
+      "keyword": "活動日期"
+    },
+    {
+      "cat": "mart",
+      "store": "全聯",
+      "title": "全聯每期 DM 特價",
+      "url": "https://www.pxmart.com.tw/",
+      "desc": "每兩週更新的全聯生活誌特價與買一送一商品，以全聯官網公告為準"
+    },
+    {
+      "cat": "mart",
+      "store": "萬家福（原家樂福）",
+      "title": "萬家福線上購物網優惠",
+      "url": "https://online.uni-prosperity.com.tw/",
+      "desc": "原家樂福自 2026 年 7 月 1 日起更名為萬家福；線上購物網當期優惠與 DM"
+    },
+    {
+      "cat": "mart",
+      "store": "愛買",
+      "title": "愛買當期 DM 特價",
+      "url": "https://www.fe-amart.com.tw/",
+      "desc": "遠東集團量販店，當期特價商品與滿額活動以官網為準"
+    },
+    {
+      "cat": "online",
+      "store": "蝦皮購物",
+      "title": "蝦皮 12.12 狂歡生日慶",
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "url": "https://serene-dieffenbachia-9d4fb8.netlify.app/",
+      "desc": "12.12 全站券、商城券與當日限定優惠總整理（蝦皮整理的優惠懶人包，外部網頁、圖片較多；折扣碼數量有限，價格以蝦皮結帳為準）",
+      "cta": "看蝦皮優惠懶人包"
+    },
+    {
+      "cat": "online",
+      "store": "momo 購物網",
+      "title": "momo 1212 年終盛典",
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "url": "https://www.momoshop.com.tw/",
+      "desc": "雙 12 當日回饋與滿額登記送（依 momo 當期公告）"
+    },
+    {
+      "cat": "online",
+      "store": "PChome 24h 購物",
+      "title": "PChome 雙 12 活動",
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "url": "https://24h.pchome.com.tw/",
+      "desc": "雙 12 限時優惠與折價券（依 PChome 當期公告）"
+    },
+    {
+      "cat": "intl",
+      "store": "韓國觀光公社",
+      "region": "韓國",
+      "title": "2027 Korea Grand Sale 韓國購物季",
+      "start": "2026-12-23",
+      "end": "2027-02-13",
+      "url": "https://en.koreagrandsale.co.kr/",
+      "desc": "韓國政府主辦、給外國旅客的購物觀光節：機票、住宿、美妝、餐飲折扣（以官網公告為準）"
+    },
+    {
+      "cat": "intl",
+      "store": "高島屋",
+      "region": "日本",
+      "title": "日本高島屋 2027 新春福袋",
+      "start": "2027-01-01",
+      "end": "2027-01-04",
+      "url": "https://www.takashimaya.co.jp/store/special/fukubukuro/index.html",
+      "desc": "日本百貨新年福袋，2027 新春福袋，各店抽選與販售日程以高島屋官網公告為準（日文網站）"
+    },
+    {
+      "cat": "online",
+      "store": "蝦皮購物",
+      "title": "蝦皮 12/8 居家娛樂暖身",
+      "start": "2026-12-08",
+      "end": "2026-12-08",
+      "url": "https://lifestyle1208promotion.netlify.app/",
+      "desc": "居家生活、戶外運動、汽機車、書籍票券等分類券與精選商品（蝦皮整理的優惠懶人包，外部網頁、圖片較多；折扣碼數量有限，價格以蝦皮結帳為準）",
+      "recur": false,
+      "cta": "看蝦皮優惠懶人包"
+    },
+    {
+      "cat": "online",
+      "store": "蝦皮購物",
+      "title": "蝦皮 流行時尚暖身檔",
+      "start": "2026-12-08",
+      "end": "2026-12-11",
+      "url": "https://shopeefashion2612prehype.netlify.app/",
+      "desc": "年末出清穿搭，流行時尚分類折扣碼（12/7–12/12 可用）（蝦皮整理的優惠懶人包，外部網頁、圖片較多；折扣碼數量有限，價格以蝦皮結帳為準）",
+      "recur": false,
+      "cta": "看蝦皮優惠懶人包"
+    },
+    {
+      "cat": "online",
+      "store": "蝦皮購物",
+      "title": "蝦皮 12/9 日用品日",
+      "start": "2026-12-09",
+      "end": "2026-12-09",
+      "url": "https://gilded-kulfi-8520d9.netlify.app/",
+      "desc": "美食、母嬰、寵物、生活日用一日限定，全站券與分類神券（蝦皮整理的優惠懶人包，外部網頁、圖片較多；折扣碼數量有限，價格以蝦皮結帳為準）",
+      "recur": false,
+      "cta": "看蝦皮優惠懶人包"
+    },
+    {
+      "cat": "online",
+      "store": "蝦皮購物",
+      "title": "蝦皮 12/10 美妝保健日",
+      "start": "2026-12-10",
+      "end": "2026-12-10",
+      "url": "https://superlative-faun-a1ffbd.netlify.app/",
+      "desc": "美妝保健一日限定，全站券與美妝保健神券（蝦皮整理的優惠懶人包，外部網頁、圖片較多；折扣碼數量有限，價格以蝦皮結帳為準）",
+      "recur": false,
+      "cta": "看蝦皮優惠懶人包"
+    },
+    {
+      "cat": "online",
+      "store": "蝦皮購物",
+      "title": "蝦皮 12/11 3C家電暖身",
+      "start": "2026-12-11",
+      "end": "2026-12-11",
+      "url": "https://cozy-rugelach-d9f3e7.netlify.app/",
+      "desc": "手機周邊、生活家電、電腦、電玩 12.12 前哨戰（蝦皮整理的優惠懶人包，外部網頁、圖片較多；折扣碼數量有限，價格以蝦皮結帳為準）",
+      "recur": false,
+      "cta": "看蝦皮優惠懶人包"
+    },
+    {
+      "cat": "online",
+      "store": "蝦皮購物",
+      "title": "蝦皮 12.12 居家娛樂必搶",
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "url": "https://lifestyle1212promotion.netlify.app/?v=5",
+      "desc": "居家娛樂分類 12.12 當日折扣碼與精選商品（蝦皮整理的優惠懶人包，外部網頁、圖片較多；折扣碼數量有限，價格以蝦皮結帳為準）",
+      "recur": false,
+      "cta": "看蝦皮優惠懶人包"
+    },
+    {
+      "cat": "online",
+      "store": "蝦皮購物",
+      "title": "蝦皮 12.12 流行時尚必搶",
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "url": "https://shopeefashion2612spike.netlify.app/",
+      "desc": "流行時尚 12.12 當日折扣碼與穿搭精選（蝦皮整理的優惠懶人包，外部網頁、圖片較多；折扣碼數量有限，價格以蝦皮結帳為準）",
+      "recur": false,
+      "cta": "看蝦皮優惠懶人包"
+    },
+    {
+      "cat": "online",
+      "store": "蝦皮購物",
+      "title": "蝦皮 12.12 3C家電必搶",
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "url": "https://vermillion-manatee-58a124.netlify.app/",
+      "desc": "3C家電 12.12 當日限定，類別券與品牌精選（蝦皮整理的優惠懶人包，外部網頁、圖片較多；折扣碼數量有限，價格以蝦皮結帳為準）",
+      "recur": false,
+      "cta": "看蝦皮優惠懶人包"
+    }
+  ]
 }

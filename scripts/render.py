@@ -803,7 +803,7 @@ def _deal_card(ctx, x):
            '<h3>%s</h3><p class="mini">%s</p>%s<p class="mini">活動期間：%s</p>'
            '<a class="btn" href="%s" target="_blank" rel="%s">%s →</a></div>')
     return tpl % (e(x.get("store") or ""), hot, e(left), e(x["title"]), e(x.get("desc") or ""), code, e(when),
-                  e(x["url"]), rel, "前往活動頁（推廣連結）" if x.get("affiliate") else ("前往官方網站" if x.get("curated") else "前往官方活動頁"))
+                  e(x["url"]), rel, e(x["cta"]) if x.get("cta") else ("前往活動頁（推廣連結）" if x.get("affiliate") else ("前往官方網站" if x.get("curated") else "前往官方活動頁")))
 
 
 def deals_page(ctx):

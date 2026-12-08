@@ -609,7 +609,13 @@ def health_links_html(ctx):
 
 def health_page(ctx, posts):
     hp = [p for p in posts if p.get("cat") == "health"]
-    body = ('<h1>健康小百科</h1><p class="sub">日常保健知識與醫院、政府的官方衛教資源</p>%s'
+    chips = "".join('<a class="chip" href="rankings.html#%s">%s</a>' % (k, t) for k, t in (
+        ("health_topic_tw", "🩺 熱門健康話題"), ("health_food_tw", "🥗 養生食材・保健食品"), ("health_workout_tw", "🏃 運動健身"),
+        ("health_diet_tw", "🍱 熱門飲食法"), ("health_relax_tw", "😴 睡眠・紓壓")))
+    rank = ('<div class="card"><h3>📊 健康生活大小事排行榜</h3><p class="mini">國內外大家最關心的健康話題、養生食材、運動、飲食法與紓壓方式，每天更新</p>'
+            '<div class="chips" style="display:flex;flex-wrap:wrap;gap:8px">%s<a class="chip" href="rankings.html#g-health">看全部國內外排行 →</a></div></div>'
+            '<style>.chip{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:14px;color:var(--ink)}</style>' % chips)
+    body = ('<h1>健康小百科</h1><p class="sub">日常保健知識與醫院、政府的官方衛教資源</p>' + rank + '%s'
             '%s<p class="note">本區內容為一般衛教資訊，不能取代醫師診斷；如有身體不適請諮詢醫師。</p>'
             % (health_links_html(ctx), ('<h2>本站健康文章</h2><div class="grid">%s</div>' % "".join(post_card(p) for p in hp)) if hp else ""))
     return page(ctx, "health.html", "健康小百科｜飲食營養・醫院衛教資訊", body, "日常保健、睡眠、飲食與運動小知識", aff_box(ctx, "health", 3))
@@ -905,13 +911,13 @@ def popular_page(ctx, d):
 
 
 # ------------------------------------------------------------- 人氣排行榜 ----
-RANK_GROUPS = [("ktv", "🎤 KTV 點歌排行"), ("anisong", "🎵 動漫主題曲"), ("game", "🎮 電玩遊戲"), ("oldies", "📻 經典老歌"),
+RANK_GROUPS = [("ktv", "🎤 KTV 點歌排行"), ("health", "🩺 健康生活大小事"), ("anisong", "🎵 動漫主題曲"), ("game", "🎮 電玩遊戲"), ("oldies", "📻 經典老歌"),
                ("hokkien", "🎙️ 經典在地語言歌曲（閩南語／日本演歌）"), ("presale", "🏠 新建案銷售"), ("car", "🚗 汽車車款"), ("mustsee", "🏞️ 此生必訪景點"), ("hidden", "🌿 私房景點"),
                ("foodstreet", "🏮 美食街・老街"), ("trail", "🥾 步道・健行"), ("nightmarket", "🌃 夜市"),
                ("tech", "📱 3C 產品"), ("snack", "🍘 零嘴"), ("noodle", "🍜 泡麵"), ("bucket", "✨ 此生必做的願望"),
                ("shopping", "🛒 購物網站"), ("dating", "💞 交友軟體"), ("stock", "📈 熱門股（關注度）"), ("etf", "📊 熱門 ETF（關注度）")]
 RANK_LINKS = {"car": "car", "anisong": "song", "mustsee": "map", "hidden": "map", "foodstreet": "map", "trail": "map", "nightmarket": "map", "oldies": "song", "hokkien": "song",
-              "game": "game", "tech": "shop", "snack": "shop", "noodle": "shop", "shopping": "", "dating": "", "stock": "", "etf": ""}
+              "game": "game", "tech": "shop", "snack": "shop", "noodle": "shop", "shopping": "", "dating": "", "stock": "", "etf": "", "health": ""}
 
 
 def _yt_q(q):
@@ -979,6 +985,10 @@ def _presale_cards(ps):
     return out
 
 
+HEALTH_NOTE = ('<p class="mini">國內看中文維基百科、國外看英文維基百科，近 30 天大家最常查的健康話題、養生食材、運動、飲食法與紓壓方式。'
+               '排行只代表關注度，不是醫療或營養建議；身體不適請諮詢醫師。</p>')
+
+
 def rankings_page(ctx, d):
     rk, m = d.get("rankings") or {}, d.get("music") or {}
     lists = {x["key"]: x for x in rk.get("lists", [])}
@@ -990,9 +1000,11 @@ def rankings_page(ctx, d):
             continue
         cards[g] = ['<div class="card" id="%s"><h3>%s %s</h3><p class="mini">%s維基百科近 30 天瀏覽次數</p>%s</div>'
                     % (e(x["key"]), x.get("icon", ""), e(x["title"]), "中文" if x.get("project") == "zh" else "英文", _pv_list(ctx, x["items"], RANK_LINKS.get(g, "")))
-                    for x in (lists.get(g + "_tw"), lists.get(g + "_world")) if x]
+                    for x in ([y for k, y in lists.items() if k.startswith("health_")] if g == "health"
+                              else (lists.get(g + "_tw"), lists.get(g + "_world"))) if x]
     jump = " ".join('<a class="chip" href="#g-%s">%s</a>' % (g, t) for g, t in RANK_GROUPS if cards.get(g))
-    secs = "".join('<h2 id="g-%s">%s</h2><div class="grid">%s</div>' % (g, t, "".join(cards[g])) for g, t in RANK_GROUPS if cards.get(g))
+    secs = "".join('<h2 id="g-%s">%s</h2>%s<div class="grid">%s</div>' % (g, t, HEALTH_NOTE if g == "health" else "", "".join(cards[g]))
+                   for g, t in RANK_GROUPS if cards.get(g))
     body = ('<style>.mlinks{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;margin-top:2px}'
             '.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px}.chip{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:14px;color:var(--ink)}</style>'
             '<h1>人氣排行榜：KTV、動漫歌、電玩、老歌、新建案、汽車、必訪與私房景點、夜市、3C、美食、願望清單</h1>'

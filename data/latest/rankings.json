@@ -1,6 +1,6 @@
 {
- "date": "2026-12-09",
- "range": "11/09～12/08",
+ "date": "2026-12-10",
+ "range": "11/10～12/09",
  "lists": [
   {
    "key": "foodstreet_tw",
@@ -11,56 +11,56 @@
     {
      "name": "旗津老街",
      "q": "",
-     "views": 1722,
+     "views": 1756,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E6%97%97%E6%B4%A5%E5%8D%80",
      "rank": 1
     },
     {
      "name": "西門町",
      "q": "",
-     "views": 1660,
+     "views": 1653,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E8%A5%BF%E9%96%80%E7%94%BA",
      "rank": 2
     },
     {
      "name": "剝皮寮",
      "q": "",
-     "views": 1127,
+     "views": 1121,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E5%89%9D%E7%9A%AE%E5%AF%AE",
      "rank": 3
     },
     {
      "name": "迪化街",
      "q": "",
-     "views": 1032,
+     "views": 1035,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E8%BF%AA%E5%8C%96%E8%A1%97",
      "rank": 4
     },
     {
      "name": "金瓜石",
      "q": "",
-     "views": 888,
+     "views": 875,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E9%87%91%E7%93%9C%E7%9F%B3",
      "rank": 5
     },
     {
      "name": "大溪老街",
      "q": "",
-     "views": 707,
+     "views": 713,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E5%A4%A7%E6%BA%AA%E8%80%81%E8%A1%97",
      "rank": 6
     },
     {
      "name": "九份老街",
      "q": "",
-     "views": 549,
+     "views": 552,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E4%B9%9D%E4%BB%BD%E8%80%81%E8%A1%97",
      "rank": 7
     },
     {
      "name": "三峽老街",
      "q": "",
-     "views": 489,
+     "views": 496,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E4%B8%89%E5%B3%BD%E8%80%81%E8%A1%97",
      "rank": 8
     },
@@ -74,7 +74,7 @@
     {
      "name": "深坑老街",
      "q": "",
-     "views": 408,
+     "views": 410,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E6%B7%B1%E5%9D%91%E8%80%81%E8%A1%97",
      "rank": 10
     }
@@ -89,70 +89,70 @@
     {
      "name": "道頓堀（大阪）",
      "q": "",
-     "views": 6093,
+     "views": 6087,
      "wiki": "https://en.wikipedia.org/wiki/D%C5%8Dtonbori",
      "rank": 1
     },
     {
      "name": "考山路（曼谷）",
      "q": "",
-     "views": 3216,
+     "views": 3207,
      "wiki": "https://en.wikipedia.org/wiki/Khaosan_Road",
      "rank": 2
     },
     {
      "name": "波羅市場（倫敦）",
      "q": "",
-     "views": 2806,
+     "views": 2800,
      "wiki": "https://en.wikipedia.org/wiki/Borough_Market",
      "rank": 3
     },
     {
      "name": "築地市場（東京）",
      "q": "",
-     "views": 2786,
+     "views": 2777,
      "wiki": "https://en.wikipedia.org/wiki/Tsukiji_fish_market",
      "rank": 4
     },
     {
      "name": "明洞（首爾）",
      "q": "",
-     "views": 2272,
+     "views": 2271,
      "wiki": "https://en.wikipedia.org/wiki/Myeong-dong",
      "rank": 5
     },
     {
      "name": "橫濱中華街",
      "q": "",
-     "views": 1997,
+     "views": 2024,
      "wiki": "https://en.wikipedia.org/wiki/Yokohama_Chinatown",
      "rank": 6
     },
     {
      "name": "老巴剎（新加坡）",
      "q": "",
-     "views": 1306,
+     "views": 1301,
      "wiki": "https://en.wikipedia.org/wiki/Lau_Pa_Sat",
      "rank": 7
     },
     {
      "name": "廣藏市場（首爾）",
      "q": "",
-     "views": 1149,
+     "views": 1138,
      "wiki": "https://en.wikipedia.org/wiki/Gwangjang_Market",
      "rank": 8
     },
     {
      "name": "耀華力路（曼谷唐人街）",
      "q": "",
-     "views": 990,
+     "views": 1022,
      "wiki": "https://en.wikipedia.org/wiki/Yaowarat_Road",
      "rank": 9
     },
     {
      "name": "博蓋利亞市場（巴塞隆納）",
      "q": "",
-     "views": 651,
+     "views": 650,
      "wiki": "https://en.wikipedia.org/wiki/La_Boqueria",
      "rank": 10
     }
@@ -167,63 +167,63 @@
     {
      "name": "玉山",
      "q": "",
-     "views": 4725,
+     "views": 5014,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E7%8E%89%E5%B1%B1",
      "rank": 1
     },
     {
      "name": "嘉明湖",
      "q": "",
-     "views": 2128,
+     "views": 2114,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E5%98%89%E6%98%8E%E6%B9%96",
      "rank": 2
     },
     {
      "name": "合歡山",
      "q": "",
-     "views": 2006,
+     "views": 1989,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E5%90%88%E6%AD%A1%E5%B1%B1",
      "rank": 3
     },
     {
      "name": "太魯閣",
      "q": "",
-     "views": 1441,
+     "views": 1496,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E5%A4%AA%E9%AD%AF%E9%96%A3%E5%9C%8B%E5%AE%B6%E5%85%AC%E5%9C%92",
      "rank": 4
     },
     {
      "name": "雪山",
      "q": "",
-     "views": 1429,
+     "views": 1408,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E9%9B%AA%E5%B1%B1_%28%E5%8F%B0%E7%81%A3%29",
      "rank": 5
     },
     {
      "name": "奇萊山",
      "q": "",
-     "views": 614,
+     "views": 652,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E5%A5%87%E8%90%8A%E4%B8%BB%E5%B1%B1",
      "rank": 6
     },
     {
      "name": "八通關古道",
      "q": "",
-     "views": 581,
+     "views": 576,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E5%85%AB%E9%80%9A%E9%97%9C%E5%8F%A4%E9%81%93",
      "rank": 7
     },
     {
      "name": "象山步道",
      "q": "",
-     "views": 571,
+     "views": 573,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E8%B1%A1%E5%B1%B1_%28%E8%87%BA%E5%8C%97%E5%B8%82%29",
      "rank": 8
     },
     {
      "name": "草嶺古道",
      "q": "",
-     "views": 453,
+     "views": 455,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E8%8D%89%E5%B6%BA%E5%8F%A4%E9%81%93",
      "rank": 9
     },
@@ -245,70 +245,70 @@
     {
      "name": "富士山登山",
      "q": "",
-     "views": 54860,
+     "views": 54802,
      "wiki": "https://en.wikipedia.org/wiki/Mount_Fuji",
      "rank": 1
     },
     {
      "name": "聖雅各之路（西班牙）",
      "q": "",
-     "views": 43840,
+     "views": 43135,
      "wiki": "https://en.wikipedia.org/wiki/Camino_de_Santiago",
      "rank": 2
     },
     {
      "name": "阿帕拉契山徑（美國）",
      "q": "",
-     "views": 16715,
+     "views": 16278,
      "wiki": "https://en.wikipedia.org/wiki/Appalachian_Trail",
      "rank": 3
     },
     {
      "name": "五漁村步道（義大利）",
      "q": "",
-     "views": 10912,
+     "views": 10892,
      "wiki": "https://en.wikipedia.org/wiki/Cinque_Terre",
      "rank": 4
     },
     {
      "name": "聖母峰基地營",
      "q": "",
-     "views": 10884,
+     "views": 10672,
      "wiki": "https://en.wikipedia.org/wiki/Everest_base_camps",
      "rank": 5
     },
     {
      "name": "太平洋屋脊步道（美國）",
      "q": "",
-     "views": 8391,
+     "views": 8313,
      "wiki": "https://en.wikipedia.org/wiki/Pacific_Crest_Trail",
      "rank": 6
     },
     {
      "name": "熊野古道（日本）",
      "q": "",
-     "views": 4012,
+     "views": 3985,
      "wiki": "https://en.wikipedia.org/wiki/Kumano_Kod%C5%8D",
      "rank": 7
     },
     {
      "name": "安納布爾納環線（尼泊爾）",
      "q": "",
-     "views": 3634,
+     "views": 3598,
      "wiki": "https://en.wikipedia.org/wiki/Annapurna_Circuit",
      "rank": 8
     },
     {
      "name": "環白朗峰步道",
      "q": "",
-     "views": 3443,
+     "views": 3419,
      "wiki": "https://en.wikipedia.org/wiki/Tour_du_Mont_Blanc",
      "rank": 9
     },
     {
      "name": "約翰繆爾步道（美國）",
      "q": "",
-     "views": 2620,
+     "views": 2609,
      "wiki": "https://en.wikipedia.org/wiki/John_Muir_Trail",
      "rank": 10
     }
@@ -323,49 +323,49 @@
     {
      "name": "南機場夜市",
      "q": "",
-     "views": 673,
+     "views": 725,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E5%8D%97%E6%A9%9F%E5%A0%B4%E5%A4%9C%E5%B8%82",
      "rank": 1
     },
     {
      "name": "逢甲夜市",
      "q": "",
-     "views": 653,
+     "views": 643,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E9%80%A2%E7%94%B2%E5%A4%9C%E5%B8%82",
      "rank": 2
     },
     {
      "name": "士林夜市",
      "q": "",
-     "views": 519,
+     "views": 544,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E5%A3%AB%E6%9E%97%E5%A4%9C%E5%B8%82",
      "rank": 3
     },
     {
      "name": "寧夏夜市",
      "q": "",
-     "views": 406,
+     "views": 417,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E5%AF%A7%E5%A4%8F%E5%A4%9C%E5%B8%82",
      "rank": 4
     },
     {
      "name": "基隆廟口夜市",
      "q": "",
-     "views": 365,
+     "views": 374,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E5%9F%BA%E9%9A%86%E5%BB%9F%E5%8F%A3",
      "rank": 5
     },
     {
      "name": "饒河街觀光夜市",
      "q": "",
-     "views": 340,
+     "views": 347,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E9%A5%92%E6%B2%B3%E8%A1%97%E8%A7%80%E5%85%89%E5%A4%9C%E5%B8%82",
      "rank": 6
     },
     {
      "name": "花園夜市",
      "q": "",
-     "views": 314,
+     "views": 322,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E8%8A%B1%E5%9C%92%E5%A4%9C%E5%B8%82",
      "rank": 7
     },
@@ -379,7 +379,7 @@
     {
      "name": "瑞豐夜市",
      "q": "",
-     "views": 301,
+     "views": 299,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E7%91%9E%E8%B1%90%E5%A4%9C%E5%B8%82",
      "rank": 9
     },
@@ -401,70 +401,70 @@
     {
      "name": "濱城市場（胡志明市）",
      "q": "",
-     "views": 1902,
+     "views": 1907,
      "wiki": "https://en.wikipedia.org/wiki/B%E1%BA%BFn_Th%C3%A0nh_Market",
      "rank": 1
     },
     {
      "name": "恰圖恰週末市集（曼谷）",
      "q": "",
-     "views": 1700,
+     "views": 1683,
      "wiki": "https://en.wikipedia.org/wiki/Chatuchak_Weekend_Market",
      "rank": 2
     },
     {
      "name": "茨廠街（吉隆坡）",
      "q": "",
-     "views": 1577,
+     "views": 1578,
      "wiki": "https://en.wikipedia.org/wiki/Petaling_Street",
      "rank": 3
     },
     {
      "name": "王府井小吃街（北京）",
      "q": "",
-     "views": 1170,
+     "views": 1168,
      "wiki": "https://en.wikipedia.org/wiki/Wangfujing",
      "rank": 4
     },
     {
      "name": "牛車水（新加坡）",
      "q": "",
-     "views": 1121,
+     "views": 1120,
      "wiki": "https://en.wikipedia.org/wiki/Chinatown%2C_Singapore",
      "rank": 5
     },
     {
      "name": "維多利亞女王市場（墨爾本）",
      "q": "",
-     "views": 1033,
+     "views": 1029,
      "wiki": "https://en.wikipedia.org/wiki/Queen_Victoria_Market",
      "rank": 6
     },
     {
      "name": "南大門市場（首爾）",
      "q": "",
-     "views": 988,
+     "views": 989,
      "wiki": "https://en.wikipedia.org/wiki/Namdaemun_Market",
      "rank": 7
     },
     {
      "name": "武吉士街（新加坡）",
      "q": "",
-     "views": 963,
+     "views": 953,
      "wiki": "https://en.wikipedia.org/wiki/Bugis_Street",
      "rank": 8
     },
     {
      "name": "東大門市場（首爾）",
      "q": "",
-     "views": 615,
+     "views": 604,
      "wiki": "https://en.wikipedia.org/wiki/Dongdaemun_Market",
      "rank": 9
     },
     {
      "name": "廟街夜市（香港）",
      "q": "",
-     "views": 607,
+     "views": 600,
      "wiki": "https://en.wikipedia.org/wiki/Temple_Street%2C_Hong_Kong",
      "rank": 10
     }
@@ -479,70 +479,70 @@
     {
      "name": "PlayStation 5",
      "q": "",
-     "views": 14443,
+     "views": 14720,
      "wiki": "https://zh.wikipedia.org/zh-tw/PlayStation_5",
      "rank": 1
     },
     {
      "name": "Xbox Series X/S",
      "q": "",
-     "views": 5039,
+     "views": 5096,
      "wiki": "https://zh.wikipedia.org/zh-tw/Xbox_Series_X/S",
      "rank": 2
     },
     {
      "name": "Nintendo Switch 2",
      "q": "",
-     "views": 3391,
+     "views": 3367,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E4%BB%BB%E5%A4%A9%E5%A0%82Switch_2",
      "rank": 3
     },
     {
      "name": "iPad Pro",
      "q": "",
-     "views": 1486,
+     "views": 1481,
      "wiki": "https://zh.wikipedia.org/zh-tw/IPad_Pro",
      "rank": 4
     },
     {
      "name": "iPhone 17",
      "q": "",
-     "views": 1303,
+     "views": 1316,
      "wiki": "https://zh.wikipedia.org/zh-tw/IPhone_17",
      "rank": 5
     },
     {
      "name": "iPhone 17 Pro",
      "q": "",
-     "views": 1228,
+     "views": 1256,
      "wiki": "https://zh.wikipedia.org/zh-tw/IPhone_17_Pro",
      "rank": 6
     },
     {
      "name": "AirPods Pro",
      "q": "",
-     "views": 1180,
+     "views": 1184,
      "wiki": "https://zh.wikipedia.org/zh-tw/AirPods_Pro",
      "rank": 7
     },
     {
      "name": "Steam Deck",
      "q": "",
-     "views": 1111,
+     "views": 1167,
      "wiki": "https://zh.wikipedia.org/zh-tw/Steam_Deck",
      "rank": 8
     },
     {
      "name": "Apple Watch",
      "q": "",
-     "views": 1065,
+     "views": 1048,
      "wiki": "https://zh.wikipedia.org/zh-tw/Apple_Watch",
      "rank": 9
     },
     {
      "name": "iPhone Air",
      "q": "",
-     "views": 834,
+     "views": 860,
      "wiki": "https://zh.wikipedia.org/zh-tw/IPhone_Air",
      "rank": 10
     }
@@ -557,70 +557,70 @@
     {
      "name": "PlayStation 5",
      "q": "",
-     "views": 279311,
+     "views": 278905,
      "wiki": "https://en.wikipedia.org/wiki/PlayStation_5",
      "rank": 1
     },
     {
      "name": "Nintendo Switch 2",
      "q": "",
-     "views": 107900,
+     "views": 105779,
      "wiki": "https://en.wikipedia.org/wiki/Nintendo_Switch_2",
      "rank": 2
     },
     {
      "name": "Xbox Series X/S",
      "q": "",
-     "views": 105582,
+     "views": 105594,
      "wiki": "https://en.wikipedia.org/wiki/Xbox_Series_X_and_Series_S",
      "rank": 3
     },
     {
      "name": "iPhone 17 Pro",
      "q": "",
-     "views": 23041,
+     "views": 22808,
      "wiki": "https://en.wikipedia.org/wiki/IPhone_17_Pro",
      "rank": 4
     },
     {
      "name": "Apple Watch",
      "q": "",
-     "views": 22387,
+     "views": 22273,
      "wiki": "https://en.wikipedia.org/wiki/Apple_Watch",
      "rank": 5
     },
     {
      "name": "iPhone 17",
      "q": "",
-     "views": 22184,
+     "views": 22010,
      "wiki": "https://en.wikipedia.org/wiki/IPhone_17",
      "rank": 6
     },
     {
      "name": "Steam Deck",
      "q": "",
-     "views": 18628,
+     "views": 18615,
      "wiki": "https://en.wikipedia.org/wiki/Steam_Deck",
      "rank": 7
     },
     {
      "name": "iPhone Air",
      "q": "",
-     "views": 15481,
+     "views": 15304,
      "wiki": "https://en.wikipedia.org/wiki/IPhone_Air",
      "rank": 8
     },
     {
      "name": "iPad Pro",
      "q": "",
-     "views": 14858,
+     "views": 14710,
      "wiki": "https://en.wikipedia.org/wiki/IPad_Pro",
      "rank": 9
     },
     {
      "name": "AirPods Pro",
      "q": "",
-     "views": 14477,
+     "views": 14420,
      "wiki": "https://en.wikipedia.org/wiki/AirPods_Pro",
      "rank": 10
     }
@@ -635,70 +635,70 @@
     {
      "name": "乖乖",
      "q": "",
-     "views": 1608,
+     "views": 1625,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E4%B9%96%E4%B9%96",
      "rank": 1
     },
     {
      "name": "義美",
      "q": "",
-     "views": 1339,
+     "views": 1347,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E7%BE%A9%E7%BE%8E%E9%A3%9F%E5%93%81",
      "rank": 2
     },
     {
      "name": "牛軋糖",
      "q": "",
-     "views": 968,
+     "views": 982,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E7%89%9B%E8%BD%A7%E7%B3%96",
      "rank": 3
     },
     {
      "name": "鳳梨酥",
      "q": "",
-     "views": 878,
+     "views": 868,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E9%B3%B3%E6%A2%A8%E9%85%A5",
      "rank": 4
     },
     {
      "name": "太陽餅",
      "q": "",
-     "views": 733,
+     "views": 740,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E5%A4%AA%E9%99%BD%E9%A4%85",
      "rank": 5
     },
     {
      "name": "可樂果",
      "q": "",
-     "views": 621,
+     "views": 612,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E5%8F%AF%E6%A8%82%E6%9E%9C",
      "rank": 6
     },
     {
      "name": "聯華（可樂果、卡迪那）",
      "q": "",
-     "views": 554,
+     "views": 550,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E8%81%AF%E8%8F%AF%E9%A3%9F%E5%93%81",
      "rank": 7
     },
     {
      "name": "張君雅小妹妹",
      "q": "",
-     "views": 462,
+     "views": 469,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E5%BC%B5%E5%90%9B%E9%9B%85",
      "rank": 8
     },
     {
      "name": "科學麵",
      "q": "",
-     "views": 343,
+     "views": 346,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E7%A7%91%E5%AD%B8%E9%BA%B5",
      "rank": 9
     },
     {
      "name": "牛舌餅",
      "q": "",
-     "views": 266,
+     "views": 253,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E7%89%9B%E8%88%8C%E9%A4%85_%28%E5%8F%B0%E7%81%A3%E5%B0%8F%E5%90%83%29",
      "rank": 10
     }
@@ -713,63 +713,63 @@
     {
      "name": "M&M's",
      "q": "",
-     "views": 25106,
+     "views": 24974,
      "wiki": "https://en.wikipedia.org/wiki/M%26M%27s",
      "rank": 1
     },
     {
      "name": "瑞士三角 Toblerone",
      "q": "",
-     "views": 23903,
+     "views": 24008,
      "wiki": "https://en.wikipedia.org/wiki/Toblerone",
      "rank": 2
     },
     {
      "name": "Oreo",
      "q": "",
-     "views": 20028,
+     "views": 19984,
      "wiki": "https://en.wikipedia.org/wiki/Oreo",
      "rank": 3
     },
     {
      "name": "哈瑞寶 Haribo",
      "q": "",
-     "views": 17254,
+     "views": 17183,
      "wiki": "https://en.wikipedia.org/wiki/Haribo",
      "rank": 4
     },
     {
      "name": "品客 Pringles",
      "q": "",
-     "views": 16861,
+     "views": 16964,
      "wiki": "https://en.wikipedia.org/wiki/Pringles",
      "rank": 5
     },
     {
      "name": "士力架 Snickers",
      "q": "",
-     "views": 13977,
+     "views": 13875,
      "wiki": "https://en.wikipedia.org/wiki/Snickers",
      "rank": 6
     },
     {
      "name": "KitKat",
      "q": "",
-     "views": 13316,
+     "views": 13200,
      "wiki": "https://en.wikipedia.org/wiki/KitKat",
      "rank": 7
     },
     {
      "name": "多力多滋 Doritos",
      "q": "",
-     "views": 12985,
+     "views": 13025,
      "wiki": "https://en.wikipedia.org/wiki/Doritos",
      "rank": 8
     },
     {
      "name": "樂事 Lay's",
      "q": "",
-     "views": 12728,
+     "views": 12646,
      "wiki": "https://en.wikipedia.org/wiki/Lay%27s",
      "rank": 9
     },
@@ -791,49 +791,49 @@
     {
      "name": "統一（肉燥麵、來一客）",
      "q": "",
-     "views": 7757,
+     "views": 7724,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E7%B5%B1%E4%B8%80%E4%BC%81%E6%A5%AD",
      "rank": 1
     },
     {
      "name": "康師傅",
      "q": "",
-     "views": 2458,
+     "views": 2490,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E5%BA%B7%E5%B8%AB%E5%82%85",
      "rank": 2
     },
     {
      "name": "日清（合味道、出前一丁）",
      "q": "",
-     "views": 1354,
+     "views": 1375,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E6%97%A5%E6%B8%85%E9%A3%9F%E5%93%81",
      "rank": 3
     },
     {
      "name": "農心（辛拉麵）",
      "q": "",
-     "views": 1329,
+     "views": 1352,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E8%BE%B2%E5%BF%83",
      "rank": 4
     },
     {
-     "name": "味王",
+     "name": "出前一丁",
      "q": "",
-     "views": 841,
-     "wiki": "https://zh.wikipedia.org/zh-tw/%E5%91%B3%E7%8E%8B",
+     "views": 854,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E5%87%BA%E5%89%8D%E4%B8%80%E4%B8%81",
      "rank": 5
     },
     {
-     "name": "出前一丁",
+     "name": "味王",
      "q": "",
-     "views": 838,
-     "wiki": "https://zh.wikipedia.org/zh-tw/%E5%87%BA%E5%89%8D%E4%B8%80%E4%B8%81",
+     "views": 823,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E5%91%B3%E7%8E%8B",
      "rank": 6
     },
     {
      "name": "合味道杯麵",
      "q": "",
-     "views": 813,
+     "views": 808,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E5%90%88%E5%91%B3%E9%81%93",
      "rank": 7
     },
@@ -847,14 +847,14 @@
     {
      "name": "維力",
      "q": "",
-     "views": 429,
+     "views": 427,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E7%B6%AD%E5%8A%9B%E9%A3%9F%E5%93%81",
      "rank": 9
     },
     {
      "name": "科學麵",
      "q": "",
-     "views": 343,
+     "views": 346,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E7%A7%91%E5%AD%B8%E9%BA%B5",
      "rank": 10
     }
@@ -869,70 +869,70 @@
     {
      "name": "火辣雞麵 Buldak",
      "q": "",
-     "views": 6235,
+     "views": 6160,
      "wiki": "https://en.wikipedia.org/wiki/Buldak",
      "rank": 1
     },
     {
      "name": "營多 Indomie",
      "q": "",
-     "views": 5536,
+     "views": 5561,
      "wiki": "https://en.wikipedia.org/wiki/Indomie",
      "rank": 2
     },
     {
      "name": "辛拉麵",
      "q": "",
-     "views": 5350,
+     "views": 5316,
      "wiki": "https://en.wikipedia.org/wiki/Shin_Ramyun",
      "rank": 3
     },
     {
      "name": "日清合味道 Cup Noodles",
      "q": "",
-     "views": 5080,
+     "views": 5099,
      "wiki": "https://en.wikipedia.org/wiki/Cup_Noodles",
      "rank": 4
     },
     {
      "name": "出前一丁",
      "q": "",
-     "views": 5039,
+     "views": 5032,
      "wiki": "https://en.wikipedia.org/wiki/Nissin_Foods",
      "rank": 5
     },
     {
      "name": "Maruchan",
      "q": "",
-     "views": 3254,
+     "views": 3290,
      "wiki": "https://en.wikipedia.org/wiki/Maruchan",
      "rank": 6
     },
     {
      "name": "炸醬麵 Chapagetti",
      "q": "",
-     "views": 2444,
+     "views": 2431,
      "wiki": "https://en.wikipedia.org/wiki/Chapagetti",
      "rank": 7
     },
     {
      "name": "Top Ramen",
      "q": "",
-     "views": 1751,
+     "views": 1736,
      "wiki": "https://en.wikipedia.org/wiki/Top_Ramen",
      "rank": 8
     },
     {
      "name": "日清雞汁拉麵",
      "q": "",
-     "views": 1748,
+     "views": 1731,
      "wiki": "https://en.wikipedia.org/wiki/Nissin_Chikin_Ramen",
      "rank": 9
     },
     {
      "name": "三養拉麵",
      "q": "",
-     "views": 700,
+     "views": 687,
      "wiki": "https://en.wikipedia.org/wiki/Samyang_Ramen",
      "rank": 10
     }
@@ -947,71 +947,71 @@
     {
      "name": "GTA 5 俠盜獵車手",
      "q": "",
-     "views": 48224,
+     "views": 48214,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E4%BF%A0%E7%9B%9C%E7%8D%B5%E8%BB%8A%E6%89%8BV",
      "rank": 1
     },
     {
      "name": "英雄聯盟",
      "q": "",
-     "views": 16663,
+     "views": 16009,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E8%8B%B1%E9%9B%84%E8%81%94%E7%9B%9F",
      "rank": 2
     },
     {
      "name": "Minecraft 我的世界",
      "q": "",
-     "views": 11122,
+     "views": 11170,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E6%88%91%E7%9A%84%E4%B8%96%E7%95%8C",
      "rank": 3
     },
     {
      "name": "原神",
      "q": "",
-     "views": 7531,
+     "views": 7607,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E5%8E%9F%E7%A5%9E",
      "rank": 4
     },
     {
      "name": "Roblox",
      "q": "",
-     "views": 7264,
+     "views": 7327,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E6%A9%9F%E5%99%A8%E7%A3%9A%E5%A1%8A",
      "rank": 5
     },
     {
      "name": "艾爾登法環",
      "q": "",
-     "views": 5698,
+     "views": 5685,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E8%89%BE%E7%88%BE%E7%99%BB%E6%B3%95%E7%92%B0",
      "rank": 6
     },
     {
      "name": "黑神話：悟空",
      "q": "",
-     "views": 5355,
+     "views": 5342,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E9%BB%91%E7%A5%9E%E8%AF%9D%EF%BC%9A%E6%82%9F%E7%A9%BA",
      "rank": 7
     },
     {
-     "name": "特戰英豪 VALORANT",
+     "name": "鳴潮",
      "q": "",
-     "views": 5006,
-     "wiki": "https://zh.wikipedia.org/zh-tw/%E6%97%A0%E7%95%8F%E5%A5%91%E7%BA%A6",
+     "views": 5028,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E9%B3%B4%E6%BD%AE",
      "rank": 8
     },
     {
-     "name": "鳴潮",
+     "name": "特戰英豪 VALORANT",
      "q": "",
-     "views": 4884,
-     "wiki": "https://zh.wikipedia.org/zh-tw/%E9%B3%B4%E6%BD%AE",
+     "views": 4989,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E6%97%A0%E7%95%8F%E5%A5%91%E7%BA%A6",
      "rank": 9
     },
     {
-     "name": "薩爾達傳說 王國之淚",
+     "name": "崩壞：星穹鐵道",
      "q": "",
-     "views": 4775,
-     "wiki": "https://zh.wikipedia.org/zh-tw/%E8%96%A9%E7%88%BE%E9%81%94%E5%82%B3%E8%AA%AA_%E7%8E%8B%E5%9C%8B%E4%B9%8B%E6%B7%9A",
+     "views": 4695,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E5%B4%A9%E5%9D%8F%EF%BC%9A%E6%98%9F%E7%A9%B9%E9%93%81%E9%81%93",
      "rank": 10
     }
    ]
@@ -1025,70 +1025,70 @@
     {
      "name": "GTA 6",
      "q": "",
-     "views": 4826809,
+     "views": 4833350,
      "wiki": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI",
      "rank": 1
     },
     {
      "name": "GTA 5 俠盜獵車手",
      "q": "",
-     "views": 949807,
+     "views": 949276,
      "wiki": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_V",
      "rank": 2
     },
     {
      "name": "Roblox",
      "q": "",
-     "views": 233283,
+     "views": 233009,
      "wiki": "https://en.wikipedia.org/wiki/Roblox",
      "rank": 3
     },
     {
      "name": "Minecraft",
      "q": "",
-     "views": 164825,
+     "views": 164039,
      "wiki": "https://en.wikipedia.org/wiki/Minecraft",
      "rank": 4
     },
     {
      "name": "決勝時刻 Call of Duty",
      "q": "",
-     "views": 154980,
+     "views": 152287,
      "wiki": "https://en.wikipedia.org/wiki/Call_of_Duty",
      "rank": 5
     },
     {
      "name": "Fortnite 要塞英雄",
      "q": "",
-     "views": 82807,
+     "views": 83398,
      "wiki": "https://en.wikipedia.org/wiki/Fortnite",
      "rank": 6
     },
     {
      "name": "艾爾登法環",
      "q": "",
-     "views": 77238,
+     "views": 77010,
      "wiki": "https://en.wikipedia.org/wiki/Elden_Ring",
      "rank": 7
     },
     {
      "name": "柏德之門 3",
      "q": "",
-     "views": 59218,
+     "views": 58932,
      "wiki": "https://en.wikipedia.org/wiki/Baldur%27s_Gate_3",
      "rank": 8
     },
     {
      "name": "薩爾達傳說 王國之淚",
      "q": "",
-     "views": 54092,
+     "views": 52159,
      "wiki": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Tears_of_the_Kingdom",
      "rank": 9
     },
     {
      "name": "英雄聯盟",
      "q": "",
-     "views": 43940,
+     "views": 43113,
      "wiki": "https://en.wikipedia.org/wiki/League_of_Legends",
      "rank": 10
     }
@@ -1103,70 +1103,70 @@
     {
      "name": "酒干倘賣無（蘇芮）",
      "q": "酒干倘賣無 蘇芮",
-     "views": 4793,
+     "views": 4811,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E8%98%87%E8%8A%AE",
      "rank": 1
     },
     {
      "name": "光陰的故事（羅大佑）",
      "q": "光陰的故事 羅大佑",
-     "views": 4271,
+     "views": 4238,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E5%85%89%E9%99%B0%E7%9A%84%E6%95%85%E4%BA%8B",
      "rank": 2
     },
     {
      "name": "海闊天空（Beyond）",
      "q": "海闊天空 Beyond",
-     "views": 2087,
+     "views": 2157,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E6%B5%B7%E9%97%8A%E5%A4%A9%E7%A9%BA_%28Beyond%E6%AD%8C%E6%9B%B2%29",
      "rank": 3
     },
     {
-     "name": "龍的傳人（李建復）",
-     "q": "龍的傳人 李建復",
-     "views": 2026,
-     "wiki": "https://zh.wikipedia.org/zh-tw/%E9%BE%8D%E7%9A%84%E5%82%B3%E4%BA%BA",
+     "name": "千千闕歌（陳慧嫻）",
+     "q": "千千闕歌 陳慧嫻",
+     "views": 2070,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E5%8D%83%E5%8D%83%E9%97%8B%E6%AD%8C",
      "rank": 4
     },
     {
-     "name": "千千闕歌（陳慧嫻）",
-     "q": "千千闕歌 陳慧嫻",
-     "views": 1995,
-     "wiki": "https://zh.wikipedia.org/zh-tw/%E5%8D%83%E5%8D%83%E9%97%8B%E6%AD%8C",
+     "name": "龍的傳人（李建復）",
+     "q": "龍的傳人 李建復",
+     "views": 2003,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E9%BE%8D%E7%9A%84%E5%82%B3%E4%BA%BA",
      "rank": 5
     },
     {
      "name": "夢醒時分（陳淑樺）",
      "q": "夢醒時分 陳淑樺",
-     "views": 1906,
+     "views": 1927,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E5%A4%A2%E9%86%92%E6%99%82%E5%88%86",
      "rank": 6
     },
     {
      "name": "月亮代表我的心（鄧麗君）",
      "q": "月亮代表我的心 鄧麗君",
-     "views": 1376,
+     "views": 1392,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E6%9C%88%E4%BA%AE%E4%BB%A3%E8%A1%A8%E6%88%91%E7%9A%84%E5%BF%83",
      "rank": 7
     },
     {
      "name": "一剪梅（費玉清）",
      "q": "一剪梅 費玉清",
-     "views": 1150,
+     "views": 1189,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E4%B8%80%E5%89%AA%E6%A2%85_%28%E6%AD%8C%E6%9B%B2%29",
      "rank": 8
     },
     {
      "name": "我只在乎你（鄧麗君）",
      "q": "我只在乎你 鄧麗君",
-     "views": 974,
+     "views": 975,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E6%88%91%E5%8F%AA%E5%9C%A8%E4%B9%8E%E4%BD%A0",
      "rank": 9
     },
     {
      "name": "梅花（鄧麗君）",
      "q": "梅花 鄧麗君",
-     "views": 751,
+     "views": 754,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E6%A2%85%E8%8A%B1_%28%E6%AD%8C%E6%9B%B2%29",
      "rank": 10
     }
@@ -1179,44 +1179,44 @@
    "project": "en",
    "items": [
     {
-     "name": "Bohemian Rhapsody（Queen）",
-     "q": "Bohemian Rhapsody Queen",
-     "views": 36581,
-     "wiki": "https://en.wikipedia.org/wiki/Bohemian_Rhapsody",
+     "name": "Hotel California（Eagles）",
+     "q": "Hotel California Eagles",
+     "views": 37112,
+     "wiki": "https://en.wikipedia.org/wiki/Hotel_California",
      "rank": 1
     },
     {
-     "name": "Hotel California（Eagles）",
-     "q": "Hotel California Eagles",
-     "views": 35566,
-     "wiki": "https://en.wikipedia.org/wiki/Hotel_California",
+     "name": "Bohemian Rhapsody（Queen）",
+     "q": "Bohemian Rhapsody Queen",
+     "views": 36940,
+     "wiki": "https://en.wikipedia.org/wiki/Bohemian_Rhapsody",
      "rank": 2
     },
     {
      "name": "Stairway to Heaven（Led Zeppelin）",
      "q": "Stairway to Heaven Led Zeppelin",
-     "views": 26909,
+     "views": 26646,
      "wiki": "https://en.wikipedia.org/wiki/Stairway_to_Heaven",
      "rank": 3
     },
     {
-     "name": "Billie Jean（Michael Jackson）",
-     "q": "Billie Jean Michael Jackson",
-     "views": 26313,
-     "wiki": "https://en.wikipedia.org/wiki/Billie_Jean",
+     "name": "Careless Whisper（George Michael）",
+     "q": "Careless Whisper George Michael",
+     "views": 26269,
+     "wiki": "https://en.wikipedia.org/wiki/Careless_Whisper",
      "rank": 4
     },
     {
-     "name": "Careless Whisper（George Michael）",
-     "q": "Careless Whisper George Michael",
-     "views": 26173,
-     "wiki": "https://en.wikipedia.org/wiki/Careless_Whisper",
+     "name": "Billie Jean（Michael Jackson）",
+     "q": "Billie Jean Michael Jackson",
+     "views": 26153,
+     "wiki": "https://en.wikipedia.org/wiki/Billie_Jean",
      "rank": 5
     },
     {
      "name": "I Will Always Love You（Whitney Houston）",
      "q": "I Will Always Love You Whitney Houston",
-     "views": 25862,
+     "views": 25757,
      "wiki": "https://en.wikipedia.org/wiki/I_Will_Always_Love_You",
      "rank": 6
     },
@@ -1230,21 +1230,21 @@
     {
      "name": "Smells Like Teen Spirit（Nirvana）",
      "q": "Smells Like Teen Spirit Nirvana",
-     "views": 21543,
+     "views": 21546,
      "wiki": "https://en.wikipedia.org/wiki/Smells_Like_Teen_Spirit",
      "rank": 8
     },
     {
      "name": "Don't Stop Believin'（Journey）",
      "q": "Dont Stop Believin Journey",
-     "views": 18942,
+     "views": 19258,
      "wiki": "https://en.wikipedia.org/wiki/Don%27t_Stop_Believin%27",
      "rank": 9
     },
     {
      "name": "Take On Me（a-ha）",
      "q": "Take On Me a-ha",
-     "views": 18168,
+     "views": 18094,
      "wiki": "https://en.wikipedia.org/wiki/Take_On_Me",
      "rank": 10
     }
@@ -1257,72 +1257,72 @@
    "project": "zh",
    "items": [
     {
-     "name": "望春風",
-     "q": "望春風",
-     "views": 1935,
-     "wiki": "https://zh.wikipedia.org/zh-tw/%E6%9C%9B%E6%98%A5%E9%A2%A8",
+     "name": "雨夜花",
+     "q": "雨夜花",
+     "views": 2005,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E9%9B%A8%E5%A4%9C%E8%8A%B1",
      "rank": 1
     },
     {
-     "name": "雨夜花",
-     "q": "雨夜花",
-     "views": 1918,
-     "wiki": "https://zh.wikipedia.org/zh-tw/%E9%9B%A8%E5%A4%9C%E8%8A%B1",
+     "name": "望春風",
+     "q": "望春風",
+     "views": 1985,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E6%9C%9B%E6%98%A5%E9%A2%A8",
      "rank": 2
     },
     {
      "name": "愛拚才會贏（葉啟田）",
      "q": "愛拚才會贏 葉啟田",
-     "views": 1166,
+     "views": 1169,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E6%84%9B%E6%8B%9A%E6%89%8D%E6%9C%83%E8%B4%8F",
      "rank": 3
     },
     {
      "name": "家後（江蕙）",
      "q": "家後 江蕙",
-     "views": 739,
+     "views": 750,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E5%A6%BB%E5%AD%90",
      "rank": 4
     },
     {
      "name": "安平追想曲",
      "q": "安平追想曲",
-     "views": 577,
+     "views": 576,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E5%AE%89%E5%B9%B3%E8%BF%BD%E6%83%B3%E6%9B%B2",
      "rank": 5
     },
     {
      "name": "黃昏的故鄉（文夏）",
      "q": "黃昏的故鄉 文夏",
-     "views": 456,
+     "views": 462,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E9%BB%83%E6%98%8F%E7%9A%84%E6%95%85%E9%84%89",
      "rank": 6
     },
     {
-     "name": "舞女（陳小雲）",
-     "q": "舞女 陳小雲",
-     "views": 427,
-     "wiki": "https://zh.wikipedia.org/zh-tw/%E8%88%9E%E5%A5%B3_%28%E6%AD%8C%E6%9B%B2%29",
+     "name": "月夜愁",
+     "q": "月夜愁",
+     "views": 426,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E6%9C%88%E5%A4%9C%E6%84%81",
      "rank": 7
     },
     {
-     "name": "月夜愁",
-     "q": "月夜愁",
+     "name": "舞女（陳小雲）",
+     "q": "舞女 陳小雲",
      "views": 425,
-     "wiki": "https://zh.wikipedia.org/zh-tw/%E6%9C%88%E5%A4%9C%E6%84%81",
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E8%88%9E%E5%A5%B3_%28%E6%AD%8C%E6%9B%B2%29",
      "rank": 8
     },
     {
      "name": "港都夜雨",
      "q": "港都夜雨",
-     "views": 387,
+     "views": 393,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E6%B8%AF%E9%83%BD%E5%A4%9C%E9%9B%A8",
      "rank": 9
     },
     {
      "name": "媽媽請你也保重（文夏）",
      "q": "媽媽請你也保重 文夏",
-     "views": 378,
+     "views": 385,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E5%AA%BD%E5%AA%BD%E8%AB%8B%E4%BD%A0%E4%B9%9F%E4%BF%9D%E9%87%8D",
      "rank": 10
     }
@@ -1337,63 +1337,63 @@
     {
      "name": "殘酷天使的行動綱領（新世紀福音戰士）",
      "q": "残酷な天使のテーゼ",
-     "views": 1389,
+     "views": 1448,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E6%AE%8B%E9%85%B7%E5%A4%A9%E4%BD%BF%E7%9A%84%E8%A1%8C%E5%8A%A8%E7%BA%B2%E9%A2%86",
      "rank": 1
     },
     {
      "name": "偶像（YOASOBI／我推的孩子）",
      "q": "アイドル YOASOBI",
-     "views": 765,
+     "views": 746,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E5%81%B6%E5%83%8F_%28YOASOBI%E6%AD%8C%E6%9B%B2%29",
      "rank": 2
     },
     {
      "name": "紅蓮華（LiSA／鬼滅之刃）",
      "q": "紅蓮華 LiSA",
-     "views": 633,
+     "views": 626,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E7%B4%85%E8%93%AE%E8%8F%AF",
      "rank": 3
     },
     {
-     "name": "Bling-Bang-Bang-Born（Creepy Nuts／肌肉魔法使）",
-     "q": "Bling-Bang-Bang-Born Creepy Nuts",
-     "views": 349,
-     "wiki": "https://zh.wikipedia.org/zh-tw/Bling-Bang-Bang-Born",
+     "name": "紅蓮的弓矢（Linked Horizon／進擊的巨人）",
+     "q": "紅蓮の弓矢 Linked Horizon",
+     "views": 348,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E7%BA%A2%E8%8E%B2%E7%9A%84%E5%BC%93%E7%9F%A2",
      "rank": 4
     },
     {
-     "name": "紅蓮的弓矢（Linked Horizon／進擊的巨人）",
-     "q": "紅蓮の弓矢 Linked Horizon",
-     "views": 339,
-     "wiki": "https://zh.wikipedia.org/zh-tw/%E7%BA%A2%E8%8E%B2%E7%9A%84%E5%BC%93%E7%9F%A2",
+     "name": "Bling-Bang-Bang-Born（Creepy Nuts／肌肉魔法使）",
+     "q": "Bling-Bang-Bang-Born Creepy Nuts",
+     "views": 345,
+     "wiki": "https://zh.wikipedia.org/zh-tw/Bling-Bang-Bang-Born",
      "rank": 5
     },
     {
      "name": "勇者（YOASOBI／葬送的芙莉蓮）",
      "q": "勇者 YOASOBI",
-     "views": 328,
+     "views": 330,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E5%8B%87%E8%80%85_%28YOASOBI%E6%AD%8C%E6%9B%B2%29",
      "rank": 6
     },
     {
      "name": "炎（LiSA／鬼滅之刃 無限列車篇）",
      "q": "炎 LiSA",
-     "views": 240,
+     "views": 244,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E7%82%8E_%28LiSA%E5%96%AE%E6%9B%B2%29",
      "rank": 7
     },
     {
      "name": "unravel（凜冽時雨／東京喰種）",
      "q": "unravel TK from 凛として時雨",
-     "views": 224,
+     "views": 235,
      "wiki": "https://zh.wikipedia.org/zh-tw/Unravel",
      "rank": 8
     },
     {
      "name": "SPECIALZ（King Gnu／咒術迴戰）",
      "q": "SPECIALZ King Gnu",
-     "views": 139,
+     "views": 149,
      "wiki": "https://zh.wikipedia.org/zh-tw/SPECIALZ",
      "rank": 9
     },
@@ -1415,70 +1415,70 @@
     {
      "name": "殘酷天使的行動綱領（新世紀福音戰士）",
      "q": "A Cruel Angel's Thesis",
-     "views": 4478,
+     "views": 4482,
      "wiki": "https://en.wikipedia.org/wiki/A_Cruel_Angel%27s_Thesis",
      "rank": 1
     },
     {
      "name": "偶像（YOASOBI／我推的孩子）",
      "q": "Idol YOASOBI",
-     "views": 2397,
+     "views": 2404,
      "wiki": "https://en.wikipedia.org/wiki/Idol_%28Yoasobi_song%29",
      "rank": 2
     },
     {
      "name": "Bling-Bang-Bang-Born（肌肉魔法使）",
      "q": "Bling-Bang-Bang-Born Creepy Nuts",
-     "views": 1995,
+     "views": 1989,
      "wiki": "https://en.wikipedia.org/wiki/Bling-Bang-Bang-Born",
      "rank": 3
     },
     {
      "name": "Blue Bird（生物股長／火影忍者疾風傳）",
      "q": "Blue Bird Ikimonogakari",
-     "views": 1623,
+     "views": 1624,
      "wiki": "https://en.wikipedia.org/wiki/Blue_Bird_%28Ikimonogakari_song%29",
      "rank": 4
     },
     {
      "name": "獻出心臟（Linked Horizon／進擊的巨人）",
      "q": "Shinzou wo Sasageyo Linked Horizon",
-     "views": 1562,
+     "views": 1585,
      "wiki": "https://en.wikipedia.org/wiki/Shinz%C5%8D_wo_Sasageyo%21",
      "rank": 5
     },
     {
      "name": "紅蓮華（LiSA／鬼滅之刃）",
      "q": "紅蓮華 LiSA",
-     "views": 1531,
+     "views": 1543,
      "wiki": "https://en.wikipedia.org/wiki/Gurenge",
      "rank": 6
     },
     {
      "name": "CHA-LA HEAD-CHA-LA（七龍珠Z）",
      "q": "CHA-LA HEAD-CHA-LA",
-     "views": 1294,
+     "views": 1321,
      "wiki": "https://en.wikipedia.org/wiki/Cha-La_Head-Cha-La",
      "rank": 7
     },
     {
      "name": "The Rumbling（進擊的巨人）",
      "q": "The Rumbling SiM",
-     "views": 1164,
+     "views": 1158,
      "wiki": "https://en.wikipedia.org/wiki/The_Rumbling",
      "rank": 8
     },
     {
      "name": "紅蓮的弓矢（進擊的巨人）",
      "q": "Guren no Yumiya Linked Horizon",
-     "views": 1111,
+     "views": 1128,
      "wiki": "https://en.wikipedia.org/wiki/Guren_no_Yumiya",
      "rank": 9
     },
     {
      "name": "KICK BACK（米津玄師／鏈鋸人）",
      "q": "KICK BACK 米津玄師",
-     "views": 1077,
+     "views": 1089,
      "wiki": "https://en.wikipedia.org/wiki/Kick_Back_%28song%29",
      "rank": 10
     }
@@ -1493,56 +1493,56 @@
     {
      "name": "金門",
      "q": "金門",
-     "views": 16538,
+     "views": 16863,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E9%87%91%E9%96%80%E7%B8%A3",
      "rank": 1
     },
     {
      "name": "台北101",
      "q": "台北101",
-     "views": 16141,
+     "views": 16359,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E5%8F%B0%E5%8C%97101",
      "rank": 2
     },
     {
      "name": "故宮博物院",
      "q": "故宮博物院",
-     "views": 7542,
+     "views": 7701,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E5%9C%8B%E7%AB%8B%E6%95%85%E5%AE%AE%E5%8D%9A%E7%89%A9%E9%99%A2",
      "rank": 3
     },
     {
      "name": "澎湖",
      "q": "澎湖",
-     "views": 6792,
+     "views": 7043,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E6%BE%8E%E6%B9%96%E7%B8%A3",
      "rank": 4
     },
     {
      "name": "日月潭",
      "q": "日月潭",
-     "views": 4342,
+     "views": 4327,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E6%97%A5%E6%9C%88%E6%BD%AD",
      "rank": 5
     },
     {
      "name": "赤崁樓",
      "q": "赤崁樓",
-     "views": 3577,
+     "views": 3624,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E8%B5%A4%E5%B4%81%E6%A8%93",
      "rank": 6
     },
     {
      "name": "蘭嶼",
      "q": "蘭嶼",
-     "views": 2430,
+     "views": 2463,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E8%98%AD%E5%B6%BC",
      "rank": 7
     },
     {
      "name": "合歡山",
      "q": "合歡山",
-     "views": 2006,
+     "views": 1989,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E5%90%88%E6%AD%A1%E5%B1%B1",
      "rank": 8
     },
@@ -1556,7 +1556,7 @@
     {
      "name": "九份",
      "q": "九份",
-     "views": 1830,
+     "views": 1831,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E4%B9%9D%E4%BB%BD",
      "rank": 10
     }
@@ -1571,70 +1571,70 @@
     {
      "name": "聖母峰",
      "q": "聖母峰",
-     "views": 163560,
+     "views": 162178,
      "wiki": "https://en.wikipedia.org/wiki/Mount_Everest",
      "rank": 1
     },
     {
      "name": "馬爾地夫",
      "q": "馬爾地夫",
-     "views": 120305,
+     "views": 120355,
      "wiki": "https://en.wikipedia.org/wiki/Maldives",
      "rank": 2
     },
     {
      "name": "自由女神像（紐約）",
      "q": "自由女神像（紐約）",
-     "views": 115601,
+     "views": 114951,
      "wiki": "https://en.wikipedia.org/wiki/Statue_of_Liberty",
      "rank": 3
     },
     {
      "name": "艾菲爾鐵塔（巴黎）",
      "q": "艾菲爾鐵塔（巴黎）",
-     "views": 102729,
+     "views": 101891,
      "wiki": "https://en.wikipedia.org/wiki/Eiffel_Tower",
      "rank": 4
     },
     {
      "name": "泰姬瑪哈陵（印度）",
      "q": "泰姬瑪哈陵（印度）",
-     "views": 99605,
+     "views": 99512,
      "wiki": "https://en.wikipedia.org/wiki/Taj_Mahal",
      "rank": 5
     },
     {
      "name": "聖家堂（巴塞隆納）",
      "q": "聖家堂（巴塞隆納）",
-     "views": 99500,
+     "views": 98818,
      "wiki": "https://en.wikipedia.org/wiki/Sagrada_Fam%C3%ADlia",
      "rank": 6
     },
     {
      "name": "萬里長城（中國）",
      "q": "萬里長城（中國）",
-     "views": 96122,
+     "views": 95488,
      "wiki": "https://en.wikipedia.org/wiki/Great_Wall_of_China",
      "rank": 7
     },
     {
      "name": "馬丘比丘（秘魯）",
      "q": "馬丘比丘（秘魯）",
-     "views": 81304,
+     "views": 81274,
      "wiki": "https://en.wikipedia.org/wiki/Machu_Picchu",
      "rank": 8
     },
     {
      "name": "羅馬競技場（義大利）",
      "q": "羅馬競技場（義大利）",
-     "views": 73993,
+     "views": 73665,
      "wiki": "https://en.wikipedia.org/wiki/Colosseum",
      "rank": 9
     },
     {
      "name": "威尼斯（義大利）",
      "q": "威尼斯（義大利）",
-     "views": 71377,
+     "views": 71777,
      "wiki": "https://en.wikipedia.org/wiki/Venice",
      "rank": 10
     }
@@ -1649,70 +1649,70 @@
     {
      "name": "小琉球",
      "q": "小琉球",
-     "views": 2869,
+     "views": 2865,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E7%90%89%E7%90%83%E9%84%89",
      "rank": 1
     },
     {
      "name": "阿朗壹古道",
      "q": "阿朗壹古道",
-     "views": 1292,
+     "views": 1275,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E9%98%BF%E6%9C%97%E5%A3%B9%E5%8F%A4%E9%81%93",
      "rank": 2
     },
     {
-     "name": "杉林溪",
-     "q": "杉林溪",
-     "views": 1107,
-     "wiki": "https://zh.wikipedia.org/zh-tw/%E6%9D%89%E6%9E%97%E6%BA%AA%E6%A3%AE%E6%9E%97%E7%94%9F%E6%85%8B%E6%B8%A1%E5%81%87%E5%9C%92%E5%8D%80",
+     "name": "東引",
+     "q": "東引",
+     "views": 1150,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E6%9D%B1%E5%BC%95%E9%84%89",
      "rank": 3
     },
     {
-     "name": "東引",
-     "q": "東引",
-     "views": 1101,
-     "wiki": "https://zh.wikipedia.org/zh-tw/%E6%9D%B1%E5%BC%95%E9%84%89",
+     "name": "杉林溪",
+     "q": "杉林溪",
+     "views": 1118,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E6%9D%89%E6%9E%97%E6%BA%AA%E6%A3%AE%E6%9E%97%E7%94%9F%E6%85%8B%E6%B8%A1%E5%81%87%E5%9C%92%E5%8D%80",
      "rank": 4
     },
     {
      "name": "武陵農場",
      "q": "武陵農場",
-     "views": 964,
+     "views": 984,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E6%AD%A6%E9%99%B5%E8%BE%B2%E5%A0%B4",
      "rank": 5
     },
     {
      "name": "司馬庫斯",
      "q": "司馬庫斯",
-     "views": 891,
+     "views": 900,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E5%8F%B8%E9%A6%AC%E5%BA%AB%E6%96%AF",
      "rank": 6
     },
     {
-     "name": "奧萬大",
-     "q": "奧萬大",
-     "views": 606,
-     "wiki": "https://zh.wikipedia.org/zh-tw/%E5%A5%A7%E8%90%AC%E5%A4%A7%E5%9C%8B%E5%AE%B6%E6%A3%AE%E6%9E%97%E9%81%8A%E6%A8%82%E5%8D%80",
+     "name": "北竿",
+     "q": "北竿",
+     "views": 605,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E5%8C%97%E7%AB%BF%E9%84%89",
      "rank": 7
     },
     {
-     "name": "北竿",
-     "q": "北竿",
-     "views": 588,
-     "wiki": "https://zh.wikipedia.org/zh-tw/%E5%8C%97%E7%AB%BF%E9%84%89",
+     "name": "奧萬大",
+     "q": "奧萬大",
+     "views": 602,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E5%A5%A7%E8%90%AC%E5%A4%A7%E5%9C%8B%E5%AE%B6%E6%A3%AE%E6%9E%97%E9%81%8A%E6%A8%82%E5%8D%80",
      "rank": 8
     },
     {
      "name": "望安",
      "q": "望安",
-     "views": 577,
+     "views": 582,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E6%9C%9B%E5%AE%89%E9%84%89",
      "rank": 9
     },
     {
      "name": "秀姑巒溪",
      "q": "秀姑巒溪",
-     "views": 449,
+     "views": 455,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E7%A7%80%E5%A7%91%E5%B7%92%E6%BA%AA",
      "rank": 10
     }
@@ -1727,70 +1727,70 @@
     {
      "name": "法羅群島",
      "q": "法羅群島",
-     "views": 92430,
+     "views": 92389,
      "wiki": "https://en.wikipedia.org/wiki/Faroe_Islands",
      "rank": 1
     },
     {
      "name": "索科特拉島（葉門）",
      "q": "索科特拉島（葉門）",
-     "views": 36177,
+     "views": 35844,
      "wiki": "https://en.wikipedia.org/wiki/Socotra",
      "rank": 2
     },
     {
      "name": "哈修塔特（奧地利）",
      "q": "哈修塔特（奧地利）",
-     "views": 13022,
+     "views": 13034,
      "wiki": "https://en.wikipedia.org/wiki/Hallstatt",
      "rank": 3
     },
     {
      "name": "馬泰拉（義大利）",
      "q": "馬泰拉（義大利）",
-     "views": 11749,
+     "views": 11716,
      "wiki": "https://en.wikipedia.org/wiki/Matera",
      "rank": 4
     },
     {
      "name": "琅勃拉邦（寮國）",
      "q": "琅勃拉邦（寮國）",
-     "views": 9110,
+     "views": 9089,
      "wiki": "https://en.wikipedia.org/wiki/Luang_Prabang",
      "rank": 5
     },
     {
-     "name": "羅弗敦群島（挪威）",
-     "q": "羅弗敦群島（挪威）",
-     "views": 8523,
-     "wiki": "https://en.wikipedia.org/wiki/Lofoten",
+     "name": "科托爾（蒙特內哥羅）",
+     "q": "科托爾（蒙特內哥羅）",
+     "views": 8552,
+     "wiki": "https://en.wikipedia.org/wiki/Kotor",
      "rank": 6
     },
     {
-     "name": "科托爾（蒙特內哥羅）",
-     "q": "科托爾（蒙特內哥羅）",
-     "views": 8508,
-     "wiki": "https://en.wikipedia.org/wiki/Kotor",
+     "name": "羅弗敦群島（挪威）",
+     "q": "羅弗敦群島（挪威）",
+     "views": 8549,
+     "wiki": "https://en.wikipedia.org/wiki/Lofoten",
      "rank": 7
     },
     {
      "name": "舍夫沙萬藍色山城（摩洛哥）",
      "q": "舍夫沙萬藍色山城（摩洛哥）",
-     "views": 8207,
+     "views": 8195,
      "wiki": "https://en.wikipedia.org/wiki/Chefchaouen",
      "rank": 8
     },
     {
      "name": "瓦地倫沙漠（約旦）",
      "q": "瓦地倫沙漠（約旦）",
-     "views": 8105,
+     "views": 8092,
      "wiki": "https://en.wikipedia.org/wiki/Wadi_Rum",
      "rank": 9
     },
     {
      "name": "千湖國家公園（巴西）",
      "q": "千湖國家公園（巴西）",
-     "views": 8065,
+     "views": 8062,
      "wiki": "https://en.wikipedia.org/wiki/Len%C3%A7%C3%B3is_Maranhenses_National_Park",
      "rank": 10
     }
@@ -1805,70 +1805,70 @@
     {
      "name": "登富士山",
      "q": "登富士山",
-     "views": 8011,
+     "views": 8067,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E5%AF%8C%E5%A3%AB%E5%B1%B1",
      "rank": 1
     },
     {
      "name": "登玉山",
      "q": "登玉山",
-     "views": 4725,
+     "views": 5014,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E7%8E%89%E5%B1%B1",
      "rank": 2
     },
     {
      "name": "跑一場馬拉松",
      "q": "馬拉松 報名",
-     "views": 3245,
+     "views": 3248,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E9%A9%AC%E6%8B%89%E6%9D%BE",
      "rank": 3
     },
     {
      "name": "看一次極光",
      "q": "極光 旅遊",
-     "views": 2535,
+     "views": 2566,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E6%9E%81%E5%85%89",
      "rank": 4
     },
     {
      "name": "走聖雅各朝聖之路",
      "q": "聖雅各朝聖之路",
-     "views": 1827,
+     "views": 1797,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E8%81%96%E9%9B%85%E5%90%84%E4%B9%8B%E8%B7%AF",
      "rank": 5
     },
     {
      "name": "親眼看日全食",
      "q": "日全食",
-     "views": 1032,
+     "views": 1024,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E6%97%A5%E9%A3%9F",
      "rank": 6
     },
     {
      "name": "看一場流星雨",
      "q": "流星雨",
-     "views": 784,
+     "views": 803,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E6%B5%81%E6%98%9F%E9%9B%A8",
      "rank": 7
     },
     {
      "name": "搭郵輪旅行",
      "q": "郵輪 旅行",
-     "views": 685,
+     "views": 676,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E9%83%B5%E8%BC%AA",
      "rank": 8
     },
     {
      "name": "搭熱氣球",
      "q": "熱氣球 體驗",
-     "views": 571,
+     "views": 574,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E7%83%AD%E6%B0%94%E7%90%83",
      "rank": 9
     },
     {
      "name": "攀岩",
      "q": "攀岩 體驗",
-     "views": 423,
+     "views": 419,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E6%94%80%E5%B2%A9",
      "rank": 10
     }
@@ -1883,70 +1883,70 @@
     {
      "name": "Toyota Corolla Altis",
      "q": "Toyota Corolla Altis",
-     "views": 2340,
+     "views": 2370,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E4%B8%B0%E7%94%B0%E5%8D%A1%E7%BD%97%E6%8B%89",
      "rank": 1
     },
     {
      "name": "Toyota Camry",
      "q": "Toyota Camry",
-     "views": 1734,
+     "views": 1692,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E4%B8%B0%E7%94%B0%E5%87%AF%E7%BE%8E%E7%91%9E",
      "rank": 2
     },
     {
      "name": "Honda Civic",
      "q": "Honda Civic",
-     "views": 1531,
+     "views": 1563,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E6%9C%AC%E7%94%B0%E6%80%9D%E5%9F%9F",
      "rank": 3
     },
     {
      "name": "Toyota RAV4",
      "q": "Toyota RAV4",
-     "views": 1487,
+     "views": 1498,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E8%B1%90%E7%94%B0RAV4",
      "rank": 4
     },
     {
      "name": "Honda CR-V",
      "q": "Honda CR-V",
-     "views": 1391,
+     "views": 1438,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E6%9C%AC%E7%94%B0CR-V",
      "rank": 5
     },
     {
      "name": "小米 SU7",
      "q": "小米 SU7",
-     "views": 1322,
+     "views": 1338,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E5%B0%8F%E7%B1%B3SU7",
      "rank": 6
     },
     {
      "name": "Toyota Corolla Cross",
      "q": "Toyota Corolla Cross",
-     "views": 1042,
+     "views": 1046,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E8%B1%90%E7%94%B0Corolla_Cross",
      "rank": 7
     },
     {
      "name": "Toyota Sienta",
      "q": "Toyota Sienta",
-     "views": 801,
+     "views": 800,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E8%B1%90%E7%94%B0Sienta",
      "rank": 8
     },
     {
      "name": "Tesla Model Y",
      "q": "Tesla Model Y",
-     "views": 758,
+     "views": 773,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E7%89%B9%E6%96%AF%E6%8B%89Model_Y",
      "rank": 9
     },
     {
      "name": "Toyota Yaris Cross",
      "q": "Toyota Yaris Cross",
-     "views": 739,
+     "views": 733,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E4%B8%B0%E7%94%B0Yaris_Cross",
      "rank": 10
     }
@@ -1961,70 +1961,70 @@
     {
      "name": "Toyota Land Cruiser",
      "q": "Toyota Land Cruiser",
-     "views": 54186,
+     "views": 54216,
      "wiki": "https://en.wikipedia.org/wiki/Toyota_Land_Cruiser",
      "rank": 1
     },
     {
      "name": "Toyota Hilux",
      "q": "Toyota Hilux",
-     "views": 51577,
+     "views": 51645,
      "wiki": "https://en.wikipedia.org/wiki/Toyota_Hilux",
      "rank": 2
     },
     {
      "name": "Tesla Cybertruck",
      "q": "Tesla Cybertruck",
-     "views": 50344,
+     "views": 45779,
      "wiki": "https://en.wikipedia.org/wiki/Tesla_Cybertruck",
      "rank": 3
     },
     {
      "name": "Toyota RAV4",
      "q": "Toyota RAV4",
-     "views": 42409,
+     "views": 42232,
      "wiki": "https://en.wikipedia.org/wiki/Toyota_RAV4",
      "rank": 4
     },
     {
-     "name": "Honda CR-V",
-     "q": "Honda CR-V",
-     "views": 35736,
-     "wiki": "https://en.wikipedia.org/wiki/Honda_CR-V",
+     "name": "Porsche 911",
+     "q": "Porsche 911",
+     "views": 35637,
+     "wiki": "https://en.wikipedia.org/wiki/Porsche_911",
      "rank": 5
     },
     {
-     "name": "Porsche 911",
-     "q": "Porsche 911",
-     "views": 35724,
-     "wiki": "https://en.wikipedia.org/wiki/Porsche_911",
+     "name": "Honda CR-V",
+     "q": "Honda CR-V",
+     "views": 35510,
+     "wiki": "https://en.wikipedia.org/wiki/Honda_CR-V",
      "rank": 6
     },
     {
      "name": "Ford F-150",
      "q": "Ford F-150",
-     "views": 35149,
+     "views": 35348,
      "wiki": "https://en.wikipedia.org/wiki/Ford_F-Series",
      "rank": 7
     },
     {
      "name": "Toyota Camry",
      "q": "Toyota Camry",
-     "views": 31419,
+     "views": 31359,
      "wiki": "https://en.wikipedia.org/wiki/Toyota_Camry",
      "rank": 8
     },
     {
      "name": "Tesla Model Y",
      "q": "Tesla Model Y",
-     "views": 26574,
+     "views": 26206,
      "wiki": "https://en.wikipedia.org/wiki/Tesla_Model_Y",
      "rank": 9
     },
     {
      "name": "BMW X3",
      "q": "BMW X3",
-     "views": 20526,
+     "views": 20505,
      "wiki": "https://en.wikipedia.org/wiki/BMW_X3",
      "rank": 10
     }
@@ -2039,63 +2039,63 @@
     {
      "name": "蝦皮購物",
      "q": "蝦皮購物",
-     "views": 3613,
+     "views": 3652,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E8%9D%A6%E7%9A%AE%E8%B3%BC%E7%89%A9",
      "rank": 1
     },
     {
      "name": "酷澎 Coupang",
      "q": "酷澎",
-     "views": 2002,
+     "views": 1985,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E9%85%B7%E6%BE%8E",
      "rank": 2
     },
     {
      "name": "樂天市場",
      "q": "樂天市場",
-     "views": 1424,
+     "views": 1421,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E6%A8%82%E5%A4%A9_%281997%E5%B9%B4%E6%88%90%E7%AB%8B%29",
      "rank": 3
     },
     {
      "name": "博客來",
      "q": "博客來",
-     "views": 1278,
+     "views": 1280,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E5%8D%9A%E5%AE%A2%E4%BE%86",
      "rank": 4
     },
     {
      "name": "Yahoo奇摩購物中心",
      "q": "Yahoo奇摩購物中心",
-     "views": 1167,
+     "views": 1154,
      "wiki": "https://zh.wikipedia.org/zh-tw/Yahoo%E5%A5%87%E6%91%A9",
      "rank": 5
     },
     {
      "name": "PChome 24h購物",
      "q": "PChome 24h",
-     "views": 783,
+     "views": 775,
      "wiki": "https://zh.wikipedia.org/zh-tw/PChome_Online%E7%B6%B2%E8%B7%AF%E5%AE%B6%E5%BA%AD",
      "rank": 6
     },
     {
      "name": "露天拍賣",
      "q": "露天拍賣",
-     "views": 443,
+     "views": 449,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E9%9C%B2%E5%A4%A9%E5%B8%82%E9%9B%86",
      "rank": 7
     },
     {
      "name": "東森購物",
      "q": "東森購物",
-     "views": 335,
+     "views": 338,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E6%9D%B1%E6%A3%AE%E8%B3%BC%E7%89%A9",
      "rank": 8
     },
     {
      "name": "Pinkoi",
      "q": "Pinkoi",
-     "views": 152,
+     "views": 151,
      "wiki": "https://zh.wikipedia.org/zh-tw/Pinkoi",
      "rank": 9
     }
@@ -2110,70 +2110,70 @@
     {
      "name": "Amazon",
      "q": "Amazon",
-     "views": 173122,
+     "views": 173104,
      "wiki": "https://en.wikipedia.org/wiki/Amazon_%28company%29",
      "rank": 1
     },
     {
      "name": "Walmart",
      "q": "Walmart",
-     "views": 95735,
+     "views": 96010,
      "wiki": "https://en.wikipedia.org/wiki/Walmart",
      "rank": 2
     },
     {
      "name": "eBay",
      "q": "eBay",
-     "views": 50083,
+     "views": 49997,
      "wiki": "https://en.wikipedia.org/wiki/EBay",
      "rank": 3
     },
     {
      "name": "Temu",
      "q": "Temu",
-     "views": 32192,
+     "views": 32149,
      "wiki": "https://en.wikipedia.org/wiki/Temu",
      "rank": 4
     },
     {
      "name": "Shein",
      "q": "Shein",
-     "views": 22373,
+     "views": 22071,
      "wiki": "https://en.wikipedia.org/wiki/Shein",
      "rank": 5
     },
     {
      "name": "Etsy",
      "q": "Etsy",
-     "views": 17614,
+     "views": 17644,
      "wiki": "https://en.wikipedia.org/wiki/Etsy",
      "rank": 6
     },
     {
      "name": "樂天 Rakuten",
      "q": "Rakuten",
-     "views": 16755,
+     "views": 16571,
      "wiki": "https://en.wikipedia.org/wiki/Rakuten",
      "rank": 7
     },
     {
      "name": "AliExpress",
      "q": "AliExpress",
-     "views": 14870,
+     "views": 14755,
      "wiki": "https://en.wikipedia.org/wiki/AliExpress",
      "rank": 8
     },
     {
      "name": "Shopee",
      "q": "Shopee",
-     "views": 11342,
+     "views": 11312,
      "wiki": "https://en.wikipedia.org/wiki/Shopee",
      "rank": 9
     },
     {
      "name": "淘寶 Taobao",
      "q": "Taobao",
-     "views": 9245,
+     "views": 9165,
      "wiki": "https://en.wikipedia.org/wiki/Taobao",
      "rank": 10
     }
@@ -2188,14 +2188,14 @@
     {
      "name": "Tinder",
      "q": "Tinder",
-     "views": 659,
+     "views": 666,
      "wiki": "https://zh.wikipedia.org/zh-tw/Tinder",
      "rank": 1
     },
     {
      "name": "探探",
      "q": "探探",
-     "views": 343,
+     "views": 363,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E6%8E%A2%E6%8E%A2",
      "rank": 2
     },
@@ -2209,21 +2209,21 @@
     {
      "name": "Grindr",
      "q": "Grindr",
-     "views": 266,
+     "views": 280,
      "wiki": "https://zh.wikipedia.org/zh-tw/Grindr",
      "rank": 4
     },
     {
      "name": "Badoo",
      "q": "Badoo",
-     "views": 191,
+     "views": 195,
      "wiki": "https://zh.wikipedia.org/zh-tw/Badoo",
      "rank": 5
     },
     {
      "name": "OkCupid",
      "q": "OkCupid",
-     "views": 67,
+     "views": 70,
      "wiki": "https://zh.wikipedia.org/zh-tw/OkCupid",
      "rank": 6
     }
@@ -2238,70 +2238,70 @@
     {
      "name": "Hinge",
      "q": "Hinge",
-     "views": 15520,
+     "views": 15497,
      "wiki": "https://en.wikipedia.org/wiki/Hinge_%28app%29",
      "rank": 1
     },
     {
      "name": "Tinder",
      "q": "Tinder",
-     "views": 15449,
+     "views": 15401,
      "wiki": "https://en.wikipedia.org/wiki/Tinder_%28app%29",
      "rank": 2
     },
     {
-     "name": "Bumble",
-     "q": "Bumble",
-     "views": 11587,
-     "wiki": "https://en.wikipedia.org/wiki/Bumble",
+     "name": "Grindr",
+     "q": "Grindr",
+     "views": 11495,
+     "wiki": "https://en.wikipedia.org/wiki/Grindr",
      "rank": 3
     },
     {
-     "name": "Grindr",
-     "q": "Grindr",
-     "views": 11473,
-     "wiki": "https://en.wikipedia.org/wiki/Grindr",
+     "name": "Bumble",
+     "q": "Bumble",
+     "views": 11469,
+     "wiki": "https://en.wikipedia.org/wiki/Bumble",
      "rank": 4
     },
     {
      "name": "Feeld",
      "q": "Feeld",
-     "views": 7735,
+     "views": 7700,
      "wiki": "https://en.wikipedia.org/wiki/Feeld",
      "rank": 5
     },
     {
      "name": "Badoo",
      "q": "Badoo",
-     "views": 4865,
+     "views": 4880,
      "wiki": "https://en.wikipedia.org/wiki/Badoo",
      "rank": 6
     },
     {
      "name": "Match.com",
      "q": "Match.com",
-     "views": 4463,
+     "views": 4233,
      "wiki": "https://en.wikipedia.org/wiki/Match.com",
      "rank": 7
     },
     {
      "name": "Coffee Meets Bagel",
      "q": "Coffee Meets Bagel",
-     "views": 3478,
+     "views": 3533,
      "wiki": "https://en.wikipedia.org/wiki/Coffee_Meets_Bagel",
      "rank": 8
     },
     {
      "name": "OkCupid",
      "q": "OkCupid",
-     "views": 3343,
+     "views": 3366,
      "wiki": "https://en.wikipedia.org/wiki/OkCupid",
      "rank": 9
     },
     {
      "name": "Happn",
      "q": "Happn",
-     "views": 1092,
+     "views": 1061,
      "wiki": "https://en.wikipedia.org/wiki/Happn",
      "rank": 10
     }
@@ -2316,28 +2316,28 @@
     {
      "name": "上を向いて歩こう（坂本九）",
      "q": "上を向いて歩こう",
-     "views": 11258,
+     "views": 11250,
      "wiki": "https://en.wikipedia.org/wiki/Sukiyaki_%28song%29",
      "rank": 1
     },
     {
      "name": "時の流れに身をまかせ（鄧麗君）",
      "q": "時の流れに身をまかせ",
-     "views": 518,
+     "views": 520,
      "wiki": "https://en.wikipedia.org/wiki/Toki_no_Nagare_ni_Mi_o_Makase",
      "rank": 2
     },
     {
      "name": "川流不息（美空雲雀）",
      "q": "川の流れのように 美空ひばり",
-     "views": 356,
+     "views": 361,
      "wiki": "https://en.wikipedia.org/wiki/Kawa_no_Nagare_no_Y%C5%8D_ni",
      "rank": 3
     },
     {
      "name": "津輕海峽冬景色（石川小百合）",
      "q": "津輕海峽冬景色",
-     "views": 329,
+     "views": 336,
      "wiki": "https://en.wikipedia.org/wiki/Tsugaru_Kaiky%C5%8D_Fuyugeshiki",
      "rank": 4
     },
@@ -2359,70 +2359,70 @@
     {
      "name": "看一次極光",
      "q": "Northern lights tour",
-     "views": 51481,
+     "views": 53821,
      "wiki": "https://en.wikipedia.org/wiki/Aurora",
      "rank": 1
     },
     {
      "name": "跑一場馬拉松",
      "q": "Marathon",
-     "views": 32699,
+     "views": 32255,
      "wiki": "https://en.wikipedia.org/wiki/Marathon",
      "rank": 2
     },
     {
      "name": "遊輪旅行",
      "q": "Cruise",
-     "views": 16955,
+     "views": 16780,
      "wiki": "https://en.wikipedia.org/wiki/Cruise_ship",
      "rank": 3
     },
     {
      "name": "看日全食",
      "q": "Total solar eclipse",
-     "views": 15339,
+     "views": 15700,
      "wiki": "https://en.wikipedia.org/wiki/Solar_eclipse",
      "rank": 4
     },
     {
      "name": "搭熱氣球",
      "q": "Hot air balloon ride",
-     "views": 13406,
+     "views": 13288,
      "wiki": "https://en.wikipedia.org/wiki/Hot_air_balloon",
      "rank": 5
     },
     {
      "name": "水肺潛水",
      "q": "Scuba diving",
-     "views": 10244,
+     "views": 10245,
      "wiki": "https://en.wikipedia.org/wiki/Scuba_diving",
      "rank": 6
     },
     {
      "name": "學會衝浪",
      "q": "Surfing",
-     "views": 9847,
+     "views": 9849,
      "wiki": "https://en.wikipedia.org/wiki/Surfing",
      "rank": 7
     },
     {
      "name": "滑雪",
      "q": "Skiing",
-     "views": 6484,
+     "views": 6560,
      "wiki": "https://en.wikipedia.org/wiki/Skiing",
      "rank": 8
     },
     {
      "name": "非洲獵遊",
      "q": "African safari",
-     "views": 5297,
+     "views": 5241,
      "wiki": "https://en.wikipedia.org/wiki/Safari",
      "rank": 9
     },
     {
      "name": "高空彈跳",
      "q": "Bungee jumping",
-     "views": 4809,
+     "views": 4814,
      "wiki": "https://en.wikipedia.org/wiki/Bungee_jumping",
      "rank": 10
     }
@@ -2437,70 +2437,70 @@
     {
      "name": "台積電 2330",
      "q": "台積電 2330",
-     "views": 23212,
+     "views": 23073,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E5%8F%B0%E7%A9%8D%E9%9B%BB",
      "rank": 1
     },
     {
      "name": "聯發科 2454",
      "q": "聯發科 2454",
-     "views": 5650,
+     "views": 5610,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E8%81%AF%E7%99%BC%E7%A7%91%E6%8A%80",
      "rank": 2
     },
     {
      "name": "華碩 2357",
      "q": "華碩 2357",
-     "views": 4981,
+     "views": 5051,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E8%8F%AF%E7%A2%A9",
      "rank": 3
     },
     {
      "name": "聯電 2303",
      "q": "聯電 2303",
-     "views": 4299,
+     "views": 4242,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E8%81%AF%E8%8F%AF%E9%9B%BB%E5%AD%90",
      "rank": 4
     },
     {
      "name": "日月光投控 3711",
      "q": "日月光投控 3711",
-     "views": 2927,
+     "views": 2967,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E6%97%A5%E6%9C%88%E5%85%89%E5%8D%8A%E5%B0%8E%E9%AB%94",
      "rank": 5
     },
     {
      "name": "台達電 2308",
      "q": "台達電 2308",
-     "views": 2888,
+     "views": 2892,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E5%8F%B0%E9%81%94%E9%9B%BB%E5%AD%90",
      "rank": 6
     },
     {
      "name": "中華電 2412",
      "q": "中華電 2412",
-     "views": 2746,
+     "views": 2757,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E4%B8%AD%E8%8F%AF%E9%9B%BB%E4%BF%A1",
      "rank": 7
     },
     {
      "name": "長榮 2603",
      "q": "長榮 2603",
-     "views": 1707,
+     "views": 1712,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E9%95%B7%E6%A6%AE%E6%B5%B7%E9%81%8B",
      "rank": 8
     },
     {
      "name": "鴻海 2317",
      "q": "鴻海 2317",
-     "views": 1664,
+     "views": 1680,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E9%B4%BB%E6%B5%B7%E7%B2%BE%E5%AF%86",
      "rank": 9
     },
     {
      "name": "廣達 2382",
      "q": "廣達 2382",
-     "views": 1633,
+     "views": 1626,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E5%BB%A3%E9%81%94%E9%9B%BB%E8%85%A6",
      "rank": 10
     }
@@ -2515,70 +2515,70 @@
     {
      "name": "輝達 NVIDIA",
      "q": "NVIDIA stock",
-     "views": 1798879,
+     "views": 1668670,
      "wiki": "https://en.wikipedia.org/wiki/Nvidia",
      "rank": 1
     },
     {
      "name": "波克夏 Berkshire Hathaway",
      "q": "Berkshire Hathaway stock",
-     "views": 387442,
+     "views": 391400,
      "wiki": "https://en.wikipedia.org/wiki/Berkshire_Hathaway",
      "rank": 2
     },
     {
      "name": "亞馬遜 Amazon",
      "q": "Amazon stock",
-     "views": 173122,
+     "views": 173104,
      "wiki": "https://en.wikipedia.org/wiki/Amazon_%28company%29",
      "rank": 3
     },
     {
      "name": "超微 AMD",
      "q": "AMD stock",
-     "views": 167437,
+     "views": 157009,
      "wiki": "https://en.wikipedia.org/wiki/AMD",
      "rank": 4
     },
     {
      "name": "微軟 Microsoft",
      "q": "Microsoft stock",
-     "views": 150646,
+     "views": 148756,
      "wiki": "https://en.wikipedia.org/wiki/Microsoft",
      "rank": 5
     },
     {
      "name": "蘋果 Apple",
      "q": "Apple stock",
-     "views": 146247,
+     "views": 145607,
      "wiki": "https://en.wikipedia.org/wiki/Apple_Inc.",
      "rank": 6
     },
     {
      "name": "Alphabet（Google）",
      "q": "Alphabet stock",
-     "views": 90102,
+     "views": 89450,
      "wiki": "https://en.wikipedia.org/wiki/Alphabet_Inc.",
      "rank": 7
     },
     {
      "name": "Meta",
      "q": "Meta stock",
-     "views": 85658,
+     "views": 84870,
      "wiki": "https://en.wikipedia.org/wiki/Meta_Platforms",
      "rank": 8
     },
     {
      "name": "特斯拉 Tesla",
      "q": "Tesla stock",
-     "views": 83830,
+     "views": 82808,
      "wiki": "https://en.wikipedia.org/wiki/Tesla%2C_Inc.",
      "rank": 9
     },
     {
      "name": "豐田汽車 Toyota",
      "q": "Toyota stock",
-     "views": 63431,
+     "views": 63392,
      "wiki": "https://en.wikipedia.org/wiki/Toyota",
      "rank": 10
     }
@@ -2593,71 +2593,71 @@
     {
      "name": "2019冠狀病毒病",
      "q": "",
-     "views": 4982,
+     "views": 5076,
      "wiki": "https://zh.wikipedia.org/zh-tw/2019%E5%86%A0%E7%8A%B6%E7%97%85%E6%AF%92%E7%97%85",
      "rank": 1
     },
     {
      "name": "糖尿病",
      "q": "",
-     "views": 4040,
+     "views": 4072,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E7%B3%96%E5%B0%BF%E7%97%85",
      "rank": 2
     },
     {
      "name": "流行性感冒",
      "q": "",
-     "views": 2281,
+     "views": 2305,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E6%B5%81%E8%A1%8C%E6%80%A7%E6%84%9F%E5%86%92",
      "rank": 3
     },
     {
-     "name": "失智症",
+     "name": "痛風",
      "q": "",
-     "views": 1996,
-     "wiki": "https://zh.wikipedia.org/zh-tw/%E5%A4%B1%E6%99%BA%E7%97%87",
+     "views": 1971,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E7%97%9B%E9%A3%8E",
      "rank": 4
     },
     {
-     "name": "痛風",
+     "name": "失智症",
      "q": "",
-     "views": 1988,
-     "wiki": "https://zh.wikipedia.org/zh-tw/%E7%97%9B%E9%A3%8E",
+     "views": 1955,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E5%A4%B1%E6%99%BA%E7%97%87",
      "rank": 5
     },
     {
      "name": "焦慮症",
      "q": "",
-     "views": 1920,
+     "views": 1941,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E7%84%A6%E8%99%91%E7%97%87",
      "rank": 6
     },
     {
      "name": "諾羅病毒",
      "q": "",
-     "views": 1382,
+     "views": 1398,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E8%AF%BA%E5%A6%82%E7%97%85%E6%AF%92",
      "rank": 7
     },
     {
-     "name": "異位性皮膚炎",
-     "q": "",
-     "views": 1324,
-     "wiki": "https://zh.wikipedia.org/zh-tw/%E7%95%B0%E4%BD%8D%E6%80%A7%E7%9A%AE%E8%86%9A%E7%82%8E",
-     "rank": 8
-    },
-    {
      "name": "登革熱",
      "q": "",
-     "views": 1321,
+     "views": 1327,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E9%AA%A8%E7%97%9B%E7%83%AD%E7%97%87",
-     "rank": 9
+     "rank": 8
     },
     {
      "name": "偏頭痛",
      "q": "",
-     "views": 1319,
+     "views": 1313,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E5%81%8F%E9%A0%AD%E7%97%9B",
+     "rank": 9
+    },
+    {
+     "name": "異位性皮膚炎",
+     "q": "",
+     "views": 1306,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E7%95%B0%E4%BD%8D%E6%80%A7%E7%9A%AE%E8%86%9A%E7%82%8E",
      "rank": 10
     }
    ]
@@ -2671,70 +2671,70 @@
     {
      "name": "麻疹 Measles",
      "q": "",
-     "views": 92191,
+     "views": 92148,
      "wiki": "https://en.wikipedia.org/wiki/Measles",
      "rank": 1
     },
     {
      "name": "新冠肺炎 COVID-19",
      "q": "",
-     "views": 76246,
+     "views": 76660,
      "wiki": "https://en.wikipedia.org/wiki/COVID-19",
      "rank": 2
     },
     {
      "name": "憂鬱症 Depression",
      "q": "",
-     "views": 38483,
+     "views": 38362,
      "wiki": "https://en.wikipedia.org/wiki/Major_depressive_disorder",
      "rank": 3
     },
     {
      "name": "痛風 Gout",
      "q": "",
-     "views": 37613,
+     "views": 37469,
      "wiki": "https://en.wikipedia.org/wiki/Gout",
      "rank": 4
     },
     {
      "name": "帶狀疱疹 Shingles",
      "q": "",
-     "views": 31445,
+     "views": 31428,
      "wiki": "https://en.wikipedia.org/wiki/Shingles",
      "rank": 5
     },
     {
      "name": "登革熱 Dengue",
      "q": "",
-     "views": 31079,
+     "views": 30682,
      "wiki": "https://en.wikipedia.org/wiki/Dengue_fever",
      "rank": 6
     },
     {
      "name": "流感 Influenza",
      "q": "",
-     "views": 28287,
+     "views": 28554,
      "wiki": "https://en.wikipedia.org/wiki/Influenza",
      "rank": 7
     },
     {
      "name": "失智症 Dementia",
      "q": "",
-     "views": 26717,
+     "views": 26646,
      "wiki": "https://en.wikipedia.org/wiki/Dementia",
      "rank": 8
     },
     {
      "name": "高血壓 Hypertension",
      "q": "",
-     "views": 26284,
+     "views": 26331,
      "wiki": "https://en.wikipedia.org/wiki/Hypertension",
      "rank": 9
     },
     {
      "name": "諾羅病毒 Norovirus",
      "q": "",
-     "views": 25507,
+     "views": 25745,
      "wiki": "https://en.wikipedia.org/wiki/Norovirus",
      "rank": 10
     }
@@ -2749,70 +2749,70 @@
     {
      "name": "維生素C",
      "q": "",
-     "views": 4195,
+     "views": 4095,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E7%BB%B4%E7%94%9F%E7%B4%A0C",
      "rank": 1
     },
     {
      "name": "奇亞籽",
      "q": "",
-     "views": 3204,
+     "views": 3174,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E5%A5%87%E4%BA%9E%E7%B1%BD",
      "rank": 2
     },
     {
      "name": "酪梨",
      "q": "",
-     "views": 2915,
+     "views": 2927,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E9%B3%84%E6%A2%A8",
      "rank": 3
     },
     {
      "name": "人參",
      "q": "",
-     "views": 2819,
+     "views": 2873,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E4%BA%BA%E8%94%98",
      "rank": 4
     },
     {
      "name": "薑黃",
      "q": "",
-     "views": 2365,
+     "views": 2339,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E8%96%91%E9%BB%83",
      "rank": 5
     },
     {
      "name": "維生素D",
      "q": "",
-     "views": 2294,
+     "views": 2332,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E7%BB%B4%E7%94%9F%E7%B4%A0D",
      "rank": 6
     },
     {
      "name": "枸杞",
      "q": "",
-     "views": 2226,
+     "views": 2244,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E6%9E%B8%E6%9D%9E",
      "rank": 7
     },
     {
      "name": "納豆",
      "q": "",
-     "views": 1906,
+     "views": 1926,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E7%B4%8D%E8%B1%86",
      "rank": 8
     },
     {
      "name": "燕麥",
      "q": "",
-     "views": 1899,
+     "views": 1876,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E7%87%95%E9%BA%A6",
      "rank": 9
     },
     {
      "name": "黑木耳",
      "q": "",
-     "views": 1826,
+     "views": 1817,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E9%BB%91%E6%9C%A8%E8%80%B3",
      "rank": 10
     }
@@ -2827,70 +2827,70 @@
     {
      "name": "抹茶 Matcha",
      "q": "",
-     "views": 44325,
+     "views": 44214,
      "wiki": "https://en.wikipedia.org/wiki/Matcha",
      "rank": 1
     },
     {
      "name": "酪梨 Avocado",
      "q": "",
-     "views": 39358,
+     "views": 39000,
      "wiki": "https://en.wikipedia.org/wiki/Avocado",
      "rank": 2
     },
     {
      "name": "克菲爾 Kefir",
      "q": "",
-     "views": 33516,
+     "views": 33265,
      "wiki": "https://en.wikipedia.org/wiki/Kefir",
      "rank": 3
     },
     {
      "name": "康普茶 Kombucha",
      "q": "",
-     "views": 32197,
+     "views": 31767,
      "wiki": "https://en.wikipedia.org/wiki/Kombucha",
      "rank": 4
     },
     {
      "name": "薑黃 Turmeric",
      "q": "",
-     "views": 25809,
+     "views": 25588,
      "wiki": "https://en.wikipedia.org/wiki/Turmeric",
      "rank": 5
     },
     {
      "name": "燕麥 Oat",
      "q": "",
-     "views": 25546,
+     "views": 25418,
      "wiki": "https://en.wikipedia.org/wiki/Oat",
      "rank": 6
     },
     {
      "name": "肌酸 Creatine",
      "q": "",
-     "views": 25087,
+     "views": 24487,
      "wiki": "https://en.wikipedia.org/wiki/Creatine",
      "rank": 7
     },
     {
      "name": "奇亞籽 Chia seed",
      "q": "",
-     "views": 21065,
+     "views": 20806,
      "wiki": "https://en.wikipedia.org/wiki/Chia_seed",
      "rank": 8
     },
     {
      "name": "藍莓 Blueberry",
      "q": "",
-     "views": 20161,
+     "views": 19907,
      "wiki": "https://en.wikipedia.org/wiki/Blueberry",
      "rank": 9
     },
     {
      "name": "維生素C Vitamin C",
      "q": "",
-     "views": 18250,
+     "views": 17979,
      "wiki": "https://en.wikipedia.org/wiki/Vitamin_C",
      "rank": 10
     }
@@ -2905,70 +2905,70 @@
     {
      "name": "匹克球",
      "q": "",
-     "views": 10267,
+     "views": 10225,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E5%8C%B9%E5%85%8B%E7%90%83",
      "rank": 1
     },
     {
      "name": "馬拉松",
      "q": "",
-     "views": 3245,
+     "views": 3248,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E9%A9%AC%E6%8B%89%E6%9D%BE",
      "rank": 2
     },
     {
      "name": "羽毛球",
      "q": "",
-     "views": 1961,
+     "views": 1973,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E7%BE%BD%E6%AF%9B%E7%90%83",
      "rank": 3
     },
     {
      "name": "瑜伽",
      "q": "",
-     "views": 1871,
+     "views": 1875,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E7%91%9C%E4%BC%BD",
      "rank": 4
     },
     {
      "name": "太極拳",
      "q": "",
-     "views": 1559,
+     "views": 1562,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E5%A4%AA%E6%9E%81%E6%8B%B3",
      "rank": 5
     },
     {
      "name": "八段錦",
      "q": "",
-     "views": 1495,
+     "views": 1489,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E5%85%AB%E6%AE%B5%E9%94%A6",
      "rank": 6
     },
     {
      "name": "皮拉提斯",
      "q": "",
-     "views": 1457,
+     "views": 1468,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E5%BD%BC%E6%8B%89%E6%8F%90%E6%96%AF",
      "rank": 7
     },
     {
      "name": "游泳",
      "q": "",
-     "views": 802,
+     "views": 817,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E6%B8%B8%E6%B3%B3",
      "rank": 8
     },
     {
      "name": "拳擊",
      "q": "",
-     "views": 751,
+     "views": 755,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E6%8B%B3%E5%87%BB",
      "rank": 9
     },
     {
      "name": "深蹲",
      "q": "",
-     "views": 700,
+     "views": 696,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E6%B7%B1%E8%B9%B2",
      "rank": 10
     }
@@ -2983,70 +2983,70 @@
     {
      "name": "匹克球 Pickleball",
      "q": "",
-     "views": 55784,
+     "views": 55097,
      "wiki": "https://en.wikipedia.org/wiki/Pickleball",
      "rank": 1
     },
     {
      "name": "皮拉提斯 Pilates",
      "q": "",
-     "views": 34815,
+     "views": 34798,
      "wiki": "https://en.wikipedia.org/wiki/Pilates",
      "rank": 2
     },
     {
      "name": "馬拉松 Marathon",
      "q": "",
-     "views": 32699,
+     "views": 32255,
      "wiki": "https://en.wikipedia.org/wiki/Marathon",
      "rank": 3
     },
     {
      "name": "瑜伽 Yoga",
      "q": "",
-     "views": 30323,
+     "views": 30335,
      "wiki": "https://en.wikipedia.org/wiki/Yoga",
      "rank": 4
     },
     {
      "name": "徒手健身 Calisthenics",
      "q": "",
-     "views": 26167,
+     "views": 26014,
      "wiki": "https://en.wikipedia.org/wiki/Calisthenics",
      "rank": 5
     },
     {
      "name": "太極拳 Tai chi",
      "q": "",
-     "views": 19111,
+     "views": 19084,
      "wiki": "https://en.wikipedia.org/wiki/Tai_chi",
      "rank": 6
     },
     {
      "name": "游泳 Swimming",
      "q": "",
-     "views": 14255,
+     "views": 14345,
      "wiki": "https://en.wikipedia.org/wiki/Swimming",
      "rank": 7
     },
     {
      "name": "健行 Hiking",
      "q": "",
-     "views": 11335,
+     "views": 11633,
      "wiki": "https://en.wikipedia.org/wiki/Hiking",
      "rank": 8
     },
     {
      "name": "CrossFit",
      "q": "",
-     "views": 8548,
+     "views": 8398,
      "wiki": "https://en.wikipedia.org/wiki/CrossFit",
      "rank": 9
     },
     {
      "name": "深蹲 Squat",
      "q": "",
-     "views": 7125,
+     "views": 7102,
      "wiki": "https://en.wikipedia.org/wiki/Squat_%28exercise%29",
      "rank": 10
     }
@@ -3061,63 +3061,63 @@
     {
      "name": "地中海飲食",
      "q": "",
-     "views": 1398,
+     "views": 1413,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E5%9C%B0%E4%B8%AD%E6%B5%B7%E9%A3%B2%E9%A3%9F",
      "rank": 1
     },
     {
      "name": "生酮飲食",
      "q": "",
-     "views": 1225,
+     "views": 1218,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E7%94%9F%E9%85%AE%E9%A3%B2%E9%A3%9F",
      "rank": 2
     },
     {
      "name": "素食主義",
      "q": "",
-     "views": 1025,
+     "views": 1072,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E7%B4%A0%E9%A3%9F%E4%B8%BB%E7%BE%A9",
      "rank": 3
     },
     {
      "name": "純素主義",
      "q": "",
-     "views": 327,
+     "views": 325,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E7%BA%AF%E7%B4%A0%E4%B8%BB%E4%B9%89",
      "rank": 4
     },
     {
      "name": "間歇性斷食",
      "q": "",
-     "views": 315,
+     "views": 308,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E9%96%93%E6%AD%87%E6%80%A7%E6%96%B7%E9%A3%9F",
      "rank": 5
     },
     {
      "name": "得舒飲食",
      "q": "",
-     "views": 176,
+     "views": 185,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E5%BE%97%E8%88%92%E9%A3%B2%E9%A3%9F",
      "rank": 6
     },
     {
      "name": "低碳水化合物飲食",
      "q": "",
-     "views": 132,
+     "views": 134,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E4%BD%8E%E7%A2%B3%E6%B0%B4%E5%8C%96%E5%90%88%E7%89%A9%E9%A3%B2%E9%A3%9F",
      "rank": 7
     },
     {
      "name": "彈性素食主義",
      "q": "",
-     "views": 80,
+     "views": 83,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E5%8D%8A%E7%B4%A0%E9%A3%9F%E4%B8%BB%E7%BE%A9",
      "rank": 8
     },
     {
      "name": "植物性飲食",
      "q": "",
-     "views": 75,
+     "views": 73,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E6%A4%8D%E7%89%A9%E6%80%A7%E9%A3%B2%E9%A3%9F",
      "rank": 9
     }
@@ -3132,71 +3132,71 @@
     {
      "name": "純素 Veganism",
      "q": "",
-     "views": 17192,
+     "views": 17189,
      "wiki": "https://en.wikipedia.org/wiki/Veganism",
      "rank": 1
     },
     {
      "name": "素食 Vegetarianism",
      "q": "",
-     "views": 11437,
+     "views": 11443,
      "wiki": "https://en.wikipedia.org/wiki/Vegetarianism",
      "rank": 2
     },
     {
      "name": "地中海飲食 Mediterranean diet",
      "q": "",
-     "views": 9856,
+     "views": 9812,
      "wiki": "https://en.wikipedia.org/wiki/Mediterranean_diet",
      "rank": 3
     },
     {
      "name": "原始人飲食 Paleo diet",
      "q": "",
-     "views": 8835,
+     "views": 9128,
      "wiki": "https://en.wikipedia.org/wiki/Paleolithic_diet",
      "rank": 4
     },
     {
      "name": "生酮飲食 Keto",
      "q": "",
-     "views": 6077,
+     "views": 6082,
      "wiki": "https://en.wikipedia.org/wiki/Ketogenic_diet",
      "rank": 5
     },
     {
      "name": "無麩質飲食 Gluten-free diet",
      "q": "",
-     "views": 4827,
+     "views": 4841,
      "wiki": "https://en.wikipedia.org/wiki/Gluten-free_diet",
      "rank": 6
     },
     {
      "name": "間歇性斷食 Intermittent fasting",
      "q": "",
-     "views": 4416,
+     "views": 4393,
      "wiki": "https://en.wikipedia.org/wiki/Intermittent_fasting",
      "rank": 7
     },
     {
      "name": "肉食飲食 Carnivore diet",
      "q": "",
-     "views": 4085,
+     "views": 4013,
      "wiki": "https://en.wikipedia.org/wiki/Carnivore_diet",
      "rank": 8
     },
     {
-     "name": "植物性飲食 Plant-based diet",
+     "name": "生食 Raw foodism",
      "q": "",
-     "views": 3842,
-     "wiki": "https://en.wikipedia.org/wiki/Plant-based_diet",
+     "views": 3774,
+     "wiki": "https://en.wikipedia.org/wiki/Raw_foodism",
      "rank": 9
     },
     {
-     "name": "生食 Raw foodism",
+     "name": "植物性飲食 Plant-based diet",
      "q": "",
-     "views": 3811,
-     "wiki": "https://en.wikipedia.org/wiki/Raw_foodism",
+     "views": 3748,
+     "wiki": "https://en.wikipedia.org/wiki/Plant-based_diet",
      "rank": 10
     }
    ]
@@ -3210,56 +3210,56 @@
     {
      "name": "褪黑激素",
      "q": "",
-     "views": 2581,
+     "views": 2596,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E8%A4%AA%E9%BB%91%E7%B4%A0",
      "rank": 1
     },
     {
      "name": "睡眠呼吸中止症",
      "q": "",
-     "views": 1213,
+     "views": 1239,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E7%9D%A1%E7%9C%A0%E5%91%BC%E5%90%B8%E6%9A%82%E5%81%9C",
      "rank": 2
     },
     {
      "name": "冥想",
      "q": "",
-     "views": 863,
+     "views": 862,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E5%86%A5%E6%83%B3",
      "rank": 3
     },
     {
      "name": "溫泉",
      "q": "",
-     "views": 805,
+     "views": 807,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E6%BA%AB%E6%B3%89",
      "rank": 4
     },
     {
      "name": "正念",
      "q": "",
-     "views": 778,
+     "views": 800,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E6%AD%A3%E5%BF%B5",
      "rank": 5
     },
     {
      "name": "數位排毒",
      "q": "",
-     "views": 690,
+     "views": 652,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E6%95%B8%E4%BD%8D%E6%8E%92%E6%AF%92",
      "rank": 6
     },
     {
      "name": "按摩",
      "q": "",
-     "views": 623,
+     "views": 640,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E6%8C%89%E6%91%A9",
      "rank": 7
     },
     {
      "name": "白噪音",
      "q": "",
-     "views": 440,
+     "views": 449,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E7%99%BD%E9%9B%9C%E8%A8%8A",
      "rank": 8
     },
@@ -3273,7 +3273,7 @@
     {
      "name": "芳香療法",
      "q": "",
-     "views": 239,
+     "views": 240,
      "wiki": "https://zh.wikipedia.org/zh-tw/%E8%8A%B3%E9%A6%99%E7%99%82%E6%B3%95",
      "rank": 10
     }
@@ -3288,63 +3288,63 @@
     {
      "name": "睡眠呼吸中止 Sleep apnea",
      "q": "",
-     "views": 22458,
+     "views": 22650,
      "wiki": "https://en.wikipedia.org/wiki/Sleep_apnea",
      "rank": 1
     },
     {
      "name": "冥想 Meditation",
      "q": "",
-     "views": 19441,
+     "views": 19450,
      "wiki": "https://en.wikipedia.org/wiki/Meditation",
      "rank": 2
     },
     {
      "name": "褪黑激素 Melatonin",
      "q": "",
-     "views": 13131,
+     "views": 13202,
      "wiki": "https://en.wikipedia.org/wiki/Melatonin",
      "rank": 3
     },
     {
      "name": "三溫暖 Sauna",
      "q": "",
-     "views": 11708,
+     "views": 11697,
      "wiki": "https://en.wikipedia.org/wiki/Sauna",
      "rank": 4
     },
     {
-     "name": "日本溫泉 Onsen",
+     "name": "正念 Mindfulness",
      "q": "",
-     "views": 10477,
-     "wiki": "https://en.wikipedia.org/wiki/Onsen",
+     "views": 10593,
+     "wiki": "https://en.wikipedia.org/wiki/Mindfulness",
      "rank": 5
     },
     {
-     "name": "正念 Mindfulness",
+     "name": "日本溫泉 Onsen",
      "q": "",
-     "views": 10078,
-     "wiki": "https://en.wikipedia.org/wiki/Mindfulness",
+     "views": 10394,
+     "wiki": "https://en.wikipedia.org/wiki/Onsen",
      "rank": 6
     },
     {
      "name": "白噪音 White noise",
      "q": "",
-     "views": 9380,
+     "views": 9340,
      "wiki": "https://en.wikipedia.org/wiki/White_noise",
      "rank": 7
     },
     {
      "name": "芳香療法 Aromatherapy",
      "q": "",
-     "views": 9005,
+     "views": 8990,
      "wiki": "https://en.wikipedia.org/wiki/Aromatherapy",
      "rank": 8
     },
     {
      "name": "按摩 Massage",
      "q": "",
-     "views": 6507,
+     "views": 6555,
      "wiki": "https://en.wikipedia.org/wiki/Massage",
      "rank": 9
     },

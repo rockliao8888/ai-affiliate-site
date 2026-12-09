@@ -42,14 +42,6 @@
   },
   {
    "rank": 6,
-   "name": "七里香",
-   "artist": "周杰倫",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/29/c1/2d/29c12de6-54b4-f549-9d9f-07d8a04221ea/JAY.jpg/100x111bb.jpg",
-   "url": "https://music.apple.com/tw/album/%E4%B8%83%E9%87%8C%E9%A6%99/536114662?i=536115195",
-   "genre": "華語流行樂"
-  },
-  {
-   "rank": 7,
    "name": "Good Goodbye",
    "artist": "HWASA",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7c/bd/f4/7cbdf4a9-50e6-ec52-7e54-644c80e6b86d/cover_KM0023526_1.jpg/200x200bb.jpg",
@@ -57,7 +49,7 @@
    "genre": "韓國流行樂"
   },
   {
-   "rank": 8,
+   "rank": 7,
    "name": "You’re Under Arrest",
    "artist": "ILLIT",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b9/40/bf/b940bf84-9f10-15e6-423f-3cdca2bbdd21/823375411949_Cover.jpg/200x200bb.jpg",
@@ -65,20 +57,28 @@
    "genre": "韓國流行樂"
   },
   {
-   "rank": 9,
-   "name": "不該 (with 張惠妹)",
-   "artist": "周杰倫",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/58/28/f4/5828f491-62ab-61b6-25b4-23838e4f1dcf/dj.sxbqzong.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/%E4%B8%8D%E8%A9%B2-with-%E5%BC%B5%E6%83%A0%E5%A6%B9/1118757859?i=1118757873",
-   "genre": "華語流行樂"
-  },
-  {
-   "rank": 10,
+   "rank": 8,
    "name": "Love is Blind",
    "artist": "CODE KUNST & Jung Kook",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5b/7d/f8/5b7df8d8-091e-748c-f992-5994f9650738/FrontCoverImage_1.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/tw/album/love-is-blind/6841269747?i=6841269754",
    "genre": "韓國流行樂"
+  },
+  {
+   "rank": 9,
+   "name": "七里香",
+   "artist": "周杰倫",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/29/c1/2d/29c12de6-54b4-f549-9d9f-07d8a04221ea/JAY.jpg/100x111bb.jpg",
+   "url": "https://music.apple.com/tw/album/%E4%B8%83%E9%87%8C%E9%A6%99/536114662?i=536115195",
+   "genre": "華語流行樂"
+  },
+  {
+   "rank": 10,
+   "name": "不該 (with 張惠妹)",
+   "artist": "周杰倫",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/58/28/f4/5828f491-62ab-61b6-25b4-23838e4f1dcf/dj.sxbqzong.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/%E4%B8%8D%E8%A9%B2-with-%E5%BC%B5%E6%83%A0%E5%A6%B9/1118757859?i=1118757873",
+   "genre": "華語流行樂"
   },
   {
    "rank": 11,
@@ -186,19 +186,19 @@
   },
   {
    "rank": 24,
+   "name": "Golden",
+   "artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI & KPop Demon Hunters Cast",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e1/15/42/e1154273-8ecd-5702-e6e6-597f28001681/25UMGIM82363.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/golden/1820264137?i=1820264150",
+   "genre": "韓國流行樂"
+  },
+  {
+   "rank": 25,
    "name": "告白氣球",
    "artist": "周杰倫",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/58/28/f4/5828f491-62ab-61b6-25b4-23838e4f1dcf/dj.sxbqzong.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/tw/album/%E5%91%8A%E7%99%BD%E6%B0%A3%E7%90%83/1118757859?i=1118757877",
    "genre": "華語流行樂"
-  },
-  {
-   "rank": 25,
-   "name": "It's Me",
-   "artist": "ILLIT",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/db/56/04/db5604ab-c7f4-b982-8c76-98ee766ac294/823375069195_Cover.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/its-me/1887194024?i=1887194026",
-   "genre": "韓國流行樂"
   }
  ],
  "en": [
@@ -206,8 +206,8 @@
    "rank": 1,
    "name": "All I Want for Christmas Is You",
    "artist": "Mariah Carey",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/all-i-want-for-christmas-is-you/585972750?i=585972803",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/20/72/ad/2072ad2a-ca61-b326-374e-fd290159a984/886447389782.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/all-i-want-for-christmas-is-you/1439640317?i=1439640318",
    "genre": "Music"
   },
   {
@@ -294,8 +294,8 @@
    "rank": 12,
    "name": "Party With The Boys",
    "artist": "Don Toliver",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8f/a4/0c/8fa40cc9-4fcd-2b1c-5d9a-718917370a71/075679549983.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/party-with-the-boys/6834158209?i=6834158434",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/party-with-the-boys/6842594048?i=6842594067",
    "genre": "Hip-Hop/Rap"
   },
   {
@@ -324,19 +324,19 @@
   },
   {
    "rank": 16,
-   "name": "SURREAL (feat. SAILORR)",
-   "artist": "Don Toliver",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/surreal-feat-sailorr/6842594048?i=6842594072",
-   "genre": "Hip-Hop/Rap"
-  },
-  {
-   "rank": 17,
    "name": "Rockin' Around the Christmas Tree (Single)",
    "artist": "Brenda Lee",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d4/ea/6b/d4ea6b89-f9ac-f476-270d-66931315bc4c/06UMGIM02727.rgb.jpg/100x99bb.jpg",
    "url": "https://music.apple.com/us/album/rockin-around-the-christmas-tree-single/1444032014?i=1444032015",
    "genre": "Holiday"
+  },
+  {
+   "rank": 17,
+   "name": "SURREAL (feat. SAILORR)",
+   "artist": "Don Toliver",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/surreal-feat-sailorr/6842594048?i=6842594072",
+   "genre": "Hip-Hop/Rap"
   },
   {
    "rank": 18,
@@ -356,19 +356,19 @@
   },
   {
    "rank": 20,
-   "name": "War Hero",
-   "artist": "Don Toliver",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/war-hero/6842594048?i=6842594075",
-   "genre": "Hip-Hop/Rap"
-  },
-  {
-   "rank": 21,
    "name": "Last Christmas (Single Version)",
    "artist": "Wham!",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/us/album/last-christmas-single-version/202117886?i=202117984",
    "genre": "Holiday"
+  },
+  {
+   "rank": 21,
+   "name": "War Hero",
+   "artist": "Don Toliver",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/war-hero/6842594048?i=6842594075",
+   "genre": "Hip-Hop/Rap"
   },
   {
    "rank": 22,
@@ -396,11 +396,11 @@
   },
   {
    "rank": 25,
-   "name": "Like It's Christmas",
-   "artist": "Jonas Brothers",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/27/9d/df/279ddfe1-74db-1929-b48e-8faade18e3a1/19UMGIM98457.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/like-its-christmas/1485796557?i=1485796558",
-   "genre": "Holiday"
+   "name": "Janice STFU",
+   "artist": "Drake",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/35/b9/06/35b90629-a873-14f8-4789-ffc324960038/26UMGIM63614.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/janice-stfu/6769568449?i=6769568596",
+   "genre": "Hip-Hop/Rap"
   }
  ]
 }

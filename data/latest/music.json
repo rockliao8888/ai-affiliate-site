@@ -42,6 +42,14 @@
   },
   {
    "rank": 6,
+   "name": "七里香",
+   "artist": "周杰倫",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/29/c1/2d/29c12de6-54b4-f549-9d9f-07d8a04221ea/JAY.jpg/100x111bb.jpg",
+   "url": "https://music.apple.com/tw/album/%E4%B8%83%E9%87%8C%E9%A6%99/536114662?i=536115195",
+   "genre": "華語流行樂"
+  },
+  {
+   "rank": 7,
    "name": "Good Goodbye",
    "artist": "HWASA",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7c/bd/f4/7cbdf4a9-50e6-ec52-7e54-644c80e6b86d/cover_KM0023526_1.jpg/200x200bb.jpg",
@@ -49,20 +57,12 @@
    "genre": "韓國流行樂"
   },
   {
-   "rank": 7,
+   "rank": 8,
    "name": "You’re Under Arrest",
    "artist": "ILLIT",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b9/40/bf/b940bf84-9f10-15e6-423f-3cdca2bbdd21/823375411949_Cover.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/tw/album/youre-under-arrest/6818511623?i=6818511627",
    "genre": "韓國流行樂"
-  },
-  {
-   "rank": 8,
-   "name": "七里香",
-   "artist": "周杰倫",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/29/c1/2d/29c12de6-54b4-f549-9d9f-07d8a04221ea/JAY.jpg/100x111bb.jpg",
-   "url": "https://music.apple.com/tw/album/%E4%B8%83%E9%87%8C%E9%A6%99/536114662?i=536115195",
-   "genre": "華語流行樂"
   },
   {
    "rank": 9,
@@ -186,19 +186,19 @@
   },
   {
    "rank": 24,
-   "name": "It's Me",
-   "artist": "ILLIT",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/db/56/04/db5604ab-c7f4-b982-8c76-98ee766ac294/823375069195_Cover.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/its-me/1887194024?i=1887194026",
-   "genre": "韓國流行樂"
-  },
-  {
-   "rank": 25,
    "name": "告白氣球",
    "artist": "周杰倫",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/58/28/f4/5828f491-62ab-61b6-25b4-23838e4f1dcf/dj.sxbqzong.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/tw/album/%E5%91%8A%E7%99%BD%E6%B0%A3%E7%90%83/1118757859?i=1118757877",
    "genre": "華語流行樂"
+  },
+  {
+   "rank": 25,
+   "name": "It's Me",
+   "artist": "ILLIT",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/db/56/04/db5604ab-c7f4-b982-8c76-98ee766ac294/823375069195_Cover.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/its-me/1887194024?i=1887194026",
+   "genre": "韓國流行樂"
   }
  ],
  "en": [
@@ -268,18 +268,18 @@
   },
   {
    "rank": 9,
-   "name": "Crème Brûlée (feat. YoungBoy Never Broke Again)",
-   "artist": "Don Toliver",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/cr%C3%A8me-br%C3%BBl%C3%A9e-feat-youngboy-never-broke-again/6842594048?i=6842594065",
-   "genre": "Hip-Hop/Rap"
-  },
-  {
-   "rank": 10,
    "name": "DONCHELLA",
    "artist": "Don Toliver",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/us/album/donchella/6842594048?i=6842594063",
+   "genre": "Hip-Hop/Rap"
+  },
+  {
+   "rank": 10,
+   "name": "Crème Brûlée (feat. YoungBoy Never Broke Again)",
+   "artist": "Don Toliver",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/cr%C3%A8me-br%C3%BBl%C3%A9e-feat-youngboy-never-broke-again/6842594048?i=6842594065",
    "genre": "Hip-Hop/Rap"
   },
   {
@@ -372,14 +372,6 @@
   },
   {
    "rank": 22,
-   "name": "It's the Most Wonderful Time of the Year",
-   "artist": "Andy Williams",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d9/84/16/d98416a4-d960-4602-8f2c-4f03165d434d/mzi.hohpjzfa.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/its-the-most-wonderful-time-of-the-year/171434474?i=171434594",
-   "genre": "Music"
-  },
-  {
-   "rank": 23,
    "name": "Last Thing You Need",
    "artist": "Morgan Wallen",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/200x200bb.jpg",
@@ -387,19 +379,27 @@
    "genre": "Country"
   },
   {
-   "rank": 24,
-   "name": "Like It's Christmas",
-   "artist": "Jonas Brothers",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/27/9d/df/279ddfe1-74db-1929-b48e-8faade18e3a1/19UMGIM98457.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/like-its-christmas/1485796557?i=1485796558",
-   "genre": "Holiday"
+   "rank": 23,
+   "name": "It's the Most Wonderful Time of the Year",
+   "artist": "Andy Williams",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d9/84/16/d98416a4-d960-4602-8f2c-4f03165d434d/mzi.hohpjzfa.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/its-the-most-wonderful-time-of-the-year/171434474?i=171434594",
+   "genre": "Music"
   },
   {
-   "rank": 25,
+   "rank": 24,
    "name": "Santa Tell Me",
    "artist": "Ariana Grande",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/60/c8/2b/60c82b22-cd58-cdcd-5b51-6fad7a8b7055/14UMGIM55455.rgb.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/us/album/santa-tell-me/1444319981?i=1444319982",
+   "genre": "Holiday"
+  },
+  {
+   "rank": 25,
+   "name": "Like It's Christmas",
+   "artist": "Jonas Brothers",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/27/9d/df/279ddfe1-74db-1929-b48e-8faade18e3a1/19UMGIM98457.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/like-its-christmas/1485796557?i=1485796558",
    "genre": "Holiday"
   }
  ]

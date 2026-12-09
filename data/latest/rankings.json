@@ -2583,6 +2583,779 @@
      "rank": 10
     }
    ]
+  },
+  {
+   "key": "health_topic_tw",
+   "title": "國內熱門健康話題排行",
+   "icon": "🩺",
+   "project": "zh",
+   "items": [
+    {
+     "name": "2019冠狀病毒病",
+     "q": "",
+     "views": 4982,
+     "wiki": "https://zh.wikipedia.org/zh-tw/2019%E5%86%A0%E7%8A%B6%E7%97%85%E6%AF%92%E7%97%85",
+     "rank": 1
+    },
+    {
+     "name": "糖尿病",
+     "q": "",
+     "views": 4040,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E7%B3%96%E5%B0%BF%E7%97%85",
+     "rank": 2
+    },
+    {
+     "name": "流行性感冒",
+     "q": "",
+     "views": 2281,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E6%B5%81%E8%A1%8C%E6%80%A7%E6%84%9F%E5%86%92",
+     "rank": 3
+    },
+    {
+     "name": "失智症",
+     "q": "",
+     "views": 1996,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E5%A4%B1%E6%99%BA%E7%97%87",
+     "rank": 4
+    },
+    {
+     "name": "痛風",
+     "q": "",
+     "views": 1988,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E7%97%9B%E9%A3%8E",
+     "rank": 5
+    },
+    {
+     "name": "焦慮症",
+     "q": "",
+     "views": 1920,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E7%84%A6%E8%99%91%E7%97%87",
+     "rank": 6
+    },
+    {
+     "name": "諾羅病毒",
+     "q": "",
+     "views": 1382,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E8%AF%BA%E5%A6%82%E7%97%85%E6%AF%92",
+     "rank": 7
+    },
+    {
+     "name": "異位性皮膚炎",
+     "q": "",
+     "views": 1324,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E7%95%B0%E4%BD%8D%E6%80%A7%E7%9A%AE%E8%86%9A%E7%82%8E",
+     "rank": 8
+    },
+    {
+     "name": "登革熱",
+     "q": "",
+     "views": 1321,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E9%AA%A8%E7%97%9B%E7%83%AD%E7%97%87",
+     "rank": 9
+    },
+    {
+     "name": "偏頭痛",
+     "q": "",
+     "views": 1319,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E5%81%8F%E9%A0%AD%E7%97%9B",
+     "rank": 10
+    }
+   ]
+  },
+  {
+   "key": "health_topic_world",
+   "title": "國外熱門健康話題排行",
+   "icon": "🌡️",
+   "project": "en",
+   "items": [
+    {
+     "name": "麻疹 Measles",
+     "q": "",
+     "views": 92191,
+     "wiki": "https://en.wikipedia.org/wiki/Measles",
+     "rank": 1
+    },
+    {
+     "name": "新冠肺炎 COVID-19",
+     "q": "",
+     "views": 76246,
+     "wiki": "https://en.wikipedia.org/wiki/COVID-19",
+     "rank": 2
+    },
+    {
+     "name": "憂鬱症 Depression",
+     "q": "",
+     "views": 38483,
+     "wiki": "https://en.wikipedia.org/wiki/Major_depressive_disorder",
+     "rank": 3
+    },
+    {
+     "name": "痛風 Gout",
+     "q": "",
+     "views": 37613,
+     "wiki": "https://en.wikipedia.org/wiki/Gout",
+     "rank": 4
+    },
+    {
+     "name": "帶狀疱疹 Shingles",
+     "q": "",
+     "views": 31445,
+     "wiki": "https://en.wikipedia.org/wiki/Shingles",
+     "rank": 5
+    },
+    {
+     "name": "登革熱 Dengue",
+     "q": "",
+     "views": 31079,
+     "wiki": "https://en.wikipedia.org/wiki/Dengue_fever",
+     "rank": 6
+    },
+    {
+     "name": "流感 Influenza",
+     "q": "",
+     "views": 28287,
+     "wiki": "https://en.wikipedia.org/wiki/Influenza",
+     "rank": 7
+    },
+    {
+     "name": "失智症 Dementia",
+     "q": "",
+     "views": 26717,
+     "wiki": "https://en.wikipedia.org/wiki/Dementia",
+     "rank": 8
+    },
+    {
+     "name": "高血壓 Hypertension",
+     "q": "",
+     "views": 26284,
+     "wiki": "https://en.wikipedia.org/wiki/Hypertension",
+     "rank": 9
+    },
+    {
+     "name": "諾羅病毒 Norovirus",
+     "q": "",
+     "views": 25507,
+     "wiki": "https://en.wikipedia.org/wiki/Norovirus",
+     "rank": 10
+    }
+   ]
+  },
+  {
+   "key": "health_food_tw",
+   "title": "國內養生食材・保健食品人氣排行",
+   "icon": "🥗",
+   "project": "zh",
+   "items": [
+    {
+     "name": "維生素C",
+     "q": "",
+     "views": 4195,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E7%BB%B4%E7%94%9F%E7%B4%A0C",
+     "rank": 1
+    },
+    {
+     "name": "奇亞籽",
+     "q": "",
+     "views": 3204,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E5%A5%87%E4%BA%9E%E7%B1%BD",
+     "rank": 2
+    },
+    {
+     "name": "酪梨",
+     "q": "",
+     "views": 2915,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E9%B3%84%E6%A2%A8",
+     "rank": 3
+    },
+    {
+     "name": "人參",
+     "q": "",
+     "views": 2819,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E4%BA%BA%E8%94%98",
+     "rank": 4
+    },
+    {
+     "name": "薑黃",
+     "q": "",
+     "views": 2365,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E8%96%91%E9%BB%83",
+     "rank": 5
+    },
+    {
+     "name": "維生素D",
+     "q": "",
+     "views": 2294,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E7%BB%B4%E7%94%9F%E7%B4%A0D",
+     "rank": 6
+    },
+    {
+     "name": "枸杞",
+     "q": "",
+     "views": 2226,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E6%9E%B8%E6%9D%9E",
+     "rank": 7
+    },
+    {
+     "name": "納豆",
+     "q": "",
+     "views": 1906,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E7%B4%8D%E8%B1%86",
+     "rank": 8
+    },
+    {
+     "name": "燕麥",
+     "q": "",
+     "views": 1899,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E7%87%95%E9%BA%A6",
+     "rank": 9
+    },
+    {
+     "name": "黑木耳",
+     "q": "",
+     "views": 1826,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E9%BB%91%E6%9C%A8%E8%80%B3",
+     "rank": 10
+    }
+   ]
+  },
+  {
+   "key": "health_food_world",
+   "title": "國外養生食材・保健食品人氣排行",
+   "icon": "🫐",
+   "project": "en",
+   "items": [
+    {
+     "name": "抹茶 Matcha",
+     "q": "",
+     "views": 44325,
+     "wiki": "https://en.wikipedia.org/wiki/Matcha",
+     "rank": 1
+    },
+    {
+     "name": "酪梨 Avocado",
+     "q": "",
+     "views": 39358,
+     "wiki": "https://en.wikipedia.org/wiki/Avocado",
+     "rank": 2
+    },
+    {
+     "name": "克菲爾 Kefir",
+     "q": "",
+     "views": 33516,
+     "wiki": "https://en.wikipedia.org/wiki/Kefir",
+     "rank": 3
+    },
+    {
+     "name": "康普茶 Kombucha",
+     "q": "",
+     "views": 32197,
+     "wiki": "https://en.wikipedia.org/wiki/Kombucha",
+     "rank": 4
+    },
+    {
+     "name": "薑黃 Turmeric",
+     "q": "",
+     "views": 25809,
+     "wiki": "https://en.wikipedia.org/wiki/Turmeric",
+     "rank": 5
+    },
+    {
+     "name": "燕麥 Oat",
+     "q": "",
+     "views": 25546,
+     "wiki": "https://en.wikipedia.org/wiki/Oat",
+     "rank": 6
+    },
+    {
+     "name": "肌酸 Creatine",
+     "q": "",
+     "views": 25087,
+     "wiki": "https://en.wikipedia.org/wiki/Creatine",
+     "rank": 7
+    },
+    {
+     "name": "奇亞籽 Chia seed",
+     "q": "",
+     "views": 21065,
+     "wiki": "https://en.wikipedia.org/wiki/Chia_seed",
+     "rank": 8
+    },
+    {
+     "name": "藍莓 Blueberry",
+     "q": "",
+     "views": 20161,
+     "wiki": "https://en.wikipedia.org/wiki/Blueberry",
+     "rank": 9
+    },
+    {
+     "name": "維生素C Vitamin C",
+     "q": "",
+     "views": 18250,
+     "wiki": "https://en.wikipedia.org/wiki/Vitamin_C",
+     "rank": 10
+    }
+   ]
+  },
+  {
+   "key": "health_workout_tw",
+   "title": "國內運動健身方式人氣排行",
+   "icon": "🏃",
+   "project": "zh",
+   "items": [
+    {
+     "name": "匹克球",
+     "q": "",
+     "views": 10267,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E5%8C%B9%E5%85%8B%E7%90%83",
+     "rank": 1
+    },
+    {
+     "name": "馬拉松",
+     "q": "",
+     "views": 3245,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E9%A9%AC%E6%8B%89%E6%9D%BE",
+     "rank": 2
+    },
+    {
+     "name": "羽毛球",
+     "q": "",
+     "views": 1961,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E7%BE%BD%E6%AF%9B%E7%90%83",
+     "rank": 3
+    },
+    {
+     "name": "瑜伽",
+     "q": "",
+     "views": 1871,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E7%91%9C%E4%BC%BD",
+     "rank": 4
+    },
+    {
+     "name": "太極拳",
+     "q": "",
+     "views": 1559,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E5%A4%AA%E6%9E%81%E6%8B%B3",
+     "rank": 5
+    },
+    {
+     "name": "八段錦",
+     "q": "",
+     "views": 1495,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E5%85%AB%E6%AE%B5%E9%94%A6",
+     "rank": 6
+    },
+    {
+     "name": "皮拉提斯",
+     "q": "",
+     "views": 1457,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E5%BD%BC%E6%8B%89%E6%8F%90%E6%96%AF",
+     "rank": 7
+    },
+    {
+     "name": "游泳",
+     "q": "",
+     "views": 802,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E6%B8%B8%E6%B3%B3",
+     "rank": 8
+    },
+    {
+     "name": "拳擊",
+     "q": "",
+     "views": 751,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E6%8B%B3%E5%87%BB",
+     "rank": 9
+    },
+    {
+     "name": "深蹲",
+     "q": "",
+     "views": 700,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E6%B7%B1%E8%B9%B2",
+     "rank": 10
+    }
+   ]
+  },
+  {
+   "key": "health_workout_world",
+   "title": "國外運動健身方式人氣排行",
+   "icon": "🏋️",
+   "project": "en",
+   "items": [
+    {
+     "name": "匹克球 Pickleball",
+     "q": "",
+     "views": 55784,
+     "wiki": "https://en.wikipedia.org/wiki/Pickleball",
+     "rank": 1
+    },
+    {
+     "name": "皮拉提斯 Pilates",
+     "q": "",
+     "views": 34815,
+     "wiki": "https://en.wikipedia.org/wiki/Pilates",
+     "rank": 2
+    },
+    {
+     "name": "馬拉松 Marathon",
+     "q": "",
+     "views": 32699,
+     "wiki": "https://en.wikipedia.org/wiki/Marathon",
+     "rank": 3
+    },
+    {
+     "name": "瑜伽 Yoga",
+     "q": "",
+     "views": 30323,
+     "wiki": "https://en.wikipedia.org/wiki/Yoga",
+     "rank": 4
+    },
+    {
+     "name": "徒手健身 Calisthenics",
+     "q": "",
+     "views": 26167,
+     "wiki": "https://en.wikipedia.org/wiki/Calisthenics",
+     "rank": 5
+    },
+    {
+     "name": "太極拳 Tai chi",
+     "q": "",
+     "views": 19111,
+     "wiki": "https://en.wikipedia.org/wiki/Tai_chi",
+     "rank": 6
+    },
+    {
+     "name": "游泳 Swimming",
+     "q": "",
+     "views": 14255,
+     "wiki": "https://en.wikipedia.org/wiki/Swimming",
+     "rank": 7
+    },
+    {
+     "name": "健行 Hiking",
+     "q": "",
+     "views": 11335,
+     "wiki": "https://en.wikipedia.org/wiki/Hiking",
+     "rank": 8
+    },
+    {
+     "name": "CrossFit",
+     "q": "",
+     "views": 8548,
+     "wiki": "https://en.wikipedia.org/wiki/CrossFit",
+     "rank": 9
+    },
+    {
+     "name": "深蹲 Squat",
+     "q": "",
+     "views": 7125,
+     "wiki": "https://en.wikipedia.org/wiki/Squat_%28exercise%29",
+     "rank": 10
+    }
+   ]
+  },
+  {
+   "key": "health_diet_tw",
+   "title": "國內熱門飲食法排行",
+   "icon": "🍱",
+   "project": "zh",
+   "items": [
+    {
+     "name": "地中海飲食",
+     "q": "",
+     "views": 1398,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E5%9C%B0%E4%B8%AD%E6%B5%B7%E9%A3%B2%E9%A3%9F",
+     "rank": 1
+    },
+    {
+     "name": "生酮飲食",
+     "q": "",
+     "views": 1225,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E7%94%9F%E9%85%AE%E9%A3%B2%E9%A3%9F",
+     "rank": 2
+    },
+    {
+     "name": "素食主義",
+     "q": "",
+     "views": 1025,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E7%B4%A0%E9%A3%9F%E4%B8%BB%E7%BE%A9",
+     "rank": 3
+    },
+    {
+     "name": "純素主義",
+     "q": "",
+     "views": 327,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E7%BA%AF%E7%B4%A0%E4%B8%BB%E4%B9%89",
+     "rank": 4
+    },
+    {
+     "name": "間歇性斷食",
+     "q": "",
+     "views": 315,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E9%96%93%E6%AD%87%E6%80%A7%E6%96%B7%E9%A3%9F",
+     "rank": 5
+    },
+    {
+     "name": "得舒飲食",
+     "q": "",
+     "views": 176,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E5%BE%97%E8%88%92%E9%A3%B2%E9%A3%9F",
+     "rank": 6
+    },
+    {
+     "name": "低碳水化合物飲食",
+     "q": "",
+     "views": 132,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E4%BD%8E%E7%A2%B3%E6%B0%B4%E5%8C%96%E5%90%88%E7%89%A9%E9%A3%B2%E9%A3%9F",
+     "rank": 7
+    },
+    {
+     "name": "彈性素食主義",
+     "q": "",
+     "views": 80,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E5%8D%8A%E7%B4%A0%E9%A3%9F%E4%B8%BB%E7%BE%A9",
+     "rank": 8
+    },
+    {
+     "name": "植物性飲食",
+     "q": "",
+     "views": 75,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E6%A4%8D%E7%89%A9%E6%80%A7%E9%A3%B2%E9%A3%9F",
+     "rank": 9
+    }
+   ]
+  },
+  {
+   "key": "health_diet_world",
+   "title": "國外熱門飲食法排行",
+   "icon": "🥑",
+   "project": "en",
+   "items": [
+    {
+     "name": "純素 Veganism",
+     "q": "",
+     "views": 17192,
+     "wiki": "https://en.wikipedia.org/wiki/Veganism",
+     "rank": 1
+    },
+    {
+     "name": "素食 Vegetarianism",
+     "q": "",
+     "views": 11437,
+     "wiki": "https://en.wikipedia.org/wiki/Vegetarianism",
+     "rank": 2
+    },
+    {
+     "name": "地中海飲食 Mediterranean diet",
+     "q": "",
+     "views": 9856,
+     "wiki": "https://en.wikipedia.org/wiki/Mediterranean_diet",
+     "rank": 3
+    },
+    {
+     "name": "原始人飲食 Paleo diet",
+     "q": "",
+     "views": 8835,
+     "wiki": "https://en.wikipedia.org/wiki/Paleolithic_diet",
+     "rank": 4
+    },
+    {
+     "name": "生酮飲食 Keto",
+     "q": "",
+     "views": 6077,
+     "wiki": "https://en.wikipedia.org/wiki/Ketogenic_diet",
+     "rank": 5
+    },
+    {
+     "name": "無麩質飲食 Gluten-free diet",
+     "q": "",
+     "views": 4827,
+     "wiki": "https://en.wikipedia.org/wiki/Gluten-free_diet",
+     "rank": 6
+    },
+    {
+     "name": "間歇性斷食 Intermittent fasting",
+     "q": "",
+     "views": 4416,
+     "wiki": "https://en.wikipedia.org/wiki/Intermittent_fasting",
+     "rank": 7
+    },
+    {
+     "name": "肉食飲食 Carnivore diet",
+     "q": "",
+     "views": 4085,
+     "wiki": "https://en.wikipedia.org/wiki/Carnivore_diet",
+     "rank": 8
+    },
+    {
+     "name": "植物性飲食 Plant-based diet",
+     "q": "",
+     "views": 3842,
+     "wiki": "https://en.wikipedia.org/wiki/Plant-based_diet",
+     "rank": 9
+    },
+    {
+     "name": "生食 Raw foodism",
+     "q": "",
+     "views": 3811,
+     "wiki": "https://en.wikipedia.org/wiki/Raw_foodism",
+     "rank": 10
+    }
+   ]
+  },
+  {
+   "key": "health_relax_tw",
+   "title": "國內睡眠・紓壓方式人氣排行",
+   "icon": "😴",
+   "project": "zh",
+   "items": [
+    {
+     "name": "褪黑激素",
+     "q": "",
+     "views": 2581,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E8%A4%AA%E9%BB%91%E7%B4%A0",
+     "rank": 1
+    },
+    {
+     "name": "睡眠呼吸中止症",
+     "q": "",
+     "views": 1213,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E7%9D%A1%E7%9C%A0%E5%91%BC%E5%90%B8%E6%9A%82%E5%81%9C",
+     "rank": 2
+    },
+    {
+     "name": "冥想",
+     "q": "",
+     "views": 863,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E5%86%A5%E6%83%B3",
+     "rank": 3
+    },
+    {
+     "name": "溫泉",
+     "q": "",
+     "views": 805,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E6%BA%AB%E6%B3%89",
+     "rank": 4
+    },
+    {
+     "name": "正念",
+     "q": "",
+     "views": 778,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E6%AD%A3%E5%BF%B5",
+     "rank": 5
+    },
+    {
+     "name": "數位排毒",
+     "q": "",
+     "views": 690,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E6%95%B8%E4%BD%8D%E6%8E%92%E6%AF%92",
+     "rank": 6
+    },
+    {
+     "name": "按摩",
+     "q": "",
+     "views": 623,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E6%8C%89%E6%91%A9",
+     "rank": 7
+    },
+    {
+     "name": "白噪音",
+     "q": "",
+     "views": 440,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E7%99%BD%E9%9B%9C%E8%A8%8A",
+     "rank": 8
+    },
+    {
+     "name": "腹式呼吸",
+     "q": "",
+     "views": 426,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E8%85%B9%E5%BC%8F%E5%91%BC%E5%90%B8",
+     "rank": 9
+    },
+    {
+     "name": "芳香療法",
+     "q": "",
+     "views": 239,
+     "wiki": "https://zh.wikipedia.org/zh-tw/%E8%8A%B3%E9%A6%99%E7%99%82%E6%B3%95",
+     "rank": 10
+    }
+   ]
+  },
+  {
+   "key": "health_relax_world",
+   "title": "國外睡眠・紓壓方式人氣排行",
+   "icon": "🧘",
+   "project": "en",
+   "items": [
+    {
+     "name": "睡眠呼吸中止 Sleep apnea",
+     "q": "",
+     "views": 22458,
+     "wiki": "https://en.wikipedia.org/wiki/Sleep_apnea",
+     "rank": 1
+    },
+    {
+     "name": "冥想 Meditation",
+     "q": "",
+     "views": 19441,
+     "wiki": "https://en.wikipedia.org/wiki/Meditation",
+     "rank": 2
+    },
+    {
+     "name": "褪黑激素 Melatonin",
+     "q": "",
+     "views": 13131,
+     "wiki": "https://en.wikipedia.org/wiki/Melatonin",
+     "rank": 3
+    },
+    {
+     "name": "三溫暖 Sauna",
+     "q": "",
+     "views": 11708,
+     "wiki": "https://en.wikipedia.org/wiki/Sauna",
+     "rank": 4
+    },
+    {
+     "name": "日本溫泉 Onsen",
+     "q": "",
+     "views": 10477,
+     "wiki": "https://en.wikipedia.org/wiki/Onsen",
+     "rank": 5
+    },
+    {
+     "name": "正念 Mindfulness",
+     "q": "",
+     "views": 10078,
+     "wiki": "https://en.wikipedia.org/wiki/Mindfulness",
+     "rank": 6
+    },
+    {
+     "name": "白噪音 White noise",
+     "q": "",
+     "views": 9380,
+     "wiki": "https://en.wikipedia.org/wiki/White_noise",
+     "rank": 7
+    },
+    {
+     "name": "芳香療法 Aromatherapy",
+     "q": "",
+     "views": 9005,
+     "wiki": "https://en.wikipedia.org/wiki/Aromatherapy",
+     "rank": 8
+    },
+    {
+     "name": "按摩 Massage",
+     "q": "",
+     "views": 6507,
+     "wiki": "https://en.wikipedia.org/wiki/Massage",
+     "rank": 9
+    },
+    {
+     "name": "足部反射療法 Reflexology",
+     "q": "",
+     "views": 5547,
+     "wiki": "https://en.wikipedia.org/wiki/Reflexology",
+     "rank": 10
+    }
+   ]
   }
  ],
  "canon": {
@@ -3137,6 +3910,188 @@
   "en|Berkshire Hathaway": "Berkshire Hathaway",
   "en|AMD": "AMD",
   "en|Samsung Electronics": "Samsung Electronics",
-  "en|Toyota": "Toyota"
+  "en|Toyota": "Toyota",
+  "zh|流行性感冒": "流行性感冒",
+  "zh|2019冠狀病毒病": "2019冠状病毒病",
+  "zh|腸病毒": "腸道病毒",
+  "zh|諾羅病毒": "诺如病毒",
+  "zh|肺炎黴漿菌": "肺炎枝原體",
+  "zh|登革熱": "骨痛热症",
+  "zh|失眠": "失眠",
+  "zh|高血壓": "高血壓",
+  "zh|糖尿病": "糖尿病",
+  "zh|痛風": "痛风",
+  "zh|骨質疏鬆症": "骨質疏鬆症",
+  "zh|胃食道逆流": "胃食道逆流",
+  "zh|過敏性鼻炎": "過敏性鼻炎",
+  "zh|憂鬱症": "抑郁症",
+  "zh|焦慮症": "焦虑症",
+  "zh|脂肪肝": "脂肪肝",
+  "zh|乾眼症": "乾眼症",
+  "zh|帶狀疱疹": "",
+  "zh|肌少症": "肌肉减少症",
+  "zh|失智症": "失智症",
+  "zh|偏頭痛": "偏頭痛",
+  "zh|異位性皮膚炎": "異位性皮膚炎",
+  "en|Influenza": "Influenza",
+  "en|COVID-19": "COVID-19",
+  "en|Norovirus": "Norovirus",
+  "en|Measles": "Measles",
+  "en|Dengue fever": "Dengue fever",
+  "en|Insomnia": "Insomnia",
+  "en|Hypertension": "Hypertension",
+  "en|Diabetes": "Diabetes",
+  "en|Gout": "Gout",
+  "en|Osteoporosis": "Osteoporosis",
+  "en|Gastroesophageal reflux disease": "Gastroesophageal reflux disease",
+  "en|Allergic rhinitis": "Allergic rhinitis",
+  "en|Major depressive disorder": "Major depressive disorder",
+  "en|Anxiety disorder": "Anxiety disorder",
+  "en|Metabolic dysfunction–associated steatotic liver disease": "Metabolic dysfunction–associated steatotic liver disease",
+  "en|Dry eye syndrome": "Dry eye syndrome",
+  "en|Shingles": "Shingles",
+  "en|Dementia": "Dementia",
+  "en|Migraine": "Migraine",
+  "en|Atopic dermatitis": "Atopic dermatitis",
+  "zh|益生菌": "益生菌",
+  "zh|魚油": "魚油",
+  "zh|葉黃素": "葉黃素",
+  "zh|膠原蛋白": "膠原蛋白",
+  "zh|維生素D": "维生素D",
+  "zh|維生素C": "维生素C",
+  "zh|薑黃": "薑黃",
+  "zh|綠茶": "綠茶",
+  "zh|枸杞": "枸杞",
+  "zh|紅棗": "枣",
+  "zh|納豆": "納豆",
+  "zh|燕麥": "燕麦",
+  "zh|酪梨": "鳄梨",
+  "zh|奇亞籽": "奇亞籽",
+  "zh|人參": "人蔘",
+  "zh|靈芝": "灵芝",
+  "zh|蜂蜜": "蜂蜜",
+  "zh|黑木耳": "黑木耳",
+  "zh|地瓜": "地瓜",
+  "zh|薑": "薑",
+  "en|Probiotic": "Probiotic",
+  "en|Fish oil": "Fish oil",
+  "en|Lutein": "Lutein",
+  "en|Collagen": "Collagen",
+  "en|Vitamin D": "Vitamin D",
+  "en|Vitamin C": "Vitamin C",
+  "en|Turmeric": "Turmeric",
+  "en|Green tea": "Green tea",
+  "en|Matcha": "Matcha",
+  "en|Kombucha": "Kombucha",
+  "en|Kefir": "Kefir",
+  "en|Oat": "Oat",
+  "en|Avocado": "Avocado",
+  "en|Chia seed": "Chia seed",
+  "en|Ginseng": "Ginseng",
+  "en|Apple cider vinegar": "Apple cider vinegar",
+  "en|Creatine": "Creatine",
+  "en|Whey protein": "Whey protein",
+  "en|Blueberry": "Blueberry",
+  "en|Goji": "Goji",
+  "zh|瑜伽": "瑜伽",
+  "zh|皮拉提斯": "彼拉提斯",
+  "zh|慢跑": "慢跑",
+  "zh|健走": "健走運動",
+  "zh|游泳": "游泳",
+  "zh|重量訓練": "負重訓練",
+  "zh|高強度間歇訓練": "高強度間歇訓練",
+  "zh|太極拳": "太极拳",
+  "zh|自行車運動": "",
+  "zh|跳繩": "跳繩",
+  "zh|有氧運動": "有氧运动",
+  "zh|登山": "登山运动",
+  "zh|拳擊": "拳击",
+  "zh|深蹲": "深蹲",
+  "zh|羽毛球": "羽毛球",
+  "zh|桌球": "桌球",
+  "zh|匹克球": "匹克球",
+  "zh|伸展運動": "",
+  "zh|八段錦": "八段锦",
+  "en|Yoga": "Yoga",
+  "en|Pilates": "Pilates",
+  "en|Jogging": "Jogging",
+  "en|Walking": "Walking",
+  "en|Swimming": "Swimming",
+  "en|Weight training": "Strength training",
+  "en|High-intensity interval training": "High-intensity interval training",
+  "en|Tai chi": "Tai chi",
+  "en|Cycling": "Cycling",
+  "en|Skipping rope": "Skipping rope",
+  "en|Aerobic exercise": "Aerobic exercise",
+  "en|Hiking": "Hiking",
+  "en|CrossFit": "CrossFit",
+  "en|Calisthenics": "Calisthenics",
+  "en|Squat (exercise)": "Squat (exercise)",
+  "en|Pickleball": "Pickleball",
+  "en|Zumba": "Zumba",
+  "en|Stretching": "Stretching",
+  "en|Rowing (sport)": "Rowing (sport)",
+  "zh|生酮飲食": "生酮飲食",
+  "zh|間歇性斷食": "間歇性斷食",
+  "zh|地中海飲食": "地中海飲食",
+  "zh|低碳水化合物飲食": "低碳水化合物飲食",
+  "zh|素食主義": "素食主義",
+  "zh|純素主義": "纯素主义",
+  "zh|舊石器時代飲食": "",
+  "zh|得舒飲食": "得舒飲食",
+  "zh|阿特金斯健康飲食法": "",
+  "zh|無麩質飲食": "",
+  "zh|彈性素食主義": "半素食主義",
+  "zh|生食": "",
+  "zh|熱量限制": "",
+  "zh|植物性飲食": "植物性飲食",
+  "en|Ketogenic diet": "Ketogenic diet",
+  "en|Intermittent fasting": "Intermittent fasting",
+  "en|Mediterranean diet": "Mediterranean diet",
+  "en|Low-carbohydrate diet": "Low-carbohydrate diet",
+  "en|Veganism": "Veganism",
+  "en|Vegetarianism": "Vegetarianism",
+  "en|Paleolithic diet": "Paleolithic diet",
+  "en|DASH diet": "DASH diet",
+  "en|Atkins diet": "Atkins diet",
+  "en|Gluten-free diet": "Gluten-free diet",
+  "en|Carnivore diet": "Carnivore diet",
+  "en|MIND diet": "MIND diet",
+  "en|Flexitarianism": "Flexitarianism",
+  "en|Raw foodism": "Raw foodism",
+  "en|Calorie restriction": "Calorie restriction",
+  "en|Plant-based diet": "Plant-based diet",
+  "zh|午睡": "午睡",
+  "zh|冥想": "冥想",
+  "zh|正念": "正念",
+  "zh|芳香療法": "芳香療法",
+  "zh|按摩": "按摩",
+  "zh|溫泉": "溫泉",
+  "zh|三溫暖": "",
+  "zh|森林浴": "森林浴",
+  "zh|數位排毒": "數位排毒",
+  "zh|褪黑激素": "褪黑素",
+  "zh|打鼾": "鼻鼾",
+  "zh|睡眠呼吸中止症": "睡眠呼吸暂停",
+  "zh|白噪音": "白雜訊",
+  "zh|足部反射療法": "",
+  "zh|泡腳": "",
+  "zh|腹式呼吸": "腹式呼吸",
+  "en|Nap": "Nap",
+  "en|Meditation": "Meditation",
+  "en|Mindfulness": "Mindfulness",
+  "en|Aromatherapy": "Aromatherapy",
+  "en|Massage": "Massage",
+  "en|Sauna": "Sauna",
+  "en|Onsen": "Onsen",
+  "en|Forest bathing": "Nature therapy",
+  "en|Digital detox": "Digital detox",
+  "en|Melatonin": "Melatonin",
+  "en|Snoring": "Snoring",
+  "en|Sleep apnea": "Sleep apnea",
+  "en|White noise": "White noise",
+  "en|Cold-water immersion": "",
+  "en|Breathwork": "Breathwork",
+  "en|Reflexology": "Reflexology"
  }
 }

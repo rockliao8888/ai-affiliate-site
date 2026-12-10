@@ -193,7 +193,7 @@ def fetch_etf():
         items.append({"code": code, "name": name or n["fund"], "issuer": n["issuer"], "market": mkt,
                       "close": close, "chg_pct": round(chg / (close - chg) * 100, 2) if close != chg else 0,
                       "nav": n["nav"], "premium": round((close / n["nav"] - 1) * 100, 2), "value_m": round(tv / 1e6),
-                      "div_last": d.get(last) if last else None, "div_date": last, "div_n": len(d), "yield_12m": yr,
+                      "div_last": d.get(last) if last else None, "div_date": last, "div_n": len(d), "yield_12m": yr, "div_dates": sorted(d),
                       "accounts": acct.get(code)})
     if not items:
         return None

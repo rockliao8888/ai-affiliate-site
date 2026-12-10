@@ -1,10 +1,10 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "hot": [
   {
    "rank": 1,
    "q": "N221/222次列车",
-   "views": 237683,
+   "views": 382391,
    "desc": "",
    "url": "https://zh.wikipedia.org/zh-tw/N221/222%E6%AC%A1%E5%88%97%E8%BD%A6",
    "rising": false
@@ -12,157 +12,169 @@
   {
    "rank": 2,
    "q": "PlentyOfFish",
-   "views": 196531,
+   "views": 378788,
    "desc": "",
    "url": "https://zh.wikipedia.org/zh-tw/PlentyOfFish",
    "rising": false
   },
   {
    "rank": 3,
-   "q": "任志强批评党媒姓党事件",
-   "views": 91674,
-   "desc": "2016年中国媒体事件",
-   "url": "https://zh.wikipedia.org/zh-tw/%E4%BB%BB%E5%BF%97%E5%BC%BA%E6%89%B9%E8%AF%84%E5%85%9A%E5%AA%92%E5%A7%93%E5%85%9A%E4%BA%8B%E4%BB%B6",
-   "rising": false
-  },
-  {
-   "rank": 4,
    "q": "魔星傳奇",
-   "views": 78279,
+   "views": 148937,
    "desc": "",
    "url": "https://zh.wikipedia.org/zh-tw/%E9%AD%94%E6%98%9F%E5%82%B3%E5%A5%87",
    "rising": false
   },
   {
+   "rank": 4,
+   "q": "任志强批评党媒姓党事件",
+   "views": 141491,
+   "desc": "2016年中国媒体事件",
+   "url": "https://zh.wikipedia.org/zh-tw/%E4%BB%BB%E5%BF%97%E5%BC%BA%E6%89%B9%E8%AF%84%E5%85%9A%E5%AA%92%E5%A7%93%E5%85%9A%E4%BA%8B%E4%BB%B6",
+   "rising": false
+  },
+  {
    "rank": 5,
-   "q": "麻枝准",
-   "views": 50097,
-   "desc": "日本劇本作家、作詞家、作曲家",
-   "url": "https://zh.wikipedia.org/zh-tw/%E9%BA%BB%E6%9E%9D%E5%87%86",
-   "rising": true
+   "q": "卡路士·伊度亞度·費拉利",
+   "views": 86519,
+   "desc": "巴西男子足球运动员",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%8D%A1%E8%B7%AF%E5%A3%AB%C2%B7%E4%BC%8A%E5%BA%A6%E4%BA%9E%E5%BA%A6%C2%B7%E8%B2%BB%E6%8B%89%E5%88%A9",
+   "rising": false
   },
   {
    "rank": 6,
    "q": "金馬獎年度臺灣傑出電影工作者",
-   "views": 44689,
+   "views": 84777,
    "desc": "",
    "url": "https://zh.wikipedia.org/zh-tw/%E9%87%91%E9%A6%AC%E7%8D%8E%E5%B9%B4%E5%BA%A6%E8%87%BA%E7%81%A3%E5%82%91%E5%87%BA%E9%9B%BB%E5%BD%B1%E5%B7%A5%E4%BD%9C%E8%80%85",
    "rising": false
   },
   {
    "rank": 7,
-   "q": "卡路士·伊度亞度·費拉利",
-   "views": 44185,
-   "desc": "巴西男子足球运动员",
-   "url": "https://zh.wikipedia.org/zh-tw/%E5%8D%A1%E8%B7%AF%E5%A3%AB%C2%B7%E4%BC%8A%E5%BA%A6%E4%BA%9E%E5%BA%A6%C2%B7%E8%B2%BB%E6%8B%89%E5%88%A9",
-   "rising": false
-  },
-  {
-   "rank": 8,
-   "q": "张国清",
-   "views": 37473,
-   "desc": "中共二十届中央政治局委员，国务院副总理、党组成员，上海市委书记",
-   "url": "https://zh.wikipedia.org/zh-tw/%E5%BC%A0%E5%9B%BD%E6%B8%85",
-   "rising": false
-  },
-  {
-   "rank": 9,
    "q": "我們的藍調時光 (臺灣電視劇)",
-   "views": 33547,
+   "views": 31398,
    "desc": "",
    "url": "https://zh.wikipedia.org/zh-tw/%E6%88%91%E5%80%91%E7%9A%84%E8%97%8D%E8%AA%BF%E6%99%82%E5%85%89_%28%E8%87%BA%E7%81%A3%E9%9B%BB%E8%A6%96%E5%8A%87%29",
    "rising": false
   },
   {
-   "rank": 10,
-   "q": "梁傑財遇害案",
-   "views": 25227,
-   "desc": "美国纽约地铁未成年人对华人暴力伤害致死案",
-   "url": "https://zh.wikipedia.org/zh-tw/%E6%A2%81%E5%82%91%E8%B2%A1%E9%81%87%E5%AE%B3%E6%A1%88",
-   "rising": false
-  },
-  {
-   "rank": 11,
-   "q": "我們的藍調時光",
-   "views": 17532,
-   "desc": "2022年南韓電視連續劇",
-   "url": "https://zh.wikipedia.org/zh-tw/%E6%88%91%E5%80%91%E7%9A%84%E8%97%8D%E8%AA%BF%E6%99%82%E5%85%89",
-   "rising": false
-  },
-  {
-   "rank": 12,
-   "q": "六四事件",
-   "views": 14214,
-   "desc": "1989年4月開始的中華人民共和國抗議示威活動，當年6月4日始遭到中國人民解放軍武力鎮壓",
-   "url": "https://zh.wikipedia.org/zh-tw/%E5%85%AD%E5%9B%9B%E4%BA%8B%E4%BB%B6",
-   "rising": false
-  },
-  {
-   "rank": 13,
-   "q": "彭帥指控張高麗性醜聞事件",
-   "views": 12980,
-   "desc": "涉及中國共產黨前領導層的性醜聞事件",
-   "url": "https://zh.wikipedia.org/zh-tw/%E5%BD%AD%E5%B8%A5%E6%8C%87%E6%8E%A7%E5%BC%B5%E9%AB%98%E9%BA%97%E6%80%A7%E9%86%9C%E8%81%9E%E4%BA%8B%E4%BB%B6",
-   "rising": true
-  },
-  {
-   "rank": 14,
-   "q": "信號2",
-   "views": 12339,
-   "desc": "",
-   "url": "https://zh.wikipedia.org/zh-tw/%E4%BF%A1%E8%99%9F2",
-   "rising": false
-  },
-  {
-   "rank": 15,
-   "q": "兰香如故",
-   "views": 12214,
-   "desc": "2026年中國戲劇",
-   "url": "https://zh.wikipedia.org/zh-tw/%E5%85%B0%E9%A6%99%E5%A6%82%E6%95%85",
-   "rising": false
-  },
-  {
-   "rank": 16,
+   "rank": 8,
    "q": "羅傑·威廉斯 (政治人物)",
-   "views": 11847,
+   "views": 26076,
    "desc": "",
    "url": "https://zh.wikipedia.org/zh-tw/%E7%BE%85%E5%82%91%C2%B7%E5%A8%81%E5%BB%89%E6%96%AF_%28%E6%94%BF%E6%B2%BB%E4%BA%BA%E7%89%A9%29",
    "rising": false
   },
   {
+   "rank": 9,
+   "q": "梁傑財遇害案",
+   "views": 24298,
+   "desc": "美國謀殺案",
+   "url": "https://zh.wikipedia.org/zh-tw/%E6%A2%81%E5%82%91%E8%B2%A1%E9%81%87%E5%AE%B3%E6%A1%88",
+   "rising": false
+  },
+  {
+   "rank": 10,
+   "q": "我們的藍調時光",
+   "views": 16223,
+   "desc": "2022年韓國電視連續劇",
+   "url": "https://zh.wikipedia.org/zh-tw/%E6%88%91%E5%80%91%E7%9A%84%E8%97%8D%E8%AA%BF%E6%99%82%E5%85%89",
+   "rising": false
+  },
+  {
+   "rank": 11,
+   "q": "麻枝准",
+   "views": 14442,
+   "desc": "日本劇本作家、作詞家、作曲家",
+   "url": "https://zh.wikipedia.org/zh-tw/%E9%BA%BB%E6%9E%9D%E5%87%86",
+   "rising": false
+  },
+  {
+   "rank": 12,
+   "q": "彭帥指控張高麗性醜聞事件",
+   "views": 12472,
+   "desc": "牵涉中国共产党前领导层的性丑闻事件",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%BD%AD%E5%B8%A5%E6%8C%87%E6%8E%A7%E5%BC%B5%E9%AB%98%E9%BA%97%E6%80%A7%E9%86%9C%E8%81%9E%E4%BA%8B%E4%BB%B6",
+   "rising": false
+  },
+  {
+   "rank": 13,
+   "q": "张国清",
+   "views": 11410,
+   "desc": "第二十届中共中央政治局委员，国务院副总理、党组成员",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%BC%A0%E5%9B%BD%E6%B8%85",
+   "rising": false
+  },
+  {
+   "rank": 14,
+   "q": "六四事件",
+   "views": 11036,
+   "desc": "1989年4月开始的中华人民共和国抗议示威活动，当年6月4日始遭到中国人民解放军武力镇压",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%85%AD%E5%9B%9B%E4%BA%8B%E4%BB%B6",
+   "rising": false
+  },
+  {
+   "rank": 15,
+   "q": "兰香如故",
+   "views": 10758,
+   "desc": "2026年中国戏剧",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%85%B0%E9%A6%99%E5%A6%82%E6%95%85",
+   "rising": false
+  },
+  {
+   "rank": 16,
+   "q": "2026年世界羽聯世界巡迴賽總決賽",
+   "views": 10718,
+   "desc": "羽毛球锦标赛",
+   "url": "https://zh.wikipedia.org/zh-tw/2026%E5%B9%B4%E4%B8%96%E7%95%8C%E7%BE%BD%E8%81%AF%E4%B8%96%E7%95%8C%E5%B7%A1%E8%BF%B4%E8%B3%BD%E7%B8%BD%E6%B1%BA%E8%B3%BD",
+   "rising": true
+  },
+  {
    "rank": 17,
-   "q": "陈吉宁",
-   "views": 11446,
-   "desc": "中共中央政治局委員、原上海市委書記",
-   "url": "https://zh.wikipedia.org/zh-tw/%E9%99%88%E5%90%89%E5%AE%81",
+   "q": "信號2",
+   "views": 10130,
+   "desc": "",
+   "url": "https://zh.wikipedia.org/zh-tw/%E4%BF%A1%E8%99%9F2",
    "rising": false
   },
   {
    "rank": 18,
    "q": "百日謊言",
-   "views": 10540,
+   "views": 9261,
    "desc": "2026年南韓電視劇",
    "url": "https://zh.wikipedia.org/zh-tw/%E7%99%BE%E6%97%A5%E8%AC%8A%E8%A8%80",
    "rising": false
   },
   {
    "rank": 19,
-   "q": "习近平",
-   "views": 7979,
-   "desc": "中國共產黨中央委員會總書記（2012年至今）",
-   "url": "https://zh.wikipedia.org/zh-tw/%E4%B9%A0%E8%BF%91%E5%B9%B3",
-   "rising": false
+   "q": "杨有林",
+   "views": 8393,
+   "desc": "中华人民共和国江苏省南京市政治人物",
+   "url": "https://zh.wikipedia.org/zh-tw/%E6%9D%A8%E6%9C%89%E6%9E%97",
+   "rising": true
   },
   {
    "rank": 20,
-   "q": "蔡天鳳碎屍案",
-   "views": 7567,
-   "desc": "2023年2月香港刑事案件",
-   "url": "https://zh.wikipedia.org/zh-tw/%E8%94%A1%E5%A4%A9%E9%B3%B3%E7%A2%8E%E5%B1%8D%E6%A1%88",
+   "q": "习近平",
+   "views": 6933,
+   "desc": "中国共产党中央委员会总书记（2012年至今）",
+   "url": "https://zh.wikipedia.org/zh-tw/%E4%B9%A0%E8%BF%91%E5%B9%B3",
    "rising": false
   }
  ],
  "faq": [
+  {
+   "q": "臺北市哪一座已停業的醫院曾使用特別設計的天窗，將其二樓的自然光經由方錐形管道導到一樓手術室？",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%85%A9%E6%B1%9F%E9%86%AB%E9%99%A2"
+  },
+  {
+   "q": "美國夏威夷大島南岸的哪個海蝕洞，在2026年颶風諾洛的侵襲期間坍塌？",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%A4%8F%E5%A8%81%E5%A4%B7%E5%B7%9E"
+  },
+  {
+   "q": "日本哪一名歌人是能因的師父？",
+   "url": "https://zh.wikipedia.org/zh-tw/%E8%97%A4%E5%8E%9F%E9%95%B7%E8%83%BD"
+  },
   {
    "q": "哪座在臺灣嘉義市西區草地里的小廟建於道光七年（1827年），為當地的信仰中心？",
    "url": "https://zh.wikipedia.org/zh-tw/%E8%8D%89%E5%9C%B0%E5%B0%BE%E6%96%B0%E8%88%88%E5%8F%A4%E5%BB%9F"
@@ -270,187 +282,175 @@
   {
    "q": "法國圖夫爾河與夏朗德河在哪個市鎮境內交匯？",
    "url": "https://zh.wikipedia.org/zh-tw/%E5%9B%BE%E5%A4%AB%E5%B0%94%E6%B2%B3"
-  },
-  {
-   "q": "尼泊爾帕坦哪座佛寺收藏一部佛教聖典《般若波羅蜜多》，每三年修復一次，耗時約一個月？",
-   "url": "https://zh.wikipedia.org/zh-tw/%E9%87%91%E5%AF%BA"
-  },
-  {
-   "q": "2026年第21屆澎湖縣議會的選舉，總計六個選區，各選區議員候選人在各村里得票數為何？",
-   "url": "https://zh.wikipedia.org/zh-tw/2026%E5%B9%B4%E6%BE%8E%E6%B9%96%E7%B8%A3%E8%AD%B0%E5%93%A1%E9%81%B8%E8%88%89%E5%90%84%E6%9D%91%E9%87%8C%E7%B5%90%E6%9E%9C%E5%88%97%E8%A1%A8"
-  },
-  {
-   "q": "日本哪一個藩與山城御牧藩的藩主由於一同醉酒鬧事而被雙雙改易？",
-   "url": "https://zh.wikipedia.org/zh-tw/%E6%B8%85%E6%B0%B4%E8%97%A9"
   }
  ],
  "onthisday": [
   {
    "year": 1979,
-   "text": "世界衛生組織聘僱的科學家宣布各地天花已經絕跡，為唯一一種人為撲滅的感染疾病。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E5%A4%A9%E8%8A%B1"
+   "text": "台湾党外运动人士在高雄市发起游行演讲期间发生严重警民冲突，随后中华民国政府对党外运动人士展开大规模逮捕与审判。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E9%BB%A8%E5%A4%96%E9%81%8B%E5%8B%95"
   },
   {
-   "year": 1968,
-   "text": "美國發明家道格拉斯·恩格爾巴特首次公開演示滑鼠、超文字、圖形使用者介面等設計。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E6%89%80%E6%9C%89%E6%BC%94%E7%A4%BA%E4%B9%8B%E6%AF%8D"
+   "year": 1936,
+   "text": "英国国王爱德华八世为了迎娶美国失婚名流华里丝·辛普森而签署退位文件，成为英国史上唯一自愿退位的君主。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E7%88%B1%E5%BE%B7%E5%8D%8E%E5%85%AB%E4%B8%96"
   },
   {
-   "year": 1946,
-   "text": "在紐倫堡審判結束後，美國軍事法院針對涉嫌參與納粹人體實驗的醫生展開審判。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E7%B4%8D%E7%B2%B9%E4%BA%BA%E9%AB%94%E5%AF%A6%E9%A9%97"
+   "year": 1901,
+   "text": "根据瑞典化学家阿尔弗雷德·诺贝尔遗嘱，在其逝世五周年纪念日设立第一届诺贝尔奖。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E9%98%BF%E5%B0%94%E5%BC%97%E9%9B%B7%E5%BE%B7%C2%B7%E8%AF%BA%E8%B4%9D%E5%B0%94"
   },
   {
-   "year": 1935,
-   "text": "在中共北平臨時市委的領導下，北平各界學生發起了要求「停止攘外必先安內、一致對外抗日」的學生運動。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A%E5%8C%97%E4%BA%AC%E5%B8%82%E5%A7%94%E5%91%98%E4%BC%9A"
+   "year": 1868,
+   "text": "英国威斯敏斯特宫前街道交会处设置类似铁路信号机的煤气灯，为世界第一盏交通信号灯。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%A8%81%E6%96%AF%E6%95%8F%E6%96%AF%E7%89%B9%E5%AE%AB"
   },
   {
-   "year": 1425,
-   "text": "教宗瑪爾定五世頒布諭令，於比利時創建天主教魯汶大學，為世界現存最古老的天主教大學。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E6%95%99%E5%AE%97"
+   "year": 1710,
+   "text": "法国-西班牙联军在比利亚维西奥萨战役中击败奥格斯堡同盟（图），确立了费利佩五世的统治地位，西班牙正式进入波旁王朝。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%A5%A5%E6%A0%BC%E6%96%AF%E5%A0%A1%E5%90%8C%E7%9B%9F"
   }
  ],
  "hot_world": [
   {
    "rank": 1,
-   "q": "Primitive accumulation",
-   "views": 329428,
-   "desc": "Marxist theory of the origin of capitalism",
-   "url": "https://en.wikipedia.org/wiki/Primitive_accumulation"
+   "q": "Alan Jackson",
+   "views": 262426,
+   "desc": "American singer and songwriter (born 1958)",
+   "url": "https://en.wikipedia.org/wiki/Alan_Jackson"
   },
   {
    "rank": 2,
-   "q": "Frank Miller",
-   "views": 233380,
-   "desc": "American writer, artist and director (1957–2026)",
-   "url": "https://en.wikipedia.org/wiki/Frank_Miller"
-  },
-  {
-   "rank": 3,
    "q": "Killing of Jacky Jie Cai Liang",
-   "views": 185803,
+   "views": 229483,
    "desc": "2026 killing in Brooklyn, New York",
    "url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
   },
   {
-   "rank": 4,
+   "rank": 3,
    "q": "Alexandria Ocasio-Cortez",
-   "views": 182299,
+   "views": 161742,
    "desc": "American politician and activist (born 1989)",
    "url": "https://en.wikipedia.org/wiki/Alexandria_Ocasio-Cortez"
   },
   {
+   "rank": 4,
+   "q": "Frank Miller",
+   "views": 144351,
+   "desc": "American writer, artist and director (1957–2026)",
+   "url": "https://en.wikipedia.org/wiki/Frank_Miller"
+  },
+  {
    "rank": 5,
    "q": "Deaths in 2026",
-   "views": 146353,
+   "views": 141150,
    "desc": "",
    "url": "https://en.wikipedia.org/wiki/Deaths_in_2026"
   },
   {
    "rank": 6,
    "q": "Ramayana (2026 film)",
-   "views": 125585,
+   "views": 110644,
    "desc": "Indian film by Nitesh Tiwari",
    "url": "https://en.wikipedia.org/wiki/Ramayana_%282026_film%29"
   },
   {
    "rank": 7,
-   "q": "Eetha",
-   "views": 119595,
-   "desc": "2026 Indian film by Laxman Utekar",
-   "url": "https://en.wikipedia.org/wiki/Eetha"
+   "q": "Primitive accumulation",
+   "views": 105195,
+   "desc": "Marxist theory of the origin of capitalism",
+   "url": "https://en.wikipedia.org/wiki/Primitive_accumulation"
   },
   {
    "rank": 8,
-   "q": "Maatrubhumi: May War Rest in Peace",
-   "views": 117620,
-   "desc": "2026 Indian film by Apoorva Lakhia",
-   "url": "https://en.wikipedia.org/wiki/Maatrubhumi%3A_May_War_Rest_in_Peace"
-  },
-  {
-   "rank": 9,
    "q": "Avengers: Doomsday",
-   "views": 105352,
+   "views": 102535,
    "desc": "Upcoming Marvel Studios film",
    "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday"
   },
   {
+   "rank": 9,
+   "q": "Eetha",
+   "views": 98589,
+   "desc": "2026 Indian film by Laxman Utekar",
+   "url": "https://en.wikipedia.org/wiki/Eetha"
+  },
+  {
    "rank": 10,
+   "q": "Maatrubhumi: May War Rest in Peace",
+   "views": 95703,
+   "desc": "2026 Indian film by Apoorva Lakhia",
+   "url": "https://en.wikipedia.org/wiki/Maatrubhumi%3A_May_War_Rest_in_Peace"
+  },
+  {
+   "rank": 11,
    "q": "Jeff Bezos",
-   "views": 86166,
+   "views": 91287,
    "desc": "American businessman (born 1964)",
    "url": "https://en.wikipedia.org/wiki/Jeff_Bezos"
   },
   {
-   "rank": 11,
+   "rank": 12,
+   "q": "Phil Collins",
+   "views": 84529,
+   "desc": "English musician (born 1951)",
+   "url": "https://en.wikipedia.org/wiki/Phil_Collins"
+  },
+  {
+   "rank": 13,
+   "q": "Jack Clayton (cricketer)",
+   "views": 84157,
+   "desc": "Australian cricketer",
+   "url": "https://en.wikipedia.org/wiki/Jack_Clayton_%28cricketer%29"
+  },
+  {
+   "rank": 14,
+   "q": "Sonic the Hedgehog 4 (film)",
+   "views": 80896,
+   "desc": "Upcoming film by Jeff Fowler",
+   "url": "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_4_%28film%29"
+  },
+  {
+   "rank": 15,
+   "q": "Ben Cleveland",
+   "views": 78533,
+   "desc": "American football player (born 1998)",
+   "url": "https://en.wikipedia.org/wiki/Ben_Cleveland"
+  },
+  {
+   "rank": 16,
    "q": "List of highest-grossing Indian films",
-   "views": 84757,
+   "views": 74492,
    "desc": "",
    "url": "https://en.wikipedia.org/wiki/List_of_highest-grossing_Indian_films"
   },
   {
-   "rank": 12,
-   "q": "Presley Gerber",
-   "views": 83732,
-   "desc": "American model (1999–2026)",
-   "url": "https://en.wikipedia.org/wiki/Presley_Gerber"
-  },
-  {
-   "rank": 13,
-   "q": "Ulrich Siegmund",
-   "views": 74056,
-   "desc": "German politician (born 1990)",
-   "url": "https://en.wikipedia.org/wiki/Ulrich_Siegmund"
-  },
-  {
-   "rank": 14,
-   "q": ".xyz",
-   "views": 70221,
-   "desc": "Internet top-level domain",
-   "url": "https://en.wikipedia.org/wiki/.xyz"
-  },
-  {
-   "rank": 15,
-   "q": "Michael Caine",
-   "views": 69508,
-   "desc": "English actor (1933–2026)",
-   "url": "https://en.wikipedia.org/wiki/Michael_Caine"
-  },
-  {
-   "rank": 16,
-   "q": "Ansel Adams",
-   "views": 68964,
-   "desc": "American photographer and environmentalist (1902–1984)",
-   "url": "https://en.wikipedia.org/wiki/Ansel_Adams"
-  },
-  {
    "rank": 17,
-   "q": "Jun Maeda",
-   "views": 67962,
-   "desc": "Japanese screenwriter, lyricist and composer (1975–2026)",
-   "url": "https://en.wikipedia.org/wiki/Jun_Maeda"
+   "q": "Nicky Hilton",
+   "views": 73659,
+   "desc": "American socialite, fashion designer, and model (born 1983)",
+   "url": "https://en.wikipedia.org/wiki/Nicky_Hilton"
   },
   {
    "rank": 18,
-   "q": "Ruby Franke",
-   "views": 67611,
-   "desc": "American vlogger and convicted child abuser (born 1982)",
-   "url": "https://en.wikipedia.org/wiki/Ruby_Franke"
+   "q": "Charcot–Marie–Tooth disease",
+   "views": 69739,
+   "desc": "Neuromuscular disease",
+   "url": "https://en.wikipedia.org/wiki/Charcot%E2%80%93Marie%E2%80%93Tooth_disease"
   },
   {
    "rank": 19,
-   "q": "Elizabeth Holmes",
-   "views": 60839,
-   "desc": "American businesswoman and fraudster (born 1984)",
-   "url": "https://en.wikipedia.org/wiki/Elizabeth_Holmes"
+   "q": "TamilRockers",
+   "views": 68866,
+   "desc": "BitTorrent website",
+   "url": "https://en.wikipedia.org/wiki/TamilRockers"
   },
   {
    "rank": 20,
-   "q": "You Can See Everything",
-   "views": 55182,
-   "desc": "2026 documentary film",
-   "url": "https://en.wikipedia.org/wiki/You_Can_See_Everything"
+   "q": "2026 Tumbler Ridge shooting",
+   "views": 68216,
+   "desc": "Mass shooting in British Columbia, Canada",
+   "url": "https://en.wikipedia.org/wiki/2026_Tumbler_Ridge_shooting"
   }
  ]
 }

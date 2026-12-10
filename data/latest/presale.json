@@ -1,5 +1,5 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "period": [
   {
    "rank": 1,
@@ -21,6 +21,15 @@
   },
   {
    "rank": 3,
+   "case": "南港之星",
+   "city": "臺北市",
+   "district": "南港區",
+   "n": 45,
+   "ping": 161.4,
+   "total": 4646
+  },
+  {
+   "rank": 4,
    "case": "達麗吾同",
    "city": "新竹市",
    "district": "新竹市",
@@ -29,7 +38,7 @@
    "total": 3090
   },
   {
-   "rank": 4,
+   "rank": 5,
    "case": "亞灣205",
    "city": "高雄市",
    "district": "前鎮區",
@@ -38,7 +47,7 @@
    "total": 1535
   },
   {
-   "rank": 5,
+   "rank": 6,
    "case": "元生琢苑",
    "city": "桃園市",
    "district": "中壢區",
@@ -47,7 +56,7 @@
    "total": 2008
   },
   {
-   "rank": 6,
+   "rank": 7,
    "case": "京城AIG",
    "city": "高雄市",
    "district": "三民區",
@@ -56,7 +65,7 @@
    "total": 986
   },
   {
-   "rank": 7,
+   "rank": 8,
    "case": "和宜世界園",
    "city": "臺南市",
    "district": "永康區",
@@ -65,7 +74,7 @@
    "total": 1795
   },
   {
-   "rank": 8,
+   "rank": 9,
    "case": "遠雄夏綠蒂",
    "city": "臺中市",
    "district": "西屯區",
@@ -74,22 +83,13 @@
    "total": 2461
   },
   {
-   "rank": 9,
+   "rank": 10,
    "case": "富廣源No.5",
    "city": "桃園市",
    "district": "中壢區",
    "n": 14,
    "ping": 57.3,
    "total": 1908
-  },
-  {
-   "rank": 10,
-   "case": "國揚鉑御",
-   "city": "高雄市",
-   "district": "鼓山區",
-   "n": 10,
-   "ping": 67.6,
-   "total": 1864
   }
  ],
  "period_span": "115/10/11～115/10/20",

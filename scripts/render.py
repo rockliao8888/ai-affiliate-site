@@ -543,8 +543,8 @@ def etf_page(ctx, d, brief):
 <p class="mini">資料來源：中華民國證券投資信託暨顧問商業同業公會「基金淨值」（政府資料開放平臺，政府資料開放授權條款第 1 版）、臺灣證券交易所與證券櫃檯買賣中心 OpenAPI（收盤行情、除權除息預告、定期定額交易戶數）。</p>
 <div class="card"><h3>📊 盤中即時折溢價（證交所官方）</h3><p>證交所「基本市況報導網站」ETF 專區有每檔 ETF 的盤中即時預估淨值與預估折溢價；預估折溢價超過 3%% 會以紅底標示。</p>
 <a class="btn" href="%s" target="_blank" rel="noopener">前往證交所 ETF 淨值揭露專區 →</a></div>
-<h2>什麼是折溢價？</h2><div class="card"><article>
-<p><b>折溢價 =（市價 − 淨值）÷ 淨值。</b>市價是你在交易所買賣的價格，淨值是 ETF 實際持有資產的價值。</p>
+<h2>什麼是折溢價？怎麼計算、怎麼看？</h2><div class="card"><article>
+<p><b>折溢價 =（市價 − 淨值）÷ 淨值 × 100%%。</b>市價是你在交易所買賣的價格，淨值是 ETF 實際持有資產的價值。</p><p>計算範例：市價 50.5 元、淨值 50 元 →（50.5 − 50）÷ 50 × 100%% = <b>+1%%（溢價 1%%）</b>；市價 49.5 元、淨值 50 元 →（49.5 − 50）÷ 50 × 100%% = <b>−1%%（折價 1%%）</b>。</p>
 <ul><li><b>溢價</b>：市價高於淨值，等於花比較多錢買到同樣的資產。等價格回到淨值附近時，可能產生額外損失。</li>
 <li><b>折價</b>：市價低於淨值，常見於市場恐慌或流動性較差的 ETF。</li>
 <li>一般來說 ±1%% 以內算正常；新上市、熱門題材、槓桿型或連結海外市場的 ETF 較容易出現大幅溢價。</li></ul></article></div>%s""" % (
@@ -552,8 +552,8 @@ def etf_page(ctx, d, brief):
         ("，本站更新於 " + e(t["updated"])) if t.get("updated") else "", tables, e(ETF_MIS), ad_slot(ctx) + CLOSE_BADGE_JS)
     body += ('<h2>🌍 國外 ETF</h2><p class="mini">國外 ETF 目前沒有可免費商用的成交與折溢價資料，'
              '想看國外熱門標的請到 <a href="stocks.html">財經頁的「國內外熱門股關注度」</a>。</p>')
-    return page(ctx, "etf.html", "ETF 折溢價排行｜台股 ETF 淨值・配息・法人籌碼", body,
-                "每日台股 ETF 收盤折溢價排行：溢價、折價、成交值排行，附淨值、配息、定期定額戶數與三大法人、主力籌碼連結", aff_box(ctx, "etf", 3))
+    return page(ctx, "etf.html", "ETF 折溢價排行與計算｜台股 ETF 淨值・配息頻率・法人籌碼", body,
+                "ETF 折溢價怎麼算、怎麼看？每日台股 ETF 收盤折溢價排行（溢價、折價、成交值），附折溢價計算公式、淨值、配息頻率（月配・季配・半年配）、定期定額戶數與法人籌碼", aff_box(ctx, "etf", 3))
 
 def fx_page(ctx, d):
     f = d.get("fx") or {}
@@ -569,11 +569,11 @@ def music_page(ctx, d):
 
     def sub(x):
         return "%s · %s" % (x.get("artist") or "", x.get("genre") or "")
-    body = ('<h1>本月熱門歌曲排行</h1><p class="sub">Apple Music 熱門播放榜（台灣／美國），每日更新</p>%s'
+    body = ('<h1>本月流行歌曲排行榜</h1><p class="sub">Apple Music 熱門播放榜（台灣／美國），每日更新</p>%s'
             '<div class="grid"><div class="card"><h3>🇹🇼 國內｜Apple Music 台灣榜</h3>%s</div><div class="card"><h3>🌍 國外｜Apple Music 美國榜</h3>%s</div></div>'
             % (note_stale(d, "music"), _rank_list(m.get("zh", []), lambda x: ctx.apple(x["url"]), sub),
                _rank_list(m.get("en", []), lambda x: ctx.apple(x["url"]), sub)))
-    return page(ctx, "music.html", "熱門歌曲排行榜｜華語・西洋流行音樂", body, "台灣與美國熱門歌曲排行榜", aff_box(ctx, "music", 2))
+    return page(ctx, "music.html", "流行歌曲排行榜｜華語熱門歌曲・全球英文歌曲排行", body, "本月流行歌曲排行榜：台灣華語熱門歌曲與全球英文歌曲排行（Apple Music 熱門播放），每日更新", aff_box(ctx, "music", 2))
 
 
 def books_page(ctx, d):
@@ -615,19 +615,19 @@ def movies_page(ctx, d):
             '（需登入 Apple 帳號，iPhone、iPad、Mac、Apple TV，以及部分智慧電視與瀏覽器可播放）。</p>'
             '%s' % (note_stale(d, "movies"), dual("Apple TV 台灣電影榜", '<ol class="rank">%s</ol>' % "".join(lis),
                                                  "Apple TV 美國電影榜（美國商店，台灣帳號可能無法租借）", mlist(m.get("world", [])) if m.get("world") else "")))
-    return page(ctx, "movies.html", "熱門電影排行榜｜預告片與租借", body, "本週熱門電影排行榜，附預告片與租借連結", aff_box(ctx, "movies", 2))
+    return page(ctx, "movies.html", "熱門電影排行榜｜Apple TV 電影排行・預告片", body, "本週熱門電影排行榜：Apple TV（iTunes）台灣電影排行，附預告片與租借連結，每日更新", aff_box(ctx, "movies", 2))
 
 
 def apps_page(ctx, d):
     a = d.get("apps") or {}
-    body = ('<h1>熱門 App 與 Podcast</h1><p class="sub">App Store 台灣免費榜、Apple Podcasts 台灣熱門榜</p>%s'
+    body = ('<h1>熱門 App 與 Podcast 排行榜</h1><p class="sub">App Store 台灣免費榜、Apple Podcasts 台灣熱門榜</p>%s'
             '<h2>📱 免費 App</h2>%s<h2>🎙️ Podcast</h2>%s'
             % (note_stale(d, "apps"),
                dual("App Store 台灣", _rank_list(a.get("apps", []), lambda x: ctx.apple(x["url"]), lambda x: x.get("genre") or "", 20),
                     "App Store 美國", _rank_list(a.get("apps_world", []), lambda x: ctx.apple(x["url"]), lambda x: x.get("genre") or "", 20) if a.get("apps_world") else ""),
                dual("Apple Podcasts 台灣", _rank_list(a.get("podcasts", []), lambda x: ctx.apple(x["url"]), lambda x: x.get("artist") or "", 20),
                     "Apple Podcasts 美國", _rank_list(a.get("podcasts_world", []), lambda x: ctx.apple(x["url"]), lambda x: x.get("artist") or "", 20) if a.get("podcasts_world") else "")))
-    return page(ctx, "apps.html", "熱門 App 與 Podcast 排行", body, "App 與 Podcast 排行榜", aff_box(ctx, "apps", 2))
+    return page(ctx, "apps.html", "熱門 App 排行榜｜iPhone 免費 App・Podcast 排行", body, "熱門 App 排行榜：App Store 台灣免費 App 與 Apple Podcasts 熱門節目排行，每日更新", aff_box(ctx, "apps", 2))
 
 
 def post_card(p, pre=""):
@@ -968,7 +968,7 @@ def popular_page(ctx, d):
         for x in spots)) if spots else '<p class="mini">資料準備中。</p>'
     no_key = "YouTube 排行設定完成後會自動顯示。"
     body = ('<style>.mlinks{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;margin-top:2px}</style>'
-            '<h1>美食・運動・旅遊熱門排行</h1><p class="sub">每日自動更新｜點標題前往原平台</p>%s'
+            '<h1>美食排行榜・運動・旅遊熱門排行</h1><p class="sub">每日自動更新｜點標題前往原平台</p>%s'
             '<div class="grid">'
             '<div class="card" id="events"><h3>🎉 近期國內外假日熱門活動</h3><p class="mini">國內：交通部觀光署活動資料（30 天內開始或進行中）；國外：本站整理官方公告。日期以主辦單位公告為準</p>%s'
             '<p class="mini" style="margin-top:8px">🏨 要去國內活動順便過夜？<a href="https://buyforfun.biz/3aqGY" target="_blank" rel="sponsored nofollow noopener">到 PChome 旅遊找飯店、景點票券 →</a>'
@@ -987,8 +987,8 @@ def popular_page(ctx, d):
                    _yt_card("🏈 國外運動熱門影片", "YouTube 美國運動類發燒影片", lf.get("sports_world", []), no_key, "yt_sports_world"),
                    _yt_card("🗽 國外旅遊熱門影片", "近 7 天美國觀看次數最多", lf.get("travel_world", []), no_key, "yt_travel_world"))
                + ad_slot(ctx)))
-    return page(ctx, "popular.html", "美食・運動・旅遊熱門影片與景點排行", body,
-                "台灣最熱門景點遊客人次排行，以及美食、運動、旅遊熱門影片", aff_box(ctx, "home", 2))
+    return page(ctx, "popular.html", "美食排行榜｜熱門美食影片・運動・旅遊景點排行", body,
+                "美食排行榜：台灣近 7 天最熱門美食影片，以及運動、旅遊熱門影片與景點遊客人次排行", aff_box(ctx, "home", 2))
 
 
 # ------------------------------------------------------------- 人氣排行榜 ----
@@ -1140,7 +1140,7 @@ def trends_page(ctx, d):
            "{:,}".format(h.get("views") or 0), e(h["url"])) for h in hot)
     otd = "".join('<li><b style="color:var(--brand)">%s 年</b>　<a href="%s" target="_blank" rel="noopener">%s</a></li>'
                   % (e(str(x.get("year") or "")), e(x["url"]), e(x["text"])) for x in tr.get("onthisday", []))
-    body = ('<h1>熱門話題排行</h1><p class="sub">大家今天在查什麼？中文維基百科 %s 單日閱讀次數排行，每天自動更新</p>%s'
+    body = ('<h1>台灣今日熱門話題排行榜</h1><p class="sub">大家今天在查什麼？中文維基百科 %s 單日閱讀次數排行，每天自動更新</p>%s'
             '<div class="card" style="margin-bottom:16px">%s</div>'
             '<div class="card tbl"><table><tr><th>#</th><th>話題</th><th>單日閱讀</th><th></th></tr>%s</table></div>'
             '%s'
@@ -1153,7 +1153,7 @@ def trends_page(ctx, d):
                if tr.get("hot_world") else "",
                faq_list(tr.get("faq", []), 30),
                ('<h2>📅 歷史上的今天</h2><div class="card"><ul class="lst">%s</ul></div>' % otd) if otd else "", WIKI_CC))
-    return page(ctx, "trends.html", "今日熱門話題排行｜台灣即時熱搜", body, "大家今天在查什麼？每日熱門話題排行、你知道嗎冷知識與歷史上的今天", aff_box(ctx, "trends", 2))
+    return page(ctx, "trends.html", "台灣今日熱門話題排行榜｜即時熱搜・熱門關鍵字", body, "台灣今日熱門話題排行榜：大家今天在查什麼？每天自動更新的熱門關鍵字與話題排行，附你知道嗎冷知識與歷史上的今天", aff_box(ctx, "trends", 2))
 
 
 HOME_CSS = """

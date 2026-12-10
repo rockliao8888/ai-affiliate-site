@@ -53,6 +53,6 @@ products: broker-account, book-investing
 
 ## 注意
 
-- 文章內的連結會自動加上 `rel="sponsored nofollow"`，適合放聯盟推廣連結。
+- 文章內的外部連結會自動加上 `rel="sponsored nofollow"`，適合放聯盟推廣連結；連到本站（yours-news.com）的連結維持一般連結，有助搜尋排名。
 - 理財文章不要寫個股買賣建議或目標價；健康文章不要宣稱療效。
 - 圖片：把圖片上傳到 `articles/images/` 資料夾（檔名用英文），文章裡寫 `![說明](https://www.yours-news.com/images/檔名.jpg)`。請只用你自己拍的或有授權的圖片。

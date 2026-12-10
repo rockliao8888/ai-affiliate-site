@@ -715,7 +715,8 @@ _MD_BOLD = re.compile(r"\*\*(.+?)\*\*")
 
 def md_inline(text):
     t = e(text)
-    t = _MD_LINK.sub(lambda m: '<a href="%s" target="_blank" rel="sponsored nofollow noopener">%s</a>' % (m.group(2), m.group(1)), t)
+    t = _MD_LINK.sub(lambda m: ('<a href="%s">%s</a>' if "yours-news.com" in m.group(2).split("/")[2] else  # 站內連結：一般連結，利於 SEO
+                                '<a href="%s" target="_blank" rel="sponsored nofollow noopener">%s</a>') % (m.group(2), m.group(1)), t)
     return _MD_BOLD.sub(r"<b>\1</b>", t)
 
 

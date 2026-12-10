@@ -66,6 +66,14 @@
   },
   {
    "rank": 9,
+   "name": "Claude Duet by Anthropic",
+   "artist": "Anthropic PBC",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ce/4c/37/ce4c379c-80a5-5b8a-063c-bdc6e9dc8c06/AppIcon-0-0-1x_U007epad-0-1-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/claude-duet-by-anthropic/id6803276000",
+   "genre": ""
+  },
+  {
+   "rank": 10,
    "name": "ChatGPT",
    "artist": "OpenAI OpCo, LLC",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d7/4d/88/d74d884b-081c-4959-2e9b-8326b767f03b/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/200x200bb.png",
@@ -73,28 +81,20 @@
    "genre": ""
   },
   {
-   "rank": 10,
+   "rank": 11,
    "name": "Hi-Life VIP",
    "artist": "Hi-Life",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/53/56/b7/5356b759-b059-4f00-a482-9d0628cf221d/AppIcon_Formal-0-0-1x_U007emarketing-0-7-0-85-220.png/200x200bb.png",
    "url": "https://apps.apple.com/tw/app/hi-life-vip/id1194351058",
-   "genre": ""
+   "genre": "生活風格"
   },
   {
-   "rank": 11,
+   "rank": 12,
    "name": "Threads",
    "artist": "Instagram, Inc.",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d1/5d/5f/d15d5fd2-d1a8-80f1-d19f-19cc11e2435b/Prod-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/200x200bb.png",
    "url": "https://apps.apple.com/tw/app/threads/id6446901002",
    "genre": "社交"
-  },
-  {
-   "rank": 12,
-   "name": "PDF閱讀器－檔案管理",
-   "artist": "The Pepper Family L L C",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fb/df/11/fbdf11cc-c7da-91cd-30cb-fa5da417ff66/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/pdf%E9%96%B1%E8%AE%80%E5%99%A8-%E6%AA%94%E6%A1%88%E7%AE%A1%E7%90%86/id6755376752",
-   "genre": "工具程式"
   },
   {
    "rank": 13,
@@ -106,11 +106,11 @@
   },
   {
    "rank": 14,
-   "name": "Telegram Messenger",
-   "artist": "Telegram FZ-LLC",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/56/ac/ad/56acad2f-4fe5-20f6-3ef3-e6a4f7de6a30/Telegram-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/telegram-messenger/id686449807",
-   "genre": "社交"
+   "name": "PDF閱讀器－檔案管理",
+   "artist": "The Pepper Family L L C",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fb/df/11/fbdf11cc-c7da-91cd-30cb-fa5da417ff66/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/pdf%E9%96%B1%E8%AE%80%E5%99%A8-%E6%AA%94%E6%A1%88%E7%AE%A1%E7%90%86/id6755376752",
+   "genre": "工具程式"
   },
   {
    "rank": 15,
@@ -122,6 +122,14 @@
   },
   {
    "rank": 16,
+   "name": "Telegram Messenger",
+   "artist": "Telegram FZ-LLC",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/56/ac/ad/56acad2f-4fe5-20f6-3ef3-e6a4f7de6a30/Telegram-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/telegram-messenger/id686449807",
+   "genre": "社交"
+  },
+  {
+   "rank": 17,
    "name": "Manus AI",
    "artist": "BUTTERFLY EFFECT PTE. LTD.",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c3/95/3c/c3953c00-870d-bb66-d410-d35551f97398/IconManus-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/200x200bb.png",
@@ -129,7 +137,7 @@
    "genre": "生產力工具"
   },
   {
-   "rank": 17,
+   "rank": 18,
    "name": "HealthGO 健康夠",
    "artist": "Bureau Health Promotion, Depart of Health R.O.C.",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/33/0f/a9/330fa917-8a9d-2c33-e02a-79f169494ed3/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.png",
@@ -137,7 +145,7 @@
    "genre": "健康與健身"
   },
   {
-   "rank": 18,
+   "rank": 19,
    "name": "Google Authenticator",
    "artist": "Google",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d0/18/70/d018707e-ce27-cb7e-49f3-b1587a2d3c0d/app_icon-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/200x200bb.png",
@@ -145,7 +153,7 @@
    "genre": "工具程式"
   },
   {
-   "rank": 19,
+   "rank": 20,
    "name": "飛比 - 購物比價、團購、惜食福袋、集點 - Feebee",
    "artist": "Firstweb Limited",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/df/24/6b/df246bd0-d3eb-1dd0-2929-f43d9cd36ba8/AppIcon-0-0-1x_U007ephone-0-11-0-sRGB-85-220.png/200x200bb.png",
@@ -153,7 +161,7 @@
    "genre": "購物"
   },
   {
-   "rank": 20,
+   "rank": 21,
    "name": "Microsoft Authenticator",
    "artist": "Microsoft Corporation",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7b/9e/2c/7b9e2cc2-0b2f-2e9b-c686-cc4da73779ed/AppIcon-0-1x_U007emarketing-0-11-0-sRGB-85-220-0.png/200x200bb.png",
@@ -161,7 +169,7 @@
    "genre": "生產力工具"
   },
   {
-   "rank": 21,
+   "rank": 22,
    "name": "LINE Pay - 支付體驗 煥然一新",
    "artist": "LINE Pay Taiwan Limited",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/57/71/8b/57718be3-395e-fbef-da9e-5582f53df27b/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/200x200bb.png",
@@ -169,7 +177,7 @@
    "genre": "財經"
   },
   {
-   "rank": 22,
+   "rank": 23,
    "name": "Trip.com - 酒店機票高鐵預訂平台",
    "artist": "Trip.com Travel Singapore Pte. Ltd.",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a9/97/e7/a997e772-80d9-485f-a5d2-b627793cc3c5/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/200x200bb.png",
@@ -177,7 +185,7 @@
    "genre": "旅遊"
   },
   {
-   "rank": 23,
+   "rank": 24,
    "name": "麥當勞APP",
    "artist": "McDonald's Global Markets LLC",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fc/92/0b/fc920b44-c045-5927-5391-13d06fdfcf05/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/200x200bb.png",
@@ -185,20 +193,12 @@
    "genre": "美食佳飲"
   },
   {
-   "rank": 24,
+   "rank": 25,
    "name": "WhatsApp",
    "artist": "WhatsApp Inc.",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ea/42/4f/ea424f0c-4c75-0d57-a153-41937b4cb6a5/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/200x200bb.png",
    "url": "https://apps.apple.com/tw/app/whatsapp/id310633997",
    "genre": "社交"
-  },
-  {
-   "rank": 25,
-   "name": "Starbucks TW",
-   "artist": "Starbucks Coffee Company",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a3/7e/cf/a37ecf41-54e9-a215-c0ef-8e0934f0c95c/AppIcon-0-0-1x_U007emarketing-0-11-0-P3-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/starbucks-tw/id829317669",
-   "genre": "美食佳飲"
   }
  ],
  "podcasts": [
@@ -462,18 +462,18 @@
   },
   {
    "rank": 8,
-   "name": "Google Gemini",
-   "artist": "Google",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/89/75/58/8975586a-b562-d4bd-f875-1f5da6b7f6cb/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/google-gemini/id6477489729",
-   "genre": ""
-  },
-  {
-   "rank": 9,
    "name": "Shop: Track, Pay, Discover",
    "artist": "Shopify Inc.",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f1/d2/82/f1d282b3-eba0-ce1a-4154-09b7711f5016/AppIconProduction-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/200x200bb.png",
    "url": "https://apps.apple.com/us/app/shop-track-pay-discover/id1223471316",
+   "genre": ""
+  },
+  {
+   "rank": 9,
+   "name": "Google Gemini",
+   "artist": "Google",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/89/75/58/8975586a-b562-d4bd-f875-1f5da6b7f6cb/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/google-gemini/id6477489729",
    "genre": ""
   },
   {
@@ -494,11 +494,11 @@
   },
   {
    "rank": 12,
-   "name": "TikTok - Videos, Shop & LIVE",
-   "artist": "TikTok Ltd.",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7e/8b/cb/7e8bcba5-8ac4-49f1-9935-652ef16899e1/TikTok_AppIcon26-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/tiktok-videos-shop-live/id835599320",
-   "genre": "Entertainment"
+   "name": "Claude Duet by Anthropic",
+   "artist": "Anthropic PBC",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ce/4c/37/ce4c379c-80a5-5b8a-063c-bdc6e9dc8c06/AppIcon-0-0-1x_U007epad-0-1-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/claude-duet-by-anthropic/id6803276000",
+   "genre": "Productivity"
   },
   {
    "rank": 13,
@@ -510,6 +510,14 @@
   },
   {
    "rank": 14,
+   "name": "TikTok - Videos, Shop & LIVE",
+   "artist": "TikTok Ltd.",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7e/8b/cb/7e8bcba5-8ac4-49f1-9935-652ef16899e1/TikTok_AppIcon26-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/tiktok-videos-shop-live/id835599320",
+   "genre": "Entertainment"
+  },
+  {
+   "rank": 15,
    "name": "CapCut: Video & Photo Editor",
    "artist": "Bytedance Pte. Ltd",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7f/c5/66/7fc56613-c1c3-14ed-f12d-645c2593b29e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.png",
@@ -517,28 +525,20 @@
    "genre": "Photo & Video"
   },
   {
-   "rank": 15,
-   "name": "Gmail - Email by Google",
-   "artist": "Google",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/45/d4/e9/45d4e97b-63f4-944f-b523-477e218b633e/gmail_2026_ios-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/gmail-email-by-google/id422689480",
-   "genre": "Productivity"
-  },
-  {
    "rank": 16,
-   "name": "WhatsApp",
-   "artist": "WhatsApp Inc.",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ea/42/4f/ea424f0c-4c75-0d57-a153-41937b4cb6a5/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/whatsapp/id310633997",
-   "genre": "Social Networking"
-  },
-  {
-   "rank": 17,
    "name": "Health100",
    "artist": "Health100 LLC",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e7/fb/af/e7fbaf38-e36a-273f-aee0-1e07eca3e9b8/H100AppIcon-0-0-1x_U007ephone-0-1-0-0-sRGB-85-220.png/200x200bb.png",
    "url": "https://apps.apple.com/us/app/health100/id6760536822",
    "genre": "Medical"
+  },
+  {
+   "rank": 17,
+   "name": "Gmail - Email by Google",
+   "artist": "Google",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/45/d4/e9/45d4e97b-63f4-944f-b523-477e218b633e/gmail_2026_ios-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/gmail-email-by-google/id422689480",
+   "genre": "Productivity"
   },
   {
    "rank": 18,
@@ -550,19 +550,19 @@
   },
   {
    "rank": 19,
+   "name": "WhatsApp",
+   "artist": "WhatsApp Inc.",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ea/42/4f/ea424f0c-4c75-0d57-a153-41937b4cb6a5/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/whatsapp/id310633997",
+   "genre": "Social Networking"
+  },
+  {
+   "rank": 20,
    "name": "Threads",
    "artist": "Instagram, Inc.",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d1/5d/5f/d15d5fd2-d1a8-80f1-d19f-19cc11e2435b/Prod-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/200x200bb.png",
    "url": "https://apps.apple.com/us/app/threads/id6446901002",
    "genre": "Social Networking"
-  },
-  {
-   "rank": 20,
-   "name": "Instagram",
-   "artist": "Instagram, Inc.",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/74/e2/c2/74e2c225-72f6-7f03-8348-7170809c3e88/Prod-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/instagram/id389801252",
-   "genre": "Photo & Video"
   },
   {
    "rank": 21,
@@ -574,6 +574,14 @@
   },
   {
    "rank": 22,
+   "name": "Instagram",
+   "artist": "Instagram, Inc.",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/74/e2/c2/74e2c225-72f6-7f03-8348-7170809c3e88/Prod-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/instagram/id389801252",
+   "genre": "Photo & Video"
+  },
+  {
+   "rank": 23,
    "name": "YouTube",
    "artist": "Google",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6c/4b/03/6c4b03a5-e5ed-bc74-e71f-e9f2bb3ec97b/logo_youtube_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/200x200bb.png",
@@ -581,20 +589,12 @@
    "genre": "Photo & Video"
   },
   {
-   "rank": 23,
+   "rank": 24,
    "name": "Whatnot: Shop, Sell, Connect",
    "artist": "Whatnot Inc.",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/93/1d/05/931d053f-57c3-9352-a4d8-bc751669716d/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/200x200bb.png",
    "url": "https://apps.apple.com/us/app/whatnot-shop-sell-connect/id1488269261",
    "genre": "Shopping"
-  },
-  {
-   "rank": 24,
-   "name": "Facebook",
-   "artist": "Meta Platforms, Inc.",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/07/92/43/0792432c-3d10-31d5-74cb-ca08d49b001f/Icon-Production-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/facebook/id284882215",
-   "genre": "Social Networking"
   },
   {
    "rank": 25,

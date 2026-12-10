@@ -61,7 +61,7 @@
    "rank": 8,
    "q": "张国清",
    "views": 37473,
-   "desc": "第二十届中共中央政治局委员，国务院副总理、党组成员",
+   "desc": "中共二十届中央政治局委员，国务院副总理、党组成员",
    "url": "https://zh.wikipedia.org/zh-tw/%E5%BC%A0%E5%9B%BD%E6%B8%85",
    "rising": false
   },
@@ -85,7 +85,7 @@
    "rank": 11,
    "q": "我們的藍調時光",
    "views": 17532,
-   "desc": "2022年韓國電視連續劇",
+   "desc": "2022年韓國電視劇",
    "url": "https://zh.wikipedia.org/zh-tw/%E6%88%91%E5%80%91%E7%9A%84%E8%97%8D%E8%AA%BF%E6%99%82%E5%85%89",
    "rising": false
   },
@@ -93,7 +93,7 @@
    "rank": 12,
    "q": "六四事件",
    "views": 14214,
-   "desc": "1989年4月开始的中华人民共和国抗议示威活动，当年6月4日始遭到中国人民解放军武力镇压",
+   "desc": "1989年4月開始的中華人民共和國抗議示威活動，當年6月4日始遭到中國人民解放軍武力鎮壓",
    "url": "https://zh.wikipedia.org/zh-tw/%E5%85%AD%E5%9B%9B%E4%BA%8B%E4%BB%B6",
    "rising": false
   },
@@ -101,7 +101,7 @@
    "rank": 13,
    "q": "彭帥指控張高麗性醜聞事件",
    "views": 12980,
-   "desc": "牵涉中国共产党前领导层的性丑闻事件",
+   "desc": "涉及中國共產黨前領導層的性醜聞事件",
    "url": "https://zh.wikipedia.org/zh-tw/%E5%BD%AD%E5%B8%A5%E6%8C%87%E6%8E%A7%E5%BC%B5%E9%AB%98%E9%BA%97%E6%80%A7%E9%86%9C%E8%81%9E%E4%BA%8B%E4%BB%B6",
    "rising": true
   },
@@ -117,7 +117,7 @@
    "rank": 15,
    "q": "兰香如故",
    "views": 12214,
-   "desc": "2026年中国戏剧",
+   "desc": "2026年中國戲劇",
    "url": "https://zh.wikipedia.org/zh-tw/%E5%85%B0%E9%A6%99%E5%A6%82%E6%95%85",
    "rising": false
   },
@@ -133,7 +133,7 @@
    "rank": 17,
    "q": "陈吉宁",
    "views": 11446,
-   "desc": "中国政治人物",
+   "desc": "中共中央政治局委員、原上海市委書記",
    "url": "https://zh.wikipedia.org/zh-tw/%E9%99%88%E5%90%89%E5%AE%81",
    "rising": false
   },
@@ -149,7 +149,7 @@
    "rank": 19,
    "q": "习近平",
    "views": 7979,
-   "desc": "中国共产党中央委员会总书记（2012年至今）",
+   "desc": "中國共產黨中央委員會總書記（2012年至今）",
    "url": "https://zh.wikipedia.org/zh-tw/%E4%B9%A0%E8%BF%91%E5%B9%B3",
    "rising": false
   },
@@ -287,27 +287,27 @@
  "onthisday": [
   {
    "year": 1979,
-   "text": "世界卫生组织聘雇的科学家宣布各地天花（图）已经绝迹，为唯一一种人为扑灭的感染疾病。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E4%B8%96%E7%95%8C%E5%8D%AB%E7%94%9F%E7%BB%84%E7%BB%87"
+   "text": "世界衛生組織聘僱的科學家宣布各地天花已經絕跡，為唯一一種人為撲滅的感染疾病。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%A4%A9%E8%8A%B1"
   },
   {
    "year": 1968,
-   "text": "美国发明家道格拉斯·恩格尔巴特首次公开演示鼠标、超文本、图形用户界面等设计。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E9%BC%A0%E6%A0%87"
+   "text": "美國發明家道格拉斯·恩格爾巴特首次公開演示滑鼠、超文字、圖形使用者介面等設計。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E6%89%80%E6%9C%89%E6%BC%94%E7%A4%BA%E4%B9%8B%E6%AF%8D"
   },
   {
    "year": 1946,
-   "text": "在纽伦堡审判结束后，美国军事法院针对涉嫌参与纳粹人体实验的医生展开审判。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E7%BA%BD%E4%BC%A6%E5%A0%A1%E5%AE%A1%E5%88%A4"
+   "text": "在紐倫堡審判結束後，美國軍事法院針對涉嫌參與納粹人體實驗的醫生展開審判。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E7%B4%8D%E7%B2%B9%E4%BA%BA%E9%AB%94%E5%AF%A6%E9%A9%97"
   },
   {
    "year": 1935,
-   "text": "在中共北平临时市委的领导下，北平各界学生发起了要求“停止攘外必先安内、一致对外抗日”的学生运动。",
+   "text": "在中共北平臨時市委的領導下，北平各界學生發起了要求「停止攘外必先安內、一致對外抗日」的學生運動。",
    "url": "https://zh.wikipedia.org/zh-tw/%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A%E5%8C%97%E4%BA%AC%E5%B8%82%E5%A7%94%E5%91%98%E4%BC%9A"
   },
   {
    "year": 1425,
-   "text": "教宗玛尔定五世颁布谕令，于比利时创建天主教鲁汶大学，为世界现存最古老的天主教大学。",
+   "text": "教宗瑪爾定五世頒布諭令，於比利時創建天主教魯汶大學，為世界現存最古老的天主教大學。",
    "url": "https://zh.wikipedia.org/zh-tw/%E6%95%99%E5%AE%97"
   }
  ],

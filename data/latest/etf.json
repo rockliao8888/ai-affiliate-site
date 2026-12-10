@@ -1,7 +1,7 @@
 {
  "date": "2026-12-09",
- "updated": "2026-12-10 08:43",
- "universe": 131,
+ "updated": "2026-12-10 09:59",
+ "universe": 133,
  "top_premium": [
   {
    "code": "00686R",
@@ -17,6 +17,7 @@
    "div_date": null,
    "div_n": 0,
    "yield_12m": null,
+   "div_dates": [],
    "accounts": null
   },
   {
@@ -33,6 +34,7 @@
    "div_date": null,
    "div_n": 0,
    "yield_12m": null,
+   "div_dates": [],
    "accounts": null
   },
   {
@@ -49,6 +51,7 @@
    "div_date": null,
    "div_n": 0,
    "yield_12m": null,
+   "div_dates": [],
    "accounts": null
   },
   {
@@ -65,6 +68,7 @@
    "div_date": null,
    "div_n": 0,
    "yield_12m": null,
+   "div_dates": [],
    "accounts": null
   },
   {
@@ -81,6 +85,7 @@
    "div_date": null,
    "div_n": 0,
    "yield_12m": null,
+   "div_dates": [],
    "accounts": null
   },
   {
@@ -97,6 +102,7 @@
    "div_date": null,
    "div_n": 0,
    "yield_12m": null,
+   "div_dates": [],
    "accounts": 23889
   },
   {
@@ -113,6 +119,7 @@
    "div_date": null,
    "div_n": 0,
    "yield_12m": null,
+   "div_dates": [],
    "accounts": null
   },
   {
@@ -129,6 +136,7 @@
    "div_date": null,
    "div_n": 0,
    "yield_12m": null,
+   "div_dates": [],
    "accounts": 186127
   },
   {
@@ -145,6 +153,7 @@
    "div_date": null,
    "div_n": 0,
    "yield_12m": null,
+   "div_dates": [],
    "accounts": 36302
   },
   {
@@ -161,6 +170,7 @@
    "div_date": null,
    "div_n": 0,
    "yield_12m": null,
+   "div_dates": [],
    "accounts": 20473
   },
   {
@@ -177,6 +187,7 @@
    "div_date": null,
    "div_n": 0,
    "yield_12m": null,
+   "div_dates": [],
    "accounts": null
   },
   {
@@ -193,6 +204,7 @@
    "div_date": null,
    "div_n": 0,
    "yield_12m": null,
+   "div_dates": [],
    "accounts": null
   },
   {
@@ -209,6 +221,7 @@
    "div_date": null,
    "div_n": 0,
    "yield_12m": null,
+   "div_dates": [],
    "accounts": null
   },
   {
@@ -225,6 +238,7 @@
    "div_date": null,
    "div_n": 0,
    "yield_12m": null,
+   "div_dates": [],
    "accounts": 335057
   },
   {
@@ -241,10 +255,28 @@
    "div_date": null,
    "div_n": 0,
    "yield_12m": null,
+   "div_dates": [],
    "accounts": null
   }
  ],
  "top_discount": [
+  {
+   "code": "00402A",
+   "name": "主動安聯美國科技",
+   "issuer": "安聯投信",
+   "market": "上市",
+   "close": 8.36,
+   "chg_pct": -1.18,
+   "nav": 8.57,
+   "premium": -2.45,
+   "value_m": 10,
+   "div_last": null,
+   "div_date": null,
+   "div_n": 0,
+   "yield_12m": null,
+   "div_dates": [],
+   "accounts": null
+  },
   {
    "code": "00885",
    "name": "富邦越南",
@@ -259,6 +291,24 @@
    "div_date": null,
    "div_n": 0,
    "yield_12m": null,
+   "div_dates": [],
+   "accounts": null
+  },
+  {
+   "code": "00412A",
+   "name": "主動安聯亞半導體",
+   "issuer": "安聯投信",
+   "market": "上市",
+   "close": 6.96,
+   "chg_pct": -1.28,
+   "nav": 7.03,
+   "premium": -1.0,
+   "value_m": 44,
+   "div_last": null,
+   "div_date": null,
+   "div_n": 0,
+   "yield_12m": null,
+   "div_dates": [],
    "accounts": null
   },
   {
@@ -275,6 +325,7 @@
    "div_date": null,
    "div_n": 0,
    "yield_12m": null,
+   "div_dates": [],
    "accounts": null
   },
   {
@@ -291,6 +342,7 @@
    "div_date": null,
    "div_n": 0,
    "yield_12m": null,
+   "div_dates": [],
    "accounts": null
   },
   {
@@ -307,6 +359,7 @@
    "div_date": null,
    "div_n": 0,
    "yield_12m": null,
+   "div_dates": [],
    "accounts": null
   },
   {
@@ -323,6 +376,7 @@
    "div_date": null,
    "div_n": 0,
    "yield_12m": null,
+   "div_dates": [],
    "accounts": null
   },
   {
@@ -339,6 +393,7 @@
    "div_date": null,
    "div_n": 0,
    "yield_12m": null,
+   "div_dates": [],
    "accounts": null
   },
   {
@@ -355,6 +410,7 @@
    "div_date": null,
    "div_n": 0,
    "yield_12m": null,
+   "div_dates": [],
    "accounts": null
   },
   {
@@ -371,6 +427,7 @@
    "div_date": null,
    "div_n": 0,
    "yield_12m": null,
+   "div_dates": [],
    "accounts": null
   },
   {
@@ -387,6 +444,7 @@
    "div_date": null,
    "div_n": 0,
    "yield_12m": null,
+   "div_dates": [],
    "accounts": null
   },
   {
@@ -403,6 +461,7 @@
    "div_date": null,
    "div_n": 0,
    "yield_12m": null,
+   "div_dates": [],
    "accounts": null
   },
   {
@@ -419,6 +478,7 @@
    "div_date": null,
    "div_n": 0,
    "yield_12m": null,
+   "div_dates": [],
    "accounts": null
   },
   {
@@ -435,6 +495,7 @@
    "div_date": null,
    "div_n": 0,
    "yield_12m": null,
+   "div_dates": [],
    "accounts": null
   },
   {
@@ -451,38 +512,7 @@
    "div_date": null,
    "div_n": 0,
    "yield_12m": null,
-   "accounts": null
-  },
-  {
-   "code": "00900",
-   "name": "富邦特選高股息30",
-   "issuer": "富邦投信",
-   "market": "上市",
-   "close": 16.64,
-   "chg_pct": -0.48,
-   "nav": 16.73,
-   "premium": -0.54,
-   "value_m": 39,
-   "div_last": null,
-   "div_date": null,
-   "div_n": 0,
-   "yield_12m": null,
-   "accounts": null
-  },
-  {
-   "code": "00665L",
-   "name": "富邦恒生國企正2",
-   "issuer": "富邦投信",
-   "market": "上市",
-   "close": 7.53,
-   "chg_pct": -1.31,
-   "nav": 7.57,
-   "premium": -0.53,
-   "value_m": 31,
-   "div_last": null,
-   "div_date": null,
-   "div_n": 0,
-   "yield_12m": null,
+   "div_dates": [],
    "accounts": null
   }
  ],
@@ -501,6 +531,7 @@
    "div_date": null,
    "div_n": 0,
    "yield_12m": null,
+   "div_dates": [],
    "accounts": null
   },
   {
@@ -517,6 +548,7 @@
    "div_date": null,
    "div_n": 0,
    "yield_12m": null,
+   "div_dates": [],
    "accounts": 1291783
   },
   {
@@ -533,6 +565,7 @@
    "div_date": null,
    "div_n": 0,
    "yield_12m": null,
+   "div_dates": [],
    "accounts": 186127
   },
   {
@@ -549,6 +582,7 @@
    "div_date": null,
    "div_n": 0,
    "yield_12m": null,
+   "div_dates": [],
    "accounts": 124098
   },
   {
@@ -565,6 +599,9 @@
    "div_date": "2026-12-02",
    "div_n": 1,
    "yield_12m": 2.15,
+   "div_dates": [
+    "2026-12-02"
+   ],
    "accounts": null
   },
   {
@@ -581,6 +618,7 @@
    "div_date": null,
    "div_n": 0,
    "yield_12m": null,
+   "div_dates": [],
    "accounts": null
   },
   {
@@ -597,6 +635,7 @@
    "div_date": null,
    "div_n": 0,
    "yield_12m": null,
+   "div_dates": [],
    "accounts": null
   },
   {
@@ -613,6 +652,7 @@
    "div_date": null,
    "div_n": 0,
    "yield_12m": null,
+   "div_dates": [],
    "accounts": 115522
   },
   {
@@ -629,6 +669,7 @@
    "div_date": null,
    "div_n": 0,
    "yield_12m": null,
+   "div_dates": [],
    "accounts": null
   },
   {
@@ -645,6 +686,7 @@
    "div_date": null,
    "div_n": 0,
    "yield_12m": null,
+   "div_dates": [],
    "accounts": 360277
   },
   {
@@ -661,6 +703,7 @@
    "div_date": null,
    "div_n": 0,
    "yield_12m": null,
+   "div_dates": [],
    "accounts": 23889
   },
   {
@@ -677,6 +720,7 @@
    "div_date": null,
    "div_n": 0,
    "yield_12m": null,
+   "div_dates": [],
    "accounts": 335057
   },
   {
@@ -693,6 +737,7 @@
    "div_date": null,
    "div_n": 0,
    "yield_12m": null,
+   "div_dates": [],
    "accounts": 72360
   },
   {
@@ -709,6 +754,7 @@
    "div_date": null,
    "div_n": 0,
    "yield_12m": null,
+   "div_dates": [],
    "accounts": 236250
   },
   {
@@ -725,6 +771,7 @@
    "div_date": null,
    "div_n": 0,
    "yield_12m": null,
+   "div_dates": [],
    "accounts": null
   },
   {
@@ -741,6 +788,7 @@
    "div_date": null,
    "div_n": 0,
    "yield_12m": null,
+   "div_dates": [],
    "accounts": null
   },
   {
@@ -757,6 +805,7 @@
    "div_date": null,
    "div_n": 0,
    "yield_12m": null,
+   "div_dates": [],
    "accounts": 20372
   },
   {
@@ -773,6 +822,7 @@
    "div_date": null,
    "div_n": 0,
    "yield_12m": null,
+   "div_dates": [],
    "accounts": 36302
   },
   {
@@ -789,6 +839,7 @@
    "div_date": null,
    "div_n": 0,
    "yield_12m": null,
+   "div_dates": [],
    "accounts": 61297
   },
   {
@@ -805,6 +856,7 @@
    "div_date": null,
    "div_n": 0,
    "yield_12m": null,
+   "div_dates": [],
    "accounts": 22344
   }
  ]

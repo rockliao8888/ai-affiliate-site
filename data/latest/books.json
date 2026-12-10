@@ -131,46 +131,6 @@
   },
   {
    "rank": 17,
-   "name": "三国演义",
-   "artist": "羅貫中",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication42/v4/36/65/41/3665419e-2811-4ab4-61da-db05cbd642c4/mzm.xttpmapb.jpg/100x154bb.png",
-   "url": "https://books.apple.com/tw/book/%E4%B8%89%E5%9B%BD%E6%BC%94%E4%B9%89/id893482961",
-   "genre": "歷史創作"
-  },
-  {
-   "rank": 18,
-   "name": "孫子兵法道家新註解",
-   "artist": "唐經武",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/f1/74/12/f174125c-3a08-cc71-e3aa-2053216af03d/coverArt.f36b0a.jpg/100x148bb.png",
-   "url": "https://books.apple.com/tw/book/%E5%AD%AB%E5%AD%90%E5%85%B5%E6%B3%95%E9%81%93%E5%AE%B6%E6%96%B0%E8%A8%BB%E8%A7%A3/id878645198",
-   "genre": "軍事史"
-  },
-  {
-   "rank": 19,
-   "name": "iPhone 使用手冊(iOS 8.1 適用)",
-   "artist": "Apple Inc.",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/7b/4a/14/7b4a14d0-ff40-051f-dac2-802130c1f1a8/ePubCoveriPhone.png/100x145bb.png",
-   "url": "https://books.apple.com/tw/book/iphone-%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8A-ios-8-1-%E9%81%A9%E7%94%A8/id931104809",
-   "genre": "電腦"
-  },
-  {
-   "rank": 20,
-   "name": "A Tale of Two Cities",
-   "artist": "查爾斯·狄更斯",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/ae/cc/4f/aecc4ffc-dc34-6267-a87f-bdde12966509/cover.png/100x150bb.png",
-   "url": "https://books.apple.com/tw/book/a-tale-of-two-cities/id395547695",
-   "genre": "小說與文學"
-  },
-  {
-   "rank": 21,
-   "name": "阿Q正传",
-   "artist": "魯迅",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication6/v4/0c/e1/47/0ce147f5-3b7b-e418-7ba3-50c254a84d11/50279.jpg/100x154bb.png",
-   "url": "https://books.apple.com/tw/book/%E9%98%BFq%E6%AD%A3%E4%BC%A0/id896240356",
-   "genre": "小說與文學"
-  },
-  {
-   "rank": 22,
    "name": "Make Something Wonderful",
    "artist": "Steve Jobs",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/a6/57/5c/a6575c00-5ccf-b4ea-80d3-0cc784ab8e76/416ff6f6-5579-4387-980e-c17beeca30ba_cover_image.jpg/100x159bb.png",
@@ -178,20 +138,60 @@
    "genre": "傳記與回憶錄"
   },
   {
+   "rank": 18,
+   "name": "清代野记",
+   "artist": "坐观老人",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication3/v4/2e/66/42/2e6642a0-4489-a02b-8e7a-b0cd1b52f100/50212.jpg/100x154bb.png",
+   "url": "https://books.apple.com/tw/book/%E6%B8%85%E4%BB%A3%E9%87%8E%E8%AE%B0/id895767312",
+   "genre": "短篇故事"
+  },
+  {
+   "rank": 19,
+   "name": "三国演义",
+   "artist": "羅貫中",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication42/v4/36/65/41/3665419e-2811-4ab4-61da-db05cbd642c4/mzm.xttpmapb.jpg/100x154bb.png",
+   "url": "https://books.apple.com/tw/book/%E4%B8%89%E5%9B%BD%E6%BC%94%E4%B9%89/id893482961",
+   "genre": "歷史創作"
+  },
+  {
+   "rank": 20,
+   "name": "孫子兵法道家新註解",
+   "artist": "唐經武",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/f1/74/12/f174125c-3a08-cc71-e3aa-2053216af03d/coverArt.f36b0a.jpg/100x148bb.png",
+   "url": "https://books.apple.com/tw/book/%E5%AD%AB%E5%AD%90%E5%85%B5%E6%B3%95%E9%81%93%E5%AE%B6%E6%96%B0%E8%A8%BB%E8%A7%A3/id878645198",
+   "genre": "軍事史"
+  },
+  {
+   "rank": 21,
+   "name": "iPhone 使用手冊(iOS 8.1 適用)",
+   "artist": "Apple Inc.",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/7b/4a/14/7b4a14d0-ff40-051f-dac2-802130c1f1a8/ePubCoveriPhone.png/100x145bb.png",
+   "url": "https://books.apple.com/tw/book/iphone-%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8A-ios-8-1-%E9%81%A9%E7%94%A8/id931104809",
+   "genre": "電腦"
+  },
+  {
+   "rank": 22,
+   "name": "Sense and Sensibility",
+   "artist": "Jane Austen",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/43/3b/a9/433ba94d-c7d4-8541-ad31-4b710021782a/BKS-WW-ABC-Sense_and_Sensibility-Jane_Austen-ADAM_ID_481665171.png/100x156bb.png",
+   "url": "https://books.apple.com/tw/book/sense-and-sensibility/id481665171",
+   "genre": "愛情"
+  },
+  {
    "rank": 23,
-   "name": "西游记",
-   "artist": "吳承恩",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication6/v4/66/cf/26/66cf2672-83b0-fa17-eaa5-ebdfbb36f757/50171.jpg/100x154bb.png",
-   "url": "https://books.apple.com/tw/book/%E8%A5%BF%E6%B8%B8%E8%AE%B0/id895412916",
-   "genre": "童話、神話與寓言"
+   "name": "A Tale of Two Cities",
+   "artist": "查爾斯·狄更斯",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/ae/cc/4f/aecc4ffc-dc34-6267-a87f-bdde12966509/cover.png/100x150bb.png",
+   "url": "https://books.apple.com/tw/book/a-tale-of-two-cities/id395547695",
+   "genre": "小說與文學"
   },
   {
    "rank": 24,
-   "name": "官場現形記",
-   "artist": "李伯元",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/79/ed/7a/79ed7acb-6974-1ed5-e05d-5fd3f9a2489a/coverArt.477880.jpg/100x148bb.png",
-   "url": "https://books.apple.com/tw/book/%E5%AE%98%E5%A0%B4%E7%8F%BE%E5%BD%A2%E8%A8%98/id881076356",
-   "genre": "歷史創作"
+   "name": "阿Q正传",
+   "artist": "魯迅",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication6/v4/0c/e1/47/0ce147f5-3b7b-e418-7ba3-50c254a84d11/50279.jpg/100x154bb.png",
+   "url": "https://books.apple.com/tw/book/%E9%98%BFq%E6%AD%A3%E4%BC%A0/id896240356",
+   "genre": "小說與文學"
   }
  ],
  "world": [
@@ -221,19 +221,19 @@
   },
   {
    "rank": 4,
-   "name": "Mad Mabel",
-   "artist": "Sally Hepworth",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/20/be/b6/20beb6c3-8be8-779f-b6d8-74ec78bd3ce9/9781250284556.jpg/100x152bb.png",
-   "url": "https://books.apple.com/us/book/mad-mabel/id6744894807",
-   "genre": "Fiction & Literature"
-  },
-  {
-   "rank": 5,
    "name": "All In",
    "artist": "David Baldacci",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/21/e4/2a/21e42a29-cff4-ff45-e0e9-e5e8194e05e3/9781538758090.jpg/100x151bb.png",
    "url": "https://books.apple.com/us/book/all-in/id6759938865",
    "genre": "Mysteries & Thrillers"
+  },
+  {
+   "rank": 5,
+   "name": "Mad Mabel",
+   "artist": "Sally Hepworth",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/20/be/b6/20beb6c3-8be8-779f-b6d8-74ec78bd3ce9/9781250284556.jpg/100x152bb.png",
+   "url": "https://books.apple.com/us/book/mad-mabel/id6744894807",
+   "genre": "Fiction & Literature"
   },
   {
    "rank": 6,
@@ -245,6 +245,14 @@
   },
   {
    "rank": 7,
+   "name": "The French Illusion",
+   "artist": "John Grisham",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/98/75/fe/9875fece-5c92-f168-a676-a891ffe1492b/9780385550550.d.jpg/100x152bb.png",
+   "url": "https://books.apple.com/us/book/the-french-illusion/id6759477110",
+   "genre": "Mysteries & Thrillers"
+  },
+  {
+   "rank": 8,
    "name": "The Judas Kiss",
    "artist": "Steve Berry & William Nikkel",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f1/e5/8a/f1e58ad1-b4ad-5ad6-6a14-ae55a4e01390/The_Judas_Kiss_300dpi_090326.jpg/100x150bb.png",
@@ -252,20 +260,12 @@
    "genre": "Mysteries & Thrillers"
   },
   {
-   "rank": 8,
-   "name": "Robert B. Parker's Big Shot",
-   "artist": "Christopher Farnsworth",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/2b/14/5f/2b145f0e-51ce-b99d-76c7-76a5d76fcc51/9780593854396.d.jpg/100x150bb.png",
-   "url": "https://books.apple.com/us/book/robert-b-parkers-big-shot/id6745746724",
-   "genre": "Mysteries & Thrillers"
-  },
-  {
    "rank": 9,
-   "name": "The French Illusion",
-   "artist": "John Grisham",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/98/75/fe/9875fece-5c92-f168-a676-a891ffe1492b/9780385550550.d.jpg/100x152bb.png",
-   "url": "https://books.apple.com/us/book/the-french-illusion/id6759477110",
-   "genre": "Mysteries & Thrillers"
+   "name": "In Every Future, It's Us: Reese's Book Club",
+   "artist": "Katie Naymon",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/03/51/c0/0351c009-7beb-f0cd-4ee8-2efd767fcb52/9798217189953.d.jpg/100x154bb.png",
+   "url": "https://books.apple.com/us/book/in-every-future-its-us-reeses-book-club/id6759895892",
+   "genre": "Romance"
   },
   {
    "rank": 10,
@@ -277,27 +277,27 @@
   },
   {
    "rank": 11,
-   "name": "In Every Future, It's Us: Reese's Book Club",
-   "artist": "Katie Naymon",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/03/51/c0/0351c009-7beb-f0cd-4ee8-2efd767fcb52/9798217189953.d.jpg/100x154bb.png",
-   "url": "https://books.apple.com/us/book/in-every-future-its-us-reeses-book-club/id6759895892",
-   "genre": "Romance"
+   "name": "Robert B. Parker's Big Shot",
+   "artist": "Christopher Farnsworth",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/2b/14/5f/2b145f0e-51ce-b99d-76c7-76a5d76fcc51/9780593854396.d.jpg/100x150bb.png",
+   "url": "https://books.apple.com/us/book/robert-b-parkers-big-shot/id6745746724",
+   "genre": "Mysteries & Thrillers"
   },
   {
    "rank": 12,
-   "name": "The Hunger Games (Hunger Games, Book One)",
-   "artist": "Suzanne Collins",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication128/v4/fc/4b/cc/fc4bcc5b-0883-2f17-cf92-f0f94aa6c909/9780545229937.jpg/100x150bb.png",
-   "url": "https://books.apple.com/us/book/the-hunger-games-hunger-games-book-one/id739209702",
-   "genre": "Dystopian Fiction for Young Adults"
-  },
-  {
-   "rank": 13,
    "name": "Theo of Golden",
    "artist": "Allen Levi",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/fe/24/06/fe2406e0-733e-0813-d035-2ebcade8bea3/9781668236536.jpg/100x155bb.png",
    "url": "https://books.apple.com/us/book/theo-of-golden/id6753592922",
    "genre": "Fiction & Literature"
+  },
+  {
+   "rank": 13,
+   "name": "Chain Reaction",
+   "artist": "Lee Child & Andrew Child",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/83/4d/88/834d8835-dce4-e1bc-5203-7eee79bea52d/9798217375165.d.jpg/100x152bb.png",
+   "url": "https://books.apple.com/us/book/chain-reaction/id6758229442",
+   "genre": "Mysteries & Thrillers"
   },
   {
    "rank": 14,
@@ -309,11 +309,11 @@
   },
   {
    "rank": 15,
-   "name": "Chain Reaction",
-   "artist": "Lee Child & Andrew Child",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/83/4d/88/834d8835-dce4-e1bc-5203-7eee79bea52d/9798217375165.d.jpg/100x152bb.png",
-   "url": "https://books.apple.com/us/book/chain-reaction/id6758229442",
-   "genre": "Mysteries & Thrillers"
+   "name": "The Hunger Games (Hunger Games, Book One)",
+   "artist": "Suzanne Collins",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication128/v4/fc/4b/cc/fc4bcc5b-0883-2f17-cf92-f0f94aa6c909/9780545229937.jpg/100x150bb.png",
+   "url": "https://books.apple.com/us/book/the-hunger-games-hunger-games-book-one/id739209702",
+   "genre": "Dystopian Fiction for Young Adults"
   },
   {
    "rank": 16,
@@ -341,14 +341,6 @@
   },
   {
    "rank": 19,
-   "name": "A Court of Splintered Harmony",
-   "artist": "Sarah J. Maas",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/0e/9a/7d/0e9a7d29-a120-33c8-38ed-7304b21b9a10/1064696121.jpg/100x153bb.png",
-   "url": "https://books.apple.com/us/book/a-court-of-splintered-harmony/id6760126452",
-   "genre": "Paranormal Romance"
-  },
-  {
-   "rank": 20,
    "name": "Hollow Bones",
    "artist": "Jodi Picoult",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f6/a3/34/f6a33418-a7d9-6ba7-e2a4-c6881b883ed6/9780593726266.d.jpg/100x151bb.png",
@@ -356,7 +348,23 @@
    "genre": "Fiction & Literature"
   },
   {
+   "rank": 20,
+   "name": "A Court of Splintered Harmony",
+   "artist": "Sarah J. Maas",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/0e/9a/7d/0e9a7d29-a120-33c8-38ed-7304b21b9a10/1064696121.jpg/100x153bb.png",
+   "url": "https://books.apple.com/us/book/a-court-of-splintered-harmony/id6760126452",
+   "genre": "Paranormal Romance"
+  },
+  {
    "rank": 21,
+   "name": "The Love Elixir of Augusta Stern",
+   "artist": "Lynda Cohen Loigman",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/06/eb/6d/06eb6d23-9dd0-345e-2a84-0d1063cb37a8/9781250278111.jpg/100x153bb.png",
+   "url": "https://books.apple.com/us/book/the-love-elixir-of-augusta-stern/id6474559064",
+   "genre": "Historical Fiction"
+  },
+  {
+   "rank": 22,
    "name": "Tom Clancy The Coldest War",
    "artist": "M.P. Woodward",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/19/a7/31/19a73164-883c-5869-ca27-efe945c006c7/9798217183364.d.jpg/100x151bb.png",
@@ -364,20 +372,12 @@
    "genre": "Mysteries & Thrillers"
   },
   {
-   "rank": 22,
-   "name": "I'm Glad My Mom Died",
-   "artist": "Jennette McCurdy",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/af/37/93/af3793c9-1301-7bb3-405c-4c1019da4ca4/9781982185848.jpg/100x152bb.png",
-   "url": "https://books.apple.com/us/book/im-glad-my-mom-died/id1590876453",
-   "genre": "Biographies & Memoirs"
-  },
-  {
    "rank": 23,
-   "name": "Yesteryear: A GMA Book Club Pick",
-   "artist": "Caro Claire Burke",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/83/35/a9/8335a977-61f3-2f2c-22e2-a0551cf8707f/9780593804223.d.jpg/100x148bb.png",
-   "url": "https://books.apple.com/us/book/yesteryear-a-gma-book-club-pick/id6748329385",
-   "genre": "Fiction & Literature"
+   "name": "Over the Edge",
+   "artist": "Jonathan Kellerman",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication69/v4/b9/41/d7/b941d721-8980-fc06-963a-96617f61611c/9781451609844.jpg/100x172bb.png",
+   "url": "https://books.apple.com/us/book/over-the-edge/id381493134",
+   "genre": "Mysteries & Thrillers"
   },
   {
    "rank": 24,
@@ -389,10 +389,10 @@
   },
   {
    "rank": 25,
-   "name": "The Adventures of Cliff Booth",
-   "artist": "Quentin Tarantino",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/46/84/12/468412c6-8066-4031-c89c-d83665e34fb9/9780063591066.jpg/100x152bb.png",
-   "url": "https://books.apple.com/us/book/the-adventures-of-cliff-booth/id6812011019",
+   "name": "Yesteryear: A GMA Book Club Pick",
+   "artist": "Caro Claire Burke",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/83/35/a9/8335a977-61f3-2f2c-22e2-a0551cf8707f/9780593804223.d.jpg/100x148bb.png",
+   "url": "https://books.apple.com/us/book/yesteryear-a-gma-book-club-pick/id6748329385",
    "genre": "Fiction & Literature"
   }
  ]

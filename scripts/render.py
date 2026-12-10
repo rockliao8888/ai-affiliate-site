@@ -460,7 +460,54 @@ def etf_reason(x):
     return t
 
 
-def etf_rows(items):
+_ETF_FREQ = None
+
+
+def etf_freq(x, today):
+    """配息頻率：近一年 3 次以上除息紀錄 → 依實際間隔判斷；否則查 config/etf_dividend.json；槓桿／反向型不配息。
+    回傳 (頻率, 依據, 下次除息日 or None)。"""
+    global _ETF_FREQ
+    if _ETF_FREQ is None:
+        try:
+            import os
+            cfg = json.load(open(os.path.join(os.path.dirname(__file__), "..", "config", "etf_dividend.json"), encoding="utf-8"))
+            _ETF_FREQ = {c: k for k, v in cfg.items() if not k.startswith("_") for c in v}
+        except Exception:  # noqa: BLE001
+            _ETF_FREQ = {}
+    import datetime as _dt
+    code, ds = x["code"], sorted(x.get("div_dates") or [])
+    t = today.isoformat()
+    nxt = next((d for d in ds if d >= t), None)
+    recent = [_dt.date.fromisoformat(d) for d in ds if d >= (today - _dt.timedelta(days=400)).isoformat()]
+    if len(recent) >= 3:
+        gaps = sorted((b - a).days for a, b in zip(recent, recent[1:]))
+        g = gaps[len(gaps) // 2]
+        f = "月配" if g <= 45 else "雙月配" if g <= 75 else "季配" if g <= 135 else "半年配" if g <= 250 else "年配"
+        return f, "依近一年除息紀錄", nxt
+    if code in _ETF_FREQ:
+        return _ETF_FREQ[code], "依投信公告整理", nxt
+    if code[-1:] in ("L", "R"):
+        return "不配息", "槓桿／反向型 ETF 不配息", nxt
+    return None, "", nxt
+
+
+FREQ_CLS = {"月配": "#0f766e", "雙月配": "#0e7490", "季配": "#1d4ed8", "半年配": "#7c3aed", "年配": "#b45309", "不配息": "#6b7280"}
+
+
+def etf_freq_html(x, today):
+    f, src, nxt = etf_freq(x, today)
+    out = ('<span title="%s" style="display:inline-block;padding:1px 8px;border-radius:999px;color:#fff;font-size:12px;background:%s">%s</span>'
+           % (e(src), FREQ_CLS[f], f)) if f else (
+        '<a href="https://www.twse.com.tw/zh/ETFortune/dividendList?stkNo=%s" target="_blank" rel="noopener" title="到證交所 e添富查歷年配息紀錄"><small>待確認<br>查配息紀錄</small></a>'
+        % quote(x["code"]) if x.get("market") == "上市" else '<small>待確認</small>')
+    if nxt:
+        out += "<br><small>%s 除息</small>" % nxt[5:].replace("-", "/")
+    return out
+
+
+def etf_rows(items, today=None):
+    import datetime as _dt
+    today = today or _dt.date.today()
     out = []
     for x in items:
         k, (inst, broker) = kline_url(x["code"]), chip_urls(x["code"])
@@ -468,22 +515,22 @@ def etf_rows(items):
         yd = ("%.2f%%<br><small>已收錄 %d 次</small>" % (x["yield_12m"], x["div_n"])) if x.get("yield_12m") is not None else "-"
         out.append(
             '<tr><td>%s</td><td><a href="%s" target="_blank" rel="noopener" title="在 Yahoo 股市看 K 線圖">%s</a><br><small>%s・%s</small></td>'
-            '<td>%.2f</td><td>%s</td><td>%.2f</td><td><b>%s</b></td><td>%s</td><td>%s</td><td>%s</td><td>%s</td>'
+            '<td>%.2f</td><td>%s</td><td>%.2f</td><td><b>%s</b></td><td>%s</td><td>%s</td><td>%s</td><td>%s</td><td>%s</td>'
             '<td><a href="%s" target="_blank" rel="noopener">📈 K 線</a></td>'
             '<td><a href="%s" target="_blank" rel="noopener">🏦 法人</a> <a href="%s" target="_blank" rel="noopener">🐳 主力</a></td></tr>'
-            '<tr><td colspan="12" class="mini" style="text-align:left;white-space:normal;padding:4px 6px 12px"><details><summary>📋 排行原因與相關新聞</summary>'
+            '<tr><td colspan="13" class="mini" style="text-align:left;white-space:normal;padding:4px 6px 12px"><details><summary>📋 排行原因與相關新聞</summary>'
             '<p style="margin:6px 0">%s</p><p style="margin:6px 0 0"><a href="https://tw.stock.yahoo.com/quote/%s.TW/news" target="_blank" rel="noopener">看這檔 ETF 的相關新聞（Yahoo 股市）→</a></p></details></td></tr>'
             % (e(x["code"]), e(k), e(x["name"]), e(x.get("issuer") or ""), e(x.get("market") or ""), x["close"], _pct(x["chg_pct"]), x["nav"], _pct(x["premium"]),
-               div, yd, "{:,}".format(x["value_m"]), ("{:,}".format(x["accounts"]) if x.get("accounts") else "-"),
+               etf_freq_html(x, today), div, yd, "{:,}".format(x["value_m"]), ("{:,}".format(x["accounts"]) if x.get("accounts") else "-"),
                e(k), e(inst), e(broker), e(etf_reason(x)), quote(x["code"])))
     return "".join(out)
 
 
 def etf_page(ctx, d, brief):
     t = d.get("etf") or {}
-    head = ('<tr><th>代號</th><th>名稱</th><th>收盤<br><small>%s</small></th><th>漲跌</th><th>淨值</th><th>折溢價</th><th>最近配息</th>'
+    head = ('<tr><th>代號</th><th>名稱</th><th>收盤<br><small>%s</small></th><th>漲跌</th><th>淨值</th><th>折溢價</th><th>配息頻率</th><th>最近配息</th>'
             '<th>已收錄配息<br>殖利率</th><th>成交值(百萬)</th><th>定期定額戶數</th><th>K 線圖</th><th>籌碼</th></tr>' % close_badge(t.get("date", ""), ctx.now))
-    table = lambda title, sub, items: ('<h2>%s</h2><p class="sub">%s</p><div class="card tbl"><table>%s%s</table></div>' % (title, sub, head, etf_rows(items))) if items else ""
+    table = lambda title, sub, items: ('<h2>%s</h2><p class="sub">%s</p><div class="card tbl"><table>%s%s</table></div>' % (title, sub, head, etf_rows(items, ctx.now.date()))) if items else ""
     tables = (table("🔺 溢價排行 Top 15", "市價高於淨值最多（單日成交值 ≥ 1,000 萬元的 ETF）", t.get("top_premium", []))
               + table("🔻 折價排行 Top 15", "市價低於淨值最多（單日成交值 ≥ 1,000 萬元的 ETF）", t.get("top_discount", []))
               + table("🔥 成交值最大 Top 20", "當日最熱門的 ETF 與其折溢價", t.get("top_value", [])))
@@ -492,7 +539,7 @@ def etf_page(ctx, d, brief):
     body = """<h1>ETF 折溢價排行</h1><p class="sub">%s 資料日期 %s｜共 %s 檔上市櫃 ETF，依「收盤價 ÷ 當日淨值 − 1」計算收盤折溢價，每日自動更新%s</p>
 <p class="note">此為依公開數據計算的排行，<b>不是買賣建議</b>。收盤折溢價使用投信公布的當日淨值，與盤中「預估」折溢價可能不同；盤中請以證交所即時資料為準。</p>
 %s
-<p class="mini">點 ETF 名稱或「📈 K 線」開啟 Yahoo 股市技術分析頁；「🏦 法人」為三大法人逐日買賣超，「🐳 主力」為買賣超前 15 名券商。配息欄位來自證交所、櫃買中心「除權除息預告表」，本站自 2026/12 起逐日累積，「已收錄配息殖利率」＝已收錄配息合計 ÷ 收盤價，累積滿一年即為近 12 個月殖利率。</p>
+<p class="mini">點 ETF 名稱或「📈 K 線」開啟 Yahoo 股市技術分析頁；「🏦 法人」為三大法人逐日買賣超，「🐳 主力」為買賣超前 15 名券商。「配息頻率」標示月配、雙月配、季配、半年配、年配或不配息：近一年已有 3 次以上除息紀錄時依實際除息間隔自動判斷，其餘依投信公告整理，槓桿型（L）與反向型（R）ETF 不配息；「待確認」表示本站尚未收錄，上市 ETF 可點連結到證交所 e添富查歷年配息紀錄；實際以投信公告為準。配息欄位來自證交所、櫃買中心「除權除息預告表」，本站自 2026/12 起逐日累積，「已收錄配息殖利率」＝已收錄配息合計 ÷ 收盤價，累積滿一年即為近 12 個月殖利率。</p>
 <p class="mini">資料來源：中華民國證券投資信託暨顧問商業同業公會「基金淨值」（政府資料開放平臺，政府資料開放授權條款第 1 版）、臺灣證券交易所與證券櫃檯買賣中心 OpenAPI（收盤行情、除權除息預告、定期定額交易戶數）。</p>
 <div class="card"><h3>📊 盤中即時折溢價（證交所官方）</h3><p>證交所「基本市況報導網站」ETF 專區有每檔 ETF 的盤中即時預估淨值與預估折溢價；預估折溢價超過 3%% 會以紅底標示。</p>
 <a class="btn" href="%s" target="_blank" rel="noopener">前往證交所 ETF 淨值揭露專區 →</a></div>

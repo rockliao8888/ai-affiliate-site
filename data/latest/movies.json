@@ -66,19 +66,19 @@
   },
   {
    "rank": 9,
-   "name": "從前，有個好萊塢",
-   "genre": "劇情片",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/e2/3f/ed/e23fed41-1f38-0da9-4e94-ae5b07afd163/pr_source.lsr/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id1474599272",
-   "summary": "大導昆汀·塔倫提諾的最新強片【從前，有個好萊塢】，故事在1969年瞬息萬變的洛杉磯展開，電視明星瑞克·達爾頓(李奧納多·狄卡皮歐 飾演)與他長期合作替身搭檔克里夫·布茲(布萊德·彼特 飾演)如何在逐漸陌生的娛樂圈裡，找到自己的一席之地。昆汀"
-  },
-  {
-   "rank": 10,
    "name": "傲慢與偏見 Pride & Prejudice (2005)",
    "genre": "愛情",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video/v4/cb/23/70/cb23706a-fb5b-63a0-30bd-e06da03b84e8/05603_MLPA_PrideandPrejudice_1400x2100.jpg/115x170bb.png",
    "url": "https://tv.apple.com/tw/movie/id643623809",
    "summary": "史上最偉大的愛情故事《傲慢與偏見 》，改編搬上大銀幕，由綺拉奈特莉領銜主演。當伊莉莎白班奈特（奈特莉飾）遇見英俊的達西先生（馬修麥費狄恩飾），她相信她絕不會嫁給這個男人。但當他們的人生糾纏進一場突如其來的冒險中，她發現自己愛上她發誓憎恨一生"
+  },
+  {
+   "rank": 10,
+   "name": "從前，有個好萊塢",
+   "genre": "劇情片",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/e2/3f/ed/e23fed41-1f38-0da9-4e94-ae5b07afd163/pr_source.lsr/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id1474599272",
+   "summary": "大導昆汀·塔倫提諾的最新強片【從前，有個好萊塢】，故事在1969年瞬息萬變的洛杉磯展開，電視明星瑞克·達爾頓(李奧納多·狄卡皮歐 飾演)與他長期合作替身搭檔克里夫·布茲(布萊德·彼特 飾演)如何在逐漸陌生的娛樂圈裡，找到自己的一席之地。昆汀"
   },
   {
    "rank": 11,
@@ -146,14 +146,6 @@
   },
   {
    "rank": 19,
-   "name": "鬼魅浮生",
-   "genre": "劇情片",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video118/v4/da/79/5e/da795e3a-b5df-4645-a8dc-b4c1e817de51/pr_source.lsr/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id1348081482",
-   "summary": "富有遠見的導演大衛·羅利（《險路謎情》、《尋龍傳說》）打造一套令人難以忘懷的美麗原創作品，是對愛情、悲傷和記憶的反思。金像獎得主凱西·艾佛列克飾演逝世不久的男子，死後化成了被白床單覆蓋著的幽靈，回到自己心愛的家中，以安慰悲傷的妻子（金像獎提"
-  },
-  {
-   "rank": 20,
    "name": "真愛每一天 About Time (2013)",
    "genre": "喜劇",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video6/v4/ea/1d/8b/ea1d8bba-9b1c-0119-ffb7-3821eaa3a2d6/05681_MLPA_AboutTime_1400x2100.jpg/115x170bb.png",
@@ -161,20 +153,28 @@
    "summary": "21歲時提姆雷克（多姆納爾格里森飾）發現他能穿越時空…又度過大失所望的新年派對，那晚提姆的父親（比爾奈伊飾）告訴他的兒子他家族的男性都擁有穿越時空的能力。提姆不能改變過去，但他能改變未來和他自己的人生，於是他決定讓他的人生變得更美好…交女朋"
   },
   {
-   "rank": 21,
-   "name": "私刑教育2",
-   "genre": "動作與歷險",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video128/v4/64/42/06/64420669-fd63-53e7-810f-f80c7d67a85b/SPE_EQLZR2_FINAL_TW_ARTWORK_CMN-HANT_2000x3000_1AUF3F00001NE8.lsr/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id1406533645",
-   "summary": "《私刑教育2》為丹佐華盛頓從影以來首次演出的電影續集，這次他將再次飾演隱身在平民間的勞勃麥考，對抗更棘手的犯罪組織。他堅定貫徹自己的意志，為受到不義者與受壓迫暗地伸張正義，特別當對象是為了他重要之人時，他的私刑正義更無極限。"
+   "rank": 20,
+   "name": "鬼魅浮生",
+   "genre": "劇情片",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video118/v4/da/79/5e/da795e3a-b5df-4645-a8dc-b4c1e817de51/pr_source.lsr/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id1348081482",
+   "summary": "富有遠見的導演大衛·羅利（《險路謎情》、《尋龍傳說》）打造一套令人難以忘懷的美麗原創作品，是對愛情、悲傷和記憶的反思。金像獎得主凱西·艾佛列克飾演逝世不久的男子，死後化成了被白床單覆蓋著的幽靈，回到自己心愛的家中，以安慰悲傷的妻子（金像獎提"
   },
   {
-   "rank": 22,
+   "rank": 21,
    "name": "偷天盜日 Caught Stealing",
    "genre": "動作與歷險",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/03/b1/da/03b1da6a-c516-534d-bfad-a752283e6d3f/SPE_CAUGHT_STEALING_TH_ITUNES_TW_ARTWORK_CMN-HANT_2000x3000_3U6QFC00000JLB.lsr/115x170bb.png",
    "url": "https://tv.apple.com/tw/movie/id1833584132",
    "summary": "曾是棒球天才的漢克湯普森（奧斯汀巴特勒飾）現在在紐約的酒吧當酒保，有個超棒的女友（柔伊克拉維茲飾），所在的球隊也有爭奪冠軍的機會。鄰居羅斯（馬特史密斯飾）拜託漢克照顧他的貓，卻讓他被一群危險的歹徒盯上。毫無頭緒的漢克只能一邊想盡辦法逃跑一邊"
+  },
+  {
+   "rank": 22,
+   "name": "私刑教育2",
+   "genre": "動作與歷險",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video128/v4/64/42/06/64420669-fd63-53e7-810f-f80c7d67a85b/SPE_EQLZR2_FINAL_TW_ARTWORK_CMN-HANT_2000x3000_1AUF3F00001NE8.lsr/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id1406533645",
+   "summary": "《私刑教育2》為丹佐華盛頓從影以來首次演出的電影續集，這次他將再次飾演隱身在平民間的勞勃麥考，對抗更棘手的犯罪組織。他堅定貫徹自己的意志，為受到不義者與受壓迫暗地伸張正義，特別當對象是為了他重要之人時，他的私刑正義更無極限。"
   },
   {
    "rank": 23,
@@ -268,14 +268,6 @@
   },
   {
    "rank": 9,
-   "name": "Verity",
-   "genre": "Thriller",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/f3/a5/a9/f3a5a9b6-a6c2-ae0b-347f-f1833e7973ff/2000x3000_Verity.jpg/115x170bb.png",
-   "url": "https://tv.apple.com/us/movie/id6808034868",
-   "summary": "Ghostwriting for Verity Crawford, writer Lowen Ashleigh discovers a chilling autobiography and disturbing confessions th"
-  },
-  {
-   "rank": 10,
    "name": "Rudolph the Red-Nosed Reindeer",
    "genre": "Kids & Family",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/5f/11/45/5f114526-b88c-3f5a-cda9-94a3b3b9d864/15B58_MLNA.jpg/115x170bb.png",
@@ -283,20 +275,28 @@
    "summary": "Have a holly jolly Christmas with the most famous reindeer of all in the original holiday special, Rudolph the Red-Nosed"
   },
   {
-   "rank": 11,
-   "name": "Dr. Seuss' How the Grinch Stole Christmas",
-   "genre": "Comedy",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video118/v4/bf/0b/e1/bf0be135-a099-6281-4a63-84faf9ac15be/contsched.kgbrgwoe.lsr/115x170bb.png",
-   "url": "https://tv.apple.com/us/movie/id286621192",
-   "summary": "Discover the magic of the Mean One this holiday season! Oscar-winning director Ron Howard and Oscar®-winning producer Br"
+   "rank": 10,
+   "name": "Verity",
+   "genre": "Thriller",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/f3/a5/a9/f3a5a9b6-a6c2-ae0b-347f-f1833e7973ff/2000x3000_Verity.jpg/115x170bb.png",
+   "url": "https://tv.apple.com/us/movie/id6808034868",
+   "summary": "Ghostwriting for Verity Crawford, writer Lowen Ashleigh discovers a chilling autobiography and disturbing confessions th"
   },
   {
-   "rank": 12,
+   "rank": 11,
    "name": "Illumination Presents: Dr. Seuss' The Grinch",
    "genre": "Kids & Family",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/3b/ff/bb/3bffbba0-0e10-ec77-26a3-6b8561739de5/Grinch_Holiday_LSR_2000x3000.png/115x170bb.png",
    "url": "https://tv.apple.com/us/movie/id1440401528",
    "summary": "Illumination and Universal Pictures present The Grinch, based on Dr. Seuss' beloved classic. The Grinch tells the story "
+  },
+  {
+   "rank": 12,
+   "name": "Dr. Seuss' How the Grinch Stole Christmas",
+   "genre": "Comedy",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video118/v4/bf/0b/e1/bf0be135-a099-6281-4a63-84faf9ac15be/contsched.kgbrgwoe.lsr/115x170bb.png",
+   "url": "https://tv.apple.com/us/movie/id286621192",
+   "summary": "Discover the magic of the Mean One this holiday season! Oscar-winning director Ron Howard and Oscar®-winning producer Br"
   },
   {
    "rank": 13,
@@ -388,19 +388,19 @@
   },
   {
    "rank": 24,
-   "name": "Elf (2003)",
-   "genre": "Comedy",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video112/v4/cd/f1/29/cdf129c7-04ec-ddb0-bdde-b366295d3194/pr_source.lsr/115x170bb.png",
-   "url": "https://tv.apple.com/us/movie/id287917512",
-   "summary": "One Christmas Eve a long time ago, a baby crawled into Santa's bag of toys... Raised as an elf, Buddy grows into an adul"
-  },
-  {
-   "rank": 25,
    "name": "Drummer Boy",
    "genre": "Romance",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/f0/19/46/f0194614-4203-1bec-0061-f4b458536d88/DB_TransactionalArtwork_TitleArt_LO_2000x3000.png/115x170bb.png",
    "url": "https://tv.apple.com/us/movie/id6817068146",
    "summary": "In this epic musical, two brothers are driven onto opposite sides of the American Revolutionary War. With love, loyalty,"
+  },
+  {
+   "rank": 25,
+   "name": "Elf (2003)",
+   "genre": "Comedy",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video112/v4/cd/f1/29/cdf129c7-04ec-ddb0-bdde-b366295d3194/pr_source.lsr/115x170bb.png",
+   "url": "https://tv.apple.com/us/movie/id287917512",
+   "summary": "One Christmas Eve a long time ago, a baby crawled into Santa's bag of toys... Raised as an elf, Buddy grows into an adul"
   }
  ]
 }

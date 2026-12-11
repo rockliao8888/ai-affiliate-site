@@ -26,6 +26,14 @@
   },
   {
    "rank": 4,
+   "name": "Claude Duet by Anthropic",
+   "artist": "Anthropic PBC",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7d/01/b7/7d01b7d9-dff6-c865-e25d-db8773e548c9/AppIcon-0-0-1x_U007epad-0-1-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/claude-duet-by-anthropic/id6803276000",
+   "genre": ""
+  },
+  {
+   "rank": 5,
    "name": "紅果短劇 - 好內容多品類隨心看",
    "artist": "Beijing Bimo Liuxiang Technology Co., Ltd.",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a3/ae/71/a3ae7189-4183-3563-fe6d-7cf8b0582f09/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.png",
@@ -33,7 +41,7 @@
    "genre": ""
   },
   {
-   "rank": 5,
+   "rank": 6,
    "name": "Claude by Anthropic",
    "artist": "Anthropic PBC",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/71/d6/b3/71d6b381-cc90-8fdd-c497-696d164c2790/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/200x200bb.png",
@@ -41,7 +49,7 @@
    "genre": ""
   },
   {
-   "rank": 6,
+   "rank": 7,
    "name": "Bump - 好友地圖",
    "artist": "amo",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/90/b1/c3/90b1c37b-a31c-f068-5995-18ca981204c2/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/200x200bb.png",
@@ -49,7 +57,7 @@
    "genre": ""
   },
   {
-   "rank": 7,
+   "rank": 8,
    "name": "嗒奇：機械鍵盤",
    "artist": "Paulus (KR)",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a8/4d/4e/a84d4ed8-7ba6-5d93-46ff-fa7878cb160c/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
@@ -57,19 +65,11 @@
    "genre": ""
   },
   {
-   "rank": 8,
+   "rank": 9,
    "name": "Google Gemini",
    "artist": "Google",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/89/75/58/8975586a-b562-d4bd-f875-1f5da6b7f6cb/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/200x200bb.png",
    "url": "https://apps.apple.com/tw/app/google-gemini/id6477489729",
-   "genre": ""
-  },
-  {
-   "rank": 9,
-   "name": "Claude Duet by Anthropic",
-   "artist": "Anthropic PBC",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7d/01/b7/7d01b7d9-dff6-c865-e25d-db8773e548c9/AppIcon-0-0-1x_U007epad-0-1-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/claude-duet-by-anthropic/id6803276000",
    "genre": ""
   },
   {
@@ -98,19 +98,19 @@
   },
   {
    "rank": 13,
-   "name": "萬家福 PROSPERiTY PLAZA",
-   "artist": "Uni-Prosperity Lifestyle Corp.",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/db/6c/e2/db6ce284-38ea-454c-8f63-362a77319fb7/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/%E8%90%AC%E5%AE%B6%E7%A6%8F-prosperity-plaza/id6761046326",
-   "genre": "購物"
-  },
-  {
-   "rank": 14,
    "name": "PDF閱讀器－檔案管理",
    "artist": "The Pepper Family L L C",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fb/df/11/fbdf11cc-c7da-91cd-30cb-fa5da417ff66/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/200x200bb.png",
    "url": "https://apps.apple.com/tw/app/pdf%E9%96%B1%E8%AE%80%E5%99%A8-%E6%AA%94%E6%A1%88%E7%AE%A1%E7%90%86/id6755376752",
    "genre": "工具程式"
+  },
+  {
+   "rank": 14,
+   "name": "萬家福 PROSPERiTY PLAZA",
+   "artist": "Uni-Prosperity Lifestyle Corp.",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/db/6c/e2/db6ce284-38ea-454c-8f63-362a77319fb7/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/%E8%90%AC%E5%AE%B6%E7%A6%8F-prosperity-plaza/id6761046326",
+   "genre": "購物"
   },
   {
    "rank": 15,
@@ -138,14 +138,6 @@
   },
   {
    "rank": 18,
-   "name": "HealthGO 健康夠",
-   "artist": "Bureau Health Promotion, Depart of Health R.O.C.",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/33/0f/a9/330fa917-8a9d-2c33-e02a-79f169494ed3/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/healthgo-%E5%81%A5%E5%BA%B7%E5%A4%A0/id6752989877",
-   "genre": "健康與健身"
-  },
-  {
-   "rank": 19,
    "name": "Google Authenticator",
    "artist": "Google",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d0/18/70/d018707e-ce27-cb7e-49f3-b1587a2d3c0d/app_icon-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/200x200bb.png",
@@ -153,12 +145,20 @@
    "genre": "工具程式"
   },
   {
+   "rank": 19,
+   "name": "HealthGO 健康夠",
+   "artist": "Bureau Health Promotion, Depart of Health R.O.C.",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/33/0f/a9/330fa917-8a9d-2c33-e02a-79f169494ed3/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/healthgo-%E5%81%A5%E5%BA%B7%E5%A4%A0/id6752989877",
+   "genre": "健康與健身"
+  },
+  {
    "rank": 20,
-   "name": "飛比 - 購物比價、團購、惜食福袋、集點 - Feebee",
-   "artist": "Firstweb Limited",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/df/24/6b/df246bd0-d3eb-1dd0-2929-f43d9cd36ba8/AppIcon-0-0-1x_U007ephone-0-11-0-sRGB-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/%E9%A3%9B%E6%AF%94-%E8%B3%BC%E7%89%A9%E6%AF%94%E5%83%B9-%E5%9C%98%E8%B3%BC-%E6%83%9C%E9%A3%9F%E7%A6%8F%E8%A2%8B-%E9%9B%86%E9%BB%9E-feebee/id1030282209",
-   "genre": "購物"
+   "name": "LINE Pay - 支付體驗 煥然一新",
+   "artist": "LINE Pay Taiwan Limited",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/57/71/8b/57718be3-395e-fbef-da9e-5582f53df27b/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/line-pay-%E6%94%AF%E4%BB%98%E9%AB%94%E9%A9%97-%E7%85%A5%E7%84%B6%E4%B8%80%E6%96%B0/id1563230455",
+   "genre": "財經"
   },
   {
    "rank": 21,
@@ -170,17 +170,17 @@
   },
   {
    "rank": 22,
-   "name": "LINE Pay - 支付體驗 煥然一新",
-   "artist": "LINE Pay Taiwan Limited",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/57/71/8b/57718be3-395e-fbef-da9e-5582f53df27b/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/line-pay-%E6%94%AF%E4%BB%98%E9%AB%94%E9%A9%97-%E7%85%A5%E7%84%B6%E4%B8%80%E6%96%B0/id1563230455",
-   "genre": "財經"
+   "name": "飛比 - 購物比價、團購、惜食福袋、集點 - Feebee",
+   "artist": "Firstweb Limited",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/df/24/6b/df246bd0-d3eb-1dd0-2929-f43d9cd36ba8/AppIcon-0-0-1x_U007ephone-0-11-0-sRGB-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/%E9%A3%9B%E6%AF%94-%E8%B3%BC%E7%89%A9%E6%AF%94%E5%83%B9-%E5%9C%98%E8%B3%BC-%E6%83%9C%E9%A3%9F%E7%A6%8F%E8%A2%8B-%E9%9B%86%E9%BB%9E-feebee/id1030282209",
+   "genre": "購物"
   },
   {
    "rank": 23,
    "name": "Trip.com - 酒店機票高鐵預訂平台",
    "artist": "Trip.com Travel Singapore Pte. Ltd.",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a9/97/e7/a997e772-80d9-485f-a5d2-b627793cc3c5/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/200x200bb.png",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5c/5f/3b/5c5f3bd2-1ffe-64dc-6624-40508f104384/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/200x200bb.png",
    "url": "https://apps.apple.com/tw/app/trip-com-%E9%85%92%E5%BA%97%E6%A9%9F%E7%A5%A8%E9%AB%98%E9%90%B5%E9%A0%90%E8%A8%82%E5%B9%B3%E5%8F%B0/id681752345",
    "genre": "旅遊"
   },
@@ -446,18 +446,18 @@
   },
   {
    "rank": 6,
-   "name": "Claude by Anthropic",
+   "name": "Claude Duet by Anthropic",
    "artist": "Anthropic PBC",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/71/d6/b3/71d6b381-cc90-8fdd-c497-696d164c2790/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/claude-by-anthropic/id6473753684",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7d/01/b7/7d01b7d9-dff6-c865-e25d-db8773e548c9/AppIcon-0-0-1x_U007epad-0-1-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/claude-duet-by-anthropic/id6803276000",
    "genre": ""
   },
   {
    "rank": 7,
-   "name": "Telegram Messenger",
-   "artist": "Telegram FZ-LLC",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/56/ac/ad/56acad2f-4fe5-20f6-3ef3-e6a4f7de6a30/Telegram-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/telegram-messenger/id686449807",
+   "name": "Claude by Anthropic",
+   "artist": "Anthropic PBC",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/71/d6/b3/71d6b381-cc90-8fdd-c497-696d164c2790/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/claude-by-anthropic/id6473753684",
    "genre": ""
   },
   {
@@ -470,6 +470,14 @@
   },
   {
    "rank": 9,
+   "name": "Telegram Messenger",
+   "artist": "Telegram FZ-LLC",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/56/ac/ad/56acad2f-4fe5-20f6-3ef3-e6a4f7de6a30/Telegram-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/telegram-messenger/id686449807",
+   "genre": ""
+  },
+  {
+   "rank": 10,
    "name": "Google Gemini",
    "artist": "Google",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/89/75/58/8975586a-b562-d4bd-f875-1f5da6b7f6cb/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/200x200bb.png",
@@ -477,28 +485,20 @@
    "genre": ""
   },
   {
-   "rank": 10,
+   "rank": 11,
    "name": "Trump Accounts: Official App",
    "artist": "U.S. Department of the Treasury",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4a/e2/29/4ae229c9-3063-0d72-134e-6896941b4e69/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/200x200bb.png",
    "url": "https://apps.apple.com/us/app/trump-accounts-official-app/id6767364919",
-   "genre": ""
+   "genre": "Finance"
   },
   {
-   "rank": 11,
+   "rank": 12,
    "name": "PineDrama - Short Dramas",
    "artist": "TikTok Ltd.",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4f/af/57/4faf57a7-e1b7-3355-2a50-20bd42354c13/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
    "url": "https://apps.apple.com/us/app/pinedrama-short-dramas/id6754134922",
    "genre": "Entertainment"
-  },
-  {
-   "rank": 12,
-   "name": "Claude Duet by Anthropic",
-   "artist": "Anthropic PBC",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7d/01/b7/7d01b7d9-dff6-c865-e25d-db8773e548c9/AppIcon-0-0-1x_U007epad-0-1-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/claude-duet-by-anthropic/id6803276000",
-   "genre": "Productivity"
   },
   {
    "rank": 13,
@@ -510,14 +510,6 @@
   },
   {
    "rank": 14,
-   "name": "TikTok - Videos, Shop & LIVE",
-   "artist": "TikTok Ltd.",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7e/8b/cb/7e8bcba5-8ac4-49f1-9935-652ef16899e1/TikTok_AppIcon26-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/tiktok-videos-shop-live/id835599320",
-   "genre": "Entertainment"
-  },
-  {
-   "rank": 15,
    "name": "CapCut: Video & Photo Editor",
    "artist": "Bytedance Pte. Ltd",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7f/c5/66/7fc56613-c1c3-14ed-f12d-645c2593b29e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.png",
@@ -525,12 +517,20 @@
    "genre": "Photo & Video"
   },
   {
-   "rank": 16,
+   "rank": 15,
    "name": "Health100",
    "artist": "Health100 LLC",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e7/fb/af/e7fbaf38-e36a-273f-aee0-1e07eca3e9b8/H100AppIcon-0-0-1x_U007ephone-0-1-0-0-sRGB-85-220.png/200x200bb.png",
    "url": "https://apps.apple.com/us/app/health100/id6760536822",
    "genre": "Medical"
+  },
+  {
+   "rank": 16,
+   "name": "TikTok - Videos, Shop & LIVE",
+   "artist": "TikTok Ltd.",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7e/8b/cb/7e8bcba5-8ac4-49f1-9935-652ef16899e1/TikTok_AppIcon26-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/tiktok-videos-shop-live/id835599320",
+   "genre": "Entertainment"
   },
   {
    "rank": 17,
@@ -582,14 +582,6 @@
   },
   {
    "rank": 23,
-   "name": "YouTube",
-   "artist": "Google",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6c/4b/03/6c4b03a5-e5ed-bc74-e71f-e9f2bb3ec97b/logo_youtube_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/youtube/id544007664",
-   "genre": "Photo & Video"
-  },
-  {
-   "rank": 24,
    "name": "Whatnot: Shop, Sell, Connect",
    "artist": "Whatnot Inc.",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/93/1d/05/931d053f-57c3-9352-a4d8-bc751669716d/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/200x200bb.png",
@@ -597,12 +589,20 @@
    "genre": "Shopping"
   },
   {
-   "rank": 25,
+   "rank": 24,
    "name": "Google Maps",
    "artist": "Google",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/21/8f/d1/218fd144-77c9-b26d-fe24-5bc172909c65/maps_2025-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-85-220.png/200x200bb.png",
    "url": "https://apps.apple.com/us/app/google-maps/id585027354",
    "genre": "Navigation"
+  },
+  {
+   "rank": 25,
+   "name": "YouTube",
+   "artist": "Google",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6c/4b/03/6c4b03a5-e5ed-bc74-e71f-e9f2bb3ec97b/logo_youtube_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/youtube/id544007664",
+   "genre": "Photo & Video"
   }
  ],
  "podcasts_world": [

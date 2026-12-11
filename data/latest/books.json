@@ -75,6 +75,14 @@
   },
   {
    "rank": 10,
+   "name": "金剛般若波羅蜜經",
+   "artist": "黃崑山",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/c1/8e/ba/c18eba65-145b-4316-9767-9f26b8ddf0a3/coverArt.73b48e.jpg/100x148bb.png",
+   "url": "https://books.apple.com/tw/book/%E9%87%91%E5%89%9B%E8%88%AC%E8%8B%A5%E6%B3%A2%E7%BE%85%E8%9C%9C%E7%B6%93/id878640645",
+   "genre": "佛教"
+  },
+  {
+   "rank": 11,
    "name": "狂人日記",
    "artist": "魯迅",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/c7/2d/fe/c72dfe73-f378-921b-23dd-372fdf65c0d2/coverArt.458c76.jpg/100x148bb.png",
@@ -82,7 +90,7 @@
    "genre": "文學小說"
   },
   {
-   "rank": 11,
+   "rank": 12,
    "name": "史记",
    "artist": "司馬遷",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication6/v4/89/43/d9/8943d998-73a9-2dce-7c21-90cd891a9c6d/50140.jpg/100x154bb.png",
@@ -90,20 +98,12 @@
    "genre": "亞洲史"
   },
   {
-   "rank": 12,
+   "rank": 13,
    "name": "封神演義",
    "artist": "陸西星",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/41/1e/fb/411efbd1-69cd-cc17-619d-ac85222b1deb/coverArt.1076fa.jpg/100x148bb.png",
    "url": "https://books.apple.com/tw/book/%E5%B0%81%E7%A5%9E%E6%BC%94%E7%BE%A9/id881458782",
    "genre": "社會科學"
-  },
-  {
-   "rank": 13,
-   "name": "金剛般若波羅蜜經",
-   "artist": "黃崑山",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/c1/8e/ba/c18eba65-145b-4316-9767-9f26b8ddf0a3/coverArt.73b48e.jpg/100x148bb.png",
-   "url": "https://books.apple.com/tw/book/%E9%87%91%E5%89%9B%E8%88%AC%E8%8B%A5%E6%B3%A2%E7%BE%85%E8%9C%9C%E7%B6%93/id878640645",
-   "genre": "佛教"
   },
   {
    "rank": 14,
@@ -213,14 +213,6 @@
   },
   {
    "rank": 3,
-   "name": "Double Tap",
-   "artist": "Vince Flynn & Don Bentley",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/52/87/2a/52872a55-dda9-6707-d419-6438117d4907/9781668045947.jpg/100x152bb.png",
-   "url": "https://books.apple.com/us/book/double-tap/id6758857069",
-   "genre": "Mysteries & Thrillers"
-  },
-  {
-   "rank": 4,
    "name": "Sunrise on the Reaping (The Hunger Games)",
    "artist": "Suzanne Collins",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/b2/44/87/b244876f-b6e1-fc67-a11e-d36fb41d3948/9781546171478.jpg/100x152bb.png",
@@ -228,7 +220,23 @@
    "genre": "Dystopian Fiction for Young Adults"
   },
   {
+   "rank": 4,
+   "name": "A Court of Forgotten Melody",
+   "artist": "Sarah J. Maas",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/96/25/50/9625501b-3790-786b-a617-960147cf6f06/1064696139.jpg/100x153bb.png",
+   "url": "https://books.apple.com/us/book/a-court-of-forgotten-melody/id6760126699",
+   "genre": "Paranormal Romance"
+  },
+  {
    "rank": 5,
+   "name": "Double Tap",
+   "artist": "Vince Flynn & Don Bentley",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/52/87/2a/52872a55-dda9-6707-d419-6438117d4907/9781668045947.jpg/100x152bb.png",
+   "url": "https://books.apple.com/us/book/double-tap/id6758857069",
+   "genre": "Mysteries & Thrillers"
+  },
+  {
+   "rank": 6,
    "name": "Mad Mabel",
    "artist": "Sally Hepworth",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/20/be/b6/20beb6c3-8be8-779f-b6d8-74ec78bd3ce9/9781250284556.jpg/100x152bb.png",
@@ -236,7 +244,7 @@
    "genre": "Fiction & Literature"
   },
   {
-   "rank": 6,
+   "rank": 7,
    "name": "All In",
    "artist": "David Baldacci",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/21/e4/2a/21e42a29-cff4-ff45-e0e9-e5e8194e05e3/9781538758090.jpg/100x151bb.png",
@@ -244,7 +252,7 @@
    "genre": "Mysteries & Thrillers"
   },
   {
-   "rank": 7,
+   "rank": 8,
    "name": "The French Illusion",
    "artist": "John Grisham",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/98/75/fe/9875fece-5c92-f168-a676-a891ffe1492b/9780385550550.d.jpg/100x152bb.png",
@@ -252,7 +260,7 @@
    "genre": "Mysteries & Thrillers"
   },
   {
-   "rank": 8,
+   "rank": 9,
    "name": "The Murder Trial",
    "artist": "James Patterson & Nancy Allen",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/06/88/cf/0688cfb3-47ab-c6e0-04e7-7aeeac2fea12/9781538758533.jpg/100x151bb.png",
@@ -260,7 +268,7 @@
    "genre": "Mysteries & Thrillers"
   },
   {
-   "rank": 9,
+   "rank": 10,
    "name": "Theo of Golden",
    "artist": "Allen Levi",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/fe/24/06/fe2406e0-733e-0813-d035-2ebcade8bea3/9781668236536.jpg/100x155bb.png",
@@ -268,7 +276,7 @@
    "genre": "Fiction & Literature"
   },
   {
-   "rank": 10,
+   "rank": 11,
    "name": "The Hunger Games (Hunger Games, Book One)",
    "artist": "Suzanne Collins",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication128/v4/fc/4b/cc/fc4bcc5b-0883-2f17-cf92-f0f94aa6c909/9780545229937.jpg/100x150bb.png",
@@ -276,27 +284,19 @@
    "genre": "Dystopian Fiction for Young Adults"
   },
   {
-   "rank": 11,
+   "rank": 12,
+   "name": "Dream State: Oprah's Book Club",
+   "artist": "Eric Puchner",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/6d/e5/08/6de50890-d423-6407-cf42-ef56eccc1351/9780385550673.d.jpg/100x154bb.png",
+   "url": "https://books.apple.com/us/book/dream-state-oprahs-book-club/id6504841280",
+   "genre": "Family Fiction & Literature"
+  },
+  {
+   "rank": 13,
    "name": "Chain Reaction",
    "artist": "Lee Child & Andrew Child",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/83/4d/88/834d8835-dce4-e1bc-5203-7eee79bea52d/9798217375165.d.jpg/100x152bb.png",
    "url": "https://books.apple.com/us/book/chain-reaction/id6758229442",
-   "genre": "Mysteries & Thrillers"
-  },
-  {
-   "rank": 12,
-   "name": "The Judas Kiss",
-   "artist": "Steve Berry & William Nikkel",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f1/e5/8a/f1e58ad1-b4ad-5ad6-6a14-ae55a4e01390/The_Judas_Kiss_300dpi_090326.jpg/100x150bb.png",
-   "url": "https://books.apple.com/us/book/the-judas-kiss/id6809561923",
-   "genre": "Mysteries & Thrillers"
-  },
-  {
-   "rank": 13,
-   "name": "The Munich Affair",
-   "artist": "James Patterson & David Ellis",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/cc/ac/2e/ccac2ed0-4141-5f76-9553-f35e8a78c193/9780316404198.jpg/100x151bb.png",
-   "url": "https://books.apple.com/us/book/the-munich-affair/id6757379810",
    "genre": "Mysteries & Thrillers"
   },
   {
@@ -309,11 +309,11 @@
   },
   {
    "rank": 15,
-   "name": "Dream State: Oprah's Book Club",
-   "artist": "Eric Puchner",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/6d/e5/08/6de50890-d423-6407-cf42-ef56eccc1351/9780385550673.d.jpg/100x154bb.png",
-   "url": "https://books.apple.com/us/book/dream-state-oprahs-book-club/id6504841280",
-   "genre": "Family Fiction & Literature"
+   "name": "The Judas Kiss",
+   "artist": "Steve Berry & William Nikkel",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f1/e5/8a/f1e58ad1-b4ad-5ad6-6a14-ae55a4e01390/The_Judas_Kiss_300dpi_090326.jpg/100x150bb.png",
+   "url": "https://books.apple.com/us/book/the-judas-kiss/id6809561923",
+   "genre": "Mysteries & Thrillers"
   },
   {
    "rank": 16,
@@ -325,10 +325,10 @@
   },
   {
    "rank": 17,
-   "name": "Robert B. Parker's Big Shot",
-   "artist": "Christopher Farnsworth",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/2b/14/5f/2b145f0e-51ce-b99d-76c7-76a5d76fcc51/9780593854396.d.jpg/100x150bb.png",
-   "url": "https://books.apple.com/us/book/robert-b-parkers-big-shot/id6745746724",
+   "name": "The Munich Affair",
+   "artist": "James Patterson & David Ellis",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/cc/ac/2e/ccac2ed0-4141-5f76-9553-f35e8a78c193/9780316404198.jpg/100x151bb.png",
+   "url": "https://books.apple.com/us/book/the-munich-affair/id6757379810",
    "genre": "Mysteries & Thrillers"
   },
   {
@@ -341,30 +341,6 @@
   },
   {
    "rank": 19,
-   "name": "The Man Who Broke Reality",
-   "artist": "Philip Ball",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/a0/da/b6/a0dab66b-1f1e-0f68-453f-a994cc4b7ada/9780226843070-frontcover.jpg/100x150bb.png",
-   "url": "https://books.apple.com/us/book/the-man-who-broke-reality/id6783683561",
-   "genre": "Biographies & Memoirs"
-  },
-  {
-   "rank": 20,
-   "name": "Tom Clancy The Coldest War",
-   "artist": "M.P. Woodward",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/19/a7/31/19a73164-883c-5869-ca27-efe945c006c7/9798217183364.d.jpg/100x151bb.png",
-   "url": "https://books.apple.com/us/book/tom-clancy-the-coldest-war/id6759635583",
-   "genre": "Mysteries & Thrillers"
-  },
-  {
-   "rank": 21,
-   "name": "Hollow Bones",
-   "artist": "Jodi Picoult",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f6/a3/34/f6a33418-a7d9-6ba7-e2a4-c6881b883ed6/9780593726266.d.jpg/100x151bb.png",
-   "url": "https://books.apple.com/us/book/hollow-bones/id6756904796",
-   "genre": "Fiction & Literature"
-  },
-  {
-   "rank": 22,
    "name": "A Court of Splintered Harmony",
    "artist": "Sarah J. Maas",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/0e/9a/7d/0e9a7d29-a120-33c8-38ed-7304b21b9a10/1064696121.jpg/100x153bb.png",
@@ -372,28 +348,52 @@
    "genre": "Paranormal Romance"
   },
   {
+   "rank": 20,
+   "name": "Robert B. Parker's Big Shot",
+   "artist": "Christopher Farnsworth",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/2b/14/5f/2b145f0e-51ce-b99d-76c7-76a5d76fcc51/9780593854396.d.jpg/100x150bb.png",
+   "url": "https://books.apple.com/us/book/robert-b-parkers-big-shot/id6745746724",
+   "genre": "Mysteries & Thrillers"
+  },
+  {
+   "rank": 21,
+   "name": "Tom Clancy The Coldest War",
+   "artist": "M.P. Woodward",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/19/a7/31/19a73164-883c-5869-ca27-efe945c006c7/9798217183364.d.jpg/100x151bb.png",
+   "url": "https://books.apple.com/us/book/tom-clancy-the-coldest-war/id6759635583",
+   "genre": "Mysteries & Thrillers"
+  },
+  {
+   "rank": 22,
+   "name": "The Man Who Broke Reality",
+   "artist": "Philip Ball",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/a0/da/b6/a0dab66b-1f1e-0f68-453f-a994cc4b7ada/9780226843070-frontcover.jpg/100x150bb.png",
+   "url": "https://books.apple.com/us/book/the-man-who-broke-reality/id6783683561",
+   "genre": "Biographies & Memoirs"
+  },
+  {
    "rank": 23,
+   "name": "Hollow Bones",
+   "artist": "Jodi Picoult",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f6/a3/34/f6a33418-a7d9-6ba7-e2a4-c6881b883ed6/9780593726266.d.jpg/100x151bb.png",
+   "url": "https://books.apple.com/us/book/hollow-bones/id6756904796",
+   "genre": "Fiction & Literature"
+  },
+  {
+   "rank": 24,
+   "name": "Birth of the Witch",
+   "artist": "Nora Roberts",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/2e/5b/e3/2e5be399-31bb-01b3-5855-9d274479a8eb/9781250431370.jpg/100x149bb.png",
+   "url": "https://books.apple.com/us/book/birth-of-the-witch/id6756577330",
+   "genre": "Paranormal Romance"
+  },
+  {
+   "rank": 25,
    "name": "Run, Rose, Run",
    "artist": "James Patterson & Dolly Parton",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/40/2d/04/402d045f-92bb-ee48-f1c0-a8885fc46101/9780759554375.jpg/100x155bb.png",
    "url": "https://books.apple.com/us/book/run-rose-run/id1575172319",
    "genre": "Mysteries & Thrillers"
-  },
-  {
-   "rank": 24,
-   "name": "The Remains of the Day",
-   "artist": "Kazuo Ishiguro",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication124/v4/46/e5/53/46e553d6-3306-de5b-1d25-c055c93baa95/9780307576187.d.jpg/100x154bb.png",
-   "url": "https://books.apple.com/us/book/the-remains-of-the-day/id420546943",
-   "genre": "Literary Fiction"
-  },
-  {
-   "rank": 25,
-   "name": "The Love Elixir of Augusta Stern",
-   "artist": "Lynda Cohen Loigman",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/06/eb/6d/06eb6d23-9dd0-345e-2a84-0d1063cb37a8/9781250278111.jpg/100x153bb.png",
-   "url": "https://books.apple.com/us/book/the-love-elixir-of-augusta-stern/id6474559064",
-   "genre": "Historical Fiction"
   }
  ]
 }

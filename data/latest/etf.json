@@ -1,8 +1,25 @@
 {
  "date": "2026-12-10",
- "updated": "2026-12-11 08:24",
- "universe": 131,
+ "updated": "2026-12-11 09:35",
+ "universe": 133,
  "top_premium": [
+  {
+   "code": "00402A",
+   "name": "主動安聯美國科技",
+   "issuer": "安聯投信",
+   "market": "上市",
+   "close": 8.48,
+   "chg_pct": 1.44,
+   "nav": 8.24,
+   "premium": 2.91,
+   "value_m": 13,
+   "div_last": null,
+   "div_date": null,
+   "div_n": 0,
+   "yield_12m": null,
+   "div_dates": [],
+   "accounts": null
+  },
   {
    "code": "00665L",
    "name": "富邦恒生國企正2",
@@ -240,23 +257,6 @@
    "yield_12m": null,
    "div_dates": [],
    "accounts": null
-  },
-  {
-   "code": "00919",
-   "name": "群益台灣精選高息",
-   "issuer": "群益投信",
-   "market": "上市",
-   "close": 27.31,
-   "chg_pct": 0.66,
-   "nav": 27.21,
-   "premium": 0.37,
-   "value_m": 2593,
-   "div_last": null,
-   "div_date": null,
-   "div_n": 0,
-   "yield_12m": null,
-   "div_dates": [],
-   "accounts": 186127
   }
  ],
  "top_discount": [

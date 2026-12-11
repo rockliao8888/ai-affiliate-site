@@ -431,7 +431,7 @@ def stocks_page(ctx, d, brief):
            e(chip_urls(p["code"])[0]), e(chip_urls(p["code"])[1]),
            stock_detail_row(p, notes, news))
         for p in s.get("picks", []))
-    body = """<h1>AI 量化潛力觀察股</h1><p class="sub">%s 資料日期 %s（證交所開放資料通常於收盤當晚或隔日早上更新%s）｜從 %s 檔上市股票中，依「殖利率 ≥4%%、本益比 ≤18、股價淨值比 ≤2、單日成交值 ≥5000 萬」篩選並評分。</p>
+    body = """<h1>量化潛力觀察股</h1><p class="sub">%s 資料日期 %s（證交所開放資料通常於收盤當晚或隔日早上更新%s）｜從 %s 檔上市股票中，依「殖利率 ≥4%%、本益比 ≤18、股價淨值比 ≤2、單日成交值 ≥5000 萬」篩選並評分。</p>
 %s%s<p class="note">此為依公開數據的程式化篩選結果，<b>不是買賣建議</b>。高殖利率可能來自股價下跌或一次性配息，請搭配財報與產業前景自行研究。</p>
 <div class="card tbl"><table><tr><th>代號</th><th>名稱</th><th>收盤<br><small>%s</small></th><th>漲跌</th><th>殖利率</th><th>本益比</th><th>淨值比</th><th>成交值(百萬)</th><th>分數</th><th>K 線圖</th><th>籌碼</th></tr>%s</table></div><p class="mini">點股票名稱或「📈 K 線」會在新分頁開啟 Yahoo 股市的技術分析頁，可切換日／週／月 K 線；「🏦 法人」開啟三大法人（外資、投信、自營商）逐日買賣超，「🐳 主力」開啟買賣超前 15 名券商的主力進出。點「📋 入選原因與近期公司重大訊息」可展開說明。</p>
 <p class="mini">重大訊息來源：臺灣證券交易所 OpenAPI「上市公司每日重大訊息」，依政府資料開放授權條款使用；本站不判斷消息對股價的影響。</p>%s""" % (
@@ -442,7 +442,7 @@ def stocks_page(ctx, d, brief):
                    e(brief["risk_note"]))) + body
     body += ('<h2>🌍 國內外熱門股關注度</h2><p class="sub">國外股市沒有可免費商用的成交資料，因此國內外都以維基百科近 30 天瀏覽次數呈現「大家在關注哪些公司」</p>'
              + pv_pair(ctx, d, "stock")) if pv_pair(ctx, d, "stock") else ""
-    return page(ctx, "stocks.html", "AI 量化潛力觀察股｜台股殖利率・本益比・三大法人籌碼", body, "每日台股高殖利率、低本益比量化篩選觀察名單", aff_box(ctx, "stocks", 3))
+    return page(ctx, "stocks.html", "量化潛力觀察股｜台股殖利率・本益比・三大法人籌碼", body, "每日台股高殖利率、低本益比量化篩選觀察名單", aff_box(ctx, "stocks", 3))
 
 
 ETF_MIS = "https://mis.twse.com.tw/stock/various-areas/etf-price/indicator-disclosure-etf?lang=zhHant"
@@ -1366,7 +1366,7 @@ def home_page(ctx, d, brief, posts):
         _tile("📜 每日一句", "health.html#quote", quote_html(ctx, full=False)) if quote_html(ctx) else "",
         _tile("🔥 熱門話題", "trends.html", hot_list(tr.get("hot", []), 10)) if tr.get("hot") else "",
         _tile("💡 你知道嗎？冷知識", "trends.html", faq_list(tr.get("faq", []), 4)) if tr.get("faq") else "",
-        _tile("📈 AI 潛力觀察股", "stocks.html", stock_li + CLOSE_BADGE_JS),
+        _tile("📈 潛力觀察股", "stocks.html", stock_li + CLOSE_BADGE_JS),
         _tile("⚖️ ETF 折溢價", "etf.html", '<p class="mini">買 ETF 前，先確認市價有沒有偏離淨值太多。</p>'
               '<p><a class="btn" href="%s" target="_blank" rel="noopener">證交所即時折溢價 →</a></p>' % e(ETF_MIS)),
         _aff_tile(affs[0], gcls[0]) if affs else "",

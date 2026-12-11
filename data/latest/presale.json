@@ -1,98 +1,98 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "period": [
   {
    "rank": 1,
-   "case": "昭揚大詠",
-   "city": "桃園市",
-   "district": "八德區",
-   "n": 77,
-   "ping": 45.4,
-   "total": 1605
-  },
-  {
-   "rank": 2,
-   "case": "忠泰築明",
-   "city": "新竹縣",
-   "district": "竹東鎮",
-   "n": 53,
-   "ping": 45.5,
-   "total": 1825
-  },
-  {
-   "rank": 3,
    "case": "南港之星",
    "city": "臺北市",
    "district": "南港區",
-   "n": 45,
-   "ping": 161.4,
-   "total": 4646
+   "n": 39,
+   "ping": 164.4,
+   "total": 4311
   },
   {
-   "rank": 4,
+   "rank": 2,
+   "case": "遠雄夏綠蒂",
+   "city": "臺中市",
+   "district": "西屯區",
+   "n": 26,
+   "ping": 77.4,
+   "total": 2483
+  },
+  {
+   "rank": 3,
    "case": "達麗吾同",
    "city": "新竹市",
    "district": "新竹市",
-   "n": 34,
-   "ping": 75.6,
-   "total": 3090
+   "n": 26,
+   "ping": 76.5,
+   "total": 3032
+  },
+  {
+   "rank": 4,
+   "case": "忠泰築明",
+   "city": "新竹縣",
+   "district": "竹東鎮",
+   "n": 23,
+   "ping": 45.3,
+   "total": 1690
   },
   {
    "rank": 5,
-   "case": "亞灣205",
-   "city": "高雄市",
-   "district": "前鎮區",
-   "n": 25,
-   "ping": 41.2,
-   "total": 1535
+   "case": "昭揚.青埔",
+   "city": "桃園市",
+   "district": "中壢區",
+   "n": 19,
+   "ping": 63.7,
+   "total": 1758
   },
   {
    "rank": 6,
-   "case": "元生琢苑",
-   "city": "桃園市",
-   "district": "中壢區",
-   "n": 24,
-   "ping": 47.5,
-   "total": 2008
+   "case": "亞灣205",
+   "city": "高雄市",
+   "district": "前鎮區",
+   "n": 11,
+   "ping": 40.8,
+   "total": 1528
   },
   {
    "rank": 7,
-   "case": "京城AIG",
-   "city": "高雄市",
-   "district": "三民區",
-   "n": 19,
-   "ping": 38.2,
-   "total": 986
+   "case": "敦南之森",
+   "city": "新北市",
+   "district": "新店區",
+   "n": 11,
+   "ping": 70.1,
+   "total": 1800
   },
   {
    "rank": 8,
    "case": "和宜世界園",
    "city": "臺南市",
    "district": "永康區",
-   "n": 18,
-   "ping": 41.5,
-   "total": 1795
+   "n": 10,
+   "ping": 41.6,
+   "total": 1697
   },
   {
    "rank": 9,
-   "case": "遠雄夏綠蒂",
-   "city": "臺中市",
-   "district": "西屯區",
-   "n": 17,
-   "ping": 82.3,
-   "total": 2461
+   "case": "元生琢苑",
+   "city": "桃園市",
+   "district": "中壢區",
+   "n": 10,
+   "ping": 48.1,
+   "total": 2018
   },
   {
    "rank": 10,
-   "case": "富廣源No.5",
+   "case": "大河吾疆",
    "city": "桃園市",
-   "district": "中壢區",
-   "n": 14,
-   "ping": 57.3,
-   "total": 1908
+   "district": "桃園區",
+   "n": 10,
+   "ping": 66.6,
+   "total": 2889
   }
  ],
- "period_span": "115/10/11～115/10/20",
+ "period_span": "115/10/21～115/10/31",
  "season": "115S3",
  "season_span": "115/05/11～115/08/10",
  "season_top": [

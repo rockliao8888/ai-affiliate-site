@@ -164,6 +164,10 @@
  ],
  "faq": [
   {
+   "q": "三十年戰爭期間的羅克魯瓦之戰發生於今法國境內的哪個市鎮？",
+   "url": "https://zh.wikipedia.org/zh-tw/%E4%B8%89%E5%8D%81%E5%B9%B4%E6%88%98%E4%BA%89"
+  },
+  {
    "q": "2026年12月2日，李雪主在天津古文化街參觀期間，收到了金正恩遞給她的何種天津傳統小吃禮盒並帶走？",
    "url": "https://zh.wikipedia.org/zh-tw/%E5%8D%81%E5%85%AB%E8%A1%97%E9%BA%BB%E8%8A%B1"
   },
@@ -278,10 +282,6 @@
   {
    "q": "尼泊爾的哪條河流自東向西貫穿奇旺谷，在下游構成了世界遺產奇旺國家公園的北部天然邊界？",
    "url": "https://zh.wikipedia.org/zh-tw/%E4%B8%9C%E6%8B%89%E6%99%AE%E8%92%82%E6%B2%B3"
-  },
-  {
-   "q": "日本哪一個藩的藩主由於刺殺大老堀田正俊而被改易？",
-   "url": "https://zh.wikipedia.org/zh-tw/%E9%9D%92%E9%87%8E%E8%97%A9"
   }
  ],
  "onthisday": [
@@ -330,7 +330,7 @@
    "rank": 3,
    "q": "Don McLean",
    "views": 192046,
-   "desc": "American singer-songwriter (1945–2026)",
+   "desc": "American musician (1945–2026)",
    "url": "https://en.wikipedia.org/wiki/Don_McLean"
   },
   {

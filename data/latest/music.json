@@ -178,19 +178,19 @@
   },
   {
    "rank": 23,
-   "name": "It's Me",
-   "artist": "ILLIT",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/db/56/04/db5604ab-c7f4-b982-8c76-98ee766ac294/823375069195_Cover.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/its-me/1887194024?i=1887194026",
-   "genre": "韓國流行樂"
-  },
-  {
-   "rank": 24,
    "name": "告白氣球",
    "artist": "周杰倫",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/58/28/f4/5828f491-62ab-61b6-25b4-23838e4f1dcf/dj.sxbqzong.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/tw/album/%E5%91%8A%E7%99%BD%E6%B0%A3%E7%90%83/1118757859?i=1118757877",
    "genre": "華語流行樂"
+  },
+  {
+   "rank": 24,
+   "name": "It's Me",
+   "artist": "ILLIT",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/db/56/04/db5604ab-c7f4-b982-8c76-98ee766ac294/823375069195_Cover.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/its-me/1887194024?i=1887194026",
+   "genre": "韓國流行樂"
   },
   {
    "rank": 25,
@@ -260,14 +260,6 @@
   },
   {
    "rank": 8,
-   "name": "$100,000,000",
-   "artist": "Don Toliver",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/%24100-000-000/6842594048?i=6842594054",
-   "genre": "Hip-Hop/Rap"
-  },
-  {
-   "rank": 9,
    "name": "Sleigh Ride",
    "artist": "The Ronettes",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2e/92/5f/2e925fa4-6a4e-a15e-7cfc-bb3f13f053e1/mzi.ermvbetx.jpg/100x99bb.jpg",
@@ -275,12 +267,20 @@
    "genre": "Music"
   },
   {
-   "rank": 10,
+   "rank": 9,
    "name": "Rockin' Around the Christmas Tree (Single)",
    "artist": "Brenda Lee",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d4/ea/6b/d4ea6b89-f9ac-f476-270d-66931315bc4c/06UMGIM02727.rgb.jpg/100x99bb.jpg",
    "url": "https://music.apple.com/us/album/rockin-around-the-christmas-tree-single/1444032014?i=1444032015",
    "genre": "Holiday"
+  },
+  {
+   "rank": 10,
+   "name": "$100,000,000",
+   "artist": "Don Toliver",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/%24100-000-000/6842594048?i=6842594054",
+   "genre": "Hip-Hop/Rap"
   },
   {
    "rank": 11,
@@ -308,22 +308,6 @@
   },
   {
    "rank": 14,
-   "name": "2 MUCH $ (feat. THE-DREAM)",
-   "artist": "Don Toliver",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/2-much-%24-feat-the-dream/6842594048?i=6842594070",
-   "genre": "Hip-Hop/Rap"
-  },
-  {
-   "rank": 15,
-   "name": "NEW LIFE (feat. Ye)",
-   "artist": "Don Toliver",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/new-life-feat-ye/6842594048?i=6842594056",
-   "genre": "Hip-Hop/Rap"
-  },
-  {
-   "rank": 16,
    "name": "Last Christmas (Single Version)",
    "artist": "Wham!",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/200x200bb.jpg",
@@ -331,20 +315,36 @@
    "genre": "Holiday"
   },
   {
-   "rank": 17,
-   "name": "Are You In Love?",
+   "rank": 15,
+   "name": "2 MUCH $ (feat. THE-DREAM)",
    "artist": "Don Toliver",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/are-you-in-love/6842594048?i=6842594062",
+   "url": "https://music.apple.com/us/album/2-much-%24-feat-the-dream/6842594048?i=6842594070",
    "genre": "Hip-Hop/Rap"
   },
   {
-   "rank": 18,
+   "rank": 16,
+   "name": "NEW LIFE (feat. Ye)",
+   "artist": "Don Toliver",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/new-life-feat-ye/6842594048?i=6842594056",
+   "genre": "Hip-Hop/Rap"
+  },
+  {
+   "rank": 17,
    "name": "Rudolph the Red-Nosed Reindeer",
    "artist": "Gene Autry",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/9a/20/2a/9a202ab8-bbdd-7df5-dfd7-7157c489bfb7/mzi.jjfufjvk.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/us/album/rudolph-the-red-nosed-reindeer/200299213?i=200299291",
    "genre": "Music"
+  },
+  {
+   "rank": 18,
+   "name": "Are You In Love?",
+   "artist": "Don Toliver",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/are-you-in-love/6842594048?i=6842594062",
+   "genre": "Hip-Hop/Rap"
   },
   {
    "rank": 19,

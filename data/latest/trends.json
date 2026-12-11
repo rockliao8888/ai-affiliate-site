@@ -21,7 +21,7 @@
    "rank": 3,
    "q": "2026年世界羽聯世界巡迴賽總決賽",
    "views": 14995,
-   "desc": "羽毛球賽事",
+   "desc": "羽毛球锦标赛",
    "url": "https://zh.wikipedia.org/zh-tw/2026%E5%B9%B4%E4%B8%96%E7%95%8C%E7%BE%BD%E8%81%AF%E4%B8%96%E7%95%8C%E5%B7%A1%E8%BF%B4%E8%B3%BD%E7%B8%BD%E6%B1%BA%E8%B3%BD",
    "rising": false
   },
@@ -29,7 +29,7 @@
    "rank": 4,
    "q": "我們的藍調時光",
    "views": 14737,
-   "desc": "2022年韓國電視劇",
+   "desc": "2022年韓國電視連續劇",
    "url": "https://zh.wikipedia.org/zh-tw/%E6%88%91%E5%80%91%E7%9A%84%E8%97%8D%E8%AA%BF%E6%99%82%E5%85%89",
    "rising": false
   },
@@ -37,7 +37,7 @@
    "rank": 5,
    "q": "兰香如故",
    "views": 11908,
-   "desc": "2026年中國戲劇",
+   "desc": "2026年中国戏剧",
    "url": "https://zh.wikipedia.org/zh-tw/%E5%85%B0%E9%A6%99%E5%A6%82%E6%95%85",
    "rising": false
   },
@@ -53,7 +53,7 @@
    "rank": 7,
    "q": "六四事件",
    "views": 8714,
-   "desc": "1989年4月開始的中華人民共和國抗議示威活動，當年6月4日始遭到中國人民解放軍武力鎮壓",
+   "desc": "1989年4月开始的中华人民共和国抗议示威活动，当年6月4日始遭到中国人民解放军武力镇压",
    "url": "https://zh.wikipedia.org/zh-tw/%E5%85%AD%E5%9B%9B%E4%BA%8B%E4%BB%B6",
    "rising": false
   },
@@ -85,7 +85,7 @@
    "rank": 11,
    "q": "习近平",
    "views": 6621,
-   "desc": "中國共產黨中央委員會總書記（2012年至今）",
+   "desc": "中国共产党中央委员会总书记（2012年至今）",
    "url": "https://zh.wikipedia.org/zh-tw/%E4%B9%A0%E8%BF%91%E5%B9%B3",
    "rising": false
   },
@@ -101,7 +101,7 @@
    "rank": 13,
    "q": "巴鈺",
    "views": 6110,
-   "desc": "台灣女藝人",
+   "desc": "",
    "url": "https://zh.wikipedia.org/zh-tw/%E5%B7%B4%E9%88%BA",
    "rising": true
   },
@@ -109,7 +109,7 @@
    "rank": 14,
    "q": "陈吉宁",
    "views": 6060,
-   "desc": "中共中央政治局委員、原上海市委書記",
+   "desc": "中国政治人物",
    "url": "https://zh.wikipedia.org/zh-tw/%E9%99%88%E5%90%89%E5%AE%81",
    "rising": false
   },
@@ -117,7 +117,7 @@
    "rank": 15,
    "q": "张国清",
    "views": 5876,
-   "desc": "中共二十届中央政治局委员，国务院副总理、党组成员，上海市委书记",
+   "desc": "第二十届中共中央政治局委员，国务院副总理、党组成员",
    "url": "https://zh.wikipedia.org/zh-tw/%E5%BC%A0%E5%9B%BD%E6%B8%85",
    "rising": false
   },
@@ -141,7 +141,7 @@
    "rank": 18,
    "q": "兩京十五日",
    "views": 5247,
-   "desc": "2026年中國電視劇",
+   "desc": "2026年中国电视剧",
    "url": "https://zh.wikipedia.org/zh-tw/%E5%85%A9%E4%BA%AC%E5%8D%81%E4%BA%94%E6%97%A5",
    "rising": false
   },
@@ -287,27 +287,27 @@
  "onthisday": [
   {
    "year": 2006,
-   "text": "墨西哥總統費利佩·卡爾德龍下令軍隊及聯邦警察進駐米卻肯州，墨西哥毒品戰爭爆發。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E5%A2%A8%E8%A5%BF%E5%93%A5%E6%AF%92%E5%93%81%E6%88%B0%E7%88%AD"
+   "text": "墨西哥总统费利佩·卡尔德龙下令军队及联邦警察进驻米却肯州，墨西哥毒品战争爆发。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%A2%A8%E8%A5%BF%E5%93%A5%E6%80%BB%E7%BB%9F"
   },
   {
    "year": 1972,
-   "text": "阿波羅計劃最後一次任務阿波羅17號成功登陸月球表面，並執行艙外任務。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E6%9C%88%E7%90%83"
+   "text": "阿波罗计划最后一次任务阿波罗17号（图）成功登陆月球表面，并执行舱外任务。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E9%98%BF%E6%B3%A2%E7%BD%97%E8%AE%A1%E5%88%92"
   },
   {
    "year": 1927,
-   "text": "中國共產黨發動國民革命軍左派成員和工人組織在廣州市發起暴動，其後以失敗告終。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E5%9C%8B%E6%B0%91%E9%9D%A9%E5%91%BD%E8%BB%8D"
+   "text": "中国共产党发动国民革命军左派成员和工人组织在广州市宣布起事，其后以失败告终。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A"
   },
   {
    "year": 1886,
-   "text": "阿森納足球俱樂部的前身戴爾廣場隊在英國倫敦道格斯島進行第一場比賽。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E9%81%93%E6%A0%BC%E6%96%AF%E5%B3%B6"
+   "text": "阿森纳足球俱乐部的前身戴尔广场队在英国伦敦道格斯岛进行第一场比赛。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E9%98%BF%E6%A3%AE%E7%BA%B3%E8%B6%B3%E7%90%83%E4%BF%B1%E4%B9%90%E9%83%A8"
   },
   {
    "year": 220,
-   "text": "魏王曹丕要求漢獻帝禪讓帝位並建立曹魏，至此東漢正式滅亡而進入三國時期。",
+   "text": "魏王曹丕要求汉献帝禅让帝位并建立曹魏，至此东汉正式灭亡而进入三国时期。",
    "url": "https://zh.wikipedia.org/zh-tw/%E6%9B%B9%E4%B8%95"
   }
  ],

@@ -703,7 +703,7 @@ def health_page(ctx, posts):
 
 
 def blog_index(ctx, posts):
-    body = '<h1>專欄文章</h1><p class="sub">理財、健康、生活文藝，AI 每日撰寫</p><div class="grid">%s</div>' % "".join(post_card(p, "../") for p in posts)
+    body = '<h1>專欄文章</h1><p class="sub">理財、健康、生活文藝，站長每週精選</p><div class="grid">%s</div>' % "".join(post_card(p, "../") for p in posts)
     return page(ctx, "blog/index.html", "專欄文章", body, "理財、健康、生活專欄", aff_box(ctx, "blog", 2))
 
 
@@ -736,7 +736,7 @@ def article_page(ctx, p):
     mid = len(secs) // 2
     inline = aff_box(ctx, "blog", 3, p.get("product_ids") or None) if p.get("product_ids") else ""
     body = ('<article><span class="tag">%s</span> <span class="mini">%s</span><h1>%s</h1><p class="sub">%s</p>%s%s%s%s</article>'
-            '<p class="note">本文由 AI 輔助撰寫並經程式檢核，僅供參考。%s</p>'
+            '<p class="note">本文由 AI 輔助撰寫，經站長審閱後發布，僅供參考。%s</p>'
             % (e(p.get("label", "")), e(p["date"]), e(p["title"]), e(p["excerpt"]), "".join(secs[:mid]),
                ad_slot(ctx) + ('<h2>🛒 本文相關推薦</h2><div class="grid">%s</div>' % inline if inline else ""),
                "".join(secs[mid:]), "",

@@ -66,14 +66,6 @@
   },
   {
    "rank": 9,
-   "name": "You’re Under Arrest",
-   "artist": "ILLIT",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b9/40/bf/b940bf84-9f10-15e6-423f-3cdca2bbdd21/823375411949_Cover.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/youre-under-arrest/6818511623?i=6818511627",
-   "genre": "韓國流行樂"
-  },
-  {
-   "rank": 10,
    "name": "SWIM",
    "artist": "防彈少年團",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/83/cb/bc/83cbbc49-cfad-aeaf-3292-0dd428290d81/198704942365_Cover.jpg/200x200bb.jpg",
@@ -81,7 +73,7 @@
    "genre": "流行樂"
   },
   {
-   "rank": 11,
+   "rank": 10,
    "name": "Good Goodbye",
    "artist": "HWASA",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7c/bd/f4/7cbdf4a9-50e6-ec52-7e54-644c80e6b86d/cover_KM0023526_1.jpg/200x200bb.jpg",
@@ -89,11 +81,19 @@
    "genre": "韓國流行樂"
   },
   {
+   "rank": 11,
+   "name": "You’re Under Arrest",
+   "artist": "ILLIT",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b9/40/bf/b940bf84-9f10-15e6-423f-3cdca2bbdd21/823375411949_Cover.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/youre-under-arrest/6818511623?i=6818511627",
+   "genre": "韓國流行樂"
+  },
+  {
    "rank": 12,
-   "name": "太陽與地球",
-   "artist": "盧廣仲",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ee/85/8f/ee858f39-7c88-5390-4061-6f2de8c43279/4711508138732.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/%E5%A4%AA%E9%99%BD%E8%88%87%E5%9C%B0%E7%90%83/1839368226?i=1839368232",
+   "name": "晴天",
+   "artist": "周杰倫",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/45/8a/e4/458ae484-dc8b-5683-ce04-8d2948346462/JAY.jpg/100x109bb.jpg",
+   "url": "https://music.apple.com/tw/album/%E6%99%B4%E5%A4%A9/535824731?i=535824738",
    "genre": "華語流行樂"
   },
   {
@@ -106,30 +106,14 @@
   },
   {
    "rank": 14,
-   "name": "晴天",
-   "artist": "周杰倫",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/45/8a/e4/458ae484-dc8b-5683-ce04-8d2948346462/JAY.jpg/100x109bb.jpg",
-   "url": "https://music.apple.com/tw/album/%E6%99%B4%E5%A4%A9/535824731?i=535824738",
+   "name": "太陽與地球",
+   "artist": "盧廣仲",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ee/85/8f/ee858f39-7c88-5390-4061-6f2de8c43279/4711508138732.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/%E5%A4%AA%E9%99%BD%E8%88%87%E5%9C%B0%E7%90%83/1839368226?i=1839368232",
    "genre": "華語流行樂"
   },
   {
    "rank": 15,
-   "name": "稻香",
-   "artist": "周杰倫",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/1b/63/9e/1b639e5b-f8ca-a6e1-8612-6396bc9ff0eb/4711448407424.jpg/100x134bb.jpg",
-   "url": "https://music.apple.com/tw/album/%E7%A8%BB%E9%A6%99/1624000713?i=1624001324",
-   "genre": "華語流行樂"
-  },
-  {
-   "rank": 16,
-   "name": "海嶼你",
-   "artist": "馬也_Crabbit & Cole先生",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/45/7d/82/457d82fa-8193-6c46-f01f-28d7adf4cd48/150006421.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/%E6%B5%B7%E5%B6%BC%E4%BD%A0/1692508526?i=1692508528",
-   "genre": "華語流行樂"
-  },
-  {
-   "rank": 17,
    "name": "聽見下雨的聲音",
    "artist": "周杰倫",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/16/db/ff/16dbff09-0750-29b0-07b7-3fa44f8a556e/dj.nzqvfsza.jpg/200x200bb.jpg",
@@ -137,23 +121,23 @@
    "genre": "華語流行樂"
   },
   {
+   "rank": 16,
+   "name": "稻香",
+   "artist": "周杰倫",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/1b/63/9e/1b639e5b-f8ca-a6e1-8612-6396bc9ff0eb/4711448407424.jpg/100x134bb.jpg",
+   "url": "https://music.apple.com/tw/album/%E7%A8%BB%E9%A6%99/1624000713?i=1624001324",
+   "genre": "華語流行樂"
+  },
+  {
+   "rank": 17,
+   "name": "海嶼你",
+   "artist": "馬也_Crabbit & Cole先生",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/45/7d/82/457d82fa-8193-6c46-f01f-28d7adf4cd48/150006421.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/%E6%B5%B7%E5%B6%BC%E4%BD%A0/1692508526?i=1692508528",
+   "genre": "華語流行樂"
+  },
+  {
    "rank": 18,
-   "name": "燕子",
-   "artist": "徐佳瑩",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/51/38/e9/5138e99a-5a56-3c55-4304-29fde4a47dff/4711720353227.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/%E7%87%95%E5%AD%90/6835774178?i=6835774183",
-   "genre": "華語流行樂"
-  },
-  {
-   "rank": 19,
-   "name": "聲音的隱喻",
-   "artist": "徐佳瑩",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/51/38/e9/5138e99a-5a56-3c55-4304-29fde4a47dff/4711720353227.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/%E8%81%B2%E9%9F%B3%E7%9A%84%E9%9A%B1%E5%96%BB/6835774178?i=6835774365",
-   "genre": "華語流行樂"
-  },
-  {
-   "rank": 20,
    "name": "我不難過",
    "artist": "孫燕姿",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/24/fc/1d/24fc1d3e-b37f-968f-3d21-880edc8f8d79/mzi.ybwydvjn.jpg/200x200bb.jpg",
@@ -161,11 +145,27 @@
    "genre": "華語流行樂"
   },
   {
-   "rank": 21,
+   "rank": 19,
    "name": "如果雨之後",
    "artist": "周興哲",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e9/7f/5c/e97f5cd3-b170-62d8-5695-57054dcafe54/886446853208.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/tw/album/%E5%A6%82%E6%9E%9C%E9%9B%A8%E4%B9%8B%E5%BE%8C/1321295182?i=1321295662",
+   "genre": "華語流行樂"
+  },
+  {
+   "rank": 20,
+   "name": "燕子",
+   "artist": "徐佳瑩",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/51/38/e9/5138e99a-5a56-3c55-4304-29fde4a47dff/4711720353227.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/%E7%87%95%E5%AD%90/6835774178?i=6835774183",
+   "genre": "華語流行樂"
+  },
+  {
+   "rank": 21,
+   "name": "聲音的隱喻",
+   "artist": "徐佳瑩",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/51/38/e9/5138e99a-5a56-3c55-4304-29fde4a47dff/4711720353227.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/%E8%81%B2%E9%9F%B3%E7%9A%84%E9%9A%B1%E5%96%BB/6835774178?i=6835774365",
    "genre": "華語流行樂"
   },
   {
@@ -194,10 +194,10 @@
   },
   {
    "rank": 25,
-   "name": "RUDE!",
-   "artist": "Hearts2Hearts",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/78/b9/fb/78b9fb30-169a-eab0-38e9-8df725f8f2d6/888735954603.png/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/rude/1875146814?i=1875146815",
+   "name": "Golden",
+   "artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI & KPop Demon Hunters Cast",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e1/15/42/e1154273-8ecd-5702-e6e6-597f28001681/25UMGIM82363.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/golden/1820264137?i=1820264150",
    "genre": "韓國流行樂"
   }
  ],

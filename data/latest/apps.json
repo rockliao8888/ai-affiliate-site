@@ -50,18 +50,18 @@
   },
   {
    "rank": 7,
-   "name": "Bump - 好友地圖",
-   "artist": "amo",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/90/b1/c3/90b1c37b-a31c-f068-5995-18ca981204c2/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/bump-%E5%A5%BD%E5%8F%8B%E5%9C%B0%E5%9C%96/id6471519217",
-   "genre": ""
-  },
-  {
-   "rank": 8,
    "name": "嗒奇：機械鍵盤",
    "artist": "Paulus (KR)",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a8/4d/4e/a84d4ed8-7ba6-5d93-46ff-fa7878cb160c/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
    "url": "https://apps.apple.com/tw/app/%E5%97%92%E5%A5%87-%E6%A9%9F%E6%A2%B0%E9%8D%B5%E7%9B%A4/id6790016733",
+   "genre": ""
+  },
+  {
+   "rank": 8,
+   "name": "Bump - 好友地圖",
+   "artist": "amo",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/90/b1/c3/90b1c37b-a31c-f068-5995-18ca981204c2/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/bump-%E5%A5%BD%E5%8F%8B%E5%9C%B0%E5%9C%96/id6471519217",
    "genre": ""
   },
   {
@@ -74,14 +74,22 @@
   },
   {
    "rank": 10,
-   "name": "ChatGPT",
-   "artist": "OpenAI OpCo, LLC",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d7/4d/88/d74d884b-081c-4959-2e9b-8326b767f03b/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/chatgpt/id6448311069",
+   "name": "望尻",
+   "artist": "YuHsiang Peng",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e6/e0/8a/e6e08a26-aa7b-e3ea-6b3e-4e2813766724/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/%E6%9C%9B%E5%B0%BB/id6839705616",
    "genre": ""
   },
   {
    "rank": 11,
+   "name": "ChatGPT",
+   "artist": "OpenAI OpCo, LLC",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d7/4d/88/d74d884b-081c-4959-2e9b-8326b767f03b/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/chatgpt/id6448311069",
+   "genre": "生產力工具"
+  },
+  {
+   "rank": 12,
    "name": "Hi-Life VIP",
    "artist": "Hi-Life",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/53/56/b7/5356b759-b059-4f00-a482-9d0628cf221d/AppIcon_Formal-0-0-1x_U007emarketing-0-7-0-85-220.png/200x200bb.png",
@@ -89,7 +97,7 @@
    "genre": "生活風格"
   },
   {
-   "rank": 12,
+   "rank": 13,
    "name": "Manus AI",
    "artist": "BUTTERFLY EFFECT PTE. LTD.",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c3/95/3c/c3953c00-870d-bb66-d410-d35551f97398/IconManus-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/200x200bb.png",
@@ -97,15 +105,15 @@
    "genre": "生產力工具"
   },
   {
-   "rank": 13,
-   "name": "萬家福 PROSPERiTY PLAZA",
-   "artist": "Uni-Prosperity Lifestyle Corp.",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/db/6c/e2/db6ce284-38ea-454c-8f63-362a77319fb7/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/%E8%90%AC%E5%AE%B6%E7%A6%8F-prosperity-plaza/id6761046326",
+   "rank": 14,
+   "name": "EVERRICH昇恆昌",
+   "artist": "everrich duty free shop",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5e/e8/e6/5ee8e60b-82d3-d597-b819-b24cd295ee2a/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/everrich%E6%98%87%E6%81%86%E6%98%8C/id6445842517",
    "genre": "購物"
   },
   {
-   "rank": 14,
+   "rank": 15,
    "name": "Threads",
    "artist": "Instagram, Inc.",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d1/5d/5f/d15d5fd2-d1a8-80f1-d19f-19cc11e2435b/Prod-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/200x200bb.png",
@@ -113,28 +121,20 @@
    "genre": "社交"
   },
   {
-   "rank": 15,
-   "name": "PDF閱讀器－檔案管理",
-   "artist": "The Pepper Family L L C",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fb/df/11/fbdf11cc-c7da-91cd-30cb-fa5da417ff66/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/pdf%E9%96%B1%E8%AE%80%E5%99%A8-%E6%AA%94%E6%A1%88%E7%AE%A1%E7%90%86/id6755376752",
-   "genre": "工具程式"
+   "rank": 16,
+   "name": "萬家福 PROSPERiTY PLAZA",
+   "artist": "Uni-Prosperity Lifestyle Corp.",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/db/6c/e2/db6ce284-38ea-454c-8f63-362a77319fb7/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/%E8%90%AC%E5%AE%B6%E7%A6%8F-prosperity-plaza/id6761046326",
+   "genre": "購物"
   },
   {
-   "rank": 16,
+   "rank": 17,
    "name": "Google Authenticator",
    "artist": "Google",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d0/18/70/d018707e-ce27-cb7e-49f3-b1587a2d3c0d/app_icon-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/200x200bb.png",
    "url": "https://apps.apple.com/tw/app/google-authenticator/id388497605",
    "genre": "工具程式"
-  },
-  {
-   "rank": 17,
-   "name": "望尻",
-   "artist": "YuHsiang Peng",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e6/e0/8a/e6e08a26-aa7b-e3ea-6b3e-4e2813766724/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/%E6%9C%9B%E5%B0%BB/id6839705616",
-   "genre": "娛樂"
   },
   {
    "rank": 18,
@@ -146,30 +146,14 @@
   },
   {
    "rank": 19,
-   "name": "Telegram Messenger",
-   "artist": "Telegram FZ-LLC",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/56/ac/ad/56acad2f-4fe5-20f6-3ef3-e6a4f7de6a30/Telegram-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/telegram-messenger/id686449807",
-   "genre": "社交"
+   "name": "PDF閱讀器－檔案管理",
+   "artist": "The Pepper Family L L C",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fb/df/11/fbdf11cc-c7da-91cd-30cb-fa5da417ff66/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/pdf%E9%96%B1%E8%AE%80%E5%99%A8-%E6%AA%94%E6%A1%88%E7%AE%A1%E7%90%86/id6755376752",
+   "genre": "工具程式"
   },
   {
    "rank": 20,
-   "name": "Microsoft Authenticator",
-   "artist": "Microsoft Corporation",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7b/9e/2c/7b9e2cc2-0b2f-2e9b-c686-cc4da73779ed/AppIcon-0-1x_U007emarketing-0-11-0-sRGB-85-220-0.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/microsoft-authenticator/id983156458",
-   "genre": "生產力工具"
-  },
-  {
-   "rank": 21,
-   "name": "HealthGO 健康夠",
-   "artist": "Bureau Health Promotion, Depart of Health R.O.C.",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/33/0f/a9/330fa917-8a9d-2c33-e02a-79f169494ed3/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/healthgo-%E5%81%A5%E5%BA%B7%E5%A4%A0/id6752989877",
-   "genre": "健康與健身"
-  },
-  {
-   "rank": 22,
    "name": "麥當勞APP",
    "artist": "McDonald's Global Markets LLC",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fc/92/0b/fc920b44-c045-5927-5391-13d06fdfcf05/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/200x200bb.png",
@@ -177,11 +161,27 @@
    "genre": "美食佳飲"
   },
   {
-   "rank": 23,
+   "rank": 21,
    "name": "Grok Bot",
    "artist": "X Corp.",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ff/41/80/ff418036-a5ee-c280-e0d2-4b0f79bfa78f/app-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/200x200bb.png",
    "url": "https://apps.apple.com/tw/app/grok-bot/id6794501026",
+   "genre": "生產力工具"
+  },
+  {
+   "rank": 22,
+   "name": "Telegram Messenger",
+   "artist": "Telegram FZ-LLC",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/56/ac/ad/56acad2f-4fe5-20f6-3ef3-e6a4f7de6a30/Telegram-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/telegram-messenger/id686449807",
+   "genre": "社交"
+  },
+  {
+   "rank": 23,
+   "name": "Microsoft Authenticator",
+   "artist": "Microsoft Corporation",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7b/9e/2c/7b9e2cc2-0b2f-2e9b-c686-cc4da73779ed/AppIcon-0-1x_U007emarketing-0-11-0-sRGB-85-220-0.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/microsoft-authenticator/id983156458",
    "genre": "生產力工具"
   },
   {
@@ -478,14 +478,22 @@
   },
   {
    "rank": 10,
-   "name": "Trump Accounts: Official App",
-   "artist": "U.S. Department of the Treasury",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4a/e2/29/4ae229c9-3063-0d72-134e-6896941b4e69/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/trump-accounts-official-app/id6767364919",
+   "name": "PineDrama - Short Dramas",
+   "artist": "TikTok Ltd.",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4f/af/57/4faf57a7-e1b7-3355-2a50-20bd42354c13/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/pinedrama-short-dramas/id6754134922",
    "genre": ""
   },
   {
    "rank": 11,
+   "name": "Trump Accounts: Official App",
+   "artist": "U.S. Department of the Treasury",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4a/e2/29/4ae229c9-3063-0d72-134e-6896941b4e69/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/trump-accounts-official-app/id6767364919",
+   "genre": "Finance"
+  },
+  {
+   "rank": 12,
    "name": "Telegram Messenger",
    "artist": "Telegram FZ-LLC",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/56/ac/ad/56acad2f-4fe5-20f6-3ef3-e6a4f7de6a30/Telegram-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
@@ -493,28 +501,20 @@
    "genre": "Social Networking"
   },
   {
-   "rank": 12,
-   "name": "PineDrama - Short Dramas",
-   "artist": "TikTok Ltd.",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4f/af/57/4faf57a7-e1b7-3355-2a50-20bd42354c13/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/pinedrama-short-dramas/id6754134922",
-   "genre": "Entertainment"
-  },
-  {
    "rank": 13,
-   "name": "Google",
-   "artist": "Google",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fd/98/b4/fd98b4f4-39d5-d967-afb4-ce3260dc77c7/SuperG_ios26-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/google/id284815942",
-   "genre": "Utilities"
-  },
-  {
-   "rank": 14,
    "name": "CapCut: Video & Photo Editor",
    "artist": "Bytedance Pte. Ltd",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7f/c5/66/7fc56613-c1c3-14ed-f12d-645c2593b29e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.png",
    "url": "https://apps.apple.com/us/app/capcut-video-photo-editor/id1500855883",
    "genre": "Photo & Video"
+  },
+  {
+   "rank": 14,
+   "name": "Google",
+   "artist": "Google",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fd/98/b4/fd98b4f4-39d5-d967-afb4-ce3260dc77c7/SuperG_ios26-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/google/id284815942",
+   "genre": "Utilities"
   },
   {
    "rank": 15,
@@ -534,6 +534,14 @@
   },
   {
    "rank": 17,
+   "name": "WhatsApp",
+   "artist": "WhatsApp Inc.",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ea/42/4f/ea424f0c-4c75-0d57-a153-41937b4cb6a5/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/whatsapp/id310633997",
+   "genre": "Social Networking"
+  },
+  {
+   "rank": 18,
    "name": "Gmail - Email by Google",
    "artist": "Google",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/45/d4/e9/45d4e97b-63f4-944f-b523-477e218b633e/gmail_2026_ios-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/200x200bb.png",
@@ -541,20 +549,12 @@
    "genre": "Productivity"
   },
   {
-   "rank": 18,
-   "name": "Health100",
-   "artist": "Health100 LLC",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e7/fb/af/e7fbaf38-e36a-273f-aee0-1e07eca3e9b8/H100AppIcon-0-0-1x_U007ephone-0-1-0-0-sRGB-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/health100/id6760536822",
-   "genre": "Medical"
-  },
-  {
    "rank": 19,
-   "name": "WhatsApp",
-   "artist": "WhatsApp Inc.",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ea/42/4f/ea424f0c-4c75-0d57-a153-41937b4cb6a5/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/whatsapp/id310633997",
-   "genre": "Social Networking"
+   "name": "Whatnot: Shop, Sell, Connect",
+   "artist": "Whatnot Inc.",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/93/1d/05/931d053f-57c3-9352-a4d8-bc751669716d/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/whatnot-shop-sell-connect/id1488269261",
+   "genre": "Shopping"
   },
   {
    "rank": 20,
@@ -566,19 +566,19 @@
   },
   {
    "rank": 21,
-   "name": "Whatnot: Shop, Sell, Connect",
-   "artist": "Whatnot Inc.",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/93/1d/05/931d053f-57c3-9352-a4d8-bc751669716d/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/whatnot-shop-sell-connect/id1488269261",
-   "genre": "Shopping"
+   "name": "Tesla Robotaxi",
+   "artist": "Tesla, Inc.",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/26/e6/94/26e69497-d601-7c2b-ed16-a33d5aa9dfe5/Rides-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/tesla-robotaxi/id6744257048",
+   "genre": "Travel"
   },
   {
    "rank": 22,
-   "name": "Microsoft Authenticator",
-   "artist": "Microsoft Corporation",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7b/9e/2c/7b9e2cc2-0b2f-2e9b-c686-cc4da73779ed/AppIcon-0-1x_U007emarketing-0-11-0-sRGB-85-220-0.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/microsoft-authenticator/id983156458",
-   "genre": "Productivity"
+   "name": "Health100",
+   "artist": "Health100 LLC",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e7/fb/af/e7fbaf38-e36a-273f-aee0-1e07eca3e9b8/H100AppIcon-0-0-1x_U007ephone-0-1-0-0-sRGB-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/health100/id6760536822",
+   "genre": "Medical"
   },
   {
    "rank": 23,

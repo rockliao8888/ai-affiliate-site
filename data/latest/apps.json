@@ -28,7 +28,7 @@
    "rank": 4,
    "name": "紅果短劇 - 好內容多品類隨心看",
    "artist": "Beijing Bimo Liuxiang Technology Co., Ltd.",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a3/ae/71/a3ae7189-4183-3563-fe6d-7cf8b0582f09/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.png",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8d/91/7d/8d917dc9-5788-64b1-1582-a7daf575318e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.png",
    "url": "https://apps.apple.com/tw/app/%E7%B4%85%E6%9E%9C%E7%9F%AD%E5%8A%87-%E5%A5%BD%E5%85%A7%E5%AE%B9%E5%A4%9A%E5%93%81%E9%A1%9E%E9%9A%A8%E5%BF%83%E7%9C%8B/id6451407032",
    "genre": ""
   },
@@ -122,19 +122,19 @@
   },
   {
    "rank": 16,
-   "name": "TwoDeerMan 旅遊導覽",
-   "artist": "Lumi Animation CO., LTD.",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bc/3c/ad/bc3cad23-cbd2-5bd8-3f8f-5c9188a76ce3/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/twodeerman-%E6%97%85%E9%81%8A%E5%B0%8E%E8%A6%BD/id6812467144",
-   "genre": "旅遊"
-  },
-  {
-   "rank": 17,
    "name": "Manus AI",
    "artist": "BUTTERFLY EFFECT PTE. LTD.",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b3/c9/09/b3c909ed-43b0-cfad-c1d6-3543236710d9/IconManus-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/200x200bb.png",
    "url": "https://apps.apple.com/tw/app/manus-ai/id6740909540",
    "genre": "生產力工具"
+  },
+  {
+   "rank": 17,
+   "name": "TwoDeerMan 旅遊導覽",
+   "artist": "Lumi Animation CO., LTD.",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bc/3c/ad/bc3cad23-cbd2-5bd8-3f8f-5c9188a76ce3/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/twodeerman-%E6%97%85%E9%81%8A%E5%B0%8E%E8%A6%BD/id6812467144",
+   "genre": "旅遊"
   },
   {
    "rank": 18,
@@ -170,6 +170,14 @@
   },
   {
    "rank": 22,
+   "name": "PDF閱讀器－檔案管理",
+   "artist": "The Pepper Family L L C",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fb/df/11/fbdf11cc-c7da-91cd-30cb-fa5da417ff66/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/pdf%E9%96%B1%E8%AE%80%E5%99%A8-%E6%AA%94%E6%A1%88%E7%AE%A1%E7%90%86/id6755376752",
+   "genre": "工具程式"
+  },
+  {
+   "rank": 23,
    "name": "WhatsApp",
    "artist": "WhatsApp Inc.",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ea/42/4f/ea424f0c-4c75-0d57-a153-41937b4cb6a5/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/200x200bb.png",
@@ -177,7 +185,7 @@
    "genre": "社交"
   },
   {
-   "rank": 23,
+   "rank": 24,
    "name": "LINE Pay - 支付體驗 煥然一新",
    "artist": "LINE Pay Taiwan Limited",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/57/71/8b/57718be3-395e-fbef-da9e-5582f53df27b/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/200x200bb.png",
@@ -185,20 +193,12 @@
    "genre": "財經"
   },
   {
-   "rank": 24,
+   "rank": 25,
    "name": "EVERRICH昇恆昌",
    "artist": "everrich duty free shop",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5e/e8/e6/5ee8e60b-82d3-d597-b819-b24cd295ee2a/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/200x200bb.png",
    "url": "https://apps.apple.com/tw/app/everrich%E6%98%87%E6%81%86%E6%98%8C/id6445842517",
    "genre": "購物"
-  },
-  {
-   "rank": 25,
-   "name": "威秀影城訂票App",
-   "artist": "威秀影城",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ab/85/51/ab8551c3-a41b-b0c1-6e59-4cb7dd9b7665/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/%E5%A8%81%E7%A7%80%E5%BD%B1%E5%9F%8E%E8%A8%82%E7%A5%A8app/id6761522320",
-   "genre": "娛樂"
   }
  ],
  "podcasts": [
@@ -510,19 +510,19 @@
   },
   {
    "rank": 14,
-   "name": "Google",
-   "artist": "Google",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fd/98/b4/fd98b4f4-39d5-d967-afb4-ce3260dc77c7/SuperG_ios26-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/google/id284815942",
-   "genre": "Utilities"
-  },
-  {
-   "rank": 15,
    "name": "Tesla Robotaxi",
    "artist": "Tesla, Inc.",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/26/e6/94/26e69497-d601-7c2b-ed16-a33d5aa9dfe5/Rides-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
    "url": "https://apps.apple.com/us/app/tesla-robotaxi/id6744257048",
    "genre": "Travel"
+  },
+  {
+   "rank": 15,
+   "name": "Google",
+   "artist": "Google",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fd/98/b4/fd98b4f4-39d5-d967-afb4-ce3260dc77c7/SuperG_ios26-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/google/id284815942",
+   "genre": "Utilities"
   },
   {
    "rank": 16,
@@ -566,6 +566,14 @@
   },
   {
    "rank": 21,
+   "name": "Google Maps",
+   "artist": "Google",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c6/e9/65/c6e9659d-5554-35a8-5b67-d500214c93c3/maps_2025-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/google-maps/id585027354",
+   "genre": "Navigation"
+  },
+  {
+   "rank": 22,
    "name": "WhatsApp",
    "artist": "WhatsApp Inc.",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ea/42/4f/ea424f0c-4c75-0d57-a153-41937b4cb6a5/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/200x200bb.png",
@@ -573,20 +581,12 @@
    "genre": "Social Networking"
   },
   {
-   "rank": 22,
+   "rank": 23,
    "name": "TikTok - Videos, Shop & LIVE",
    "artist": "TikTok Ltd.",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7e/8b/cb/7e8bcba5-8ac4-49f1-9935-652ef16899e1/TikTok_AppIcon26-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
    "url": "https://apps.apple.com/us/app/tiktok-videos-shop-live/id835599320",
    "genre": "Entertainment"
-  },
-  {
-   "rank": 23,
-   "name": "Google Maps",
-   "artist": "Google",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c6/e9/65/c6e9659d-5554-35a8-5b67-d500214c93c3/maps_2025-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/google-maps/id585027354",
-   "genre": "Navigation"
   },
   {
    "rank": 24,
@@ -598,10 +598,10 @@
   },
   {
    "rank": 25,
-   "name": "Capital One Shopping: Save Now",
-   "artist": "Wikibuy, LLC",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/89/58/d7/8958d73a-3ca6-9895-8098-6b1431b0862c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/capital-one-shopping-save-now/id1089294040",
+   "name": "Walmart: Shopping & Savings",
+   "artist": "Walmart",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/23/b7/63/23b76375-dbbf-0a1d-4efd-810ec0b90984/AppIconHolidays-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/walmart-shopping-savings/id338137227",
    "genre": "Shopping"
   }
  ],

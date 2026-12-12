@@ -90,19 +90,19 @@
   },
   {
    "rank": 12,
-   "name": "沙丘",
-   "genre": "科幻與奇幻片",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/db/70/97/db709776-087a-f9e8-1528-01ea84489fb8/pr_source.lsr/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id1585877256",
-   "summary": "《沙丘》講述保羅亞崔迪的故事，刻劃充滿神話色彩且高潮迭起的英雄征途。男主角是名天賦異稟的少年，生來命定不凡，他雖難以理解肩負使命，卻注定踏上旅程，勇闖宇宙最危險的星球，拯救家人與族人的命運。沙丘世代，邪惡勢力衝突頻生，為了掌控有力激發人類最"
-  },
-  {
-   "rank": 13,
    "name": "進擊的巨人：The Last Attack",
    "genre": "日本動漫",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/6d/e9/31/6de93130-a409-ff4e-db51-60154c56feb8/MUitWW25001_PosterArt.png/115x170bb.png",
    "url": "https://tv.apple.com/tw/movie/id1805524523",
    "summary": "人類為了躲避巨人威脅而建築高聳巨大城牆，躲在城牆中過著苟且偷生的日子。一天，超大型巨人來襲打破了歷經百年的和平日常，紛亂中失去母親的少年艾連・葉卡自此發誓要驅逐所有巨人，成為與巨人戰鬥的調查軍團的一員。在幾番賭命的險惡戰鬥中，艾連得到化身為"
+  },
+  {
+   "rank": 13,
+   "name": "沙丘",
+   "genre": "科幻與奇幻片",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/db/70/97/db709776-087a-f9e8-1528-01ea84489fb8/pr_source.lsr/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id1585877256",
+   "summary": "《沙丘》講述保羅亞崔迪的故事，刻劃充滿神話色彩且高潮迭起的英雄征途。男主角是名天賦異稟的少年，生來命定不凡，他雖難以理解肩負使命，卻注定踏上旅程，勇闖宇宙最危險的星球，拯救家人與族人的命運。沙丘世代，邪惡勢力衝突頻生，為了掌控有力激發人類最"
   },
   {
    "rank": 14,
@@ -138,6 +138,14 @@
   },
   {
    "rank": 18,
+   "name": "銀翼殺手2049 (Blade Runner 2049)",
+   "genre": "科幻與奇幻片",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video128/v4/d9/42/11/d94211da-5fd9-d176-48f4-ed56cf9b7286/contsched.sgcskeor.lsr/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id1287369934",
+   "summary": "故事描述在未來2049年時，複製人奴隸已成為文明躍進過程的關鍵，儘管掌權者試圖築起高牆以區分人種，但人造人與真實人類的界線卻越趨模糊、真假難分，引發正反兩面的一連串影響。"
+  },
+  {
+   "rank": 19,
    "name": "Arrival 異星入境",
    "genre": "劇情片",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video111/v4/9e/3d/d4/9e3dd426-ccbb-620f-f3aa-e3feb02e2f01/pr_source.jpg/115x170bb.png",
@@ -145,20 +153,12 @@
    "summary": "神秘的太空船在全球降落現身，優秀的語言學家露易絲班克思 (艾美亞當斯 飾) 帶領一支菁英團隊聯手展開調查研究。就在人類徘徊在世界大戰邊緣之際，班克思帶領著團隊與時間賽跑，試圖尋求解答，此舉卻有可能讓自己的生命遭受威脅，乃至人性也可能被泯滅殆"
   },
   {
-   "rank": 19,
+   "rank": 20,
    "name": "從前，有個好萊塢",
    "genre": "劇情片",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/e2/3f/ed/e23fed41-1f38-0da9-4e94-ae5b07afd163/pr_source.lsr/115x170bb.png",
    "url": "https://tv.apple.com/tw/movie/id1474599272",
    "summary": "大導昆汀·塔倫提諾的最新強片【從前，有個好萊塢】，故事在1969年瞬息萬變的洛杉磯展開，電視明星瑞克·達爾頓(李奧納多·狄卡皮歐 飾演)與他長期合作替身搭檔克里夫·布茲(布萊德·彼特 飾演)如何在逐漸陌生的娛樂圈裡，找到自己的一席之地。昆汀"
-  },
-  {
-   "rank": 20,
-   "name": "銀翼殺手2049 (Blade Runner 2049)",
-   "genre": "科幻與奇幻片",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video128/v4/d9/42/11/d94211da-5fd9-d176-48f4-ed56cf9b7286/contsched.sgcskeor.lsr/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id1287369934",
-   "summary": "故事描述在未來2049年時，複製人奴隸已成為文明躍進過程的關鍵，儘管掌權者試圖築起高牆以區分人種，但人造人與真實人類的界線卻越趨模糊、真假難分，引發正反兩面的一連串影響。"
   },
   {
    "rank": 21,
@@ -186,19 +186,19 @@
   },
   {
    "rank": 24,
-   "name": "摩天大樓",
-   "genre": "動作與歷險",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video115/v4/de/dc/c7/dedcc72d-ef9a-407e-e8d6-4a2b8d5223b9/05731_MLPA_TW_Skyscaper_2000x3000.lsr/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id1406430309",
-   "summary": "傳奇影業《摩天大樓》由夯爆全球的巨石強森領銜主演，詮釋一名前FBI人質救援小組組長兼退伍軍人威爾福特，專門負責摩天大樓的保全。他為了工作來到中國，不巧世界上最高、最安全的大樓發生大火，而他被栽贓為罪魁禍首。 威爾一邊逃亡、一邊試圖找出真凶還"
-  },
-  {
-   "rank": 25,
    "name": "犯罪都市2",
    "genre": "動作與歷險",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video122/v4/47/af/a7/47afa785-fd34-1dcb-c3af-561f1995a56e/GPitTW22131_PosterArt_tw.png/115x170bb.png",
    "url": "https://tv.apple.com/tw/movie/id1634787842",
    "summary": "掃蕩加里峰洞任務後過了4年,衿川刑警隊前往越南引渡逃走的嫌犯。「怪物刑警」馬錫道和全日萬組長發現在當地的嫌犯十分可疑,得知其背後有個凶惡殘暴的主使者姜海相。馬錫道和衿川刑警隊奔走於韓國和越南兩地,開始緝捕史上最壞的傢伙姜海相……"
+  },
+  {
+   "rank": 25,
+   "name": "摩天大樓",
+   "genre": "動作與歷險",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video115/v4/de/dc/c7/dedcc72d-ef9a-407e-e8d6-4a2b8d5223b9/05731_MLPA_TW_Skyscaper_2000x3000.lsr/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id1406430309",
+   "summary": "傳奇影業《摩天大樓》由夯爆全球的巨石強森領銜主演，詮釋一名前FBI人質救援小組組長兼退伍軍人威爾福特，專門負責摩天大樓的保全。他為了工作來到中國，不巧世界上最高、最安全的大樓發生大火，而他被栽贓為罪魁禍首。 威爾一邊逃亡、一邊試圖找出真凶還"
   }
  ],
  "world": [
@@ -268,14 +268,6 @@
   },
   {
    "rank": 9,
-   "name": "Street Fighter",
-   "genre": "Action & Adventure",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/fc/d1/e3/fcd1e3b5-3f90-fa34-6e39-1a71b5c96ba8/Street_Fighter_EN_2000x3000.png/115x170bb.png",
-   "url": "https://tv.apple.com/us/movie/id6818669720",
-   "summary": "Set in 1993, legendary fighters Ryu (Andrew Koji) and Ken Masters (Noah Centineo) reunite after years apart when the mys"
-  },
-  {
-   "rank": 10,
    "name": "Rudolph the Red-Nosed Reindeer",
    "genre": "Kids & Family",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/5f/11/45/5f114526-b88c-3f5a-cda9-94a3b3b9d864/15B58_MLNA.jpg/115x170bb.png",
@@ -283,23 +275,15 @@
    "summary": "Have a holly jolly Christmas with the most famous reindeer of all in the original holiday special, Rudolph the Red-Nosed"
   },
   {
-   "rank": 11,
-   "name": "Dune: Part Two",
+   "rank": 10,
+   "name": "Street Fighter",
    "genre": "Action & Adventure",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/71/a8/31/71a8312e-a20a-29b2-af70-5cab08908657/aca7621e-74e7-419a-96cd-5aaff99fb0cc_DUNE_PART2_V_DD_KA_TT_2000x3000_300dpi_EN-srgb.lsr/115x170bb.png",
-   "url": "https://tv.apple.com/us/movie/id1725365997",
-   "summary": "Dune: Part Two explores the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a warpath of"
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/fc/d1/e3/fcd1e3b5-3f90-fa34-6e39-1a71b5c96ba8/Street_Fighter_EN_2000x3000.png/115x170bb.png",
+   "url": "https://tv.apple.com/us/movie/id6818669720",
+   "summary": "Set in 1993, legendary fighters Ryu (Andrew Koji) and Ken Masters (Noah Centineo) reunite after years apart when the mys"
   },
   {
-   "rank": 12,
-   "name": "Verity",
-   "genre": "Thriller",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/f3/a5/a9/f3a5a9b6-a6c2-ae0b-347f-f1833e7973ff/2000x3000_Verity.jpg/115x170bb.png",
-   "url": "https://tv.apple.com/us/movie/id6808034868",
-   "summary": "Ghostwriting for Verity Crawford, writer Lowen Ashleigh discovers a chilling autobiography and disturbing confessions th"
-  },
-  {
-   "rank": 13,
+   "rank": 11,
    "name": "Illumination Presents: Dr. Seuss' The Grinch",
    "genre": "Kids & Family",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/3b/ff/bb/3bffbba0-0e10-ec77-26a3-6b8561739de5/Grinch_Holiday_LSR_2000x3000.png/115x170bb.png",
@@ -307,20 +291,36 @@
    "summary": "Illumination and Universal Pictures present The Grinch, based on Dr. Seuss' beloved classic. The Grinch tells the story "
   },
   {
-   "rank": 14,
-   "name": "The Wrecking Crew",
-   "genre": "Comedy",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/76/12/e6/7612e6f4-d88b-d167-582a-92cec69e7e56/2000x3000_WreckingCrew.jpg/115x170bb.png",
-   "url": "https://tv.apple.com/us/movie/id1893477696",
-   "summary": "Two estranged half-brothers, a reckless ex-cop (Jason Momoa) and a Navy SEAL (Dave Bautista), are forced to reunite to s"
+   "rank": 12,
+   "name": "Dune: Part Two",
+   "genre": "Action & Adventure",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/71/a8/31/71a8312e-a20a-29b2-af70-5cab08908657/aca7621e-74e7-419a-96cd-5aaff99fb0cc_DUNE_PART2_V_DD_KA_TT_2000x3000_300dpi_EN-srgb.lsr/115x170bb.png",
+   "url": "https://tv.apple.com/us/movie/id1725365997",
+   "summary": "Dune: Part Two explores the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a warpath of"
   },
   {
-   "rank": 15,
+   "rank": 13,
+   "name": "Verity",
+   "genre": "Thriller",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/f3/a5/a9/f3a5a9b6-a6c2-ae0b-347f-f1833e7973ff/2000x3000_Verity.jpg/115x170bb.png",
+   "url": "https://tv.apple.com/us/movie/id6808034868",
+   "summary": "Ghostwriting for Verity Crawford, writer Lowen Ashleigh discovers a chilling autobiography and disturbing confessions th"
+  },
+  {
+   "rank": 14,
    "name": "Primetime",
    "genre": "Thriller",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/80/61/85/80618575-5bd7-88d9-1a2f-3be8bc13ea39/A24-Primetime-Transactional-Movies-Cover.jpg/115x170bb.png",
    "url": "https://tv.apple.com/us/movie/id6817876384",
    "summary": "Inspired by true events in 2006, To Catch a Predator host Chris Hansen (Robert Pattinson) sets out to make television hi"
+  },
+  {
+   "rank": 15,
+   "name": "The Wrecking Crew",
+   "genre": "Comedy",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/76/12/e6/7612e6f4-d88b-d167-582a-92cec69e7e56/2000x3000_WreckingCrew.jpg/115x170bb.png",
+   "url": "https://tv.apple.com/us/movie/id1893477696",
+   "summary": "Two estranged half-brothers, a reckless ex-cop (Jason Momoa) and a Navy SEAL (Dave Bautista), are forced to reunite to s"
   },
   {
    "rank": 16,
@@ -348,30 +348,6 @@
   },
   {
    "rank": 19,
-   "name": "Elf (2003)",
-   "genre": "Comedy",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video112/v4/cd/f1/29/cdf129c7-04ec-ddb0-bdde-b366295d3194/pr_source.lsr/115x170bb.png",
-   "url": "https://tv.apple.com/us/movie/id287917512",
-   "summary": "One Christmas Eve a long time ago, a baby crawled into Santa's bag of toys... Raised as an elf, Buddy grows into an adul"
-  },
-  {
-   "rank": 20,
-   "name": "Pride & Prejudice (2005)",
-   "genre": "Romance",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video/ea/d8/f7/mzi.rjdleiwz.jpg/115x170bb.png",
-   "url": "https://tv.apple.com/us/movie/id313929027",
-   "summary": "One of the greatest love stories of all time, Pride & Prejudice, comes to the screen in a glorious new adaptation starri"
-  },
-  {
-   "rank": 21,
-   "name": "Whalefall",
-   "genre": "Thriller",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/a9/e3/85/a9e385b3-e5de-97c1-7285-06a45cc17c07/Whalefall_Apple_CoverArt_2000x3000.png/115x170bb.png",
-   "url": "https://tv.apple.com/us/movie/id6831481164",
-   "summary": "Following the death of his father (Josh Brolin), Jay Gardiner (Austin Abrams) goes diving off the central Coast of Calif"
-  },
-  {
-   "rank": 22,
    "name": "Coyote vs. Acme",
    "genre": "Comedy",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/de/e8/4c/dee84ce7-9836-effa-2a19-6b13fb43b3a9/COYOTE_VS._ACME__Apple_poster_art_2000x3000.png/115x170bb.png",
@@ -379,20 +355,44 @@
    "summary": "After ACME products fail Wile E. Coyote one too many times in his pursuit of the Roadrunner, Wile E. Coyote decides to h"
   },
   {
-   "rank": 23,
-   "name": "Masters of the Universe",
-   "genre": "Action & Adventure",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/c8/c9/26/c8c926c8-5bf4-ac36-e6ef-37b82cc88223/2000x3000_MastersOfTheUniverse.jpg/115x170bb.png",
-   "url": "https://tv.apple.com/us/movie/id6823322910",
-   "summary": "After tracking down the Sword of Power, Prince Adam returns to Eternia to face Skeletor and embrace his destiny as He-Ma"
+   "rank": 20,
+   "name": "Elf (2003)",
+   "genre": "Comedy",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video112/v4/cd/f1/29/cdf129c7-04ec-ddb0-bdde-b366295d3194/pr_source.lsr/115x170bb.png",
+   "url": "https://tv.apple.com/us/movie/id287917512",
+   "summary": "One Christmas Eve a long time ago, a baby crawled into Santa's bag of toys... Raised as an elf, Buddy grows into an adul"
   },
   {
-   "rank": 24,
+   "rank": 21,
+   "name": "Pride & Prejudice (2005)",
+   "genre": "Romance",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video/ea/d8/f7/mzi.rjdleiwz.jpg/115x170bb.png",
+   "url": "https://tv.apple.com/us/movie/id313929027",
+   "summary": "One of the greatest love stories of all time, Pride & Prejudice, comes to the screen in a glorious new adaptation starri"
+  },
+  {
+   "rank": 22,
+   "name": "Whalefall",
+   "genre": "Thriller",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/a9/e3/85/a9e385b3-e5de-97c1-7285-06a45cc17c07/Whalefall_Apple_CoverArt_2000x3000.png/115x170bb.png",
+   "url": "https://tv.apple.com/us/movie/id6831481164",
+   "summary": "Following the death of his father (Josh Brolin), Jay Gardiner (Austin Abrams) goes diving off the central Coast of Calif"
+  },
+  {
+   "rank": 23,
    "name": "Drummer Boy",
    "genre": "Romance",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/f0/19/46/f0194614-4203-1bec-0061-f4b458536d88/DB_TransactionalArtwork_TitleArt_LO_2000x3000.png/115x170bb.png",
    "url": "https://tv.apple.com/us/movie/id6817068146",
    "summary": "In this epic musical, two brothers are driven onto opposite sides of the American Revolutionary War. With love, loyalty,"
+  },
+  {
+   "rank": 24,
+   "name": "Masters of the Universe",
+   "genre": "Action & Adventure",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/c8/c9/26/c8c926c8-5bf4-ac36-e6ef-37b82cc88223/2000x3000_MastersOfTheUniverse.jpg/115x170bb.png",
+   "url": "https://tv.apple.com/us/movie/id6823322910",
+   "summary": "After tracking down the Sword of Power, Prince Adam returns to Eternia to face Skeletor and embrace his destiny as He-Ma"
   },
   {
    "rank": 25,

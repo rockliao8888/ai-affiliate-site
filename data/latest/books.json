@@ -35,6 +35,14 @@
   },
   {
    "rank": 5,
+   "name": "阿Q正傳",
+   "artist": "魯迅",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/57/0a/77/570a7728-5b12-23be-53f3-f777f13181c2/coverArt.0d4fbd.jpg/100x148bb.png",
+   "url": "https://books.apple.com/tw/book/%E9%98%BFq%E6%AD%A3%E5%82%B3/id887371775",
+   "genre": "小說與文學"
+  },
+  {
+   "rank": 6,
    "name": "論語",
    "artist": "孔子",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/dc/b2/db/dcb2dbee-ad4b-0e16-5bcc-26e1d3ec7ca3/coverArt.0c0b73.jpg/100x148bb.png",
@@ -42,20 +50,12 @@
    "genre": "哲學"
   },
   {
-   "rank": 6,
+   "rank": 7,
    "name": "道德經",
    "artist": "老子",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/e2/a1/98/e2a1986f-e6b3-80d6-d032-1565e6a57849/coverArt.aa427f.jpg/100x148bb.png",
    "url": "https://books.apple.com/tw/book/%E9%81%93%E5%BE%B7%E7%B6%93/id880958138",
    "genre": "哲學"
-  },
-  {
-   "rank": 7,
-   "name": "阿Q正傳",
-   "artist": "魯迅",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/57/0a/77/570a7728-5b12-23be-53f3-f777f13181c2/coverArt.0d4fbd.jpg/100x148bb.png",
-   "url": "https://books.apple.com/tw/book/%E9%98%BFq%E6%AD%A3%E5%82%B3/id887371775",
-   "genre": "小說與文學"
   },
   {
    "rank": 8,
@@ -205,6 +205,14 @@
   },
   {
    "rank": 2,
+   "name": "A Court of Forgotten Melody",
+   "artist": "Sarah J. Maas",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/96/25/50/9625501b-3790-786b-a617-960147cf6f06/1064696139.jpg/100x153bb.png",
+   "url": "https://books.apple.com/us/book/a-court-of-forgotten-melody/id6760126699",
+   "genre": "Paranormal Romance"
+  },
+  {
+   "rank": 3,
    "name": "In Every Future, It's Us: Reese's Book Club",
    "artist": "Katie Naymon",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/03/51/c0/0351c009-7beb-f0cd-4ee8-2efd767fcb52/9798217189953.d.jpg/100x154bb.png",
@@ -212,20 +220,12 @@
    "genre": "Romance"
   },
   {
-   "rank": 3,
+   "rank": 4,
    "name": "Sunrise on the Reaping (The Hunger Games)",
    "artist": "Suzanne Collins",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/b2/44/87/b244876f-b6e1-fc67-a11e-d36fb41d3948/9781546171478.jpg/100x152bb.png",
    "url": "https://books.apple.com/us/book/sunrise-on-the-reaping-the-hunger-games/id6504027655",
    "genre": "Dystopian Fiction for Young Adults"
-  },
-  {
-   "rank": 4,
-   "name": "A Court of Forgotten Melody",
-   "artist": "Sarah J. Maas",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/96/25/50/9625501b-3790-786b-a617-960147cf6f06/1064696139.jpg/100x153bb.png",
-   "url": "https://books.apple.com/us/book/a-court-of-forgotten-melody/id6760126699",
-   "genre": "Paranormal Romance"
   },
   {
    "rank": 5,
@@ -253,18 +253,18 @@
   },
   {
    "rank": 8,
-   "name": "The French Illusion",
-   "artist": "John Grisham",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/98/75/fe/9875fece-5c92-f168-a676-a891ffe1492b/9780385550550.d.jpg/100x152bb.png",
-   "url": "https://books.apple.com/us/book/the-french-illusion/id6759477110",
-   "genre": "Mysteries & Thrillers"
-  },
-  {
-   "rank": 9,
    "name": "The Murder Trial",
    "artist": "James Patterson & Nancy Allen",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/06/88/cf/0688cfb3-47ab-c6e0-04e7-7aeeac2fea12/9781538758533.jpg/100x151bb.png",
    "url": "https://books.apple.com/us/book/the-murder-trial/id6758604349",
+   "genre": "Mysteries & Thrillers"
+  },
+  {
+   "rank": 9,
+   "name": "The French Illusion",
+   "artist": "John Grisham",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/98/75/fe/9875fece-5c92-f168-a676-a891ffe1492b/9780385550550.d.jpg/100x152bb.png",
+   "url": "https://books.apple.com/us/book/the-french-illusion/id6759477110",
    "genre": "Mysteries & Thrillers"
   },
   {
@@ -277,14 +277,6 @@
   },
   {
    "rank": 11,
-   "name": "The Hunger Games (Hunger Games, Book One)",
-   "artist": "Suzanne Collins",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication128/v4/fc/4b/cc/fc4bcc5b-0883-2f17-cf92-f0f94aa6c909/9780545229937.jpg/100x150bb.png",
-   "url": "https://books.apple.com/us/book/the-hunger-games-hunger-games-book-one/id739209702",
-   "genre": "Dystopian Fiction for Young Adults"
-  },
-  {
-   "rank": 12,
    "name": "Dream State: Oprah's Book Club",
    "artist": "Eric Puchner",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/6d/e5/08/6de50890-d423-6407-cf42-ef56eccc1351/9780385550673.d.jpg/100x154bb.png",
@@ -292,15 +284,7 @@
    "genre": "Family Fiction & Literature"
   },
   {
-   "rank": 13,
-   "name": "Chain Reaction",
-   "artist": "Lee Child & Andrew Child",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/83/4d/88/834d8835-dce4-e1bc-5203-7eee79bea52d/9798217375165.d.jpg/100x152bb.png",
-   "url": "https://books.apple.com/us/book/chain-reaction/id6758229442",
-   "genre": "Mysteries & Thrillers"
-  },
-  {
-   "rank": 14,
+   "rank": 12,
    "name": "The Hollow",
    "artist": "Michael Connelly",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/81/0e/a6/810ea6fe-9596-285f-b404-6e658c6bb19d/9780316563888.jpg/100x160bb.png",
@@ -308,15 +292,23 @@
    "genre": "Mysteries & Thrillers"
   },
   {
-   "rank": 15,
-   "name": "The Judas Kiss",
-   "artist": "Steve Berry & William Nikkel",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f1/e5/8a/f1e58ad1-b4ad-5ad6-6a14-ae55a4e01390/The_Judas_Kiss_300dpi_090326.jpg/100x150bb.png",
-   "url": "https://books.apple.com/us/book/the-judas-kiss/id6809561923",
+   "rank": 13,
+   "name": "The Hunger Games (Hunger Games, Book One)",
+   "artist": "Suzanne Collins",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication128/v4/fc/4b/cc/fc4bcc5b-0883-2f17-cf92-f0f94aa6c909/9780545229937.jpg/100x150bb.png",
+   "url": "https://books.apple.com/us/book/the-hunger-games-hunger-games-book-one/id739209702",
+   "genre": "Dystopian Fiction for Young Adults"
+  },
+  {
+   "rank": 14,
+   "name": "Chain Reaction",
+   "artist": "Lee Child & Andrew Child",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/83/4d/88/834d8835-dce4-e1bc-5203-7eee79bea52d/9798217375165.d.jpg/100x152bb.png",
+   "url": "https://books.apple.com/us/book/chain-reaction/id6758229442",
    "genre": "Mysteries & Thrillers"
   },
   {
-   "rank": 16,
+   "rank": 15,
    "name": "Whistler",
    "artist": "Ann Patchett",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/e1/f4/a5/e1f4a502-9136-f220-0c92-facdfaa78e58/9780063511651.jpg/100x152bb.png",
@@ -324,7 +316,7 @@
    "genre": "Literary Fiction"
   },
   {
-   "rank": 17,
+   "rank": 16,
    "name": "The Munich Affair",
    "artist": "James Patterson & David Ellis",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/cc/ac/2e/ccac2ed0-4141-5f76-9553-f35e8a78c193/9780316404198.jpg/100x151bb.png",
@@ -332,20 +324,28 @@
    "genre": "Mysteries & Thrillers"
   },
   {
-   "rank": 18,
-   "name": "Red Rising",
-   "artist": "Pierce Brown",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/10/1f/b7/101fb78b-a06b-3427-8876-773ed9bc8351/9780345539793.jpg/100x151bb.png",
-   "url": "https://books.apple.com/us/book/red-rising/id650564636",
-   "genre": "Adventure Sci-Fi"
+   "rank": 17,
+   "name": "The Judas Kiss",
+   "artist": "Steve Berry & William Nikkel",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f1/e5/8a/f1e58ad1-b4ad-5ad6-6a14-ae55a4e01390/The_Judas_Kiss_300dpi_090326.jpg/100x150bb.png",
+   "url": "https://books.apple.com/us/book/the-judas-kiss/id6809561923",
+   "genre": "Mysteries & Thrillers"
   },
   {
-   "rank": 19,
+   "rank": 18,
    "name": "A Court of Splintered Harmony",
    "artist": "Sarah J. Maas",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/0e/9a/7d/0e9a7d29-a120-33c8-38ed-7304b21b9a10/1064696121.jpg/100x153bb.png",
    "url": "https://books.apple.com/us/book/a-court-of-splintered-harmony/id6760126452",
    "genre": "Paranormal Romance"
+  },
+  {
+   "rank": 19,
+   "name": "Red Rising",
+   "artist": "Pierce Brown",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/10/1f/b7/101fb78b-a06b-3427-8876-773ed9bc8351/9780345539793.jpg/100x151bb.png",
+   "url": "https://books.apple.com/us/book/red-rising/id650564636",
+   "genre": "Adventure Sci-Fi"
   },
   {
    "rank": 20,
@@ -365,14 +365,6 @@
   },
   {
    "rank": 22,
-   "name": "The Man Who Broke Reality",
-   "artist": "Philip Ball",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/a0/da/b6/a0dab66b-1f1e-0f68-453f-a994cc4b7ada/9780226843070-frontcover.jpg/100x150bb.png",
-   "url": "https://books.apple.com/us/book/the-man-who-broke-reality/id6783683561",
-   "genre": "Biographies & Memoirs"
-  },
-  {
-   "rank": 23,
    "name": "Hollow Bones",
    "artist": "Jodi Picoult",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f6/a3/34/f6a33418-a7d9-6ba7-e2a4-c6881b883ed6/9780593726266.d.jpg/100x151bb.png",
@@ -380,7 +372,7 @@
    "genre": "Fiction & Literature"
   },
   {
-   "rank": 24,
+   "rank": 23,
    "name": "Birth of the Witch",
    "artist": "Nora Roberts",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/2e/5b/e3/2e5be399-31bb-01b3-5855-9d274479a8eb/9781250431370.jpg/100x149bb.png",
@@ -388,12 +380,20 @@
    "genre": "Paranormal Romance"
   },
   {
-   "rank": 25,
-   "name": "Run, Rose, Run",
-   "artist": "James Patterson & Dolly Parton",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/40/2d/04/402d045f-92bb-ee48-f1c0-a8885fc46101/9780759554375.jpg/100x155bb.png",
-   "url": "https://books.apple.com/us/book/run-rose-run/id1575172319",
+   "rank": 24,
+   "name": "After Anna",
+   "artist": "Lisa Scottoline",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/41/e0/42/41e042f0-691e-ebf7-da75-f6110fb903e4/1063049041.jpg/100x163bb.png",
+   "url": "https://books.apple.com/us/book/after-anna/id6755739311",
    "genre": "Mysteries & Thrillers"
+  },
+  {
+   "rank": 25,
+   "name": "In the Shadow of Eight",
+   "artist": "Collin Gosselin",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/ea/39/f9/ea39f9c8-fb36-092e-3bf6-e8d843829ce8/9781538784747.jpg/100x151bb.png",
+   "url": "https://books.apple.com/us/book/in-the-shadow-of-eight/id6780362367",
+   "genre": "Biographies & Memoirs"
   }
  ]
 }

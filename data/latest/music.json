@@ -34,18 +34,18 @@
   },
   {
    "rank": 5,
-   "name": "Heavy Serenade",
-   "artist": "NMIXX",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d4/4b/ad/d44bad0b-9d7b-f68c-f6d7-3eca7036036d/8809928958262_Cover.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/heavy-serenade/1892154305?i=1892154309",
-   "genre": "韓國流行樂"
-  },
-  {
-   "rank": 6,
    "name": "BAD",
    "artist": "ATEEZ",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/15/5e/a0/155ea070-3f0d-84ae-7883-128ecd9ed5bf/196874257944.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/tw/album/bad/6770401924?i=6770401926",
+   "genre": "韓國流行樂"
+  },
+  {
+   "rank": 6,
+   "name": "Heavy Serenade",
+   "artist": "NMIXX",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d4/4b/ad/d44bad0b-9d7b-f68c-f6d7-3eca7036036d/8809928958262_Cover.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/heavy-serenade/1892154305?i=1892154309",
    "genre": "韓國流行樂"
   },
   {
@@ -58,10 +58,10 @@
   },
   {
    "rank": 8,
-   "name": "七里香",
+   "name": "晴天",
    "artist": "周杰倫",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/29/c1/2d/29c12de6-54b4-f549-9d9f-07d8a04221ea/JAY.jpg/100x111bb.jpg",
-   "url": "https://music.apple.com/tw/album/%E4%B8%83%E9%87%8C%E9%A6%99/536114662?i=536115195",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/45/8a/e4/458ae484-dc8b-5683-ce04-8d2948346462/JAY.jpg/100x109bb.jpg",
+   "url": "https://music.apple.com/tw/album/%E6%99%B4%E5%A4%A9/535824731?i=535824738",
    "genre": "華語流行樂"
   },
   {
@@ -74,27 +74,27 @@
   },
   {
    "rank": 10,
-   "name": "晴天",
+   "name": "七里香",
    "artist": "周杰倫",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/45/8a/e4/458ae484-dc8b-5683-ce04-8d2948346462/JAY.jpg/100x109bb.jpg",
-   "url": "https://music.apple.com/tw/album/%E6%99%B4%E5%A4%A9/535824731?i=535824738",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/29/c1/2d/29c12de6-54b4-f549-9d9f-07d8a04221ea/JAY.jpg/100x111bb.jpg",
+   "url": "https://music.apple.com/tw/album/%E4%B8%83%E9%87%8C%E9%A6%99/536114662?i=536115195",
    "genre": "華語流行樂"
   },
   {
    "rank": 11,
-   "name": "SWIM",
-   "artist": "防彈少年團",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/83/cb/bc/83cbbc49-cfad-aeaf-3292-0dd428290d81/198704942365_Cover.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/swim/1868862375?i=1868862384",
-   "genre": "流行樂"
-  },
-  {
-   "rank": 12,
    "name": "Good Goodbye",
    "artist": "HWASA",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7c/bd/f4/7cbdf4a9-50e6-ec52-7e54-644c80e6b86d/cover_KM0023526_1.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/tw/album/good-goodbye/1843518967?i=1843518968",
    "genre": "韓國流行樂"
+  },
+  {
+   "rank": 12,
+   "name": "SWIM",
+   "artist": "防彈少年團",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/83/cb/bc/83cbbc49-cfad-aeaf-3292-0dd428290d81/198704942365_Cover.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/swim/1868862375?i=1868862384",
+   "genre": "流行樂"
   },
   {
    "rank": 13,
@@ -122,18 +122,18 @@
   },
   {
    "rank": 16,
-   "name": "海嶼你",
-   "artist": "馬也_Crabbit & Cole先生",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/45/7d/82/457d82fa-8193-6c46-f01f-28d7adf4cd48/150006421.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/%E6%B5%B7%E5%B6%BC%E4%BD%A0/1692508526?i=1692508528",
-   "genre": "華語流行樂"
-  },
-  {
-   "rank": 17,
    "name": "我不難過",
    "artist": "孫燕姿",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/24/fc/1d/24fc1d3e-b37f-968f-3d21-880edc8f8d79/mzi.ybwydvjn.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/tw/album/%E6%88%91%E4%B8%8D%E9%9B%A3%E9%81%8E/255920420?i=255921025",
+   "genre": "華語流行樂"
+  },
+  {
+   "rank": 17,
+   "name": "海嶼你",
+   "artist": "馬也_Crabbit & Cole先生",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/45/7d/82/457d82fa-8193-6c46-f01f-28d7adf4cd48/150006421.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/%E6%B5%B7%E5%B6%BC%E4%BD%A0/1692508526?i=1692508528",
    "genre": "華語流行樂"
   },
   {
@@ -146,6 +146,14 @@
   },
   {
    "rank": 19,
+   "name": "給我一首歌的時間",
+   "artist": "周杰倫",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/1b/63/9e/1b639e5b-f8ca-a6e1-8612-6396bc9ff0eb/4711448407424.jpg/100x134bb.jpg",
+   "url": "https://music.apple.com/tw/album/%E7%B5%A6%E6%88%91%E4%B8%80%E9%A6%96%E6%AD%8C%E7%9A%84%E6%99%82%E9%96%93/1624000713?i=1624000715",
+   "genre": "華語流行樂"
+  },
+  {
+   "rank": 20,
    "name": "如果雨之後",
    "artist": "周興哲",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e9/7f/5c/e97f5cd3-b170-62d8-5695-57054dcafe54/886446853208.jpg/200x200bb.jpg",
@@ -153,19 +161,11 @@
    "genre": "華語流行樂"
   },
   {
-   "rank": 20,
+   "rank": 21,
    "name": "後來的我們",
    "artist": "A-Lin",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/98/fc/d8/98fcd835-5eca-d94b-1fad-af8c241bfbdc/3000.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/tw/album/%E5%BE%8C%E4%BE%86%E7%9A%84%E6%88%91%E5%80%91/6844465766?i=6844465767",
-   "genre": "華語流行樂"
-  },
-  {
-   "rank": 21,
-   "name": "給我一首歌的時間",
-   "artist": "周杰倫",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/1b/63/9e/1b639e5b-f8ca-a6e1-8612-6396bc9ff0eb/4711448407424.jpg/100x134bb.jpg",
-   "url": "https://music.apple.com/tw/album/%E7%B5%A6%E6%88%91%E4%B8%80%E9%A6%96%E6%AD%8C%E7%9A%84%E6%99%82%E9%96%93/1624000713?i=1624000715",
    "genre": "華語流行樂"
   },
   {
@@ -186,18 +186,18 @@
   },
   {
    "rank": 24,
-   "name": "燕子",
-   "artist": "徐佳瑩",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/51/38/e9/5138e99a-5a56-3c55-4304-29fde4a47dff/4711720353227.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/%E7%87%95%E5%AD%90/6835774178?i=6835774183",
-   "genre": "華語流行樂"
+   "name": "It's Me",
+   "artist": "ILLIT",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/db/56/04/db5604ab-c7f4-b982-8c76-98ee766ac294/823375069195_Cover.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/its-me/1887194024?i=1887194026",
+   "genre": "韓國流行樂"
   },
   {
    "rank": 25,
-   "name": "聲音的隱喻",
-   "artist": "徐佳瑩",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/51/38/e9/5138e99a-5a56-3c55-4304-29fde4a47dff/4711720353227.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/%E8%81%B2%E9%9F%B3%E7%9A%84%E9%9A%B1%E5%96%BB/6835774178?i=6835774365",
+   "name": "幸福在歌唱 (電影《陽光女子合唱團》幸福版主題曲)",
+   "artist": "A-Lin",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/71/8c/9b/718c9ba2-9e3f-267d-4f31-c779ca95f0ad/196873949567.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/%E5%B9%B8%E7%A6%8F%E5%9C%A8%E6%AD%8C%E5%94%B1-%E9%9B%BB%E5%BD%B1-%E9%99%BD%E5%85%89%E5%A5%B3%E5%AD%90%E5%90%88%E5%94%B1%E5%9C%98-%E5%B9%B8%E7%A6%8F%E7%89%88%E4%B8%BB%E9%A1%8C%E6%9B%B2/1861431707?i=1861431711",
    "genre": "華語流行樂"
   }
  ],
@@ -276,11 +276,11 @@
   },
   {
    "rank": 10,
-   "name": "Let It Snow! Let It Snow! Let It Snow!",
-   "artist": "Dean Martin",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/87/ee/3a/87ee3ae8-dc96-e287-6f1e-2332d4ae4c1d/13UAEIM07388.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/let-it-snow-let-it-snow-let-it-snow/1440830105?i=1440830243",
-   "genre": "Music"
+   "name": "Last Christmas (Single Version)",
+   "artist": "Wham!",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/last-christmas-single-version/202117886?i=202117984",
+   "genre": "Holiday"
   },
   {
    "rank": 11,
@@ -292,18 +292,18 @@
   },
   {
    "rank": 12,
-   "name": "Last Christmas (Single Version)",
-   "artist": "Wham!",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/last-christmas-single-version/202117886?i=202117984",
-   "genre": "Holiday"
-  },
-  {
-   "rank": 13,
    "name": "It's the Most Wonderful Time of the Year",
    "artist": "Andy Williams",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d9/84/16/d98416a4-d960-4602-8f2c-4f03165d434d/mzi.hohpjzfa.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/us/album/its-the-most-wonderful-time-of-the-year/171434474?i=171434594",
+   "genre": "Music"
+  },
+  {
+   "rank": 13,
+   "name": "Let It Snow! Let It Snow! Let It Snow!",
+   "artist": "Dean Martin",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/87/ee/3a/87ee3ae8-dc96-e287-6f1e-2332d4ae4c1d/13UAEIM07388.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/let-it-snow-let-it-snow-let-it-snow/1440830105?i=1440830243",
    "genre": "Music"
   },
   {
@@ -332,30 +332,6 @@
   },
   {
    "rank": 17,
-   "name": "Like It's Christmas",
-   "artist": "Jonas Brothers",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/27/9d/df/279ddfe1-74db-1929-b48e-8faade18e3a1/19UMGIM98457.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/like-its-christmas/1485796557?i=1485796558",
-   "genre": "Holiday"
-  },
-  {
-   "rank": 18,
-   "name": "It's Beginning To Look a Lot Like Christmas",
-   "artist": "Michael Bublé",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/37/2d/6e/372d6e16-7a32-91f0-1a03-0f2d9dbe389e/093624942788.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/its-beginning-to-look-a-lot-like-christmas/669854820?i=669854831",
-   "genre": "Holiday"
-  },
-  {
-   "rank": 19,
-   "name": "Party With The Boys",
-   "artist": "Don Toliver",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/party-with-the-boys/6842594048?i=6842594067",
-   "genre": "Hip-Hop/Rap"
-  },
-  {
-   "rank": 20,
    "name": "Janice STFU",
    "artist": "Drake",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/35/b9/06/35b90629-a873-14f8-4789-ffc324960038/26UMGIM63614.rgb.jpg/200x200bb.jpg",
@@ -363,28 +339,52 @@
    "genre": "Hip-Hop/Rap"
   },
   {
+   "rank": 18,
+   "name": "Freestyle",
+   "artist": "Lil Baby",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/93/e7/aa/93e7aa59-da8b-15bc-2992-5803f70fe8fa/17UM1IM55478.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/freestyle/1440928174?i=1440929293",
+   "genre": "Hip-Hop/Rap"
+  },
+  {
+   "rank": 19,
+   "name": "In A Minute",
+   "artist": "Lil Baby",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/9f/c0/99/9fc09958-180d-e66a-bbf7-9462289435f6/22UM1IM13098.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/in-a-minute/1648587138?i=1648587330",
+   "genre": "Hip-Hop/Rap"
+  },
+  {
+   "rank": 20,
+   "name": "Like It's Christmas",
+   "artist": "Jonas Brothers",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/27/9d/df/279ddfe1-74db-1929-b48e-8faade18e3a1/19UMGIM98457.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/like-its-christmas/1485796557?i=1485796558",
+   "genre": "Holiday"
+  },
+  {
    "rank": 21,
+   "name": "Party With The Boys",
+   "artist": "Don Toliver",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/party-with-the-boys/6842594048?i=6842594067",
+   "genre": "Hip-Hop/Rap"
+  },
+  {
+   "rank": 22,
+   "name": "It's Beginning To Look a Lot Like Christmas",
+   "artist": "Michael Bublé",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/37/2d/6e/372d6e16-7a32-91f0-1a03-0f2d9dbe389e/093624942788.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/its-beginning-to-look-a-lot-like-christmas/669854820?i=669854831",
+   "genre": "Holiday"
+  },
+  {
+   "rank": 23,
    "name": "DONCHELLA",
    "artist": "Don Toliver",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/us/album/donchella/6842594048?i=6842594063",
    "genre": "Hip-Hop/Rap"
-  },
-  {
-   "rank": 22,
-   "name": "Last Thing You Need",
-   "artist": "Morgan Wallen",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/last-thing-you-need/6812476961?i=6812477290",
-   "genre": "Country"
-  },
-  {
-   "rank": 23,
-   "name": "Mistletoe",
-   "artist": "Justin Bieber",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/71/b9/49/71b9493c-57d3-c2dc-0ef0-d38417d7e937/11UMGIM34123.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/mistletoe/1440640693?i=1440640717",
-   "genre": "Holiday"
   },
   {
    "rank": 24,
@@ -396,11 +396,11 @@
   },
   {
    "rank": 25,
-   "name": "Freestyle",
-   "artist": "Lil Baby",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/93/e7/aa/93e7aa59-da8b-15bc-2992-5803f70fe8fa/17UM1IM55478.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/freestyle/1440928174?i=1440929293",
-   "genre": "Hip-Hop/Rap"
+   "name": "Mistletoe",
+   "artist": "Justin Bieber",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/71/b9/49/71b9493c-57d3-c2dc-0ef0-d38417d7e937/11UMGIM34123.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/mistletoe/1440640693?i=1440640717",
+   "genre": "Holiday"
   }
  ]
 }

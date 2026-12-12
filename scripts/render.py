@@ -285,7 +285,7 @@ def page(ctx, path, title, body, desc="", side="", top=""):
 <main class="wrap">%(content)s</main>
 <footer><div class="wrap">
 <p><b>聯盟行銷揭露：</b>本站部分連結為聯盟行銷連結，您透過連結購買或申辦時，本站可能獲得佣金，不影響您的價格。</p>
-<p><b>投資免責聲明：</b>本站理財資訊由程式自公開資料彙整並由 AI 輔助撰寫，僅供參考與教育用途，不構成任何投資建議或要約；
+<p><b>投資免責聲明：</b>本站理財資訊由程式自公開資料彙整，僅供參考與教育用途，不構成任何投資建議或要約；
 投資有風險，請自行判斷並承擔損益。健康內容僅為一般衛教，不能取代專業醫療診斷。</p>
 <p>資料來源：臺灣證券交易所、Apple Marketing Tools RSS、<a href="https://zh.wikipedia.org/" target="_blank" rel="noopener">中文維基百科</a>（<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh_TW" target="_blank" rel="noopener">CC BY-SA 4.0</a>）、<a href="https://www.ey.gov.tw/" target="_blank" rel="noopener">行政院新聞</a>、<a href="https://plvr.land.moi.gov.tw/" target="_blank" rel="noopener">內政部實價登錄</a>、Netflix Top 10、YouTube、交通部觀光署（政府資料開放授權條款第 1 版）、<a href="https://www.exchangerate-api.com" target="_blank" rel="noopener">Rates By Exchange Rate API</a>。最後更新：%(now)s
 ｜© %(brand)s｜<a href="%(pre)sabout.html">關於與揭露</a>｜<a href="%(pre)sprivacy.html">隱私權政策</a>｜<a href="%(pre)srss.xml">RSS</a></p></div></footer>%(visits)s%(tl)s
@@ -1422,10 +1422,10 @@ def home_page(ctx, d, brief, posts):
 
 def about_page(ctx):
     body = """<h1>關於本站與揭露</h1><div class="card"><article>
-<p>%s 以程式自動彙整公開資料（臺灣證券交易所、Apple 排行榜、Netflix Top 10、匯率 API），並由 AI 協助撰寫摘要與專欄，每日自動更新。</p>
+<p>%s 以程式自動彙整公開資料（臺灣證券交易所、Apple 排行榜、Netflix Top 10、匯率 API），每日自動更新。</p>
 <h2>聯盟行銷揭露</h2><p>本站部分連結為聯盟行銷連結（標示「贊助推薦」或連往購物平台），若您透過連結消費，本站可能獲得佣金，您的購買價格不會因此提高。商品推薦依主題相關性自動配對。</p>
 <h2>投資免責</h2><p>本站所有理財內容為數據整理與教育資訊，非證券投資顧問業務，不提供個別有價證券之買賣建議。投資前請詳閱公開說明書並自行評估風險。</p>
-<h2>AI 內容說明</h2><p>專欄由 AI 輔助產生，可能有疏漏；若發現錯誤歡迎來信更正。另請參閱<a href="privacy.html">隱私權政策</a>。</p>
+<h2>內容說明</h2><p>資料由程式自公開資料彙整，僅供參考，可能有疏漏；若發現錯誤歡迎來信更正。另請參閱<a href="privacy.html">隱私權政策</a>。</p>
 <h2>著作權</h2><p>排行榜僅列標題並連結至原始平台，封面與縮圖由各平台提供，著作權屬原權利人所有。如認為本站內容侵害您的權利，請來信告知，我們會儘速處理。</p>%s</article></div>""" % (
         e(ctx.site["name"]), ('<h2>聯絡我們</h2><p><a href="mailto:%s">%s</a></p>' % (e(ctx.site["contact_email"]), e(ctx.site["contact_email"])))
         if ctx.site.get("contact_email") else "")

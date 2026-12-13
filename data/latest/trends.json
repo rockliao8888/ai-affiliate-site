@@ -1,168 +1,184 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "hot": [
   {
    "rank": 1,
-   "q": "2026年世界羽聯世界巡迴賽總決賽",
-   "views": 38945,
-   "desc": "羽毛球锦标赛",
-   "url": "https://zh.wikipedia.org/zh-tw/2026%E5%B9%B4%E4%B8%96%E7%95%8C%E7%BE%BD%E8%81%AF%E4%B8%96%E7%95%8C%E5%B7%A1%E8%BF%B4%E8%B3%BD%E7%B8%BD%E6%B1%BA%E8%B3%BD",
-   "rising": false
+   "q": "娜然",
+   "views": 33442,
+   "desc": "",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%A8%9C%E7%84%B6",
+   "rising": true
   },
   {
    "rank": 2,
    "q": "我們的藍調時光 (臺灣電視劇)",
-   "views": 26029,
+   "views": 27374,
    "desc": "",
    "url": "https://zh.wikipedia.org/zh-tw/%E6%88%91%E5%80%91%E7%9A%84%E8%97%8D%E8%AA%BF%E6%99%82%E5%85%89_%28%E8%87%BA%E7%81%A3%E9%9B%BB%E8%A6%96%E5%8A%87%29",
    "rising": false
   },
   {
    "rank": 3,
+   "q": "2026年世界羽聯世界巡迴賽總決賽",
+   "views": 19322,
+   "desc": "羽毛球锦标赛",
+   "url": "https://zh.wikipedia.org/zh-tw/2026%E5%B9%B4%E4%B8%96%E7%95%8C%E7%BE%BD%E8%81%AF%E4%B8%96%E7%95%8C%E5%B7%A1%E8%BF%B4%E8%B3%BD%E7%B8%BD%E6%B1%BA%E8%B3%BD",
+   "rising": false
+  },
+  {
+   "rank": 4,
+   "q": "夢響年代",
+   "views": 16263,
+   "desc": "2026年Netflix原創韓國劇集",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%A4%A2%E9%9F%BF%E5%B9%B4%E4%BB%A3",
+   "rising": false
+  },
+  {
+   "rank": 5,
+   "q": "霍啟山",
+   "views": 15749,
+   "desc": "",
+   "url": "https://zh.wikipedia.org/zh-tw/%E9%9C%8D%E5%95%9F%E5%B1%B1",
+   "rising": true
+  },
+  {
+   "rank": 6,
    "q": "梁傑財遇害案",
-   "views": 18027,
+   "views": 13037,
    "desc": "美國謀殺案",
    "url": "https://zh.wikipedia.org/zh-tw/%E6%A2%81%E5%82%91%E8%B2%A1%E9%81%87%E5%AE%B3%E6%A1%88",
    "rising": false
   },
   {
-   "rank": 4,
-   "q": "臺南縣",
-   "views": 12384,
-   "desc": "台湾历史行政区",
-   "url": "https://zh.wikipedia.org/zh-tw/%E8%87%BA%E5%8D%97%E7%B8%A3",
-   "rising": true
-  },
-  {
-   "rank": 5,
+   "rank": 7,
    "q": "我們的藍調時光",
-   "views": 11989,
+   "views": 12084,
    "desc": "2022年韓國電視連續劇",
    "url": "https://zh.wikipedia.org/zh-tw/%E6%88%91%E5%80%91%E7%9A%84%E8%97%8D%E8%AA%BF%E6%99%82%E5%85%89",
    "rising": false
   },
   {
-   "rank": 6,
-   "q": "玫瑰戰爭 (無綫電視劇)",
-   "views": 9737,
-   "desc": "2026年香港電視劇集",
-   "url": "https://zh.wikipedia.org/zh-tw/%E7%8E%AB%E7%91%B0%E6%88%B0%E7%88%AD_%28%E7%84%A1%E7%B6%AB%E9%9B%BB%E8%A6%96%E5%8A%87%29",
-   "rising": false
-  },
-  {
-   "rank": 7,
+   "rank": 8,
    "q": "2026年WTT总决赛",
-   "views": 9546,
+   "views": 11570,
    "desc": "",
    "url": "https://zh.wikipedia.org/zh-tw/2026%E5%B9%B4WTT%E6%80%BB%E5%86%B3%E8%B5%9B",
    "rising": false
   },
   {
-   "rank": 8,
-   "q": "Punch (猴子)",
-   "views": 9251,
+   "rank": 9,
+   "q": "西游记之孙悟空三打白骨精",
+   "views": 9275,
    "desc": "",
-   "url": "https://zh.wikipedia.org/zh-tw/Punch_%28%E7%8C%B4%E5%AD%90%29",
+   "url": "https://zh.wikipedia.org/zh-tw/%E8%A5%BF%E6%B8%B8%E8%AE%B0%E4%B9%8B%E5%AD%99%E6%82%9F%E7%A9%BA%E4%B8%89%E6%89%93%E7%99%BD%E9%AA%A8%E7%B2%BE",
    "rising": true
   },
   {
-   "rank": 9,
+   "rank": 10,
    "q": "百日謊言",
-   "views": 8167,
+   "views": 9106,
    "desc": "2026年南韓電視劇",
    "url": "https://zh.wikipedia.org/zh-tw/%E7%99%BE%E6%97%A5%E8%AC%8A%E8%A8%80",
    "rising": false
   },
   {
-   "rank": 10,
-   "q": "兰香如故",
-   "views": 7894,
-   "desc": "2026年中国戏剧",
-   "url": "https://zh.wikipedia.org/zh-tw/%E5%85%B0%E9%A6%99%E5%A6%82%E6%95%85",
+   "rank": 11,
+   "q": "Punch (猴子)",
+   "views": 8363,
+   "desc": "",
+   "url": "https://zh.wikipedia.org/zh-tw/Punch_%28%E7%8C%B4%E5%AD%90%29",
    "rising": false
   },
   {
-   "rank": 11,
-   "q": "吳克群",
-   "views": 7693,
-   "desc": "台湾歌手",
-   "url": "https://zh.wikipedia.org/zh-tw/%E5%90%B3%E5%85%8B%E7%BE%A4",
-   "rising": true
-  },
-  {
    "rank": 12,
-   "q": "夢響年代",
-   "views": 7490,
-   "desc": "2026年Netflix原創韓國劇集",
-   "url": "https://zh.wikipedia.org/zh-tw/%E5%A4%A2%E9%9F%BF%E5%B9%B4%E4%BB%A3",
+   "q": "朱玲玲",
+   "views": 7943,
+   "desc": "香港女演員、模特兒；1977年度香港小姐競選冠軍",
+   "url": "https://zh.wikipedia.org/zh-tw/%E6%9C%B1%E7%8E%B2%E7%8E%B2",
    "rising": true
   },
   {
    "rank": 13,
-   "q": "2026年遊戲大獎",
-   "views": 6808,
-   "desc": "",
-   "url": "https://zh.wikipedia.org/zh-tw/2026%E5%B9%B4%E9%81%8A%E6%88%B2%E5%A4%A7%E7%8D%8E",
-   "rising": true
-  },
-  {
-   "rank": 14,
-   "q": "普莉希拉·陳",
-   "views": 6496,
-   "desc": "美国儿科医生和慈善家",
-   "url": "https://zh.wikipedia.org/zh-tw/%E6%99%AE%E8%8E%89%E5%B8%8C%E6%8B%89%C2%B7%E9%99%B3",
-   "rising": true
-  },
-  {
-   "rank": 15,
-   "q": "六四事件",
-   "views": 6486,
-   "desc": "1989年4月开始的中华人民共和国抗议示威活动，当年6月4日始遭到中国人民解放军武力镇压",
-   "url": "https://zh.wikipedia.org/zh-tw/%E5%85%AD%E5%9B%9B%E4%BA%8B%E4%BB%B6",
+   "q": "張嘉郡",
+   "views": 7829,
+   "desc": "台湾政治人物",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%BC%B5%E5%98%89%E9%83%A1",
    "rising": false
   },
   {
-   "rank": 16,
+   "rank": 14,
+   "q": "空枪",
+   "views": 7266,
+   "desc": "",
+   "url": "https://zh.wikipedia.org/zh-tw/%E7%A9%BA%E6%9E%AA",
+   "rising": false
+  },
+  {
+   "rank": 15,
    "q": "习近平",
-   "views": 6480,
+   "views": 6831,
    "desc": "中国共产党中央委员会总书记（2012年至今）",
    "url": "https://zh.wikipedia.org/zh-tw/%E4%B9%A0%E8%BF%91%E5%B9%B3",
    "rising": false
   },
   {
+   "rank": 16,
+   "q": "兰香如故",
+   "views": 6801,
+   "desc": "2026年中国戏剧",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%85%B0%E9%A6%99%E5%A6%82%E6%95%85",
+   "rising": false
+  },
+  {
    "rank": 17,
-   "q": "王義川",
-   "views": 6225,
-   "desc": "台湾政治人物",
-   "url": "https://zh.wikipedia.org/zh-tw/%E7%8E%8B%E7%BE%A9%E5%B7%9D",
+   "q": "霍震霆",
+   "views": 6769,
+   "desc": "香港商人，霍英东长子",
+   "url": "https://zh.wikipedia.org/zh-tw/%E9%9C%8D%E9%9C%87%E9%9C%86",
    "rising": true
   },
   {
    "rank": 18,
-   "q": "酒鬼女神的酒詭",
-   "views": 5526,
-   "desc": "",
-   "url": "https://zh.wikipedia.org/zh-tw/%E9%85%92%E9%AC%BC%E5%A5%B3%E7%A5%9E%E7%9A%84%E9%85%92%E8%A9%AD",
+   "q": "六四事件",
+   "views": 6649,
+   "desc": "1989年4月开始的中华人民共和国抗议示威活动，当年6月4日始遭到中国人民解放军武力镇压",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%85%AD%E5%9B%9B%E4%BA%8B%E4%BB%B6",
    "rising": false
   },
   {
    "rank": 19,
-   "q": "加迪·艾森科特",
-   "views": 5356,
-   "desc": "以色列軍官",
-   "url": "https://zh.wikipedia.org/zh-tw/%E5%8A%A0%E8%BF%AA%C2%B7%E8%89%BE%E6%A3%AE%E7%A7%91%E7%89%B9",
+   "q": "劉建國 (台灣政治人物)",
+   "views": 6271,
+   "desc": "台湾政治人物",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%8A%89%E5%BB%BA%E5%9C%8B_%28%E5%8F%B0%E7%81%A3%E6%94%BF%E6%B2%BB%E4%BA%BA%E7%89%A9%29",
    "rising": true
   },
   {
    "rank": 20,
-   "q": "本雅明·内塔尼亚胡",
-   "views": 5169,
-   "desc": "以色列总理（1996—1999；2009—2021；2022年至今）",
-   "url": "https://zh.wikipedia.org/zh-tw/%E6%9C%AC%E9%9B%85%E6%98%8E%C2%B7%E5%86%85%E5%A1%94%E5%B0%BC%E4%BA%9A%E8%83%A1",
+   "q": "霍啟剛",
+   "views": 5654,
+   "desc": "香港商人",
+   "url": "https://zh.wikipedia.org/zh-tw/%E9%9C%8D%E5%95%9F%E5%89%9B",
    "rising": true
   }
  ],
  "faq": [
+  {
+   "q": "《崩壞：星穹鐵道》哪個世界的設計受美國爵士時代的啟發，並在初期被星際和平公司用作流放地？",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%8C%B9%E8%AB%BE%E5%BA%B7%E5%B0%BC"
+  },
+  {
+   "q": "哪個青少年群體因家庭問題、校園霸凌或對現實生活感到迷惘而離家出走，並聚集在東京都新宿區歌舞伎町周邊，其處境及犯罪受害問題近年來備受日本社會關注？",
+   "url": "https://zh.wikipedia.org/zh-tw/%E6%9D%B1%E6%A9%AB%E5%B0%8F%E5%AD%A9"
+  },
+  {
+   "q": "哪一座位於臺灣新竹縣湖口鄉波羅村的窯，為以登窯為基礎作八卦窯的改造，長年軍事管制，今列新竹縣歷史建築？",
+   "url": "https://zh.wikipedia.org/zh-tw/%E6%B9%96%E5%8F%A3%E6%B3%A2%E7%BE%85%E6%B1%B6%E9%8D%BE%E5%AE%B6%E5%9C%93%E7%92%B0%E7%AA%AF"
+  },
+  {
+   "q": "哪座改造後用以生產黑瓦的包子窯在鶯歌陶瓷博物館園區重建後，因未以原貌復舊，被評論是「讓人誤認是廁所」？",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%8D%94%E8%88%88%E5%8C%85%E5%AD%90%E7%AA%AF"
+  },
   {
    "q": "新疆新和縣哪一處古城址的名字有「九城之首」的解釋？",
    "url": "https://zh.wikipedia.org/zh-tw/%E9%80%9A%E5%8F%A4%E6%96%AF%E5%B7%B4%E8%A5%BF%E5%9F%8E%E5%9D%80"
@@ -266,191 +282,175 @@
   {
    "q": "哪種鳥類因叫聲像金屬敲擊，在開曼群島被稱為「Ching-ching」？",
    "url": "https://zh.wikipedia.org/zh-tw/%E9%BB%91%E6%8B%9F%E5%85%AB%E5%93%A5"
-  },
-  {
-   "q": "哪一位美國記者於2012年8月在敘利亞採訪時遭到綁架，若其仍在世，將成為美國歷史上遭拘留時間最長的記者？",
-   "url": "https://zh.wikipedia.org/zh-tw/%E5%A5%A7%E6%96%AF%E6%B1%80%C2%B7%E6%B3%B0%E6%96%AF"
-  },
-  {
-   "q": "哪一座博物館為國家二級博物館，可以看到新疆發現最大的陶缸，也能了解到阿克蘇地區的歷史文化？",
-   "url": "https://zh.wikipedia.org/zh-tw/%E9%98%BF%E5%85%8B%E8%8B%8F%E5%8D%9A%E7%89%A9%E9%A6%86"
-  },
-  {
-   "q": "2010年代以來東亞獨立音樂場景中開始活躍的哪種音樂風格，與關係密切的瞪鞋、迷幻搖滾在中國大陸合稱為「噪盯迷」？",
-   "url": "https://zh.wikipedia.org/zh-tw/%E5%99%AA%E9%9F%B3%E6%B5%81%E8%A1%8C"
-  },
-  {
-   "q": "哪座在臺灣彰化縣埔心鄉的三合院是一位黃姓武舉人的故居？",
-   "url": "https://zh.wikipedia.org/zh-tw/%E9%BB%83%E8%80%80%E5%8D%97%E6%95%85%E5%B1%85"
   }
  ],
  "onthisday": [
   {
-   "year": 1979,
-   "text": "韩国陆军少将全斗焕发动军事政变，逮捕与其不和的陆军参谋总长郑昇和，实质掌握韩国军政权力。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E5%B0%91%E5%B0%86"
+   "year": 2003,
+   "text": "美军寻获前伊拉克总统萨达姆·侯赛因在提克里特的藏身处，并发起行动将其俘虏。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E8%90%A8%E8%BE%BE%E5%A7%86%C2%B7%E4%BE%AF%E8%B5%9B%E5%9B%A0"
   },
   {
-   "year": 1942,
-   "text": "纳粹德国军队发起冬季风暴作战，尝试救出在斯大林格勒战役中遭包围的轴心国军队。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E6%96%AF%E5%A4%A7%E6%9E%97%E6%A0%BC%E5%8B%92%E6%88%98%E5%BD%B9"
+   "year": 1939,
+   "text": "纳粹德国海军施佩伯爵将军号装甲舰与英国皇家海军于拉普拉塔河河口爆发激烈海战，该舰退回蒙得维的亚港补给后自行凿沉。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E6%96%BD%E4%BD%A9%E4%BC%AF%E7%88%B5%E5%B0%86%E5%86%9B%E5%8F%B7%E8%A3%85%E7%94%B2%E8%88%B0"
   },
   {
-   "year": 1936,
-   "text": "国民革命军将领张学良（图）、杨虎城于西安挟持国民政府军事委员会委员长蒋中正，要求其停止内战，立即抗日。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E5%BC%A0%E5%AD%A6%E8%89%AF"
+   "year": 1937,
+   "text": "日本军队成功攻占中华民国首都南京市，并在未来数星期内展开各式反人类战争罪行（图）。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E4%B8%AD%E6%94%AF%E9%82%A3%E6%96%B9%E9%9D%A2%E8%BB%8D"
   },
   {
-   "year": 1915,
-   "text": "中华民国大总统袁世凯宣布更改国号而将隔年订为洪宪元年，准备就任中华帝国皇帝。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E8%A2%81%E4%B8%96%E5%87%AF"
+   "year": 1862,
+   "text": "美国联邦军波托马克军团在弗雷德里克斯堡战役中遭遇联盟军北弗吉尼亚军团强烈反击。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E8%81%94%E9%82%A6%E5%86%9B"
   },
   {
-   "year": 1897,
-   "text": "巴西第一个经规划建设的城市贝洛奥里藏特落成，取代欧鲁普雷图成为米纳斯吉拉斯州首府。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E8%B4%9D%E6%B4%9B%E5%A5%A5%E9%87%8C%E8%97%8F%E7%89%B9"
+   "year": 1577,
+   "text": "弗朗西斯·德雷克从英国普利茅斯启航，开始环球航行。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E6%99%AE%E5%88%A9%E8%8C%85%E6%96%AF"
   }
  ],
  "hot_world": [
   {
    "rank": 1,
-   "q": "The Game Awards 2026",
-   "views": 403393,
-   "desc": "Video game awards show",
-   "url": "https://en.wikipedia.org/wiki/The_Game_Awards_2026"
-  },
-  {
-   "rank": 2,
-   "q": "Don McLean",
-   "views": 393476,
-   "desc": "American musician (1945–2026)",
-   "url": "https://en.wikipedia.org/wiki/Don_McLean"
-  },
-  {
-   "rank": 3,
-   "q": "Gadi Eisenkot",
-   "views": 371420,
-   "desc": "Prime Minister of Israel since 2026",
-   "url": "https://en.wikipedia.org/wiki/Gadi_Eisenkot"
-  },
-  {
-   "rank": 4,
-   "q": "Killing of JonBenét Ramsey",
-   "views": 226294,
-   "desc": "1996 unsolved murder in Boulder, Colorado, US",
-   "url": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey"
-  },
-  {
-   "rank": 5,
-   "q": "Benjamin Netanyahu",
-   "views": 206154,
-   "desc": "Prime Minister of Israel (1996–1999; 2009–2021; 2022–2026)",
-   "url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu"
-  },
-  {
-   "rank": 6,
-   "q": "Punch the Monkey",
-   "views": 164041,
-   "desc": "Japanese macaque (2025–2026)",
-   "url": "https://en.wikipedia.org/wiki/Punch_the_Monkey"
-  },
-  {
-   "rank": 7,
-   "q": "Eamonn Holmes",
-   "views": 160008,
-   "desc": "Northern Irish television presenter (1959–2026)",
-   "url": "https://en.wikipedia.org/wiki/Eamonn_Holmes"
-  },
-  {
-   "rank": 8,
-   "q": "Manni L. Perez",
-   "views": 155217,
-   "desc": "American actress (born 1992)",
-   "url": "https://en.wikipedia.org/wiki/Manni_L._Perez"
-  },
-  {
-   "rank": 9,
-   "q": "Deaths in 2026",
-   "views": 149513,
-   "desc": "",
-   "url": "https://en.wikipedia.org/wiki/Deaths_in_2026"
-  },
-  {
-   "rank": 10,
-   "q": "Jake Dickert",
-   "views": 129110,
-   "desc": "American football player and coach (born 1983)",
-   "url": "https://en.wikipedia.org/wiki/Jake_Dickert"
-  },
-  {
-   "rank": 11,
-   "q": "Killing of Jacky Jie Cai Liang",
-   "views": 125990,
-   "desc": "2026 killing in Brooklyn, New York",
-   "url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
-  },
-  {
-   "rank": 12,
-   "q": "Avengers: Doomsday",
-   "views": 116995,
-   "desc": "Upcoming Marvel Studios film",
-   "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday"
-  },
-  {
-   "rank": 13,
-   "q": "Tyson Fury",
-   "views": 113078,
-   "desc": "British boxer (born 1988)",
-   "url": "https://en.wikipedia.org/wiki/Tyson_Fury"
-  },
-  {
-   "rank": 14,
    "q": "Anthony Joshua",
-   "views": 109759,
+   "views": 440358,
    "desc": "British boxer (born 1989)",
    "url": "https://en.wikipedia.org/wiki/Anthony_Joshua"
   },
   {
-   "rank": 15,
+   "rank": 2,
+   "q": "Tyson Fury",
+   "views": 384550,
+   "desc": "British boxer (born 1988)",
+   "url": "https://en.wikipedia.org/wiki/Tyson_Fury"
+  },
+  {
+   "rank": 3,
+   "q": "Killing of JonBenét Ramsey",
+   "views": 262032,
+   "desc": "1996 unsolved murder in Boulder, Colorado, US",
+   "url": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey"
+  },
+  {
+   "rank": 4,
+   "q": "Martin Bakole",
+   "views": 231750,
+   "desc": "Congolese boxer (born 1993)",
+   "url": "https://en.wikipedia.org/wiki/Martin_Bakole"
+  },
+  {
+   "rank": 5,
+   "q": "Deontay Wilder",
+   "views": 215453,
+   "desc": "American boxer (born 1985)",
+   "url": "https://en.wikipedia.org/wiki/Deontay_Wilder"
+  },
+  {
+   "rank": 6,
+   "q": "Wrestlepalooza (2026)",
+   "views": 206907,
+   "desc": "WWE professional wrestling event",
+   "url": "https://en.wikipedia.org/wiki/Wrestlepalooza_%282026%29"
+  },
+  {
+   "rank": 7,
+   "q": "Oleksandr Usyk",
+   "views": 171394,
+   "desc": "Ukrainian boxer (born 1987)",
+   "url": "https://en.wikipedia.org/wiki/Oleksandr_Usyk"
+  },
+  {
+   "rank": 8,
+   "q": "Deaths in 2026",
+   "views": 132011,
+   "desc": "",
+   "url": "https://en.wikipedia.org/wiki/Deaths_in_2026"
+  },
+  {
+   "rank": 9,
+   "q": "Killing of Jacky Jie Cai Liang",
+   "views": 120297,
+   "desc": "2026 killing in Brooklyn, New York",
+   "url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
+  },
+  {
+   "rank": 10,
+   "q": "Avengers: Doomsday",
+   "views": 115046,
+   "desc": "Upcoming Marvel Studios film",
+   "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday"
+  },
+  {
+   "rank": 11,
+   "q": "Gadi Eisenkot",
+   "views": 113072,
+   "desc": "Prime Minister of Israel since 2026",
+   "url": "https://en.wikipedia.org/wiki/Gadi_Eisenkot"
+  },
+  {
+   "rank": 12,
+   "q": "Ansel Adams",
+   "views": 110812,
+   "desc": "American photographer and environmentalist (1902–1984)",
+   "url": "https://en.wikipedia.org/wiki/Ansel_Adams"
+  },
+  {
+   "rank": 13,
+   "q": "Don McLean",
+   "views": 101258,
+   "desc": "American musician (1945–2026)",
+   "url": "https://en.wikipedia.org/wiki/Don_McLean"
+  },
+  {
+   "rank": 14,
    "q": "Ramayana (2026 film)",
-   "views": 108871,
+   "views": 97483,
    "desc": "Indian film by Nitesh Tiwari",
    "url": "https://en.wikipedia.org/wiki/Ramayana_%282026_film%29"
   },
   {
+   "rank": 15,
+   "q": "Eetha",
+   "views": 87381,
+   "desc": "2026 Indian film by Laxman Utekar",
+   "url": "https://en.wikipedia.org/wiki/Eetha"
+  },
+  {
    "rank": 16,
-   "q": "Grand Theft Auto VI",
-   "views": 107073,
-   "desc": "2026 video game",
-   "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI"
+   "q": "Patsy Ramsey",
+   "views": 86513,
+   "desc": "American beauty pageant winner (1956–2006)",
+   "url": "https://en.wikipedia.org/wiki/Patsy_Ramsey"
   },
   {
    "rank": 17,
-   "q": "The Game Awards",
-   "views": 89739,
-   "desc": "Annual video game awards ceremony",
-   "url": "https://en.wikipedia.org/wiki/The_Game_Awards"
+   "q": "John Nellis",
+   "views": 85612,
+   "desc": "Northern Irish social media personality (born 1993)",
+   "url": "https://en.wikipedia.org/wiki/John_Nellis"
   },
   {
    "rank": 18,
-   "q": "Jeff Bezos",
-   "views": 84113,
-   "desc": "American businessman (born 1964)",
-   "url": "https://en.wikipedia.org/wiki/Jeff_Bezos"
+   "q": "John Bennett Ramsey",
+   "views": 81746,
+   "desc": "American businessman and father of JonBenèt Ramsey (born 1943)",
+   "url": "https://en.wikipedia.org/wiki/John_Bennett_Ramsey"
   },
   {
    "rank": 19,
-   "q": "Kelsey Grammer",
-   "views": 83558,
-   "desc": "American actor (born 1955)",
-   "url": "https://en.wikipedia.org/wiki/Kelsey_Grammer"
+   "q": "2026 Milwaukee Islamic Dawa Center shooting",
+   "views": 79982,
+   "desc": "Shooting at a mosque in Wisconsin, US",
+   "url": "https://en.wikipedia.org/wiki/2026_Milwaukee_Islamic_Dawa_Center_shooting"
   },
   {
    "rank": 20,
-   "q": "Dylan Rourke",
-   "views": 80749,
-   "desc": "American actor",
-   "url": "https://en.wikipedia.org/wiki/Dylan_Rourke"
+   "q": "Daniel Dubois",
+   "views": 75893,
+   "desc": "British boxer (born 1997)",
+   "url": "https://en.wikipedia.org/wiki/Daniel_Dubois"
   }
  ]
 }

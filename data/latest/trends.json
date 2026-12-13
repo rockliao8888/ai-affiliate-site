@@ -21,7 +21,7 @@
    "rank": 3,
    "q": "2026年世界羽聯世界巡迴賽總決賽",
    "views": 19322,
-   "desc": "羽毛球锦标赛",
+   "desc": "羽毛球賽事",
    "url": "https://zh.wikipedia.org/zh-tw/2026%E5%B9%B4%E4%B8%96%E7%95%8C%E7%BE%BD%E8%81%AF%E4%B8%96%E7%95%8C%E5%B7%A1%E8%BF%B4%E8%B3%BD%E7%B8%BD%E6%B1%BA%E8%B3%BD",
    "rising": false
   },
@@ -29,7 +29,7 @@
    "rank": 4,
    "q": "夢響年代",
    "views": 16263,
-   "desc": "2026年Netflix原創韓國劇集",
+   "desc": "2026年Netflix原創南韓劇集",
    "url": "https://zh.wikipedia.org/zh-tw/%E5%A4%A2%E9%9F%BF%E5%B9%B4%E4%BB%A3",
    "rising": false
   },
@@ -45,7 +45,7 @@
    "rank": 6,
    "q": "梁傑財遇害案",
    "views": 13037,
-   "desc": "美國謀殺案",
+   "desc": "2026年11月25日在美国纽约布鲁克林发生的命案",
    "url": "https://zh.wikipedia.org/zh-tw/%E6%A2%81%E5%82%91%E8%B2%A1%E9%81%87%E5%AE%B3%E6%A1%88",
    "rising": false
   },
@@ -53,7 +53,7 @@
    "rank": 7,
    "q": "我們的藍調時光",
    "views": 12084,
-   "desc": "2022年韓國電視連續劇",
+   "desc": "2022年南韓電視連續劇",
    "url": "https://zh.wikipedia.org/zh-tw/%E6%88%91%E5%80%91%E7%9A%84%E8%97%8D%E8%AA%BF%E6%99%82%E5%85%89",
    "rising": false
   },
@@ -117,7 +117,7 @@
    "rank": 15,
    "q": "习近平",
    "views": 6831,
-   "desc": "中国共产党中央委员会总书记（2012年至今）",
+   "desc": "中國共產黨中央委員會總書記（2012年至今）",
    "url": "https://zh.wikipedia.org/zh-tw/%E4%B9%A0%E8%BF%91%E5%B9%B3",
    "rising": false
   },
@@ -125,7 +125,7 @@
    "rank": 16,
    "q": "兰香如故",
    "views": 6801,
-   "desc": "2026年中国戏剧",
+   "desc": "2026年中國戲劇",
    "url": "https://zh.wikipedia.org/zh-tw/%E5%85%B0%E9%A6%99%E5%A6%82%E6%95%85",
    "rising": false
   },
@@ -141,7 +141,7 @@
    "rank": 18,
    "q": "六四事件",
    "views": 6649,
-   "desc": "1989年4月开始的中华人民共和国抗议示威活动，当年6月4日始遭到中国人民解放军武力镇压",
+   "desc": "1989年4月開始的中華人民共和國抗議示威活動，當年6月4日始遭到中國人民解放軍武力鎮壓",
    "url": "https://zh.wikipedia.org/zh-tw/%E5%85%AD%E5%9B%9B%E4%BA%8B%E4%BB%B6",
    "rising": false
   },
@@ -149,7 +149,7 @@
    "rank": 19,
    "q": "劉建國 (台灣政治人物)",
    "views": 6271,
-   "desc": "台湾政治人物",
+   "desc": "臺灣政治人物",
    "url": "https://zh.wikipedia.org/zh-tw/%E5%8A%89%E5%BB%BA%E5%9C%8B_%28%E5%8F%B0%E7%81%A3%E6%94%BF%E6%B2%BB%E4%BA%BA%E7%89%A9%29",
    "rising": true
   },
@@ -163,6 +163,10 @@
   }
  ],
  "faq": [
+  {
+   "q": "哪位中國企業家和軟體工程師以月之暗面開發者關係負責人的身份，身著DeepSeek擬人形象「鯨魚娘」的女僕裝出席杭州雲橋大會，引發關注？",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%B0%8F%E5%B2%9B%E7%BE%8E%E5%A5%88%E5%AD%90"
+  },
   {
    "q": "《崩壞：星穹鐵道》哪個世界的設計受美國爵士時代的啟發，並在初期被星際和平公司用作流放地？",
    "url": "https://zh.wikipedia.org/zh-tw/%E5%8C%B9%E8%AB%BE%E5%BA%B7%E5%B0%BC"
@@ -278,37 +282,33 @@
   {
    "q": "天津法租界工部局的哪位偵探長辭職後創辦了《新天津報》？",
    "url": "https://zh.wikipedia.org/zh-tw/%E5%88%98%E9%AB%AF%E5%85%AC"
-  },
-  {
-   "q": "哪種鳥類因叫聲像金屬敲擊，在開曼群島被稱為「Ching-ching」？",
-   "url": "https://zh.wikipedia.org/zh-tw/%E9%BB%91%E6%8B%9F%E5%85%AB%E5%93%A5"
   }
  ],
  "onthisday": [
   {
    "year": 2003,
-   "text": "美军寻获前伊拉克总统萨达姆·侯赛因在提克里特的藏身处，并发起行动将其俘虏。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E8%90%A8%E8%BE%BE%E5%A7%86%C2%B7%E4%BE%AF%E8%B5%9B%E5%9B%A0"
+   "text": "美軍尋獲前伊拉克總統薩達姆·海珊在提克里特的藏身處，並發起行動將其俘虜。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E6%8F%90%E5%85%8B%E9%87%8C%E7%89%B9"
   },
   {
    "year": 1939,
-   "text": "纳粹德国海军施佩伯爵将军号装甲舰与英国皇家海军于拉普拉塔河河口爆发激烈海战，该舰退回蒙得维的亚港补给后自行凿沉。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E6%96%BD%E4%BD%A9%E4%BC%AF%E7%88%B5%E5%B0%86%E5%86%9B%E5%8F%B7%E8%A3%85%E7%94%B2%E8%88%B0"
+   "text": "納粹德國海軍施佩伯爵將軍號裝甲艦與英國皇家海軍於拉布拉他河河口爆發激烈海戰，該艦退回蒙特維多港補給後自行鑿沉。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E7%B4%8D%E7%B2%B9%E5%BE%B7%E5%9C%8B%E6%B5%B7%E8%BB%8D"
   },
   {
    "year": 1937,
-   "text": "日本军队成功攻占中华民国首都南京市，并在未来数星期内展开各式反人类战争罪行（图）。",
+   "text": "日本軍隊成功攻佔中華民國首都南京市，並在未來數星期內展開各式反人類戰爭罪行。",
    "url": "https://zh.wikipedia.org/zh-tw/%E4%B8%AD%E6%94%AF%E9%82%A3%E6%96%B9%E9%9D%A2%E8%BB%8D"
   },
   {
    "year": 1862,
-   "text": "美国联邦军波托马克军团在弗雷德里克斯堡战役中遭遇联盟军北弗吉尼亚军团强烈反击。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E8%81%94%E9%82%A6%E5%86%9B"
+   "text": "美國聯邦軍波多馬克軍團在弗雷德里克斯堡戰役中遭遇邦聯軍北維吉尼亞軍團強烈反擊。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%8C%97%E7%B6%AD%E5%90%89%E5%B0%BC%E4%BA%9E%E8%BB%8D%E5%9C%98"
   },
   {
    "year": 1577,
-   "text": "弗朗西斯·德雷克从英国普利茅斯启航，开始环球航行。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E6%99%AE%E5%88%A9%E8%8C%85%E6%96%AF"
+   "text": "法蘭西斯·德瑞克從英國普利茅斯啟航，開始環球航行。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E6%B3%95%E8%98%AD%E8%A5%BF%E6%96%AF%C2%B7%E5%BE%B7%E7%91%9E%E5%85%8B"
   }
  ],
  "hot_world": [

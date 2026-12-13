@@ -68,6 +68,7 @@ class Ctx(object):
         self.anime = []
         self.health_links = []
         self.quotes = {}
+        self.guides = {}
         self.visits = None
         self.aff = site.get("affiliate", {})
 
@@ -245,7 +246,20 @@ else if(/(^|\\.)(youtube\\.com|youtu\\.be)$/.test(host))gtag("event","video_clic
 else if(a.closest(".car")&&host===location.hostname)gtag("event","ranking_click",{list:(a.pathname.split("/").pop()||"")+(a.hash||""),area:z})},true)</script>"""
 
 
+def guide_html(g):
+    """頁面底部「站長說明」：本站原創的資料來源、使用方式與常見問題。"""
+    secs = "".join("<h3>%s</h3><p>%s</p>" % (e(h), e(t)) for h, t in g.get("sections", []))
+    faq = "".join("<details><summary>%s</summary><p>%s</p></details>" % (e(q), e(a)) for q, a in g.get("faq", []))
+    return ('<section class="card guide" id="guide"><h2>📘 %s</h2>%s%s</section>'
+            '<style>.guide h3{font-size:16px;margin:14px 0 4px}.guide p{line-height:1.8;margin:0 0 6px}'
+            '.guide details{border-top:1px dashed var(--line);padding:6px 0}.guide summary{cursor:pointer;font-weight:600}</style>'
+            % (e(g.get("title", "站長說明")), secs, ('<h3>常見問題</h3>' + faq) if faq else ""))
+
+
 def page(ctx, path, title, body, desc="", side="", top=""):
+    g = (getattr(ctx, "guides", None) or {}).get(path)
+    if g:
+        body = body + guide_html(g)
     depth = path.count("/")
     pre = "../" * depth
     site = ctx.site

@@ -66,14 +66,6 @@
   },
   {
    "rank": 9,
-   "name": "Hi-Life VIP",
-   "artist": "Hi-Life",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/53/56/b7/5356b759-b059-4f00-a482-9d0628cf221d/AppIcon_Formal-0-0-1x_U007emarketing-0-7-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/hi-life-vip/id1194351058",
-   "genre": ""
-  },
-  {
-   "rank": 10,
    "name": "Google Gemini",
    "artist": "Google",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/89/75/58/8975586a-b562-d4bd-f875-1f5da6b7f6cb/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/200x200bb.png",
@@ -81,15 +73,15 @@
    "genre": ""
   },
   {
-   "rank": 11,
-   "name": "TonePod: 修圖調色配方",
-   "artist": "Vidtory Labs",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ac/f1/db/acf1dbe9-0db4-07f9-af1c-6a96bf6cb576/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/tonepod-%E4%BF%AE%E5%9C%96%E8%AA%BF%E8%89%B2%E9%85%8D%E6%96%B9/id6836652832",
-   "genre": "照片和影片"
+   "rank": 10,
+   "name": "Hi-Life VIP",
+   "artist": "Hi-Life",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/53/56/b7/5356b759-b059-4f00-a482-9d0628cf221d/AppIcon_Formal-0-0-1x_U007emarketing-0-7-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/hi-life-vip/id1194351058",
+   "genre": ""
   },
   {
-   "rank": 12,
+   "rank": 11,
    "name": "萬家福 PROSPERiTY PLAZA",
    "artist": "Uni-Prosperity Lifestyle Corp.",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/db/6c/e2/db6ce284-38ea-454c-8f63-362a77319fb7/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
@@ -97,7 +89,7 @@
    "genre": "購物"
   },
   {
-   "rank": 13,
+   "rank": 12,
    "name": "ChatGPT",
    "artist": "OpenAI OpCo, LLC",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d7/4d/88/d74d884b-081c-4959-2e9b-8326b767f03b/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/200x200bb.png",
@@ -105,15 +97,15 @@
    "genre": "生產力工具"
   },
   {
-   "rank": 14,
-   "name": "RawDirect",
-   "artist": "MINHAO HSUEH",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/34/53/a9/3453a964-466f-2448-abec-cac675af6032/AppIcon-0-0-1x_U007epad-0-1-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/rawdirect/id6844564741",
+   "rank": 13,
+   "name": "TonePod: 修圖調色配方",
+   "artist": "Vidtory Labs",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ac/f1/db/acf1dbe9-0db4-07f9-af1c-6a96bf6cb576/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/tonepod-%E4%BF%AE%E5%9C%96%E8%AA%BF%E8%89%B2%E9%85%8D%E6%96%B9/id6836652832",
    "genre": "照片和影片"
   },
   {
-   "rank": 15,
+   "rank": 14,
    "name": "bilibili-追番追劇彈幕",
    "artist": "BILIBILI SINGAPORE PTE. LTD.",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0e/24/4f/0e244f2d-60e2-3359-4720-f7777617cb83/appicon-inter-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/200x200bb.png",
@@ -121,23 +113,15 @@
    "genre": "娛樂"
   },
   {
+   "rank": 15,
+   "name": "RawDirect",
+   "artist": "MINHAO HSUEH",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/34/53/a9/3453a964-466f-2448-abec-cac675af6032/AppIcon-0-0-1x_U007epad-0-1-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/rawdirect/id6844564741",
+   "genre": "照片和影片"
+  },
+  {
    "rank": 16,
-   "name": "YouBike微笑單車 官方版",
-   "artist": "YouBike Co., Ltd",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b5/6d/7c/b56d7c4f-1f07-545d-e24e-d42ed22e47c5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/youbike%E5%BE%AE%E7%AC%91%E5%96%AE%E8%BB%8A-%E5%AE%98%E6%96%B9%E7%89%88/id1483423095",
-   "genre": "旅遊"
-  },
-  {
-   "rank": 17,
-   "name": "Threads",
-   "artist": "Instagram, Inc.",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d1/5d/5f/d15d5fd2-d1a8-80f1-d19f-19cc11e2435b/Prod-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/threads/id6446901002",
-   "genre": "社交"
-  },
-  {
-   "rank": 18,
    "name": "Coupang 酷澎購物 - 12.12年終盛典",
    "artist": "Coupang Corp.",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/91/85/b3/9185b3b1-cd57-a43b-42e2-b8432b0da283/LSAppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/200x200bb.png",
@@ -145,20 +129,36 @@
    "genre": "購物"
   },
   {
+   "rank": 17,
+   "name": "YouBike微笑單車 官方版",
+   "artist": "YouBike Co., Ltd",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b5/6d/7c/b56d7c4f-1f07-545d-e24e-d42ed22e47c5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/youbike%E5%BE%AE%E7%AC%91%E5%96%AE%E8%BB%8A-%E5%AE%98%E6%96%B9%E7%89%88/id1483423095",
+   "genre": "旅遊"
+  },
+  {
+   "rank": 18,
+   "name": "Threads",
+   "artist": "Instagram, Inc.",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d1/5d/5f/d15d5fd2-d1a8-80f1-d19f-19cc11e2435b/Prod-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/threads/id6446901002",
+   "genre": "社交"
+  },
+  {
    "rank": 19,
+   "name": "WhatsApp",
+   "artist": "WhatsApp Inc.",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ea/42/4f/ea424f0c-4c75-0d57-a153-41937b4cb6a5/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/whatsapp/id310633997",
+   "genre": "社交"
+  },
+  {
+   "rank": 20,
    "name": "麥當勞APP",
    "artist": "McDonald's Global Markets LLC",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fc/92/0b/fc920b44-c045-5927-5391-13d06fdfcf05/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/200x200bb.png",
    "url": "https://apps.apple.com/tw/app/%E9%BA%A5%E7%95%B6%E5%8B%9Eapp/id1217507712",
    "genre": "美食佳飲"
-  },
-  {
-   "rank": 20,
-   "name": "Live Translator -翻譯AI即時翻譯多語言助手",
-   "artist": "DigitalSail (HK) Limited",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c4/12/a8/c412a8e2-fb7f-9ffe-cf13-7d9d611f7818/AppIcon_pro-0-0-1x_U007ephone-0-1-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/live-translator-%E7%BF%BB%E8%AD%AFai%E5%8D%B3%E6%99%82%E7%BF%BB%E8%AD%AF%E5%A4%9A%E8%AA%9E%E8%A8%80%E5%8A%A9%E6%89%8B/id6740606431",
-   "genre": "參考"
   },
   {
    "rank": 21,
@@ -170,35 +170,35 @@
   },
   {
    "rank": 22,
-   "name": "WhatsApp",
-   "artist": "WhatsApp Inc.",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ea/42/4f/ea424f0c-4c75-0d57-a153-41937b4cb6a5/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/whatsapp/id310633997",
-   "genre": "社交"
-  },
-  {
-   "rank": 23,
-   "name": "DramaBox - 全網熱門短劇、海量精品短視頻隨心看",
-   "artist": "STORYMATRIX PTE. LTD.",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9a/8c/2a/9a8c2a52-1cc0-e772-1a61-f846c86e5160/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/dramabox-%E5%85%A8%E7%B6%B2%E7%86%B1%E9%96%80%E7%9F%AD%E5%8A%87-%E6%B5%B7%E9%87%8F%E7%B2%BE%E5%93%81%E7%9F%AD%E8%A6%96%E9%A0%BB%E9%9A%A8%E5%BF%83%E7%9C%8B/id6445905219",
-   "genre": "娛樂"
-  },
-  {
-   "rank": 24,
-   "name": "LINE Pay - 支付體驗 煥然一新",
-   "artist": "LINE Pay Taiwan Limited",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/57/71/8b/57718be3-395e-fbef-da9e-5582f53df27b/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/line-pay-%E6%94%AF%E4%BB%98%E9%AB%94%E9%A9%97-%E7%85%A5%E7%84%B6%E4%B8%80%E6%96%B0/id1563230455",
-   "genre": "財經"
-  },
-  {
-   "rank": 25,
    "name": "EZ WAY 易利委",
    "artist": "Trade-Van Information Services Co.",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1a/90/cd/1a90cd0e-0939-157a-c79d-d7590eee1364/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.png",
    "url": "https://apps.apple.com/tw/app/ez-way-%E6%98%93%E5%88%A9%E5%A7%94/id1127781971",
    "genre": "商業"
+  },
+  {
+   "rank": 23,
+   "name": "Microsoft Authenticator",
+   "artist": "Microsoft Corporation",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7b/9e/2c/7b9e2cc2-0b2f-2e9b-c686-cc4da73779ed/AppIcon-0-1x_U007emarketing-0-11-0-sRGB-85-220-0.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/microsoft-authenticator/id983156458",
+   "genre": "生產力工具"
+  },
+  {
+   "rank": 24,
+   "name": "Live Translator -翻譯AI即時翻譯多語言助手",
+   "artist": "DigitalSail (HK) Limited",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c4/12/a8/c412a8e2-fb7f-9ffe-cf13-7d9d611f7818/AppIcon_pro-0-0-1x_U007ephone-0-1-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/live-translator-%E7%BF%BB%E8%AD%AFai%E5%8D%B3%E6%99%82%E7%BF%BB%E8%AD%AF%E5%A4%9A%E8%AA%9E%E8%A8%80%E5%8A%A9%E6%89%8B/id6740606431",
+   "genre": "參考"
+  },
+  {
+   "rank": 25,
+   "name": "LINE Pay - 支付體驗 煥然一新",
+   "artist": "LINE Pay Taiwan Limited",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/57/71/8b/57718be3-395e-fbef-da9e-5582f53df27b/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/line-pay-%E6%94%AF%E4%BB%98%E9%AB%94%E9%A9%97-%E7%85%A5%E7%84%B6%E4%B8%80%E6%96%B0/id1563230455",
+   "genre": "財經"
   }
  ],
  "podcasts": [

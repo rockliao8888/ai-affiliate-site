@@ -1,7 +1,7 @@
 {
  "date": "2026-12-11",
- "updated": "2026-12-14 10:49",
- "universe": 133,
+ "updated": "2026-12-14 15:58",
+ "universe": 129,
  "top_premium": [
   {
    "code": "00657",
@@ -486,23 +486,6 @@
    "accounts": null
   },
   {
-   "code": "00877",
-   "name": "復華中國5G",
-   "issuer": "復華投信",
-   "market": "上櫃",
-   "close": 23.15,
-   "chg_pct": -3.42,
-   "nav": 23.33,
-   "premium": -0.77,
-   "value_m": 60,
-   "div_last": null,
-   "div_date": null,
-   "div_n": 0,
-   "yield_12m": null,
-   "div_dates": [],
-   "accounts": null
-  },
-  {
    "code": "00400A",
    "name": "主動國泰動能高息",
    "issuer": "國泰投信",
@@ -520,6 +503,23 @@
     "2026-12-08"
    ],
    "accounts": null
+  },
+  {
+   "code": "00935",
+   "name": "野村臺灣新科技50",
+   "issuer": "野村投信",
+   "market": "上市",
+   "close": 41.61,
+   "chg_pct": -7.92,
+   "nav": 41.93,
+   "premium": -0.76,
+   "value_m": 1367,
+   "div_last": null,
+   "div_date": null,
+   "div_n": 0,
+   "yield_12m": null,
+   "div_dates": [],
+   "accounts": 22344
   }
  ],
  "top_value": [

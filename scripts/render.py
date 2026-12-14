@@ -246,6 +246,25 @@ else if(/(^|\\.)(youtube\\.com|youtu\\.be)$/.test(host))gtag("event","video_clic
 else if(a.closest(".car")&&host===location.hostname)gtag("event","ranking_click",{list:(a.pathname.split("/").pop()||"")+(a.hash||""),area:z})},true)</script>"""
 
 
+HSCROLL = ("<style>.hsw{position:relative}.hsw.cg{position:absolute;top:10px;left:10px;right:10px;z-index:3}.hsw.cg>.cgrp{position:static}"
+           ".hsb{position:absolute;top:50%;transform:translateY(-50%);z-index:4;width:30px;height:30px;border-radius:50%;border:1px solid var(--line,#334);"
+           "background:var(--card,#1f2937);color:var(--ink,#fff);font-size:18px;line-height:1;cursor:pointer;display:none;box-shadow:0 2px 8px rgba(0,0,0,.35);padding:0}"
+           ".hsb.l{left:-4px}.hsb.r{right:-4px}.hsb.on{display:block}.hsb:hover{filter:brightness(1.25)}"
+           ".hsw>nav{padding-left:2px;padding-right:2px}@media (hover:none){.hsb{width:26px;height:26px;font-size:16px}}</style>"
+           "<script>(function(){var SEL='nav,.ptabs,.cgrp,.tbl,.tick .vw';"
+           "function up(el,l,r){var m=el.scrollWidth-el.clientWidth;l.classList.toggle('on',el.scrollLeft>2);r.classList.toggle('on',m>2&&el.scrollLeft<m-2)}"
+           "function hs(el){if(el.getAttribute('data-hs'))return;el.setAttribute('data-hs','1');var w=document.createElement('div');"
+           "w.className='hsw'+(el.classList.contains('cgrp')?' cg':'');el.parentNode.insertBefore(w,el);w.appendChild(el);"
+           "var l=document.createElement('button'),r=document.createElement('button');l.className='hsb l';r.className='hsb r';l.type=r.type='button';"
+           "l.setAttribute('aria-label','向左捲動');r.setAttribute('aria-label','向右捲動');l.textContent='‹';r.textContent='›';w.appendChild(l);w.appendChild(r);"
+           "function go(d){el.scrollBy({left:d*Math.max(120,el.clientWidth*0.7),behavior:'smooth'})}"
+           "l.onclick=function(e){e.preventDefault();e.stopPropagation();go(-1)};r.onclick=function(e){e.preventDefault();e.stopPropagation();go(1)};"
+           "el.addEventListener('scroll',function(){up(el,l,r)},{passive:true});window.addEventListener('resize',function(){up(el,l,r)});up(el,l,r);setTimeout(function(){up(el,l,r)},600)}"
+           "function all(){document.querySelectorAll(SEL).forEach(hs)}all();"
+           "var a=document.querySelector('nav a.on');if(a){var n=a.parentNode;if(a.offsetLeft+a.offsetWidth>n.clientWidth)n.scrollLeft=a.offsetLeft-40}"
+           "var t;new MutationObserver(function(){clearTimeout(t);t=setTimeout(all,200)}).observe(document.querySelector('main')||document.body,{childList:true,subtree:true})})()</script>")
+
+
 def guide_html(g):
     """頁面底部「站長說明」：本站原創的資料來源、使用方式與常見問題。"""
     secs = "".join("<h3>%s</h3><p>%s</p>" % (e(h), e(t)) for h, t in g.get("sections", []))
@@ -302,8 +321,9 @@ def page(ctx, path, title, body, desc="", side="", top=""):
 <p><b>投資免責聲明：</b>本站理財資訊由程式自公開資料彙整，僅供參考與教育用途，不構成任何投資建議或要約；
 投資有風險，請自行判斷並承擔損益。健康內容僅為一般衛教，不能取代專業醫療診斷。</p>
 <p>資料來源：臺灣證券交易所、Apple Marketing Tools RSS、<a href="https://zh.wikipedia.org/" target="_blank" rel="noopener">中文維基百科</a>（<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh_TW" target="_blank" rel="noopener">CC BY-SA 4.0</a>）、<a href="https://www.ey.gov.tw/" target="_blank" rel="noopener">行政院新聞</a>、<a href="https://plvr.land.moi.gov.tw/" target="_blank" rel="noopener">內政部實價登錄</a>、Netflix Top 10、YouTube、交通部觀光署（政府資料開放授權條款第 1 版）、<a href="https://www.exchangerate-api.com" target="_blank" rel="noopener">Rates By Exchange Rate API</a>。最後更新：%(now)s
-｜© %(brand)s｜<a href="%(pre)sabout.html">關於與揭露</a>｜<a href="%(pre)sprivacy.html">隱私權政策</a>｜<a href="%(pre)srss.xml">RSS</a></p></div></footer>%(visits)s%(tl)s
+｜© %(brand)s｜<a href="%(pre)sabout.html">關於與揭露</a>｜<a href="%(pre)sprivacy.html">隱私權政策</a>｜<a href="%(pre)srss.xml">RSS</a></p></div></footer>%(visits)s%(tl)s%(hscroll)s
 </body></html>""" % {
+        "hscroll": HSCROLL,
         "lang": site.get("lang", "zh-Hant"), "t": e(full_title), "d": e(desc or site["tagline"]),
         "c": e(canonical), "pre": pre, "he": head_extra, "name": e(site["name"]), "tag": e(site["tagline"]), "brand": e(brand),
         "en_logo": (' <small style="font-weight:700;color:var(--mute)">%s</small>' % e(site["brand_en"])) if site.get("brand_en") else "",

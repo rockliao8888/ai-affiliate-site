@@ -1,7 +1,7 @@
 {
  "date": "2026-12-15",
- "updated": "2026-12-15 19:38",
- "universe": 110,
+ "updated": "2026-12-16 00:15",
+ "universe": 115,
  "top_premium": [
   {
    "code": "009834",
@@ -609,6 +609,25 @@
    "accounts": 47023
   },
   {
+   "code": "00953B",
+   "name": "群益優選非投等債",
+   "issuer": "群益投信",
+   "market": "上市",
+   "close": 9.55,
+   "chg_pct": -0.1,
+   "nav": 9.5368,
+   "premium": 0.14,
+   "value_m": 218,
+   "div_last": 0.067,
+   "div_date": "2026-12-03",
+   "div_n": 1,
+   "yield_12m": 0.7,
+   "div_dates": [
+    "2026-12-03"
+   ],
+   "accounts": null
+  },
+  {
    "code": "00882",
    "name": "中信中國高股息",
    "issuer": "中國信託投信",
@@ -728,6 +747,25 @@
    "accounts": null
   },
   {
+   "code": "00985B",
+   "name": "群益ESG投等債0-5",
+   "issuer": "群益投信",
+   "market": "上市",
+   "close": 10.42,
+   "chg_pct": 0.1,
+   "nav": 10.39,
+   "premium": 0.29,
+   "value_m": 86,
+   "div_last": 0.053,
+   "div_date": "2026-12-03",
+   "div_n": 1,
+   "yield_12m": 0.51,
+   "div_dates": [
+    "2026-12-03"
+   ],
+   "accounts": null
+  },
+  {
    "code": "00984D",
    "name": "主動聯博全球非投",
    "issuer": "聯博投信",
@@ -822,42 +860,6 @@
    "nav": 21.49,
    "premium": 1.07,
    "value_m": 50,
-   "div_last": null,
-   "div_date": null,
-   "div_n": 0,
-   "yield_12m": null,
-   "div_dates": [],
-   "accounts": null
-  },
-  {
-   "code": "00945B",
-   "name": "凱基美國非投等債",
-   "issuer": "凱基投信",
-   "market": "上市",
-   "close": 14.57,
-   "chg_pct": 0.07,
-   "nav": 14.5648,
-   "premium": 0.04,
-   "value_m": 46,
-   "div_last": 0.097,
-   "div_date": "2026-12-16",
-   "div_n": 1,
-   "yield_12m": 0.67,
-   "div_dates": [
-    "2026-12-16"
-   ],
-   "accounts": null
-  },
-  {
-   "code": "009805",
-   "name": "台新美國電力基建",
-   "issuer": "台新投信",
-   "market": "上市",
-   "close": 13.52,
-   "chg_pct": 0.3,
-   "nav": 13.47,
-   "premium": 0.37,
-   "value_m": 45,
    "div_last": null,
    "div_date": null,
    "div_n": 0,

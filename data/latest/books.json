@@ -59,19 +59,19 @@
   },
   {
    "rank": 8,
-   "name": "狂人日記",
-   "artist": "魯迅",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/c7/2d/fe/c72dfe73-f378-921b-23dd-372fdf65c0d2/coverArt.458c76.jpg/100x148bb.png",
-   "url": "https://books.apple.com/tw/book/%E7%8B%82%E4%BA%BA%E6%97%A5%E8%A8%98/id882739466",
-   "genre": "文學小說"
-  },
-  {
-   "rank": 9,
    "name": "論語",
    "artist": "孔子",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/dc/b2/db/dcb2dbee-ad4b-0e16-5bcc-26e1d3ec7ca3/coverArt.0c0b73.jpg/100x148bb.png",
    "url": "https://books.apple.com/tw/book/%E8%AB%96%E8%AA%9E/id881907797",
    "genre": "哲學"
+  },
+  {
+   "rank": 9,
+   "name": "狂人日記",
+   "artist": "魯迅",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/c7/2d/fe/c72dfe73-f378-921b-23dd-372fdf65c0d2/coverArt.458c76.jpg/100x148bb.png",
+   "url": "https://books.apple.com/tw/book/%E7%8B%82%E4%BA%BA%E6%97%A5%E8%A8%98/id882739466",
+   "genre": "文學小說"
   },
   {
    "rank": 10,
@@ -245,19 +245,19 @@
   },
   {
    "rank": 7,
-   "name": "Mad Mabel",
-   "artist": "Sally Hepworth",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/20/be/b6/20beb6c3-8be8-779f-b6d8-74ec78bd3ce9/9781250284556.jpg/100x152bb.png",
-   "url": "https://books.apple.com/us/book/mad-mabel/id6744894807",
-   "genre": "Fiction & Literature"
-  },
-  {
-   "rank": 8,
    "name": "Sunrise on the Reaping (The Hunger Games)",
    "artist": "Suzanne Collins",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/b2/44/87/b244876f-b6e1-fc67-a11e-d36fb41d3948/9781546171478.jpg/100x152bb.png",
    "url": "https://books.apple.com/us/book/sunrise-on-the-reaping-the-hunger-games/id6504027655",
    "genre": "Dystopian Fiction for Young Adults"
+  },
+  {
+   "rank": 8,
+   "name": "Mad Mabel",
+   "artist": "Sally Hepworth",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/20/be/b6/20beb6c3-8be8-779f-b6d8-74ec78bd3ce9/9781250284556.jpg/100x152bb.png",
+   "url": "https://books.apple.com/us/book/mad-mabel/id6744894807",
+   "genre": "Fiction & Literature"
   },
   {
    "rank": 9,
@@ -277,22 +277,6 @@
   },
   {
    "rank": 11,
-   "name": "The Hollow",
-   "artist": "Michael Connelly",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/81/0e/a6/810ea6fe-9596-285f-b404-6e658c6bb19d/9780316563888.jpg/100x160bb.png",
-   "url": "https://books.apple.com/us/book/the-hollow/id6759150786",
-   "genre": "Mysteries & Thrillers"
-  },
-  {
-   "rank": 12,
-   "name": "Run, Rose, Run",
-   "artist": "James Patterson & Dolly Parton",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/40/2d/04/402d045f-92bb-ee48-f1c0-a8885fc46101/9780759554375.jpg/100x155bb.png",
-   "url": "https://books.apple.com/us/book/run-rose-run/id1575172319",
-   "genre": "Mysteries & Thrillers"
-  },
-  {
-   "rank": 13,
    "name": "The French Illusion",
    "artist": "John Grisham",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/98/75/fe/9875fece-5c92-f168-a676-a891ffe1492b/9780385550550.d.jpg/100x152bb.png",
@@ -300,20 +284,36 @@
    "genre": "Mysteries & Thrillers"
   },
   {
-   "rank": 14,
-   "name": "The Believers (1)",
-   "artist": "Witness Lee",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/4a/39/3a/4a393aff-0ebc-9200-a8f2-cabaa73c3741/4bb72145-107d-4092-94b6-5728812eb274_cover_image.png/100x155bb.png",
-   "url": "https://books.apple.com/us/book/the-believers-1/id6822977446",
-   "genre": "Bible Studies"
+   "rank": 12,
+   "name": "The Hollow",
+   "artist": "Michael Connelly",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/81/0e/a6/810ea6fe-9596-285f-b404-6e658c6bb19d/9780316563888.jpg/100x160bb.png",
+   "url": "https://books.apple.com/us/book/the-hollow/id6759150786",
+   "genre": "Mysteries & Thrillers"
   },
   {
-   "rank": 15,
+   "rank": 13,
+   "name": "Run, Rose, Run",
+   "artist": "James Patterson & Dolly Parton",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/40/2d/04/402d045f-92bb-ee48-f1c0-a8885fc46101/9780759554375.jpg/100x155bb.png",
+   "url": "https://books.apple.com/us/book/run-rose-run/id1575172319",
+   "genre": "Mysteries & Thrillers"
+  },
+  {
+   "rank": 14,
    "name": "The Murder Trial",
    "artist": "James Patterson & Nancy Allen",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/06/88/cf/0688cfb3-47ab-c6e0-04e7-7aeeac2fea12/9781538758533.jpg/100x151bb.png",
    "url": "https://books.apple.com/us/book/the-murder-trial/id6758604349",
    "genre": "Mysteries & Thrillers"
+  },
+  {
+   "rank": 15,
+   "name": "The Believers (1)",
+   "artist": "Witness Lee",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/4a/39/3a/4a393aff-0ebc-9200-a8f2-cabaa73c3741/4bb72145-107d-4092-94b6-5728812eb274_cover_image.png/100x155bb.png",
+   "url": "https://books.apple.com/us/book/the-believers-1/id6822977446",
+   "genre": "Bible Studies"
   },
   {
    "rank": 16,
@@ -325,30 +325,6 @@
   },
   {
    "rank": 17,
-   "name": "The Hunger Games (Hunger Games, Book One)",
-   "artist": "Suzanne Collins",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication128/v4/fc/4b/cc/fc4bcc5b-0883-2f17-cf92-f0f94aa6c909/9780545229937.jpg/100x150bb.png",
-   "url": "https://books.apple.com/us/book/the-hunger-games-hunger-games-book-one/id739209702",
-   "genre": "Dystopian Fiction for Young Adults"
-  },
-  {
-   "rank": 18,
-   "name": "Murderland",
-   "artist": "Caroline Fraser",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/e0/d7/4f/e0d74fb7-3211-abdc-692a-fd6b9d7d4019/9780593657232.d.jpg/100x153bb.png",
-   "url": "https://books.apple.com/us/book/murderland/id6651824870",
-   "genre": "U.S. History"
-  },
-  {
-   "rank": 19,
-   "name": "Hollow Bones",
-   "artist": "Jodi Picoult",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f6/a3/34/f6a33418-a7d9-6ba7-e2a4-c6881b883ed6/9780593726266.d.jpg/100x151bb.png",
-   "url": "https://books.apple.com/us/book/hollow-bones/id6756904796",
-   "genre": "Fiction & Literature"
-  },
-  {
-   "rank": 20,
    "name": "Chain Reaction",
    "artist": "Lee Child & Andrew Child",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/83/4d/88/834d8835-dce4-e1bc-5203-7eee79bea52d/9798217375165.d.jpg/100x152bb.png",
@@ -356,12 +332,36 @@
    "genre": "Mysteries & Thrillers"
   },
   {
-   "rank": 21,
+   "rank": 18,
+   "name": "Hollow Bones",
+   "artist": "Jodi Picoult",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f6/a3/34/f6a33418-a7d9-6ba7-e2a4-c6881b883ed6/9780593726266.d.jpg/100x151bb.png",
+   "url": "https://books.apple.com/us/book/hollow-bones/id6756904796",
+   "genre": "Fiction & Literature"
+  },
+  {
+   "rank": 19,
    "name": "Red Rising",
    "artist": "Pierce Brown",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/10/1f/b7/101fb78b-a06b-3427-8876-773ed9bc8351/9780345539793.jpg/100x151bb.png",
    "url": "https://books.apple.com/us/book/red-rising/id650564636",
    "genre": "Adventure Sci-Fi"
+  },
+  {
+   "rank": 20,
+   "name": "Murderland",
+   "artist": "Caroline Fraser",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/e0/d7/4f/e0d74fb7-3211-abdc-692a-fd6b9d7d4019/9780593657232.d.jpg/100x153bb.png",
+   "url": "https://books.apple.com/us/book/murderland/id6651824870",
+   "genre": "U.S. History"
+  },
+  {
+   "rank": 21,
+   "name": "The Hunger Games (Hunger Games, Book One)",
+   "artist": "Suzanne Collins",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication128/v4/fc/4b/cc/fc4bcc5b-0883-2f17-cf92-f0f94aa6c909/9780545229937.jpg/100x150bb.png",
+   "url": "https://books.apple.com/us/book/the-hunger-games-hunger-games-book-one/id739209702",
+   "genre": "Dystopian Fiction for Young Adults"
   },
   {
    "rank": 22,
@@ -389,11 +389,11 @@
   },
   {
    "rank": 25,
-   "name": "Double Tap",
-   "artist": "Vince Flynn & Don Bentley",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/52/87/2a/52872a55-dda9-6707-d419-6438117d4907/9781668045947.jpg/100x152bb.png",
-   "url": "https://books.apple.com/us/book/double-tap/id6758857069",
-   "genre": "Mysteries & Thrillers"
+   "name": "A Patchwork Planet",
+   "artist": "Anne Tyler",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/c4/d4/57/c4d4578b-b8d5-db18-ca49-3f35c0b3815c/9780307569912.d.jpg/100x154bb.png",
+   "url": "https://books.apple.com/us/book/a-patchwork-planet/id420662019",
+   "genre": "Literary Fiction"
   }
  ]
 }

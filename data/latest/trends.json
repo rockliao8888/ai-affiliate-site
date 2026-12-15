@@ -21,7 +21,7 @@
    "rank": 3,
    "q": "梁傑財遇害案",
    "views": 17213,
-   "desc": "2026年11月25日，多名青少年黑人在纽约地铁站中将厨师梁杰财殴打致死。",
+   "desc": "2026年美國紐約地鐵的謀殺案",
    "url": "https://zh.wikipedia.org/zh-tw/%E6%A2%81%E5%82%91%E8%B2%A1%E9%81%87%E5%AE%B3%E6%A1%88",
    "rising": false
   },
@@ -37,7 +37,7 @@
    "rank": 5,
    "q": "夢響年代",
    "views": 11340,
-   "desc": "2026年Netflix原創南韓劇集",
+   "desc": "2026年Netflix原創韓國劇集",
    "url": "https://zh.wikipedia.org/zh-tw/%E5%A4%A2%E9%9F%BF%E5%B9%B4%E4%BB%A3",
    "rising": false
   },
@@ -45,7 +45,7 @@
    "rank": 6,
    "q": "TWS (團體)",
    "views": 11124,
-   "desc": "韓國男子團體",
+   "desc": "韓國男子演唱組合",
    "url": "https://zh.wikipedia.org/zh-tw/TWS_%28%E5%9C%98%E9%AB%94%29",
    "rising": false
   },
@@ -101,7 +101,7 @@
    "rank": 13,
    "q": "我們的藍調時光",
    "views": 7645,
-   "desc": "2022年南韓電視連續劇",
+   "desc": "2022年韓國電視劇",
    "url": "https://zh.wikipedia.org/zh-tw/%E6%88%91%E5%80%91%E7%9A%84%E8%97%8D%E8%AA%BF%E6%99%82%E5%85%89",
    "rising": false
   },
@@ -163,6 +163,10 @@
   }
  ],
  "faq": [
+  {
+   "q": "新疆庫車市的哪一座博物館以龜茲文化為核心，於2025年遷至新館？",
+   "url": "https://zh.wikipedia.org/zh-tw/%E9%BE%9F%E5%85%B9%E5%8D%9A%E7%89%A9%E9%A6%86"
+  },
   {
    "q": "1928年，張學良受南開大學校長張伯苓之邀，捐資並擔任哪一專門研究中國東北問題學術機構的名譽董事？",
    "url": "https://zh.wikipedia.org/zh-tw/%E5%8D%97%E5%BC%80%E5%A4%A7%E5%AD%A6%E4%B8%9C%E5%8C%97%E7%A0%94%E7%A9%B6%E4%BC%9A"
@@ -278,10 +282,6 @@
   {
    "q": "美國夏威夷大島南岸的哪個海蝕洞，在2026年颶風諾洛的侵襲期間坍塌？",
    "url": "https://zh.wikipedia.org/zh-tw/%E5%A4%8F%E5%A8%81%E5%A4%B7%E5%B7%9E"
-  },
-  {
-   "q": "日本哪一名歌人是能因的師父？",
-   "url": "https://zh.wikipedia.org/zh-tw/%E8%97%A4%E5%8E%9F%E9%95%B7%E8%83%BD"
   }
  ],
  "onthisday": [

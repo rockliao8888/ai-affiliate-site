@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
 <title>雀友 3 缺 1｜免費線上台灣麻將小遊戲｜熱門資訊排行榜</title>
-<meta name="description" content="雀友 3 缺 1：免費線上台灣 16 張麻將，和三位電腦雀友一起打。支援吃、碰、槓、胡、自摸與台數計算，只計遊戲積分，打開瀏覽器就能玩。">
+<meta name="description" content="雀友 3 缺 1：免費線上台灣 16 張麻將，和三位電腦雀友一起打。大字牌面方便閱讀、語音喊牌，支援吃、碰、槓、胡、自摸與台數計算，只計遊戲積分，打開瀏覽器就能玩。">
 <link rel="canonical" href="https://www.yours-news.com/games/mahjong.html">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-4XLWMTBEFS"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());gtag("config","G-4XLWMTBEFS");</script>
 <style>
@@ -24,7 +24,7 @@ html,body{margin:0;height:100%;background:#0b3d2e;color:#f1f5f9;font-family:syst
 #s3{grid-column:1;grid-row:2;justify-content:center}
 #s1{grid-column:3;grid-row:2;justify-content:center}
 #center{grid-column:2;grid-row:2;display:grid;grid-template-columns:1fr 1.4fr 1fr;grid-template-rows:1fr auto 1fr;gap:4px;min-height:0}
-.dz{display:flex;flex-wrap:wrap;gap:2px;align-content:flex-start;justify-content:center;overflow:hidden;padding:2px}
+.dz{display:flex;flex-wrap:wrap;gap:3px;align-content:flex-start;justify-content:center;overflow:auto;padding:2px;scrollbar-width:thin}
 #d2{grid-column:1/4;grid-row:1;align-content:flex-end}
 #d3{grid-column:1;grid-row:2}
 #d1{grid-column:3;grid-row:2}
@@ -49,7 +49,7 @@ html,body{margin:0;height:100%;background:#0b3d2e;color:#f1f5f9;font-family:syst
 .hand.my .t:hover{filter:drop-shadow(0 0 6px rgba(253,230,138,.95)) drop-shadow(1px 2px 1.5px rgba(0,0,0,.45))}
 .t svg{width:100%;height:100%;display:block}
 .t.sm{width:var(--sw);height:calc(var(--sw)*1.36);border-radius:3px}
-.t.xs{width:calc(var(--sw)*.8);height:calc(var(--sw)*1.09);border-radius:3px}
+.t.xs{width:calc(var(--sw)*.85);height:calc(var(--sw)*1.16);border-radius:3px}
 .hand .t{cursor:pointer;transition:transform .08s}
 .hand.my .t:hover{transform:translateY(-8px)}
 .t.new{margin-left:12px}
@@ -77,7 +77,7 @@ html,body{margin:0;height:100%;background:#0b3d2e;color:#f1f5f9;font-family:syst
   <span>第 <b id="hn">1</b> 局</span>
   <span>積分 <b id="mypt">0</b></span>
   <span class="sp"></span>
-  <button id="mus" type="button" aria-label="背景音樂開關">🎵</button>
+  <button id="big" type="button" aria-label="調整牌的大小">🔍 牌：大</button><button id="voice" type="button" aria-label="語音開關">🗣</button><button id="mus" type="button" aria-label="背景音樂開關">🎵</button>
   <button id="snd" type="button" aria-label="音效開關">🔊</button>
 </div>
 <div id="table">
@@ -92,7 +92,7 @@ html,body{margin:0;height:100%;background:#0b3d2e;color:#f1f5f9;font-family:syst
 <div id="ov"><div class="box">
   <h1>雀友 3 缺 1</h1>
   <p id="omsg">三位電腦雀友已經就座，就差你一位！這是台灣 16 張麻將：湊齊 5 組（順子、刻子或槓）加 1 對眼就能胡牌。</p>
-  <p id="ohelp" style="font-size:14px;color:#bbf7d0">輪到你時，點一張牌打出；別人打出的牌可以「吃、碰、槓、胡」，按畫面上的按鈕即可。<br>本遊戲為簡化版（不含花牌），只計遊戲積分，與金錢無關。</p>
+  <p id="ohelp" style="font-size:15px;color:#bbf7d0">右上角「🔍 牌」可切換牌的大小（標準／大／特大），「🗣」開關語音喊牌。<br>輪到你時，點一張牌打出；別人打出的牌可以「吃、碰、槓、胡」，按畫面上的按鈕即可。<br>本遊戲為簡化版（不含花牌），只計遊戲積分，與金錢無關。</p>
   <div id="odetail"></div>
   <button class="go" id="start" type="button">開始打牌</button>
   <div id="share"></div>
@@ -110,6 +110,15 @@ var AC=null,mute=false;
 function getAC(){try{AC=AC||new(window.AudioContext||window.webkitAudioContext)()}catch(e){}return AC}
 function tone(f,d,type,vol,slide){if(mute)return;var ac=getAC();if(!ac)return;try{var o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime;o.type=type||"triangle";o.frequency.setValueAtTime(f,t);if(slide)o.frequency.exponentialRampToValueAtTime(slide,t+d);g.gain.setValueAtTime(vol||.05,t);g.gain.exponentialRampToValueAtTime(.0001,t+d);o.connect(g);g.connect(ac.destination);o.start(t);o.stop(t+d)}catch(e){}}
 function clack(){tone(1800,.04,"square",.03,900);tone(260,.06,"triangle",.05)}
+// 語音：使用瀏覽器內建語音合成（優先裝置本機語音），沒有中文語音時改用合成提示音
+var voiceOn=true;try{voiceOn=localStorage.getItem("mjVoice")!=="off"}catch(e){}
+var ZH=null;function pickVoice(){if(!window.speechSynthesis)return;var vs=speechSynthesis.getVoices().filter(function(v){return/^zh/i.test(v.lang)});vs.sort(function(a,b){return(b.localService-a.localService)||((/TW|Hant/i.test(b.lang+b.name))-(/TW|Hant/i.test(a.lang+a.name)))});ZH=vs[0]||null}
+if(window.speechSynthesis){pickVoice();speechSynthesis.onvoiceschanged=pickVoice}
+var PITCH=[1,0.75,1.35,0.6];
+function speak(word,seat,loud){if(!voiceOn||mute)return;
+ if(window.speechSynthesis&&ZH){try{if(loud)speechSynthesis.cancel();var u=new SpeechSynthesisUtterance(word);u.voice=ZH;u.lang=ZH.lang;u.rate=loud?1.05:1.25;u.pitch=PITCH[seat||0];u.volume=loud?1:.8;speechSynthesis.speak(u);return}catch(e){}}
+ if(loud){tone(520+(seat||0)*60,.12,"square",.06);setTimeout(function(){tone(780+(seat||0)*60,.18,"square",.06)},110)}}
+$("voice").textContent=voiceOn?"🗣":"🤐";$("voice").onclick=function(){voiceOn=!voiceOn;try{localStorage.setItem("mjVoice",voiceOn?"on":"off")}catch(e){}this.textContent=voiceOn?"🗣":"🤐";if(!voiceOn&&window.speechSynthesis)speechSynthesis.cancel()};
 $("snd").onclick=function(){mute=!mute;this.textContent=mute?"🔇":"🔊"};
 var Music=(function(){var on=true,timer=null,step=0,next=0,ac=null,song=null,bus=null;
  try{on=localStorage.getItem("gameMusic")!=="off"}catch(e){}
@@ -190,7 +199,7 @@ function aiPick(s){var c=cnt(s.hand),best=null,bv=1e9,sw=27+seatWind(s.i);
   else{if(c[t]===1)v-=2;if(t>=31||t===27||t===sw)v+=1}
   v+=Math.random()*.6;if(v<bv){bv=v;best=t}}return best}
 function discard(i,t){if(!playing)return;var s=seats[i],k=s.hand.indexOf(t);if(k<0)return;s.hand.splice(k,1);s.drawn=null;s.disc.push(t);lastD={t:t,from:i};myOpts=null;clack();
- if(i!==0)say(s.name+" 打出 "+tname(t));render();setTimeout(function(){claims(i,t)},i===0?250:420)}
+ if(i!==0)say(s.name+" 打出 "+tname(t));speak(tname(t),i,false);render();setTimeout(function(){claims(i,t)},i===0?250:420)}
 function aiClaim(j,t,from){var s=seats[j],c=cnt(s.hand);
  if(winWith(s.hand.concat([t])))return{type:"hu"};
  if(c[t]===3&&Math.random()<.55)return{type:"kong"};
@@ -234,7 +243,7 @@ function win(j,from,t){playing=false;var s=seats[j],tiles=s.hand.slice(),tsumo=f
  var r=calcTai(j,tiles,tsumo),delta=[0,0,0,0];
  if(tsumo){[0,1,2,3].forEach(function(k){if(k!==j){delta[k]-=r.pts;delta[j]+=r.pts}})}else{delta[from]-=r.pts;delta[j]+=r.pts}
  seats.forEach(function(x,k){x.pts+=delta[k]});
- banner(tsumo?"自摸！":"胡！","#fecaca");if(j===0)confetti();tone(659,.15,"triangle",.06);setTimeout(function(){tone(880,.15,"triangle",.06)},150);setTimeout(function(){tone(1047,.35,"triangle",.06)},300);
+ banner(tsumo?"自摸！":"胡！","#fecaca");speak(tsumo?"自摸":"胡了",j,true);if(j===0)confetti();tone(659,.15,"triangle",.06);setTimeout(function(){tone(880,.15,"triangle",.06)},150);setTimeout(function(){tone(1047,.35,"triangle",.06)},300);
  var res=j===0?"win":(tsumo||from!==0?"other":"lose");ga("hand_end",{game:GAME,result:res,tai:r.tai,self_draw:tsumo});
  var head=(j===0?"你":s.name)+(tsumo?" 自摸！":" 胡了！")+(tsumo?"":"（"+(from===0?"你":seats[from].name)+" 放槍）");
  var rows=r.L.map(function(x){return"<tr><td>"+x[0]+"</td><td>"+x[1]+" 台</td></tr>"}).join("")||"<tr><td>屁胡</td><td>0 台</td></tr>";
@@ -271,12 +280,15 @@ function render(){var t0=seats[0];if(!t0||!t0.hand)return;$("mypt").textContent=
   var p=pend;if(!p)return;var pc=null;if(act==="hu")pc={type:"hu"};else if(act==="kong")pc={type:"kong"};else if(act==="pong")pc={type:"pong"};else if(act==="chow")pc={type:"chow",tiles:p.o.chow[+b.dataset.q]};
   resolve(p.i,p.t,p.ai,pc)}});
  var m=document.getElementById("msg");if(m&&lastMsg)m.textContent=lastMsg}
-var lastMsg="";say=function(m){lastMsg=m;var el=document.getElementById("msg");if(el)el.textContent=m;var mm=/(碰|槓|吃|暗槓|加槓)！$/.exec(m);if(mm)banner(mm[1]+"！")};
+var lastMsg="";say=function(m){lastMsg=m;var el=document.getElementById("msg");if(el)el.textContent=m;var mm=/(碰|槓|吃|暗槓|加槓)！$/.exec(m);if(mm){banner(mm[1]+"！");var who=NAMES.indexOf(m.split(" ")[0]);speak(mm[1]==="暗槓"||mm[1]==="加槓"?"槓":mm[1],who<0?0:who,true)}};
 function banner(txt,col){var b=$("banner");b.textContent=txt;b.style.color=col||"#fff7d6";b.classList.remove("go");void b.offsetWidth;b.classList.add("go")}
 var FX=$("fxc"),fxx=FX.getContext("2d"),bits=[];
 function confetti(){FX.width=innerWidth;FX.height=innerHeight;for(var i=0;i<160;i++)bits.push({x:innerWidth/2,y:innerHeight*.45,vx:(Math.random()-.5)*14,vy:-Math.random()*14-4,r:Math.random()*6.28,vr:(Math.random()-.5)*.4,c:["#fde68a","#f59e0b","#fff7d6","#ef4444","#22c55e"][i%5],t:1.8+Math.random()})}
 (function fxLoop(){if(bits.length){fxx.clearRect(0,0,FX.width,FX.height);bits.forEach(function(b){b.x+=b.vx;b.y+=b.vy;b.vy+=.35;b.vx*=.99;b.r+=b.vr;b.t-=1/60;fxx.save();fxx.translate(b.x,b.y);fxx.rotate(b.r);fxx.globalAlpha=Math.max(0,Math.min(1,b.t));fxx.fillStyle=b.c;fxx.fillRect(-4,-2.5,8,5);fxx.restore()});bits=bits.filter(function(b){return b.t>0&&b.y<FX.height+20});if(!bits.length)fxx.clearRect(0,0,FX.width,FX.height)}requestAnimationFrame(fxLoop)})();
-function fit(){var w=Math.min(46,Math.max(18,(window.innerWidth-20)/18.5));document.documentElement.style.setProperty("--w",w.toFixed(1)+"px");document.documentElement.style.setProperty("--sw",Math.max(14,Math.min(24,w*.55)).toFixed(1)+"px")}
+var SIZES=[["標準",48,.55],["大",64,.7],["特大",84,.8]],sizeLv=1;try{var sv=localStorage.getItem("mjSize");if(sv!==null)sizeLv=+sv}catch(e){}
+function fit(){var sz=SIZES[sizeLv],w=Math.min(sz[1],Math.max(18,(window.innerWidth-24-46)/17));
+ document.documentElement.style.setProperty("--w",w.toFixed(1)+"px");document.documentElement.style.setProperty("--sw",Math.max(18,Math.min(sz[1]*.6,w*sz[2])).toFixed(1)+"px");$("big").textContent="🔍 牌："+sz[0]}
+$("big").onclick=function(){sizeLv=(sizeLv+1)%SIZES.length;try{localStorage.setItem("mjSize",sizeLv)}catch(e){}fit()};
 window.addEventListener("resize",fit);fit();
 
 // ---- 開始／結算畫面與分享（本站不記錄任何資料）----

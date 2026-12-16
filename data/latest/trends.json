@@ -21,7 +21,7 @@
    "rank": 3,
    "q": "梁傑財遇害案",
    "views": 17213,
-   "desc": "2026年美国纽约地铁的謀殺案",
+   "desc": "2026年美國紐約地鐵的謀殺案",
    "url": "https://zh.wikipedia.org/zh-tw/%E6%A2%81%E5%82%91%E8%B2%A1%E9%81%87%E5%AE%B3%E6%A1%88",
    "rising": false
   },
@@ -45,7 +45,7 @@
    "rank": 6,
    "q": "TWS (團體)",
    "views": 11124,
-   "desc": "韩国男子演唱组合",
+   "desc": "韓國男子演唱組合",
    "url": "https://zh.wikipedia.org/zh-tw/TWS_%28%E5%9C%98%E9%AB%94%29",
    "rising": false
   },
@@ -85,7 +85,7 @@
    "rank": 11,
    "q": "兰香如故",
    "views": 7950,
-   "desc": "2026年中国戏剧",
+   "desc": "2026年中國戲劇",
    "url": "https://zh.wikipedia.org/zh-tw/%E5%85%B0%E9%A6%99%E5%A6%82%E6%95%85",
    "rising": false
   },
@@ -93,7 +93,7 @@
    "rank": 12,
    "q": "六四事件",
    "views": 7655,
-   "desc": "1989年4月开始的中华人民共和国抗议示威活动，当年6月4日始遭到中国人民解放军武力镇压",
+   "desc": "1989年4月開始的中華人民共和國抗議示威活動，當年6月4日始遭到中國人民解放軍武力鎮壓",
    "url": "https://zh.wikipedia.org/zh-tw/%E5%85%AD%E5%9B%9B%E4%BA%8B%E4%BB%B6",
    "rising": false
   },
@@ -101,7 +101,7 @@
    "rank": 13,
    "q": "我們的藍調時光",
    "views": 7645,
-   "desc": "2022年韓國電視連續劇",
+   "desc": "2022年韓國電視劇",
    "url": "https://zh.wikipedia.org/zh-tw/%E6%88%91%E5%80%91%E7%9A%84%E8%97%8D%E8%AA%BF%E6%99%82%E5%85%89",
    "rising": false
   },
@@ -133,7 +133,7 @@
    "rank": 17,
    "q": "二十國集團",
    "views": 7197,
-   "desc": "国际经济合作论坛",
+   "desc": "國際經濟合作論壇",
    "url": "https://zh.wikipedia.org/zh-tw/%E4%BA%8C%E5%8D%81%E5%9C%8B%E9%9B%86%E5%9C%98",
    "rising": true
   },
@@ -141,7 +141,7 @@
    "rank": 18,
    "q": "习近平",
    "views": 6410,
-   "desc": "中国共产党中央委员会总书记（2012年至今）",
+   "desc": "中國共產黨中央委員會總書記（2012年至今）",
    "url": "https://zh.wikipedia.org/zh-tw/%E4%B9%A0%E8%BF%91%E5%B9%B3",
    "rising": false
   },
@@ -149,7 +149,7 @@
    "rank": 19,
    "q": "張廖萬堅",
    "views": 5800,
-   "desc": "台湾政治人物",
+   "desc": "臺灣政治人物",
    "url": "https://zh.wikipedia.org/zh-tw/%E5%BC%B5%E5%BB%96%E8%90%AC%E5%A0%85",
    "rising": true
   },
@@ -163,6 +163,10 @@
   }
  ],
  "faq": [
+  {
+   "q": "哪款英國研製的自走炮是最後一型採用宗教職稱命名的自走炮？",
+   "url": "https://zh.wikipedia.org/zh-tw/FV433%E8%89%BE%E4%BC%AF%E7%89%B9%E8%87%AA%E8%A1%8C%E7%81%AB%E7%82%AE"
+  },
   {
    "q": "法國哪個市鎮境內建有同名賽道，並曾於1991年至2008年間承辦一級方程式法國大獎賽的比賽？",
    "url": "https://zh.wikipedia.org/zh-tw/%E9%A9%AC%E5%B0%BC-%E5%BA%93%E5%B0%94"
@@ -278,36 +282,32 @@
   {
    "q": "2026年澎湖縣鄉市長選舉舉辦於11月28日，同日揭曉開票結果，澎湖縣五鄉一市行政首長選舉開票結果為何？",
    "url": "https://zh.wikipedia.org/zh-tw/2026%E5%B9%B4%E6%BE%8E%E6%B9%96%E7%B8%A3%E9%84%89%E5%B8%82%E9%95%B7%E9%81%B8%E8%88%89%E9%96%8B%E7%A5%A8%E7%B5%90%E6%9E%9C%E5%88%97%E8%A1%A8"
-  },
-  {
-   "q": "三十年戰爭期間的羅克魯瓦之戰發生於今法國境內的哪個市鎮？",
-   "url": "https://zh.wikipedia.org/zh-tw/%E4%B8%89%E5%8D%81%E5%B9%B4%E6%88%98%E4%BA%89"
   }
  ],
  "onthisday": [
   {
    "year": 1980,
-   "text": "台湾新竹科学工业园区正式成立，其后逐渐发展为全球主要高科技产品代工重镇。",
+   "text": "台灣新竹科學工業園區正式成立，其後逐漸發展為全球主要高科技產品代工重鎮。",
    "url": "https://zh.wikipedia.org/zh-tw/%E6%96%B0%E7%AB%B9%E7%A7%91%E5%AD%B8%E5%9C%92%E5%8D%80"
   },
   {
    "year": 1970,
-   "text": "苏联空间探测器金星7号成功于金星表面著陆，成为史上第一个于其他行星成功著陆的探测器。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E9%87%91%E6%98%9F"
+   "text": "蘇聯太空探測器金星7號成功於金星表面著陸，成為史上第一個於其他行星成功著陸的探測器。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E9%87%91%E6%98%9F7%E8%99%9F"
   },
   {
    "year": 1961,
-   "text": "纳粹德国高阶官员阿道夫·艾希曼因战争罪与危害人类罪等15项罪名而遭判处死刑。",
+   "text": "納粹德國高階官員阿道夫·艾希曼因戰爭罪與危害人類罪等15項罪名而遭判處死刑。",
    "url": "https://zh.wikipedia.org/zh-tw/%E9%98%BF%E9%81%93%E5%A4%AB%C2%B7%E8%89%BE%E5%B8%8C%E6%9B%BC"
   },
   {
    "year": 1891,
-   "text": "美国基督教青年会国际训练学校体育教师詹姆斯·奈史密斯（图）提出篮球运动的相关规则。",
+   "text": "美國基督教青年會國際訓練學校體育教師詹姆士·奈史密斯提出籃球運動的相關規則。",
    "url": "https://zh.wikipedia.org/zh-tw/%E8%A9%B9%E5%A7%86%E6%96%AF%C2%B7%E5%A5%88%E5%8F%B2%E5%AF%86%E6%96%AF"
   },
   {
    "year": 1791,
-   "text": "《美国宪法》第一条至第十条修正案获得批准，后来统称为“美国权利法案”。",
+   "text": "《美國憲法》第一條至第十條修正案獲得批准，後來統稱為「美國權利法案」。",
    "url": "https://zh.wikipedia.org/zh-tw/%E7%BE%8E%E5%9B%BD%E5%AE%AA%E6%B3%95"
   }
  ],

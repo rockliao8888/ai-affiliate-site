@@ -1,188 +1,188 @@
 {
- "week": "2026-12-06",
+ "week": "2026-12-13",
  "items": [
   {
    "rank": 1,
    "name": "Our Blues",
    "season": "Our Blues: Season 1",
-   "weeks": 1,
+   "weeks": 2,
    "img": "",
    "url": "https://www.google.com/search?q=Our%20Blues%20Netflix"
   },
   {
    "rank": 2,
-   "name": "Fool Night",
-   "season": "Fool Night: Season 1",
-   "weeks": 2,
+   "name": "Gift",
+   "season": "Gift: Limited Series",
+   "weeks": 1,
    "img": "",
-   "url": "https://www.google.com/search?q=Fool%20Night%20Netflix"
+   "url": "https://www.google.com/search?q=Gift%20Netflix"
   },
   {
    "rank": 3,
-   "name": "River of No Return",
-   "season": "River of No Return: Season 1",
-   "weeks": 2,
+   "name": "Tantara",
+   "season": "Tantara: Limited Series",
+   "weeks": 1,
    "img": "",
-   "url": "https://www.google.com/search?q=River%20of%20No%20Return%20Netflix"
+   "url": "https://www.google.com/search?q=Tantara%20Netflix"
   },
   {
    "rank": 4,
    "name": "100 Days of Deception",
    "season": "100 Days of Deception: Limited Series",
-   "weeks": 8,
+   "weeks": 9,
    "img": "",
    "url": "https://www.google.com/search?q=100%20Days%20of%20Deception%20Netflix"
   },
   {
    "rank": 5,
-   "name": "The Blue Road",
-   "season": "The Blue Road: Limited Series",
+   "name": "Fool Night",
+   "season": "Fool Night: Season 1",
    "weeks": 3,
    "img": "",
-   "url": "https://www.google.com/search?q=The%20Blue%20Road%20Netflix"
+   "url": "https://www.google.com/search?q=Fool%20Night%20Netflix"
   },
   {
    "rank": 6,
-   "name": "Miracles of the ER",
-   "season": "Miracles of the ER: Season 1",
-   "weeks": 4,
+   "name": "River of No Return",
+   "season": "River of No Return: Season 1",
+   "weeks": 3,
    "img": "",
-   "url": "https://www.google.com/search?q=Miracles%20of%20the%20ER%20Netflix"
+   "url": "https://www.google.com/search?q=River%20of%20No%20Return%20Netflix"
   },
   {
    "rank": 7,
-   "name": "The Story Untold",
-   "season": "The Story Untold: Season 1",
-   "weeks": 1,
-   "img": "",
-   "url": "https://www.google.com/search?q=The%20Story%20Untold%20Netflix"
-  },
-  {
-   "rank": 8,
-   "name": "Sunshine Through the Rain",
-   "season": "Sunshine Through the Rain: Season 1",
-   "weeks": 5,
-   "img": "",
-   "url": "https://www.google.com/search?q=Sunshine%20Through%20the%20Rain%20Netflix"
-  },
-  {
-   "rank": 9,
    "name": "The Apothecary Diaries",
    "season": "The Apothecary Diaries: Season 3",
-   "weeks": 9,
+   "weeks": 10,
    "img": "",
    "url": "https://www.google.com/search?q=The%20Apothecary%20Diaries%20Netflix"
   },
   {
-   "rank": 10,
-   "name": "Doctor X: Mafia in White",
-   "season": "Doctor X: Mafia in White: Limited Series",
-   "weeks": 9,
+   "rank": 8,
+   "name": "Special Ops: Lioness",
+   "season": "Special Ops: Lioness: Season 1",
+   "weeks": 1,
    "img": "",
-   "url": "https://www.google.com/search?q=Doctor%20X%3A%20Mafia%20in%20White%20Netflix"
+   "url": "https://www.google.com/search?q=Special%20Ops%3A%20Lioness%20Netflix"
+  },
+  {
+   "rank": 9,
+   "name": "Miracles of the ER",
+   "season": "Miracles of the ER: Season 1",
+   "weeks": 5,
+   "img": "",
+   "url": "https://www.google.com/search?q=Miracles%20of%20the%20ER%20Netflix"
+  },
+  {
+   "rank": 10,
+   "name": "Sunshine Through the Rain",
+   "season": "Sunshine Through the Rain: Season 1",
+   "weeks": 6,
+   "img": "",
+   "url": "https://www.google.com/search?q=Sunshine%20Through%20the%20Rain%20Netflix"
   }
  ],
- "global_week": "2026-12-06",
+ "global_week": "2026-12-13",
  "global_items": [
   {
    "rank": 1,
    "name": "Trinity",
    "season": "Trinity: Season 1",
-   "weeks": 1,
+   "weeks": 2,
    "img": "",
    "lang": "英語",
-   "views": 13500000,
+   "views": 8500000,
    "url": "https://www.google.com/search?q=Trinity%20Netflix"
   },
   {
    "rank": 2,
    "name": "Pride and Prejudice",
    "season": "Pride and Prejudice: Limited Series",
-   "weeks": 1,
+   "weeks": 2,
    "img": "",
    "lang": "英語",
-   "views": 7000000,
+   "views": 8100000,
    "url": "https://www.google.com/search?q=Pride%20and%20Prejudice%20Netflix"
   },
   {
    "rank": 3,
-   "name": "The Hunting Wives",
-   "season": "The Hunting Wives: Season 2",
-   "weeks": 2,
+   "name": "The Murder of JonBenét Ramsey",
+   "season": "The Murder of JonBenét Ramsey: Limited Series",
+   "weeks": 1,
    "img": "",
    "lang": "英語",
-   "views": 6600000,
-   "url": "https://www.google.com/search?q=The%20Hunting%20Wives%20Netflix"
+   "views": 7900000,
+   "url": "https://www.google.com/search?q=The%20Murder%20of%20JonBen%C3%A9t%20Ramsey%20Netflix"
   },
   {
    "rank": 4,
-   "name": "Salish's 12 Games of Christmas",
-   "season": "Salish's 12 Games of Christmas: Season 1",
-   "weeks": 2,
+   "name": "Grifters",
+   "season": "Grifters: Season 1",
+   "weeks": 1,
    "img": "",
-   "lang": "英語",
-   "views": 5000000,
-   "url": "https://www.google.com/search?q=Salish%27s%2012%20Games%20of%20Christmas%20Netflix"
+   "lang": "非英語",
+   "views": 6000000,
+   "url": "https://www.google.com/search?q=Grifters%20Netflix"
   },
   {
    "rank": 5,
    "name": "The Hunting Wives",
-   "season": "The Hunting Wives: Season 1",
-   "weeks": 6,
+   "season": "The Hunting Wives: Season 2",
+   "weeks": 3,
    "img": "",
    "lang": "英語",
-   "views": 4600000,
+   "views": 3900000,
    "url": "https://www.google.com/search?q=The%20Hunting%20Wives%20Netflix"
   },
   {
    "rank": 6,
-   "name": "The Trials of Karen Read",
-   "season": "The Trials of Karen Read: Season 1",
-   "weeks": 2,
-   "img": "",
-   "lang": "英語",
-   "views": 4200000,
-   "url": "https://www.google.com/search?q=The%20Trials%20of%20Karen%20Read%20Netflix"
-  },
-  {
-   "rank": 7,
-   "name": "The Body",
-   "season": "The Body: Season 1",
-   "weeks": 4,
-   "img": "",
-   "lang": "英語",
-   "views": 3900000,
-   "url": "https://www.google.com/search?q=The%20Body%20Netflix"
-  },
-  {
-   "rank": 8,
-   "name": "Toos: The Van der Valk Kidnapping",
-   "season": "Toos: The Van der Valk Kidnapping: Limited Series",
-   "weeks": 2,
-   "img": "",
-   "lang": "非英語",
-   "views": 3900000,
-   "url": "https://www.google.com/search?q=Toos%3A%20The%20Van%20der%20Valk%20Kidnapping%20Netflix"
-  },
-  {
-   "rank": 9,
-   "name": "From",
-   "season": "From: Season 1",
-   "weeks": 4,
-   "img": "",
-   "lang": "英語",
-   "views": 3200000,
-   "url": "https://www.google.com/search?q=From%20Netflix"
-  },
-  {
-   "rank": 10,
-   "name": "World War II: Behind Enemy Lines",
-   "season": "World War II: Behind Enemy Lines: Season 1",
+   "name": "Selling Sunset",
+   "season": "Selling Sunset: Season 10",
    "weeks": 1,
    "img": "",
    "lang": "英語",
-   "views": 3200000,
-   "url": "https://www.google.com/search?q=World%20War%20II%3A%20Behind%20Enemy%20Lines%20Netflix"
+   "views": 3500000,
+   "url": "https://www.google.com/search?q=Selling%20Sunset%20Netflix"
+  },
+  {
+   "rank": 7,
+   "name": "Gabby’s Dollhouse: Makers and Bakers Holiday",
+   "season": "Gabby’s Dollhouse: Makers and Bakers Holiday: Season 1",
+   "weeks": 1,
+   "img": "",
+   "lang": "英語",
+   "views": 3100000,
+   "url": "https://www.google.com/search?q=Gabby%E2%80%99s%20Dollhouse%3A%20Makers%20and%20Bakers%20Holiday%20Netflix"
+  },
+  {
+   "rank": 8,
+   "name": "The Hunting Wives",
+   "season": "The Hunting Wives: Season 1",
+   "weeks": 7,
+   "img": "",
+   "lang": "英語",
+   "views": 3100000,
+   "url": "https://www.google.com/search?q=The%20Hunting%20Wives%20Netflix"
+  },
+  {
+   "rank": 9,
+   "name": "The December Breeze",
+   "season": "The December Breeze: Season 1",
+   "weeks": 1,
+   "img": "",
+   "lang": "非英語",
+   "views": 3000000,
+   "url": "https://www.google.com/search?q=The%20December%20Breeze%20Netflix"
+  },
+  {
+   "rank": 10,
+   "name": "The Body",
+   "season": "The Body: Season 1",
+   "weeks": 5,
+   "img": "",
+   "lang": "英語",
+   "views": 2900000,
+   "url": "https://www.google.com/search?q=The%20Body%20Netflix"
   }
  ]
 }

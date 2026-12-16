@@ -1,7 +1,7 @@
 {
  "date": "2026-12-16",
- "updated": "2026-12-16 18:12",
- "universe": 111,
+ "updated": "2026-12-16 18:46",
+ "universe": 115,
  "top_premium": [
   {
    "code": "00670L",
@@ -13,6 +13,42 @@
    "nav": 144.94,
    "premium": 3.56,
    "value_m": 59,
+   "div_last": null,
+   "div_date": null,
+   "div_n": 0,
+   "yield_12m": null,
+   "div_dates": [],
+   "accounts": null
+  },
+  {
+   "code": "00712",
+   "name": "復華富時不動產",
+   "issuer": "復華投信",
+   "market": "上市",
+   "close": 6.85,
+   "chg_pct": 0.88,
+   "nav": 6.65,
+   "premium": 3.01,
+   "value_m": 218,
+   "div_last": 0.195,
+   "div_date": "2026-12-17",
+   "div_n": 1,
+   "yield_12m": 2.85,
+   "div_dates": [
+    "2026-12-17"
+   ],
+   "accounts": null
+  },
+  {
+   "code": "00924",
+   "name": "復華S&P500成長",
+   "issuer": "復華投信",
+   "market": "上市",
+   "close": 30.14,
+   "chg_pct": -0.76,
+   "nav": 29.46,
+   "premium": 2.31,
+   "value_m": 29,
    "div_last": null,
    "div_date": null,
    "div_n": 0,
@@ -225,40 +261,6 @@
    "yield_12m": null,
    "div_dates": [],
    "accounts": 35381
-  },
-  {
-   "code": "009834",
-   "name": "貝萊德世界黃金",
-   "issuer": "貝萊德投信",
-   "market": "上市",
-   "close": 14.97,
-   "chg_pct": -1.32,
-   "nav": 14.77,
-   "premium": 1.35,
-   "value_m": 27,
-   "div_last": null,
-   "div_date": null,
-   "div_n": 0,
-   "yield_12m": null,
-   "div_dates": [],
-   "accounts": null
-  },
-  {
-   "code": "00762",
-   "name": "元大全球AI",
-   "issuer": "元大投信",
-   "market": "上市",
-   "close": 91.1,
-   "chg_pct": -0.76,
-   "nav": 90.02,
-   "premium": 1.2,
-   "value_m": 12,
-   "div_last": null,
-   "div_date": null,
-   "div_n": 0,
-   "yield_12m": null,
-   "div_dates": [],
-   "accounts": null
   }
  ],
  "top_discount": [
@@ -416,15 +418,15 @@
    "accounts": null
   },
   {
-   "code": "00650L",
-   "name": "復華香港正2",
+   "code": "00409A",
+   "name": "主動復華全球50",
    "issuer": "復華投信",
    "market": "上市",
-   "close": 13.15,
-   "chg_pct": -2.16,
-   "nav": 13.26,
-   "premium": -0.83,
-   "value_m": 24,
+   "close": 6.64,
+   "chg_pct": -1.19,
+   "nav": 6.7,
+   "premium": -0.9,
+   "value_m": 27,
    "div_last": null,
    "div_date": null,
    "div_n": 0,
@@ -467,23 +469,6 @@
    "accounts": null
   },
   {
-   "code": "006207",
-   "name": "復華滬深",
-   "issuer": "復華投信",
-   "market": "上市",
-   "close": 29.31,
-   "chg_pct": -0.71,
-   "nav": 29.43,
-   "premium": -0.41,
-   "value_m": 20,
-   "div_last": null,
-   "div_date": null,
-   "div_n": 0,
-   "yield_12m": null,
-   "div_dates": [],
-   "accounts": null
-  },
-  {
    "code": "00688L",
    "name": "國泰20年美債正2",
    "issuer": "國泰投信",
@@ -510,6 +495,23 @@
    "nav": 6.5026,
    "premium": -0.35,
    "value_m": 69,
+   "div_last": null,
+   "div_date": null,
+   "div_n": 0,
+   "yield_12m": null,
+   "div_dates": [],
+   "accounts": null
+  },
+  {
+   "code": "00928",
+   "name": "中信上櫃ESG 30",
+   "issuer": "中國信託投信",
+   "market": "上櫃",
+   "close": 21.42,
+   "chg_pct": 4.49,
+   "nav": 21.49,
+   "premium": -0.33,
+   "value_m": 11,
    "div_last": null,
    "div_date": null,
    "div_n": 0,
@@ -586,6 +588,25 @@
    "yield_12m": 0.7,
    "div_dates": [
     "2026-12-03"
+   ],
+   "accounts": null
+  },
+  {
+   "code": "00712",
+   "name": "復華富時不動產",
+   "issuer": "復華投信",
+   "market": "上市",
+   "close": 6.85,
+   "chg_pct": 0.88,
+   "nav": 6.65,
+   "premium": 3.01,
+   "value_m": 218,
+   "div_last": 0.195,
+   "div_date": "2026-12-17",
+   "div_n": 1,
+   "yield_12m": 2.85,
+   "div_dates": [
+    "2026-12-17"
    ],
    "accounts": null
   },
@@ -848,23 +869,6 @@
    "div_dates": [
     "2026-12-16"
    ],
-   "accounts": null
-  },
-  {
-   "code": "00412A",
-   "name": "主動安聯亞半導體",
-   "issuer": "安聯投信",
-   "market": "上市",
-   "close": 6.6,
-   "chg_pct": -1.79,
-   "nav": 6.58,
-   "premium": 0.3,
-   "value_m": 48,
-   "div_last": null,
-   "div_date": null,
-   "div_n": 0,
-   "yield_12m": null,
-   "div_dates": [],
    "accounts": null
   }
  ]

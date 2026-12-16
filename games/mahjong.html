@@ -42,6 +42,15 @@ html,body{margin:0;height:100%;background:#0b3d2e;color:#f1f5f9;font-family:syst
 #acts button.hu{background:linear-gradient(180deg,#fca5a5,#dc2626);color:#fff;box-shadow:0 4px 0 #7f1d1d,0 0 18px rgba(239,68,68,.8)}
 #acts button.pass{background:#e2e8f0;box-shadow:0 3px 0 #64748b}
 .row{display:flex;gap:2px;align-items:flex-end;flex-wrap:nowrap}
+body.bigm .row.hand{flex-wrap:wrap;justify-content:center;gap:4px;max-width:100%}
+body.bigm #acts button{font-size:26px;padding:10px 26px}
+body.bigm #info{font-size:16px}
+body.bigm .seat{font-size:15px}
+.cnt{font-size:16px;font-weight:700;background:rgba(0,0,0,.3);padding:2px 10px;border-radius:8px}
+body.bigm #table{grid-template-rows:auto minmax(0,1fr) auto auto}
+body.bigm #center{overflow:auto}
+body.bigm #table{overflow-y:auto}
+@media (max-width:640px){#big{padding:3px 6px}}
 .melds{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
 .meld{display:flex;gap:1px}
 .t{width:var(--w);height:calc(var(--w)*1.36);display:inline-block;flex:none;border-radius:5px;position:relative;filter:drop-shadow(1px 2px 1.5px rgba(0,0,0,.45))}
@@ -92,9 +101,9 @@ html,body{margin:0;height:100%;background:#0b3d2e;color:#f1f5f9;font-family:syst
 <div id="ov"><div class="box">
   <h1>雀友 3 缺 1</h1>
   <p id="omsg">三位電腦雀友已經就座，就差你一位！這是台灣 16 張麻將：湊齊 5 組（順子、刻子或槓）加 1 對眼就能胡牌。</p>
-  <p id="ohelp" style="font-size:15px;color:#bbf7d0">右上角「🔍 牌」可切換牌的大小（標準／大／特大），「🗣」開關語音喊牌。<br>輪到你時，點一張牌打出；別人打出的牌可以「吃、碰、槓、胡」，按畫面上的按鈕即可。<br>本遊戲為簡化版（不含花牌），只計遊戲積分，與金錢無關。</p>
+  <p id="ohelp" style="font-size:16px;color:#bbf7d0">右上角「🔍 牌」可切換牌的大小（標準／大／特大／超大，預設超大），「🗣」開關語音喊牌。<br>輪到你時，點一張牌打出；別人打出的牌可以「吃、碰、槓、胡」，按畫面上的按鈕即可。<br>本遊戲為簡化版（不含花牌），只計遊戲積分，與金錢無關。</p>
   <div id="odetail"></div>
-  <button class="go" id="start" type="button">開始打牌</button>
+  <button class="go" id="start" type="button">開始打牌</button> <button class="go" id="vtest" type="button" style="background:linear-gradient(90deg,#bbf7d0,#4ade80)">🔈 測試語音</button><p id="vnote" style="font-size:14px;color:#fde68a"></p>
   <div id="share"></div>
   <div id="links" style="display:none"><a href="../trends.html">看今日熱門話題 →</a><a href="neon-maze.html">玩霓虹迷宮 →</a><a href="sky-falcon.html">玩雲霄戰鷹 →</a></div>
 </div></div>
@@ -112,12 +121,17 @@ function tone(f,d,type,vol,slide){if(mute)return;var ac=getAC();if(!ac)return;tr
 function clack(){tone(1800,.04,"square",.03,900);tone(260,.06,"triangle",.05)}
 // 語音：使用瀏覽器內建語音合成（優先裝置本機語音），沒有中文語音時改用合成提示音
 var voiceOn=true;try{voiceOn=localStorage.getItem("mjVoice")!=="off"}catch(e){}
-var ZH=null;function pickVoice(){if(!window.speechSynthesis)return;var vs=speechSynthesis.getVoices().filter(function(v){return/^zh/i.test(v.lang)});vs.sort(function(a,b){return(b.localService-a.localService)||((/TW|Hant/i.test(b.lang+b.name))-(/TW|Hant/i.test(a.lang+a.name)))});ZH=vs[0]||null}
-if(window.speechSynthesis){pickVoice();speechSynthesis.onvoiceschanged=pickVoice}
+var ZH=null,VSTATE="none";
+function pickVoice(){if(!window.speechSynthesis)return;var all=speechSynthesis.getVoices(),vs=all.filter(function(v){return/^(zh|cmn)/i.test(v.lang)||/Chinese|中文|國語|普通話|Mandarin|Taiwan/i.test(v.name)});
+ vs.sort(function(a,b){var ta=/TW|Hant|Taiwan|臺灣|台灣/i.test(a.lang+a.name),tb=/TW|Hant|Taiwan|臺灣|台灣/i.test(b.lang+b.name);return(tb-ta)||(b.localService-a.localService)});
+ ZH=vs[0]||null;VSTATE=all.length?(ZH?"ok":"nozh"):"none"}
+if(window.speechSynthesis){pickVoice();speechSynthesis.onvoiceschanged=pickVoice;setTimeout(pickVoice,800)}
 var PITCH=[1,0.75,1.35,0.6];
-function speak(word,seat,loud){if(!voiceOn||mute)return;
- if(window.speechSynthesis&&ZH){try{if(loud)speechSynthesis.cancel();var u=new SpeechSynthesisUtterance(word);u.voice=ZH;u.lang=ZH.lang;u.rate=loud?1.05:1.25;u.pitch=PITCH[seat||0];u.volume=loud?1:.8;speechSynthesis.speak(u);return}catch(e){}}
- if(loud){tone(520+(seat||0)*60,.12,"square",.06);setTimeout(function(){tone(780+(seat||0)*60,.18,"square",.06)},110)}}
+function speak(word,seat,loud){if(!voiceOn||mute)return;var ok=false;
+ if(window.speechSynthesis){try{if(!loud&&(speechSynthesis.pending))return;if(loud&&speechSynthesis.speaking)speechSynthesis.cancel();speechSynthesis.resume();
+  var u=new SpeechSynthesisUtterance(word);if(ZH){u.voice=ZH;u.lang=ZH.lang}else u.lang="zh-TW";u.rate=loud?1:1.2;u.pitch=PITCH[seat||0];u.volume=1;speechSynthesis.speak(u);ok=VSTATE!=="nozh"}catch(e){}}
+ if(loud&&!ok){tone(520+(seat||0)*60,.14,"square",.07);setTimeout(function(){tone(780+(seat||0)*60,.2,"square",.07)},120)}}
+function voiceNote(){if(!window.speechSynthesis)return"這個瀏覽器不支援語音，會改用提示音。";pickVoice();if(VSTATE==="nozh")return"你的裝置沒有安裝中文語音，目前會改用提示音。可在系統設定的「語言／語音」加入「中文（台灣）」語音後重新開啟遊戲。";if(VSTATE==="none")return"語音尚在載入中，若沒有聲音請再按一次測試。";return"使用語音："+ZH.name}
 $("voice").textContent=voiceOn?"🗣":"🤐";$("voice").onclick=function(){voiceOn=!voiceOn;try{localStorage.setItem("mjVoice",voiceOn?"on":"off")}catch(e){}this.textContent=voiceOn?"🗣":"🤐";if(!voiceOn&&window.speechSynthesis)speechSynthesis.cancel()};
 $("snd").onclick=function(){mute=!mute;this.textContent=mute?"🔇":"🔊"};
 var Music=(function(){var on=true,timer=null,step=0,next=0,ac=null,song=null,bus=null;
@@ -257,7 +271,7 @@ function drawGame(){playing=false;ga("hand_end",{game:GAME,result:"draw",tai:0,s
 // ---- 畫面 ----
 function render(){var t0=seats[0];if(!t0||!t0.hand)return;$("mypt").textContent=t0.pts;
  [1,2,3].forEach(function(i){var s=seats[i],el=$("s"+i);el.className="seat"+(turn===i&&playing?" on":"");
-  var backs="";for(var k=0;k<s.hand.length;k++)backs+=T(null,"xs");
+  var backs="";if(sizeLv>=2)backs='<span class="cnt">🀫 '+s.hand.length+' 張</span>';else for(var k=0;k<s.hand.length;k++)backs+=T(null,"xs");
   el.innerHTML='<span class="nm"><span class="av" style="background:'+AVC[i]+'">'+s.name.slice(-1)+'</span>'+WINDS[seatWind(i)]+"・"+s.name+'</span><span class="pt">'+s.pts+'</span><div class="backs">'+backs+'</div><div class="melds">'+s.melds.map(function(m){return'<span class="meld">'+m.tiles.map(function(x,q){return T(m.type==="an"&&(q===0||q===3)?null:x,"xs")}).join("")+"</span>"}).join("")+"</div>"});
  [0,1,2,3].forEach(function(i){var s=seats[i];$("d"+i).innerHTML=s.disc.map(function(x,q){return T(x,"sm"+(lastD&&lastD.from===i&&q===s.disc.length-1?" last":""))}).join("")});
  var cw=function(i){return'<span class="'+(turn===i&&playing?"on":"")+'">'+WINDS[seatWind(i)]+"</span>"};
@@ -285,10 +299,14 @@ function banner(txt,col){var b=$("banner");b.textContent=txt;b.style.color=col||
 var FX=$("fxc"),fxx=FX.getContext("2d"),bits=[];
 function confetti(){FX.width=innerWidth;FX.height=innerHeight;for(var i=0;i<160;i++)bits.push({x:innerWidth/2,y:innerHeight*.45,vx:(Math.random()-.5)*14,vy:-Math.random()*14-4,r:Math.random()*6.28,vr:(Math.random()-.5)*.4,c:["#fde68a","#f59e0b","#fff7d6","#ef4444","#22c55e"][i%5],t:1.8+Math.random()})}
 (function fxLoop(){if(bits.length){fxx.clearRect(0,0,FX.width,FX.height);bits.forEach(function(b){b.x+=b.vx;b.y+=b.vy;b.vy+=.35;b.vx*=.99;b.r+=b.vr;b.t-=1/60;fxx.save();fxx.translate(b.x,b.y);fxx.rotate(b.r);fxx.globalAlpha=Math.max(0,Math.min(1,b.t));fxx.fillStyle=b.c;fxx.fillRect(-4,-2.5,8,5);fxx.restore()});bits=bits.filter(function(b){return b.t>0&&b.y<FX.height+20});if(!bits.length)fxx.clearRect(0,0,FX.width,FX.height)}requestAnimationFrame(fxLoop)})();
-var SIZES=[["標準",48,.55],["大",64,.7],["特大",84,.8]],sizeLv=1;try{var sv=localStorage.getItem("mjSize");if(sv!==null)sizeLv=+sv}catch(e){}
-function fit(){var sz=SIZES[sizeLv],w=Math.min(sz[1],Math.max(18,(window.innerWidth-24-46)/17));
- document.documentElement.style.setProperty("--w",w.toFixed(1)+"px");document.documentElement.style.setProperty("--sw",Math.max(18,Math.min(sz[1]*.6,w*sz[2])).toFixed(1)+"px");$("big").textContent="🔍 牌："+sz[0]}
-$("big").onclick=function(){sizeLv=(sizeLv+1)%SIZES.length;try{localStorage.setItem("mjSize",sizeLv)}catch(e){}fit()};
+var SIZES=[["標準",48],["大",64],["特大",96],["超大",128]],sizeLv=3;try{var sv=localStorage.getItem("mjSize2");if(sv!==null)sizeLv=+sv}catch(e){}
+function fit(){var sz=SIZES[sizeLv],W=window.innerWidth,Hh=window.innerHeight,avail=W-28,w;
+ if(sizeLv<=1)w=Math.min(sz[1],Math.max(18,(avail-46)/17));
+ else{var minPer=W<700?5:8;w=Math.min(sz[1],(avail-4*minPer)/minPer);
+  for(var guard=0;guard<40;guard++){var per=Math.max(1,Math.floor(avail/(w+4))),rows=Math.ceil(17/per);if(rows*w*1.4<=Hh*(Hh<520?.42:.58)||w<=30)break;w-=4}}
+ document.body.classList.toggle("bigm",sizeLv>=2);
+ document.documentElement.style.setProperty("--w",w.toFixed(1)+"px");document.documentElement.style.setProperty("--sw",Math.max(20,Math.min(sizeLv>=2?46:38,w*.55)).toFixed(1)+"px");$("big").textContent=(W<640?"🔍":"🔍 牌：")+sz[0];if(typeof render==="function"&&seats.length)render()}
+$("big").onclick=function(){sizeLv=(sizeLv+1)%SIZES.length;try{localStorage.setItem("mjSize2",sizeLv)}catch(e){}fit()};
 window.addEventListener("resize",fit);fit();
 
 // ---- 開始／結算畫面與分享（本站不記錄任何資料）----
@@ -301,7 +319,8 @@ function shareBox(tai){var box=$("share");box.innerHTML="";var text=tai!=null?"�
  btn("複製連結",function(){var b=this;try{navigator.clipboard.writeText(text+" "+URL).then(function(){b.textContent="已複製！"})}catch(e){b.textContent="請手動複製網址"}ga("share",{method:"copy",content_type:"game_score",item_id:GAME})})}
 function showResult(title,html,tai){setTimeout(function(){var o=$("ov"),h=o.querySelector("h1");h.textContent=title;h.style.fontSize=title.length>8?"30px":"40px";$("omsg").innerHTML="";$("ohelp").style.display="none";$("odetail").innerHTML=html;$("start").textContent="下一局";shareBox(tai);$("links").style.display="block";o.classList.remove("hide")},900)}
 var started=false;
-$("start").onclick=function(){$("ov").classList.add("hide");getAC();Music.start(getAC(),SONG);if(!started){started=true;newGame()}else newHand()};
+$("vtest").onclick=function(){var was=voiceOn;voiceOn=true;speak("碰",0,true);voiceOn=was;$("vnote").textContent=voiceNote()};
+$("start").onclick=function(){speak(started?"下一局":"開始打牌",0,true);$("ov").classList.add("hide");getAC();Music.start(getAC(),SONG);if(!started){started=true;newGame()}else newHand()};
 document.addEventListener("visibilitychange",function(){if(document.hidden)Music.stop();else if(started&&$("ov").classList.contains("hide"))Music.start(getAC(),SONG)});
 window.__mj={seats:function(){return seats},state:function(){return{turn:turn,playing:playing,pend:!!pend,wall:wall.length}}};// 供自動測試讀取狀態
 })();

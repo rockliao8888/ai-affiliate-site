@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
 <title>霓虹迷宮 Neon Maze｜3D 迷宮小遊戲｜熱門資訊排行榜</title>
-<meta name="description" content="霓虹迷宮：免費線上 3D 迷宮小遊戲。操控光球收集星光種子、閃避巡邏方塊，吃下能量星還能反擊。支援鍵盤與手機觸控，不用下載。">
+<meta name="description" content="霓虹迷宮：免費線上 3D 迷宮小遊戲。操控光球收集星光種子、閃避巡邏方塊，吃下能量星還能反擊。支援單人與雙人同機、鍵盤與手機觸控，不用下載。">
 <link rel="canonical" href="https://www.yours-news.com/games/neon-maze.html">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-4XLWMTBEFS"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());gtag("config","G-4XLWMTBEFS");</script>
 <style>
@@ -13,24 +13,32 @@ html,body{margin:0;height:100%;background:#05060f;color:#e5e7eb;font-family:syst
 #bar a{color:#5eead4;text-decoration:none;white-space:nowrap}
 #bar .sp{flex:1}
 #bar b{color:#fde68a}
+#bar .p2{display:none}
 #bar button{background:none;border:1px solid #334155;color:#e5e7eb;border-radius:8px;padding:3px 8px;font-size:14px;cursor:pointer}
 canvas{position:fixed;top:44px;left:0;width:100%;height:calc(100% - 44px);display:block}
-#ov{position:fixed;inset:44px 0 0 0;display:flex;align-items:center;justify-content:center;background:rgba(5,6,15,.78);text-align:center;z-index:4}
+#ov{position:fixed;inset:44px 0 0 0;display:flex;align-items:center;justify-content:center;background:rgba(5,6,15,.8);text-align:center;z-index:4;overflow:auto}
 #ov.hide{display:none}
-#ov .box{max-width:440px;padding:22px}
+#ov .box{max-width:460px;padding:22px}
 #ov h1{margin:0 0 6px;font-size:34px;letter-spacing:2px;color:#67e8f9;text-shadow:0 0 18px #22d3ee}
 #ov p{line-height:1.7;color:#cbd5e1;margin:8px 0}
-#ov .go{margin-top:14px;font-size:20px;padding:10px 34px;border-radius:999px;border:0;background:linear-gradient(90deg,#22d3ee,#a78bfa);color:#05060f;font-weight:700;cursor:pointer}
+.go{margin:10px 6px 0;font-size:19px;padding:10px 26px;border-radius:999px;border:0;background:linear-gradient(90deg,#22d3ee,#a78bfa);color:#05060f;font-weight:700;cursor:pointer}
+.go.alt{background:linear-gradient(90deg,#fbbf24,#f472b6)}
+#share,#links{display:none;margin-top:14px}
+#share button,#share a,#links a{display:inline-block;margin:4px;padding:7px 14px;border-radius:999px;border:1px solid #334155;background:#111827;color:#e5e7eb;text-decoration:none;font-size:14px;cursor:pointer}
+#links a{color:#5eead4}
+#tip2{font-size:13px;color:#94a3b8}
 #pad{position:fixed;right:14px;bottom:14px;display:none;grid-template-columns:repeat(3,58px);grid-template-rows:repeat(3,58px);gap:4px;z-index:6;opacity:.85}
 #pad button{border-radius:14px;border:1px solid #334155;background:rgba(30,41,59,.85);color:#e5e7eb;font-size:24px}
-@media (hover:none),(pointer:coarse){#pad{display:grid}}@media (max-width:520px){#bar{gap:8px;font-size:13px;padding:0 8px}#bar span:nth-of-type(2){display:none}}
+@media (hover:none),(pointer:coarse){#pad{display:grid}}
+@media (max-width:520px){#bar{gap:8px;font-size:13px;padding:0 8px}#bar .hi{display:none}}
 </style>
 </head>
 <body>
 <div id="bar">
   <a href="../games.html">‹ 小遊戲</a>
-  <span>分數 <b id="sc">0</b></span>
-  <span>最高 <b id="hi">0</b></span>
+  <span><span class="p2">P1 </span>分數 <b id="sc">0</b></span>
+  <span class="p2">P2 分數 <b id="sc2">0</b></span>
+  <span class="hi">最高 <b id="hi">0</b></span>
   <span>關卡 <b id="lv">1</b></span>
   <span id="lf"></span>
   <span class="sp"></span>
@@ -40,10 +48,12 @@ canvas{position:fixed;top:44px;left:0;width:100%;height:calc(100% - 44px);displa
 <canvas id="cv"></canvas>
 <div id="ov"><div class="box">
   <h1>霓虹迷宮</h1>
-  <p>操控發光的<b style="color:#67e8f9">光球</b>，收集迷宮裡所有<b style="color:#fde68a">星光種子</b>就能過關。</p>
-  <p>小心四台<b style="color:#f472b6">巡邏方塊</b>！吃下角落閃爍的<b style="color:#fb923c">能量星</b>，方塊會暫時變藍，這時可以反過來撞掉它們。</p>
-  <p style="font-size:14px;color:#94a3b8">電腦：方向鍵或 WASD 移動，P 暫停<br>手機：在畫面上滑動，或使用右下角方向鍵</p>
-  <button class="go" id="start" type="button">開始遊戲</button>
+  <p id="msg">操控發光的<b style="color:#67e8f9">光球</b>，收集迷宮裡所有<b style="color:#fde68a">星光種子</b>就能過關。小心四台<b style="color:#f472b6">巡邏方塊</b>！吃下角落閃爍的<b style="color:#fb923c">能量星</b>，方塊會暫時變藍，這時可以反過來撞掉它們。</p>
+  <p id="help" style="font-size:14px;color:#94a3b8">單人：方向鍵或 WASD 移動，P 暫停；手機可滑動或用右下角方向鍵<br>雙人同機：P1 用 WASD、P2 用方向鍵，一起闖關比分數</p>
+  <button class="go" id="start1" type="button">單人遊戲</button><button class="go alt" id="start2" type="button">雙人同機</button>
+  <p id="tip2"></p>
+  <div id="share"></div>
+  <div id="links"><a href="../trends.html">看今日熱門話題 →</a><a href="../top10.html">10 大熱門影片 →</a><a href="sky-falcon.html">玩雲霄戰鷹 →</a></div>
 </div></div>
 <div id="pad">
   <span></span><button data-d="0" type="button" aria-label="上">▲</button><span></span>
@@ -53,7 +63,7 @@ canvas{position:fixed;top:44px;left:0;width:100%;height:calc(100% - 44px);displa
 <script>
 (function(){
 "use strict";
-// ---- 原創迷宮（# 牆、. 星光種子、o 能量星、P 起點、G 方塊基地、- 基地門）----
+// ---- 原創迷宮（# 牆、. 星光種子、o 能量星、G 方塊基地、- 基地門）----
 var MAP=[
 "#####################",
 "#.........#.........#",
@@ -66,28 +76,28 @@ var MAP=[
 "#.###.#.#GGG#.#.###.#",
 "#.....#.#GGG#.#.....#",
 "###.#...#####...#.###",
-"#...#.....P.....#...#",
+"#...#...........#...#",
 "#.#.#####.#.#####.#.#",
 "#.#.......#.......#.#",
 "#.#.###.#####.###.#.#",
 "#o..#.....#.....#..o#",
 "#####################"];
-var W=MAP[0].length,H=MAP.length,WALLH=0.85;
+var W=MAP[0].length,H=MAP.length,WALLH=0.85,GAME="neon_maze",URL="https://www.yours-news.com/games/neon-maze.html";
 var DIRS=[{x:0,z:-1},{x:0,z:1},{x:-1,z:0},{x:1,z:0}];// 上 下 左 右
-var cv=document.getElementById("cv"),cx=cv.getContext("2d");
-var $=function(i){return document.getElementById(i)};
-var grid,dots,player,drones,score=0,lives=3,level=1,state="title",timer=0,fright=0,combo=0,modeT=0,paused=false,flash=0,parts=[];
+var cv=document.getElementById("cv"),cx=cv.getContext("2d"),$=function(i){return document.getElementById(i)};
+var grid,dots,players=[],drones,level=1,state="title",timer=0,fright=0,combo=0,modeT=0,paused=false,flash=0,parts=[],pops=[],mode=1,coarse=window.matchMedia("(pointer:coarse)").matches;
 var hi=0;try{hi=+localStorage.getItem("neonMazeHi")||0}catch(e){}
 $("hi").textContent=hi;
+function ga(n,p){try{if(window.gtag)gtag("event",n,p)}catch(e){}}
+if(coarse&&!window.matchMedia("(hover:hover)").matches){$("start2").style.display="none";$("tip2").textContent="雙人同機模式需要使用實體鍵盤"}
 
-// ---- 音效（WebAudio 合成，原創） ----
-var AC=null,mute=false;
+// ---- 音效（WebAudio 即時合成） ----
+var AC=null,mute=false,blip=0;
 function tone(f,d,type,vol,slide){if(mute)return;try{AC=AC||new(window.AudioContext||window.webkitAudioContext)();var o=AC.createOscillator(),g=AC.createGain(),t=AC.currentTime;o.type=type||"square";o.frequency.setValueAtTime(f,t);if(slide)o.frequency.exponentialRampToValueAtTime(slide,t+d);g.gain.setValueAtTime(vol||.05,t);g.gain.exponentialRampToValueAtTime(.0001,t+d);o.connect(g);g.connect(AC.destination);o.start(t);o.stop(t+d)}catch(e){}}
-var blip=0;
 $("snd").onclick=function(){mute=!mute;this.textContent=mute?"🔇":"🔊"};
 
 // ---- 3D 投影 ----
-var DPR=1,CW=0,CH=0,S=1,OX=0,OY=0,eye,R,U,F;
+var DPR=1,CW=0,CH=0,S=1,OX=0,OY=0,eye,R,U,F,PF,PT;
 function sub(a,b){return[a[0]-b[0],a[1]-b[1],a[2]-b[2]]}
 function dot(a,b){return a[0]*b[0]+a[1]*b[1]+a[2]*b[2]}
 function cross(a,b){return[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]]}
@@ -95,37 +105,41 @@ function norm(a){var l=Math.hypot(a[0],a[1],a[2]);return[a[0]/l,a[1]/l,a[2]/l]}
 function setCam(){var portrait=CH>CW*1.1;eye=[W/2,portrait?34:18,H+(portrait?3:12)];var tg=[W/2,0,H/2+0.6];F=norm(sub(tg,eye));R=norm(cross(F,[0,1,0]));U=cross(R,F)}
 function raw(x,y,z){var d=[x-eye[0],y-eye[1],z-eye[2]],cz=dot(d,F);return[dot(d,R)/cz,-dot(d,U)/cz,cz]}
 function P(x,y,z){var r=raw(x,y,z);return[OX+S*r[0],OY+S*r[1],r[2]]}
-var PF,PT;// 預先投影的地面與牆頂格點
 function resize(){DPR=Math.min(window.devicePixelRatio||1,2);CW=cv.clientWidth;CH=cv.clientHeight;cv.width=CW*DPR;cv.height=CH*DPR;cx.setTransform(DPR,0,0,DPR,0,0);setCam();
  var xs=[],ys=[];[[0,0,0],[W,0,0],[0,0,H],[W,0,H],[0,WALLH,0],[W,WALLH,0],[0,WALLH,H],[W,WALLH,H]].forEach(function(p){var r=raw(p[0],p[1],p[2]);xs.push(r[0]);ys.push(r[1])});
- var x0=Math.min.apply(0,xs),x1=Math.max.apply(0,xs),y0=Math.min.apply(0,ys),y1=Math.max.apply(0,ys),m=10,bottom=(window.matchMedia("(pointer:coarse)").matches?190:10);
+ var x0=Math.min.apply(0,xs),x1=Math.max.apply(0,xs),y0=Math.min.apply(0,ys),y1=Math.max.apply(0,ys),m=10,bottom=(coarse?190:10);
  S=Math.min((CW-2*m)/(x1-x0),(CH-m-bottom)/(y1-y0));OX=CW/2-S*(x0+x1)/2;OY=m+(CH-m-bottom)/2-S*(y0+y1)/2;
  PF=[];PT=[];for(var z=0;z<=H;z++){PF[z]=[];PT[z]=[];for(var x=0;x<=W;x++){PF[z][x]=P(x,0,z);PT[z][x]=P(x,WALLH,z)}}}
 window.addEventListener("resize",resize);
 
 // ---- 遊戲邏輯 ----
+var LOOK=[{inner:"#ecfeff",outer:"#0891b2",ring:"rgba(103,232,249,.6)",burst:"#67e8f9"},{inner:"#fffbeb",outer:"#d97706",ring:"rgba(251,191,36,.6)",burst:"#fbbf24"}];
 function cell(x,z){return(x<0||x>=W||z<0||z>=H)?"#":grid[z][x]}
 function open(x,z){var c=cell(x,z);return c!=="#"&&c!=="G"&&c!=="-"}
+function makePlayers(){players=[];for(var i=0;i<mode;i++)players.push({id:i,score:0,lives:3,look:LOOK[i]})}
+function startPos(p){return mode===1?{x:10,z:11}:(p.id===0?{x:8,z:11}:{x:12,z:11})}
+function placePlayer(p){var s=startPos(p);p.x=s.x;p.z=s.z;p.dir=null;p.want=null;p.t=0;p.alive=true;p.respawn=0;p.inv=mode===2?1.5:0}
 function resetLevel(){grid=MAP.map(function(r){return r.split("")});dots=0;
- for(var z=0;z<H;z++)for(var x=0;x<W;x++){var c=grid[z][x];if(c==="."||c==="o")dots++;if(c==="P"){grid[z][x]=" ";}}
+ for(var z=0;z<H;z++)for(var x=0;x<W;x++){var c=grid[z][x];if(c==="."||c==="o")dots++}
  resetActors()}
-function resetActors(){player={x:10,z:11,dir:null,want:null,t:0,speed:5.6,alive:true,dead:0};
+function resetActors(){players.forEach(function(p){if(p.lives>0)placePlayer(p);else p.alive=false});
  var cols=["#f472b6","#fb923c","#a3e635","#c084fc"],pos=[[9,8],[10,8],[11,8],[10,9]];
  drones=cols.map(function(c,i){return{i:i,color:c,x:pos[i][0],z:pos[i][1],hx:pos[i][0],hz:pos[i][1],dir:null,t:0,state:"house",wait:1.2+i*3.2,rot:Math.random()*6}});
  fright=0;modeT=0;timer=0}
 function wpos(e){var d=e.dir||{x:0,z:0};return{x:e.x+0.5+d.x*e.t,z:e.z+0.5+d.z*e.t}}
 function opp(a,b){return a&&b&&a.x===-b.x&&a.z===-b.z}
-function eat(x,z){var c=grid[z][x];if(c==="."){grid[z][x]=" ";dots--;score+=10;if(++blip%2)tone(620,.05,"triangle",.035);else tone(520,.05,"triangle",.035)}
- else if(c==="o"){grid[z][x]=" ";dots--;score+=50;fright=Math.max(3,8-level);combo=0;tone(300,.35,"sawtooth",.05,900);
+function eat(p,x,z){var c=grid[z][x];if(c==="."){grid[z][x]=" ";dots--;p.score+=10;if(++blip%2)tone(620,.05,"triangle",.035);else tone(520,.05,"triangle",.035)}
+ else if(c==="o"){grid[z][x]=" ";dots--;p.score+=50;fright=Math.max(3,8-level);combo=0;tone(300,.35,"sawtooth",.05,900);
   drones.forEach(function(d){if(d.state==="chase"){d.scared=true;if(d.dir&&d.t>0){d.x+=d.dir.x;d.z+=d.dir.z;d.t=1-d.t;d.dir={x:-d.dir.x,z:-d.dir.z}}}})}
  if(dots<=0){state="clear";timer=2;tone(523,.15,"square",.05);setTimeout(function(){tone(784,.3,"square",.05)},150)}}
 function choosePlayer(p){if(p.want&&open(p.x+p.want.x,p.z+p.want.z)){p.dir=p.want;return}if(p.dir&&open(p.x+p.dir.x,p.z+p.dir.z))return;p.dir=null}
-function droneTarget(d){var pp=wpos(player),pd=player.dir||{x:0,z:0},scatter=(modeT%27)<7;
- if(d.state==="home")return{x:10,z:6};
- if(scatter){var c=[[1,1],[19,1],[1,15],[19,15]][d.i];return{x:c[0],z:c[1]}}
+function nearestPlayer(w){var best=null,bd=1e9;players.forEach(function(p){if(!p.alive)return;var q=wpos(p),d=Math.hypot(q.x-w.x,q.z-w.z);if(d<bd){bd=d;best=p}});return best}
+function droneTarget(d){var w=wpos(d),pl=nearestPlayer(w);if(d.state==="home")return{x:10,z:6};
+ var scatter=(modeT%27)<7||!pl;if(scatter){var c=[[1,1],[19,1],[1,15],[19,15]][d.i];return{x:c[0],z:c[1]}}
+ var pp=wpos(pl),pd=pl.dir||{x:0,z:0};
  if(d.i===0)return{x:pp.x,z:pp.z};
  if(d.i===1)return{x:pp.x+pd.x*4,z:pp.z+pd.z*4};
- if(d.i===2){var w=wpos(d);return Math.hypot(w.x-pp.x,w.z-pp.z)>6?{x:pp.x,z:pp.z}:{x:1,z:15}}
+ if(d.i===2)return Math.hypot(w.x-pp.x,w.z-pp.z)>6?{x:pp.x,z:pp.z}:{x:1,z:15};
  return{x:pp.x-pd.x*3,z:pp.z-pd.z*3}}
 function chooseDrone(d){var opts=[];DIRS.forEach(function(dd){if(open(d.x+dd.x,d.z+dd.z)&&!opp(dd,d.dir))opts.push(dd)});
  if(!opts.length){DIRS.forEach(function(dd){if(open(d.x+dd.x,d.z+dd.z))opts.push(dd)})}
@@ -136,31 +150,39 @@ function move(e,dt,choose,onCenter){var m=e.speed*dt,guard=0;
  while(m>0&&guard++<5){if(!e.dir){choose(e);if(!e.dir)return}
   var rem=1-e.t;if(m<rem){e.t+=m;return}
   m-=rem;e.x+=e.dir.x;e.z+=e.dir.z;e.t=0;if(onCenter)onCenter(e);choose(e);if(!e.dir)return}}
+function topScore(){return players.reduce(function(s,p){return Math.max(s,p.score)},0)}
 function update(dt){
  parts=parts.filter(function(p){p.t-=dt;p.x+=p.vx*dt;p.y+=p.vy*dt;p.z+=p.vz*dt;p.vy-=6*dt;return p.t>0});
- if(state==="dying"){timer-=dt;if(timer<=0){if(lives<=0){gameOver()}else{resetActors();state="ready";timer=1.4}}return}
+ if(state==="dying"){timer-=dt;if(timer<=0){if(players.every(function(q){return q.lives<=0})){gameOver()}else{resetActors();state="ready";timer=1.4}}return}
  if(state==="ready"){timer-=dt;if(timer<=0)state="play";return}
  if(state==="clear"){timer-=dt;flash+=dt;if(timer<=0){level++;$("lv").textContent=level;resetLevel();state="ready";timer=1.4}return}
  if(state!=="play")return;
  modeT+=dt;if(fright>0){fright-=dt;if(fright<=0)drones.forEach(function(d){d.scared=false})}
- var p=player;p.speed=5.4+Math.min(level,6)*0.15;
- move(p,dt,choosePlayer,function(e){eat(e.x,e.z)});
+ players.forEach(function(p){if(!p.alive){if(mode===2&&p.lives>0){p.respawn-=dt;if(p.respawn<=0)placePlayer(p)}return}
+  if(p.inv>0)p.inv-=dt;p.speed=5.4+Math.min(level,6)*0.15;move(p,dt,choosePlayer,function(e){eat(e,e.x,e.z)})});
+ if(state!=="play")return;
  drones.forEach(function(d){d.rot+=dt*(d.scared?1.2:2.6);
   if(d.state==="house"){d.wait-=dt;if(d.wait<=0){d.state="chase";d.x=10;d.z=6;d.t=0;d.dir={x:d.i%2?1:-1,z:0}}return}
   if(d.state==="rest"){d.wait-=dt;if(d.wait<=0){d.state="chase";d.scared=false;d.x=10;d.z=6;d.t=0;d.dir={x:-1,z:0}}return}
   d.speed=d.state==="home"?11:(d.scared?3.2:4.6+Math.min(level,8)*0.22);
   move(d,dt,chooseDrone,function(e){if(e.state==="home"&&e.x===10&&e.z===6){e.state="rest";e.wait=1.5;e.x=e.hx;e.z=e.hz;e.t=0;e.dir=null}})});
- var pp=wpos(p);
- drones.forEach(function(d){if(d.state!=="chase")return;var w=wpos(d);if(Math.hypot(w.x-pp.x,w.z-pp.z)<0.62){
-  if(d.scared){d.scared=false;d.state="home";combo++;var pts=200*Math.pow(2,combo-1);score+=pts;burst(w.x,w.z,d.color,18);tone(880,.25,"square",.05,220);popup(w.x,w.z,pts)}
-  else if(state==="play"){die()}}});
- if(score>hi){hi=score;$("hi").textContent=hi;try{localStorage.setItem("neonMazeHi",hi)}catch(e){}}
- $("sc").textContent=score}
-var pops=[];function popup(x,z,v){pops.push({x:x,z:z,v:v,t:1})}
+ players.forEach(function(p){if(!p.alive)return;var pp=wpos(p);
+  drones.forEach(function(d){if(d.state!=="chase"||!p.alive)return;var w=wpos(d);if(Math.hypot(w.x-pp.x,w.z-pp.z)<0.62){
+   if(d.scared){d.scared=false;d.state="home";combo++;var pts=200*Math.pow(2,combo-1);p.score+=pts;burst(w.x,w.z,d.color,18);tone(880,.25,"square",.05,220);pops.push({x:w.x,z:w.z,v:pts,t:1})}
+   else if(p.inv<=0&&state==="play")die(p)}})});
+ var top=topScore();if(top>hi){hi=top;$("hi").textContent=hi;try{localStorage.setItem("neonMazeHi",hi)}catch(e){}}
+ $("sc").textContent=players[0].score;if(players[1])$("sc2").textContent=players[1].score}
 function burst(x,z,c,n){for(var i=0;i<n;i++){var a=Math.random()*6.28,s=1+Math.random()*3;parts.push({x:x,y:.5,z:z,vx:Math.cos(a)*s,vy:2+Math.random()*3,vz:Math.sin(a)*s,t:.6+Math.random()*.4,c:c})}}
-function die(){state="dying";timer=1.6;lives--;drawLives();var w=wpos(player);burst(w.x,w.z,"#67e8f9",30);tone(440,.8,"sawtooth",.06,60)}
-function gameOver(){state="over";showOv("遊戲結束","這次拿到 <b style='color:#fde68a'>"+score+"</b> 分，最高紀錄 "+hi+" 分。","再玩一次")}
-function drawLives(){$("lf").textContent="❤".repeat(Math.max(lives,0))}
+function die(p){var w=wpos(p);burst(w.x,w.z,p.look.burst,30);tone(440,.8,"sawtooth",.06,60);p.lives--;p.alive=false;drawLives();
+ if(mode===1){state="dying";timer=1.6;return}
+ p.respawn=2.5;if(players.every(function(q){return q.lives<=0})){state="dying";timer=1.6}}
+function gameOver(){state="over";
+ var s=players[0].score,msg;
+ if(mode===1)msg="這次拿到 <b style='color:#fde68a'>"+s+"</b> 分，闖到第 "+level+" 關。最高紀錄 "+hi+" 分。";
+ else{var a=players[0].score,b=players[1].score;msg="P1 <b style='color:#67e8f9'>"+a+"</b> 分　P2 <b style='color:#fbbf24'>"+b+"</b> 分<br>"+(a===b?"平手！":(a>b?"P1 獲勝！":"P2 獲勝！"))+"　闖到第 "+level+" 關";s=Math.max(a,b)}
+ ga("game_over",{game:GAME,mode:mode===1?"1p":"2p",score:s,level:level});
+ showOv("遊戲結束",msg,s)}
+function drawLives(){$("lf").textContent=players.map(function(p){return(mode===2?"P"+(p.id+1)+" ":"")+"❤".repeat(Math.max(p.lives,0))}).join("　")}
 
 // ---- 繪圖 ----
 function poly(pts,fill,stroke,lw){cx.beginPath();cx.moveTo(pts[0][0],pts[0][1]);for(var i=1;i<pts.length;i++)cx.lineTo(pts[i][0],pts[i][1]);cx.closePath();if(fill){cx.fillStyle=fill;cx.fill()}if(stroke){cx.strokeStyle=stroke;cx.lineWidth=lw||1;cx.stroke()}}
@@ -178,7 +200,7 @@ function render(now){var t=now/1000;cx.clearRect(0,0,CW,CH);
  poly([PF[0][0],PF[0][W],PF[H][W],PF[H][0]],"#0a0f2a");
  cx.strokeStyle="rgba(56,189,248,.07)";cx.lineWidth=1;for(var gx=0;gx<=W;gx++){cx.beginPath();cx.moveTo(PF[0][gx][0],PF[0][gx][1]);cx.lineTo(PF[H][gx][0],PF[H][gx][1]);cx.stroke()}
  var clearFx=state==="clear"&&Math.floor(flash*6)%2===0,top=clearFx?"#e0f2fe":"#13245e",edge=clearFx?"#ffffff":"#4cc9ff";
- var actors=[{e:player,k:"p"}].concat(drones.map(function(d){return{e:d,k:"d"}}));
+ var actors=players.map(function(p){return{e:p,k:"p"}}).concat(drones.map(function(d){return{e:d,k:"d"}}));
  var order=[];for(var x=0;x<W;x++)order.push(x);order.sort(function(a,b){return Math.abs(b+0.5-eye[0])-Math.abs(a+0.5-eye[0])});
  for(var z=0;z<H;z++){
   order.forEach(function(x){var c=grid[z][x];
@@ -190,9 +212,10 @@ function render(now){var t=now/1000;cx.clearRect(0,0,CW,CH);
    else if(c==="G")poly([PF[z][x],PF[z][x+1],PF[z+1][x+1],PF[z+1][x]],"rgba(244,114,182,.08)");
    else if(c==="."){glow(x+.5,.22,z+.5,.1,"#fffbeb","rgba(253,230,138,.15)")}
    else if(c==="o"){var pulse=.2+.07*Math.sin(t*8);glow(x+.5,.3,z+.5,pulse,"#fff7ed","rgba(251,146,60,.1)")}});
-  actors.forEach(function(a){var e=a.e,w=wpos(e);if(Math.floor(w.z)!==z)return;
-   if(a.k==="p"){if(state==="dying")return;shadow(w.x,w.z,.34);var bob=.05*Math.sin(t*9);
-    var rr=glow(w.x,.45+bob,w.z,.36,"#ecfeff","#0891b2");var hp=P(w.x,.45+bob,w.z);cx.strokeStyle="rgba(103,232,249,.6)";cx.lineWidth=2;cx.beginPath();cx.arc(hp[0],hp[1],rr*1.25+2*Math.sin(t*6),0,6.283);cx.stroke()}
+  actors.forEach(function(a){var e=a.e;if(a.k==="p"&&(!e.alive||e.x===undefined))return;var w=wpos(e);if(Math.floor(w.z)!==z)return;
+   if(a.k==="p"){if(e.inv>0&&Math.floor(t*10)%2)return;shadow(w.x,w.z,.34);var bob=.05*Math.sin(t*9+e.id);
+    var rr=glow(w.x,.45+bob,w.z,.36,e.look.inner,e.look.outer);var hp=P(w.x,.45+bob,w.z);cx.strokeStyle=e.look.ring;cx.lineWidth=2;cx.beginPath();cx.arc(hp[0],hp[1],rr*1.25+2*Math.sin(t*6),0,6.283);cx.stroke();
+    if(mode===2){cx.fillStyle="#fff";cx.font="bold 12px system-ui";cx.textAlign="center";cx.fillText("P"+(e.id+1),hp[0],hp[1]-rr*1.5)}}
    else{if(e.state==="home"){glow(w.x,.5,w.z,.14,"#ffffff","rgba(255,255,255,.1)");return}
     shadow(w.x,w.z,.3);var col=e.color;if(e.scared&&e.state==="chase"){col=(fright<2&&Math.floor(t*8)%2)?"#e2e8f0":"#2563eb"}
     drawCube(w.x,w.z,.27,e.rot,col,.06*Math.sin(t*4+e.i))}});
@@ -202,22 +225,39 @@ function render(now){var t=now/1000;cx.clearRect(0,0,CW,CH);
  if(state==="ready"){cx.fillStyle="#fde68a";cx.font="bold 26px system-ui";cx.textAlign="center";cx.fillText("第 "+level+" 關　準備！",CW/2,PF[0][0][1]-8>30?PF[0][0][1]-8:40)}
  if(paused){cx.fillStyle="rgba(0,0,0,.5)";cx.fillRect(0,0,CW,CH);cx.fillStyle="#fff";cx.font="bold 28px system-ui";cx.textAlign="center";cx.fillText("暫停中",CW/2,CH/2)}}
 
-// ---- 主迴圈 ----
 var last=0;function loop(now){var dt=Math.min(.05,(now-last)/1000||0);last=now;if(!paused)update(dt);render(now);requestAnimationFrame(loop)}
 
 // ---- 操作 ----
-function setWant(i){var d=DIRS[i],p=player;if(!p)return;p.want=d;if(p.dir&&opp(d,p.dir)&&p.t>0){p.x+=p.dir.x;p.z+=p.dir.z;p.t=1-p.t;p.dir=d}else if(!p.dir){choosePlayer(p)}}
-var KEYS={ArrowUp:0,KeyW:0,ArrowDown:1,KeyS:1,ArrowLeft:2,KeyA:2,ArrowRight:3,KeyD:3};
-window.addEventListener("keydown",function(e){if(e.code in KEYS){e.preventDefault();setWant(KEYS[e.code])}else if(e.code==="KeyP"||e.code==="Escape"){togglePause()}else if((e.code==="Enter"||e.code==="Space")&&!$("ov").classList.contains("hide")){e.preventDefault();$("start").click()}});
-document.querySelectorAll("#pad button").forEach(function(b){b.addEventListener("pointerdown",function(e){e.preventDefault();setWant(+b.dataset.d)})});
+function setWant(p,i){var d=DIRS[i];if(!p||!p.alive)return;p.want=d;if(p.dir&&opp(d,p.dir)&&p.t>0){p.x+=p.dir.x;p.z+=p.dir.z;p.t=1-p.t;p.dir=d}else if(!p.dir){choosePlayer(p)}}
+var K1={KeyW:0,KeyS:1,KeyA:2,KeyD:3},K2={ArrowUp:0,ArrowDown:1,ArrowLeft:2,ArrowRight:3};
+window.addEventListener("keydown",function(e){var ovOpen=!$("ov").classList.contains("hide");
+ if(ovOpen){if(e.code==="Enter"||e.code==="Space"){e.preventDefault();startGame(1)}return}
+ if(e.code in K1){e.preventDefault();setWant(players[0],K1[e.code])}
+ else if(e.code in K2){e.preventDefault();setWant(mode===2?players[1]:players[0],K2[e.code])}
+ else if(e.code==="KeyP"||e.code==="Escape")togglePause()});
+document.querySelectorAll("#pad button").forEach(function(b){b.addEventListener("pointerdown",function(e){e.preventDefault();setWant(players[0],+b.dataset.d)})});
 var ts=null;cv.addEventListener("touchstart",function(e){var t=e.touches[0];ts={x:t.clientX,y:t.clientY}},{passive:true});
-cv.addEventListener("touchmove",function(e){if(!ts)return;var t=e.touches[0],dx=t.clientX-ts.x,dy=t.clientY-ts.y;if(Math.max(Math.abs(dx),Math.abs(dy))>24){setWant(Math.abs(dx)>Math.abs(dy)?(dx>0?3:2):(dy>0?1:0));ts={x:t.clientX,y:t.clientY}}},{passive:true});
+cv.addEventListener("touchmove",function(e){if(!ts)return;var t=e.touches[0],dx=t.clientX-ts.x,dy=t.clientY-ts.y;if(Math.max(Math.abs(dx),Math.abs(dy))>24){setWant(players[0],Math.abs(dx)>Math.abs(dy)?(dx>0?3:2):(dy>0?1:0));ts={x:t.clientX,y:t.clientY}}},{passive:true});
 function togglePause(){if(state==="play"||state==="ready"||paused){paused=!paused;$("pz").textContent=paused?"▶":"⏸"}}
 $("pz").onclick=togglePause;
 document.addEventListener("visibilitychange",function(){if(document.hidden&&!paused&&(state==="play"||state==="ready"))togglePause()});
-function showOv(title,msg,btn){var o=$("ov");o.querySelector("h1").textContent=title;var ps=o.querySelectorAll("p");ps[0].innerHTML=msg;ps[1].style.display="none";$("start").textContent=btn;o.classList.remove("hide")}
-$("start").onclick=function(){$("ov").classList.add("hide");score=0;lives=3;level=1;$("lv").textContent=1;drawLives();resetLevel();state="ready";timer=1.6;paused=false;tone(392,.12,"square",.04);setTimeout(function(){tone(523,.12,"square",.04)},120);setTimeout(function(){tone(659,.2,"square",.04)},240)};
-resetLevel();resize();drawLives();requestAnimationFrame(loop);
+
+// ---- 分享（裝置內建分享，或開啟 LINE／Facebook 官方分享頁；本站不記錄任何資料）----
+function shareBox(score){var text="我在「霓虹迷宮」拿到 "+score+" 分，你能贏我嗎？",box=$("share");box.innerHTML="";
+ function btn(label,fn){var b=document.createElement("button");b.type="button";b.textContent=label;b.onclick=fn;box.appendChild(b)}
+ function link(label,href,net){var a=document.createElement("a");a.href=href;a.target="_blank";a.rel="noopener";a.textContent=label;a.onclick=function(){ga("share",{method:net,content_type:"game_score",item_id:GAME})};box.appendChild(a)}
+ if(navigator.share)btn("📤 分享成績",function(){navigator.share({title:"霓虹迷宮",text:text,url:URL}).then(function(){ga("share",{method:"native",content_type:"game_score",item_id:GAME})}).catch(function(){})});
+ link("LINE 分享","https://social-plugins.line.me/lineit/share?url="+encodeURIComponent(URL)+"&text="+encodeURIComponent(text),"line");
+ link("Facebook 分享","https://www.facebook.com/sharer/sharer.php?u="+encodeURIComponent(URL),"facebook");
+ btn("複製連結",function(){var b=this;try{navigator.clipboard.writeText(text+" "+URL).then(function(){b.textContent="已複製！"})}catch(e){b.textContent="請手動複製網址"}ga("share",{method:"copy",content_type:"game_score",item_id:GAME})});
+ box.style.display="block";$("links").style.display="block"}
+function showOv(title,msg,score){var o=$("ov");o.querySelector("h1").textContent=title;$("msg").innerHTML=msg;$("help").style.display="none";$("start1").textContent="再玩一次（單人）";$("start2").textContent="再玩一次（雙人）";shareBox(score);o.classList.remove("hide")}
+function startGame(m){mode=m;$("ov").classList.add("hide");document.querySelectorAll(".p2").forEach(function(el){el.style.display=m===2?"inline":"none"});
+ level=1;$("lv").textContent=1;makePlayers();drawLives();resetLevel();state="ready";timer=1.6;paused=false;$("sc").textContent=0;$("sc2").textContent=0;
+ ga("game_start",{game:GAME,mode:m===1?"1p":"2p"});
+ tone(392,.12,"square",.04);setTimeout(function(){tone(523,.12,"square",.04)},120);setTimeout(function(){tone(659,.2,"square",.04)},240)}
+$("start1").onclick=function(){startGame(1)};$("start2").onclick=function(){startGame(2)};
+makePlayers();resetLevel();resize();drawLives();requestAnimationFrame(loop);
 })();
 </script>
 </body>

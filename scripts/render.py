@@ -229,10 +229,10 @@ SUPPORT_CSS = (".spg{display:grid;grid-template-columns:repeat(auto-fill,minmax(
 
 GAMES = [("games/neon-maze.html", "🟦 霓虹迷宮 Neon Maze", "3D 迷宮追逐",
           "操控發光的光球，在霓虹迷宮裡收集所有星光種子。四台巡邏方塊各有不同的追蹤方式，吃下能量星就能反過來撞掉它們。關卡越後面，方塊越快。",
-          "方向鍵／WASD，手機可滑動或用方向鍵"),
+          "單人：方向鍵／WASD，手機可滑動或用方向鍵｜雙人同機：P1 WASD、P2 方向鍵"),
          ("games/sky-falcon.html", "✈️ 雲霄戰鷹 Sky Falcon", "3D 飛行射擊",
           "駕駛戰鷹號飛越大海，擊落迎面而來的鐵鴉編隊與重錘轟炸機，每關最後挑戰巨大的雷霆空堡。打下敵機可能掉出火力強化與能量補給，危急時用翻滾閃避子彈。",
-          "方向鍵／WASD 移動、自動射擊、空白鍵翻滾；手機用手指拖曳")]
+          "單人：方向鍵／WASD、空白鍵翻滾，手機用手指拖曳｜雙人同機：P1 WASD＋左 Shift、P2 方向鍵＋右 Shift")]
 
 
 def games_page(ctx):
@@ -241,7 +241,7 @@ def games_page(ctx):
         % (h, e(t), e(k), e(d), e(c)) for h, t, k, d, c in GAMES)
     body = ('<style>.games{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}.game{display:block;color:inherit;text-decoration:none}'
             '.game h2{margin:0 0 4px}.game p{line-height:1.7}.game .cta{display:inline-block;margin-top:6px;padding:6px 16px;border-radius:999px;background:var(--acc,#0f766e);color:#fff}</style>'
-            '<h1>小遊戲</h1><p class="sub">致敬 1980 年代街機玩法的原創 3D 小遊戲，免下載、免登入，打開瀏覽器就能玩</p>'
+            '<h1>小遊戲</h1><p class="sub">致敬 1980 年代街機玩法的原創 3D 小遊戲，免下載、免登入，打開瀏覽器就能玩；支援單人與雙人同機（同一台電腦一起玩）</p>'
             '<div class="games">%s</div>'
             '<p class="note">遊戲由本站原創設計（角色、關卡、畫面與音效），只在你的瀏覽器裡執行，不收集任何個人資料；最高分只存在你自己的裝置上。'
             '建議使用電腦或較新的手機遊玩。</p>' % cards)

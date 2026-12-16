@@ -1,164 +1,164 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "hot": [
   {
    "rank": 1,
    "q": "娜然",
-   "views": 30056,
+   "views": 15489,
    "desc": "",
    "url": "https://zh.wikipedia.org/zh-tw/%E5%A8%9C%E7%84%B6",
    "rising": false
   },
   {
    "rank": 2,
-   "q": "我們的藍調時光 (臺灣電視劇)",
-   "views": 17726,
-   "desc": "",
-   "url": "https://zh.wikipedia.org/zh-tw/%E6%88%91%E5%80%91%E7%9A%84%E8%97%8D%E8%AA%BF%E6%99%82%E5%85%89_%28%E8%87%BA%E7%81%A3%E9%9B%BB%E8%A6%96%E5%8A%87%29",
-   "rising": false
-  },
-  {
-   "rank": 3,
    "q": "梁傑財遇害案",
-   "views": 17213,
+   "views": 14587,
    "desc": "2026年美国纽约地铁的謀殺案",
    "url": "https://zh.wikipedia.org/zh-tw/%E6%A2%81%E5%82%91%E8%B2%A1%E9%81%87%E5%AE%B3%E6%A1%88",
    "rising": false
   },
   {
-   "rank": 4,
-   "q": "霍啟山",
-   "views": 16826,
+   "rank": 3,
+   "q": "我們的藍調時光 (臺灣電視劇)",
+   "views": 14218,
    "desc": "",
-   "url": "https://zh.wikipedia.org/zh-tw/%E9%9C%8D%E5%95%9F%E5%B1%B1",
+   "url": "https://zh.wikipedia.org/zh-tw/%E6%88%91%E5%80%91%E7%9A%84%E8%97%8D%E8%AA%BF%E6%99%82%E5%85%89_%28%E8%87%BA%E7%81%A3%E9%9B%BB%E8%A6%96%E5%8A%87%29",
+   "rising": false
+  },
+  {
+   "rank": 4,
+   "q": "二十國集團",
+   "views": 12932,
+   "desc": "国际经济合作论坛",
+   "url": "https://zh.wikipedia.org/zh-tw/%E4%BA%8C%E5%8D%81%E5%9C%8B%E9%9B%86%E5%9C%98",
    "rising": false
   },
   {
    "rank": 5,
+   "q": "悠長假期 (香港電視劇)",
+   "views": 11903,
+   "desc": "",
+   "url": "https://zh.wikipedia.org/zh-tw/%E6%82%A0%E9%95%B7%E5%81%87%E6%9C%9F_%28%E9%A6%99%E6%B8%AF%E9%9B%BB%E8%A6%96%E5%8A%87%29",
+   "rising": true
+  },
+  {
+   "rank": 6,
    "q": "夢響年代",
-   "views": 11340,
+   "views": 10104,
    "desc": "2026年Netflix原創韓國劇集",
    "url": "https://zh.wikipedia.org/zh-tw/%E5%A4%A2%E9%9F%BF%E5%B9%B4%E4%BB%A3",
    "rising": false
   },
   {
-   "rank": 6,
+   "rank": 7,
    "q": "TWS (團體)",
-   "views": 11124,
+   "views": 9463,
    "desc": "韩国男子演唱组合",
    "url": "https://zh.wikipedia.org/zh-tw/TWS_%28%E5%9C%98%E9%AB%94%29",
    "rising": false
   },
   {
-   "rank": 7,
-   "q": "朱玲玲",
-   "views": 10185,
-   "desc": "香港女演員、模特兒；1977年度香港小姐競選冠軍",
-   "url": "https://zh.wikipedia.org/zh-tw/%E6%9C%B1%E7%8E%B2%E7%8E%B2",
-   "rising": false
-  },
-  {
    "rank": 8,
-   "q": "陳凱韻",
-   "views": 9308,
-   "desc": "",
-   "url": "https://zh.wikipedia.org/zh-tw/%E9%99%B3%E5%87%B1%E9%9F%BB",
-   "rising": false
+   "q": "悠長假期",
+   "views": 9273,
+   "desc": "1996年日本電視劇",
+   "url": "https://zh.wikipedia.org/zh-tw/%E6%82%A0%E9%95%B7%E5%81%87%E6%9C%9F",
+   "rising": true
   },
   {
    "rank": 9,
-   "q": "霍震霆",
-   "views": 8985,
-   "desc": "香港商人，霍英东长子",
-   "url": "https://zh.wikipedia.org/zh-tw/%E9%9C%8D%E9%9C%87%E9%9C%86",
-   "rising": false
-  },
-  {
-   "rank": 10,
-   "q": "霍英東",
-   "views": 8166,
-   "desc": "香港商人",
-   "url": "https://zh.wikipedia.org/zh-tw/%E9%9C%8D%E8%8B%B1%E6%9D%B1",
-   "rising": false
-  },
-  {
-   "rank": 11,
    "q": "兰香如故",
-   "views": 7950,
+   "views": 9075,
    "desc": "2026年中国戏剧",
    "url": "https://zh.wikipedia.org/zh-tw/%E5%85%B0%E9%A6%99%E5%A6%82%E6%95%85",
    "rising": false
   },
   {
-   "rank": 12,
+   "rank": 10,
+   "q": "霍啟山",
+   "views": 9044,
+   "desc": "",
+   "url": "https://zh.wikipedia.org/zh-tw/%E9%9C%8D%E5%95%9F%E5%B1%B1",
+   "rising": false
+  },
+  {
+   "rank": 11,
    "q": "六四事件",
-   "views": 7655,
+   "views": 8920,
    "desc": "1989年4月开始的中华人民共和国抗议示威活动，当年6月4日始遭到中国人民解放军武力镇压",
    "url": "https://zh.wikipedia.org/zh-tw/%E5%85%AD%E5%9B%9B%E4%BA%8B%E4%BB%B6",
    "rising": false
   },
   {
+   "rank": 12,
+   "q": "警是個大佬",
+   "views": 8818,
+   "desc": "2026年香港電視劇集",
+   "url": "https://zh.wikipedia.org/zh-tw/%E8%AD%A6%E6%98%AF%E5%80%8B%E5%A4%A7%E4%BD%AC",
+   "rising": false
+  },
+  {
    "rank": 13,
-   "q": "我們的藍調時光",
-   "views": 7645,
-   "desc": "2022年韓國電視連續劇",
-   "url": "https://zh.wikipedia.org/zh-tw/%E6%88%91%E5%80%91%E7%9A%84%E8%97%8D%E8%AA%BF%E6%99%82%E5%85%89",
+   "q": "復仇者聯盟：末日崛起",
+   "views": 8334,
+   "desc": "2026年美國超級英雄電影",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%BE%A9%E4%BB%87%E8%80%85%E8%81%AF%E7%9B%9F%EF%BC%9A%E6%9C%AB%E6%97%A5%E5%B4%9B%E8%B5%B7",
    "rising": false
   },
   {
    "rank": 14,
-   "q": "霍啟剛",
-   "views": 7559,
-   "desc": "香港商人",
-   "url": "https://zh.wikipedia.org/zh-tw/%E9%9C%8D%E5%95%9F%E5%89%9B",
+   "q": "朱玲玲",
+   "views": 7019,
+   "desc": "香港女演員、模特兒；1977年度香港小姐競選冠軍",
+   "url": "https://zh.wikipedia.org/zh-tw/%E6%9C%B1%E7%8E%B2%E7%8E%B2",
    "rising": false
   },
   {
    "rank": 15,
-   "q": "百日謊言",
-   "views": 7548,
-   "desc": "2026年南韓電視劇",
-   "url": "https://zh.wikipedia.org/zh-tw/%E7%99%BE%E6%97%A5%E8%AC%8A%E8%A8%80",
-   "rising": false
-  },
-  {
-   "rank": 16,
-   "q": "警是個大佬",
-   "views": 7507,
-   "desc": "2026年香港電視劇集",
-   "url": "https://zh.wikipedia.org/zh-tw/%E8%AD%A6%E6%98%AF%E5%80%8B%E5%A4%A7%E4%BD%AC",
-   "rising": true
-  },
-  {
-   "rank": 17,
-   "q": "二十國集團",
-   "views": 7197,
-   "desc": "国际经济合作论坛",
-   "url": "https://zh.wikipedia.org/zh-tw/%E4%BA%8C%E5%8D%81%E5%9C%8B%E9%9B%86%E5%9C%98",
-   "rising": true
-  },
-  {
-   "rank": 18,
    "q": "习近平",
-   "views": 6410,
+   "views": 7005,
    "desc": "中国共产党中央委员会总书记（2012年至今）",
    "url": "https://zh.wikipedia.org/zh-tw/%E4%B9%A0%E8%BF%91%E5%B9%B3",
    "rising": false
   },
   {
-   "rank": 19,
-   "q": "張廖萬堅",
-   "views": 5800,
-   "desc": "台湾政治人物",
-   "url": "https://zh.wikipedia.org/zh-tw/%E5%BC%B5%E5%BB%96%E8%90%AC%E5%A0%85",
+   "rank": 16,
+   "q": "百日謊言",
+   "views": 6302,
+   "desc": "2026年南韓電視劇",
+   "url": "https://zh.wikipedia.org/zh-tw/%E7%99%BE%E6%97%A5%E8%AC%8A%E8%A8%80",
+   "rising": false
+  },
+  {
+   "rank": 17,
+   "q": "蔡義德",
+   "views": 5977,
+   "desc": "",
+   "url": "https://zh.wikipedia.org/zh-tw/%E8%94%A1%E7%BE%A9%E5%BE%B7",
    "rising": true
   },
   {
+   "rank": 18,
+   "q": "王菲",
+   "views": 5914,
+   "desc": "中国女歌手",
+   "url": "https://zh.wikipedia.org/zh-tw/%E7%8E%8B%E8%8F%B2",
+   "rising": true
+  },
+  {
+   "rank": 19,
+   "q": "我們的藍調時光",
+   "views": 5641,
+   "desc": "2022年韓國電視連續劇",
+   "url": "https://zh.wikipedia.org/zh-tw/%E6%88%91%E5%80%91%E7%9A%84%E8%97%8D%E8%AA%BF%E6%99%82%E5%85%89",
+   "rising": false
+  },
+  {
    "rank": 20,
-   "q": "劉鑾雄",
-   "views": 5586,
-   "desc": "香港著名企業家",
-   "url": "https://zh.wikipedia.org/zh-tw/%E5%8A%89%E9%91%BE%E9%9B%84",
+   "q": "霍震霆",
+   "views": 5640,
+   "desc": "香港商人，霍英东长子",
+   "url": "https://zh.wikipedia.org/zh-tw/%E9%9C%8D%E9%9C%87%E9%9C%86",
    "rising": false
   }
  ],
@@ -286,29 +286,29 @@
  ],
  "onthisday": [
   {
-   "year": 1980,
-   "text": "台湾新竹科学工业园区正式成立，其后逐渐发展为全球主要高科技产品代工重镇。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E6%96%B0%E7%AB%B9%E7%A7%91%E5%AD%B8%E5%9C%92%E5%8D%80"
+   "year": 2012,
+   "text": "印度一名女性医学生于德里乘坐公交时遭到殴打与轮奸，并于13日后死亡，导致印度各地陆续爆发大规模示威抗议。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%BE%B7%E9%87%8C"
   },
   {
-   "year": 1970,
-   "text": "苏联空间探测器金星7号成功于金星表面著陆，成为史上第一个于其他行星成功著陆的探测器。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E9%87%91%E6%98%9F"
+   "year": 1920,
+   "text": "中国甘肃省发生矩震级8.5级的强烈地震，造成273,400人死亡。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E7%94%98%E8%82%85%E7%9C%81_%28%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%29"
   },
   {
-   "year": 1961,
-   "text": "纳粹德国高阶官员阿道夫·艾希曼因战争罪与危害人类罪等15项罪名而遭判处死刑。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E9%98%BF%E9%81%93%E5%A4%AB%C2%B7%E8%89%BE%E5%B8%8C%E6%9B%BC"
+   "year": 1773,
+   "text": "十三殖民地居民不满英国政府允许英国东印度公司垄断茶叶贸易，将该公司运来的茶叶倾倒入海。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%8D%81%E4%B8%89%E6%AE%96%E6%B0%91%E5%9C%B0"
   },
   {
-   "year": 1891,
-   "text": "美国基督教青年会国际训练学校体育教师詹姆斯·奈史密斯（图）提出篮球运动的相关规则。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E8%A9%B9%E5%A7%86%E6%96%AF%C2%B7%E5%A5%88%E5%8F%B2%E5%AF%86%E6%96%AF"
+   "year": 1707,
+   "text": "日本富士山（图）发生至今最后一次大喷发，估计降下近8亿立方公尺的火山灰。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%AF%8C%E5%A3%AB%E5%B1%B1"
   },
   {
-   "year": 1791,
-   "text": "《美国宪法》第一条至第十条修正案获得批准，后来统称为“美国权利法案”。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E7%BE%8E%E5%9B%BD%E5%AE%AA%E6%B3%95"
+   "year": 755,
+   "text": "唐朝藩镇安禄山与其部将史思明以清君侧之名发动叛乱，长达8年的内战成为唐朝由盛转衰的转捩点。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%94%90%E6%9C%9D"
   }
  ],
  "hot_world": [

@@ -229,19 +229,19 @@
   },
   {
    "rank": 6,
-   "name": "The Calamity Club",
-   "artist": "Kathryn Stockett",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/93/82/b8/9382b86f-3263-9087-0b63-6f1aaf51935a/9781954118829.jpg/100x152bb.png",
-   "url": "https://books.apple.com/us/book/the-calamity-club/id6742906151",
-   "genre": "Fiction & Literature"
-  },
-  {
-   "rank": 7,
    "name": "Battle Mountain",
    "artist": "C. J. Box",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/4a/a5/2f/4aa52fa5-5665-a5fa-5519-010139ee4243/9780593851067.d.jpg/100x151bb.png",
    "url": "https://books.apple.com/us/book/battle-mountain/id6503203887",
    "genre": "Mysteries & Thrillers"
+  },
+  {
+   "rank": 7,
+   "name": "The Calamity Club",
+   "artist": "Kathryn Stockett",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/93/82/b8/9382b86f-3263-9087-0b63-6f1aaf51935a/9781954118829.jpg/100x152bb.png",
+   "url": "https://books.apple.com/us/book/the-calamity-club/id6742906151",
+   "genre": "Fiction & Literature"
   },
   {
    "rank": 8,
@@ -261,19 +261,19 @@
   },
   {
    "rank": 10,
-   "name": "All In",
-   "artist": "David Baldacci",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/21/e4/2a/21e42a29-cff4-ff45-e0e9-e5e8194e05e3/9781538758090.jpg/100x151bb.png",
-   "url": "https://books.apple.com/us/book/all-in/id6759938865",
-   "genre": "Mysteries & Thrillers"
-  },
-  {
-   "rank": 11,
    "name": "Mad Mabel",
    "artist": "Sally Hepworth",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/20/be/b6/20beb6c3-8be8-779f-b6d8-74ec78bd3ce9/9781250284556.jpg/100x152bb.png",
    "url": "https://books.apple.com/us/book/mad-mabel/id6744894807",
    "genre": "Fiction & Literature"
+  },
+  {
+   "rank": 11,
+   "name": "All In",
+   "artist": "David Baldacci",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/21/e4/2a/21e42a29-cff4-ff45-e0e9-e5e8194e05e3/9781538758090.jpg/100x151bb.png",
+   "url": "https://books.apple.com/us/book/all-in/id6759938865",
+   "genre": "Mysteries & Thrillers"
   },
   {
    "rank": 12,
@@ -317,22 +317,6 @@
   },
   {
    "rank": 17,
-   "name": "The AI Advantage",
-   "artist": "Tony Robbins & Dean Graziosi",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/56/32/a9/5632a99c-7f0a-4fe7-7858-3fe3ea931fde/9798318618680.d.jpg/100x147bb.png",
-   "url": "https://books.apple.com/us/book/the-ai-advantage/id6810732687",
-   "genre": "Self-Improvement"
-  },
-  {
-   "rank": 18,
-   "name": "Patience",
-   "artist": "Carrie Ann Ryan",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/73/32/08/73320803-6aae-a472-25f0-b988019d1810/fdd3456d-40d2-4dd9-ba6d-6d4c7e7d94b6_cover_image.jpg/100x160bb.png",
-   "url": "https://books.apple.com/us/book/patience/id6756550925",
-   "genre": "Contemporary Romance"
-  },
-  {
-   "rank": 19,
    "name": "Whistler",
    "artist": "Ann Patchett",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/e1/f4/a5/e1f4a502-9136-f220-0c92-facdfaa78e58/9780063511651.jpg/100x152bb.png",
@@ -340,7 +324,7 @@
    "genre": "Literary Fiction"
   },
   {
-   "rank": 20,
+   "rank": 18,
    "name": "Red Rising",
    "artist": "Pierce Brown",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/10/1f/b7/101fb78b-a06b-3427-8876-773ed9bc8351/9780345539793.jpg/100x151bb.png",
@@ -348,20 +332,36 @@
    "genre": "Adventure Sci-Fi"
   },
   {
-   "rank": 21,
-   "name": "Hollow Bones",
-   "artist": "Jodi Picoult",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f6/a3/34/f6a33418-a7d9-6ba7-e2a4-c6881b883ed6/9780593726266.d.jpg/100x151bb.png",
-   "url": "https://books.apple.com/us/book/hollow-bones/id6756904796",
-   "genre": "Fiction & Literature"
+   "rank": 19,
+   "name": "The AI Advantage",
+   "artist": "Tony Robbins & Dean Graziosi",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/56/32/a9/5632a99c-7f0a-4fe7-7858-3fe3ea931fde/9798318618680.d.jpg/100x147bb.png",
+   "url": "https://books.apple.com/us/book/the-ai-advantage/id6810732687",
+   "genre": "Self-Improvement"
   },
   {
-   "rank": 22,
+   "rank": 20,
+   "name": "Patience",
+   "artist": "Carrie Ann Ryan",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/73/32/08/73320803-6aae-a472-25f0-b988019d1810/fdd3456d-40d2-4dd9-ba6d-6d4c7e7d94b6_cover_image.jpg/100x160bb.png",
+   "url": "https://books.apple.com/us/book/patience/id6756550925",
+   "genre": "Contemporary Romance"
+  },
+  {
+   "rank": 21,
    "name": "The Hunger Games (Hunger Games, Book One)",
    "artist": "Suzanne Collins",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication128/v4/fc/4b/cc/fc4bcc5b-0883-2f17-cf92-f0f94aa6c909/9780545229937.jpg/100x150bb.png",
    "url": "https://books.apple.com/us/book/the-hunger-games-hunger-games-book-one/id739209702",
    "genre": "Dystopian Fiction for Young Adults"
+  },
+  {
+   "rank": 22,
+   "name": "Hollow Bones",
+   "artist": "Jodi Picoult",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f6/a3/34/f6a33418-a7d9-6ba7-e2a4-c6881b883ed6/9780593726266.d.jpg/100x151bb.png",
+   "url": "https://books.apple.com/us/book/hollow-bones/id6756904796",
+   "genre": "Fiction & Literature"
   },
   {
    "rank": 23,
@@ -373,19 +373,19 @@
   },
   {
    "rank": 24,
-   "name": "The Night of the Crash",
-   "artist": "Jessica Irena Smith",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/0e/b8/e1/0eb8e1dc-9e7e-d4a3-4008-2cc244005e64/9781035405220.jpg/100x154bb.png",
-   "url": "https://books.apple.com/us/book/the-night-of-the-crash/id6504002363",
+   "name": "Tom Clancy The Coldest War",
+   "artist": "M.P. Woodward",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/19/a7/31/19a73164-883c-5869-ca27-efe945c006c7/9798217183364.d.jpg/100x151bb.png",
+   "url": "https://books.apple.com/us/book/tom-clancy-the-coldest-war/id6759635583",
    "genre": "Mysteries & Thrillers"
   },
   {
    "rank": 25,
-   "name": "The Pirate Queen",
-   "artist": "Ariel Lawhon",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/21/89/79/21897962-7a92-c27e-9003-1abc83ec6a60/9780385550352.d.jpg/100x152bb.png",
-   "url": "https://books.apple.com/us/book/the-pirate-queen/id6740551819",
-   "genre": "Historical Fiction"
+   "name": "Rabbit Rabbit",
+   "artist": "Jennifer E. Smith",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/74/80/32/7480323d-46dc-b52f-5c50-094964f099e5/9798217375202.d.jpg/100x152bb.png",
+   "url": "https://books.apple.com/us/book/rabbit-rabbit/id6762079623",
+   "genre": "Fiction & Literature"
   }
  ]
 }

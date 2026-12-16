@@ -246,6 +246,7 @@ def main():
     pages = {
         "share.html": R.share_page(ctx, sposts),
         "support.html": R.support_page(ctx),
+        "games.html": R.games_page(ctx),
         "index.html": R.home_page(ctx, d, brief, posts),
         "stocks.html": R.stocks_page(ctx, d, brief),
         "etf.html": R.etf_page(ctx, d, brief),
@@ -273,6 +274,9 @@ def main():
     write_text(os.path.join(PUBLIC_DIR, "search.json"),
                json.dumps(R.search_index(ctx, d, posts), ensure_ascii=False, separators=(",", ":")))
     write_text(os.path.join(PUBLIC_DIR, ".nojekyll"), "")
+    games_src = os.path.join(os.path.dirname(DATA_DIR), "games")  # 原創小遊戲（單檔 HTML）→ /games/
+    if os.path.isdir(games_src):
+        shutil.copytree(games_src, os.path.join(PUBLIC_DIR, "games"), dirs_exist_ok=True)
     img_src = os.path.join(ARTICLES, "images")  # 手寫文章用的圖片 → /images/
     if os.path.isdir(img_src):
         shutil.copytree(img_src, os.path.join(PUBLIC_DIR, "images"), dirs_exist_ok=True)

@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>棋逢對手｜免費線上圍棋（可和電腦對弈）｜熱門資訊排行榜</title>
+<meta name="description" content="棋逢對手：免費線上圍棋小遊戲，不用下載、不用登入。可選 9 路、13 路、19 路棋盤，和電腦對弈（入門／普通／挑戰）或兩人同機對下，終局自動數子。棋盤棋子大、看得清楚。">
+<link rel="canonical" href="https://www.yours-news.com/games/go.html">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-4XLWMTBEFS"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());gtag("config","G-4XLWMTBEFS");</script>
+<style>
+html,body{margin:0;height:100%;background:#1c1410;color:#f5f0e6;font-family:system-ui,-apple-system,"Noto Sans TC","PingFang TC",sans-serif;overflow:hidden;user-select:none;-webkit-user-select:none}
+body{display:flex;flex-direction:column;background:radial-gradient(ellipse at 50% 30%,#3b2a1c,#140e0a 75%)}
+#bar{flex:0 0 44px;display:flex;gap:12px;align-items:center;padding:0 12px;font-size:16px;background:rgba(0,0,0,.45)}
+#bar a{color:#fbbf24;text-decoration:none;white-space:nowrap}
+#bar .sp{flex:1}
+#bar b{color:#fde68a}
+#bar button{background:none;border:1px solid #5b4a3a;color:#f5f0e6;border-radius:8px;padding:3px 9px;font-size:15px;cursor:pointer}
+#info{flex:0 0 auto;display:flex;flex-wrap:wrap;justify-content:center;gap:6px 18px;padding:6px 10px;font-size:19px;text-align:center}
+#st{color:#fff;font-weight:700}
+#cap{color:#e7d3b0}
+#wrap{flex:1 1 auto;min-height:0;display:flex;align-items:center;justify-content:center;padding:4px}
+#bd{display:block;touch-action:none;border-radius:6px;box-shadow:0 10px 30px rgba(0,0,0,.6)}
+#ctrl,#scorebar{flex:0 0 auto;display:flex;flex-wrap:wrap;justify-content:center;gap:8px;padding:8px 8px 12px}
+#ctrl button,#scorebar button{font-size:18px;padding:9px 18px;border-radius:12px;border:1px solid #6b5640;background:#2a1f16;color:#f5f0e6;cursor:pointer;min-width:84px}
+#ctrl button:disabled{opacity:.4;cursor:default}
+#scorebar{display:none;flex-direction:column;align-items:center}
+#scorebar p{margin:0 0 6px;font-size:18px;line-height:1.6;text-align:center}
+#scorebar .btns{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+#scorebar .ok{background:linear-gradient(90deg,#b45309,#92400e);border-color:#f59e0b}
+#ov{position:fixed;inset:0;display:flex;align-items:flex-start;justify-content:center;background:rgba(15,10,6,.9);text-align:center;z-index:9;overflow:auto}
+#ov.hide{display:none}
+#ov .box{max-width:560px;padding:56px 18px 30px}
+#ov h1{margin:0 0 6px;font-size:44px;letter-spacing:8px;font-family:"Noto Serif TC","Songti TC",serif;background:linear-gradient(180deg,#fff8e1,#e7c27a 55%,#a16207);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 3px 0 #000)}
+#ov p{line-height:1.75;color:#e7dccb;margin:8px 0;font-size:17px}
+.row{display:flex;align-items:center;gap:10px;margin:12px 0;justify-content:center;flex-wrap:wrap;font-size:17px}
+.row>span{color:#e7c27a;min-width:44px}
+.seg{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}
+.seg button{font-size:17px;padding:8px 14px;border-radius:999px;border:1px solid #6b5640;background:#2a1f16;color:#f5f0e6;cursor:pointer}
+.seg button.on{background:#e7c27a;color:#1c1410;border-color:#e7c27a;font-weight:700}
+.row input{width:22px;height:22px}
+.go{margin:14px 6px 0;font-size:21px;padding:12px 36px;border-radius:999px;border:0;background:linear-gradient(90deg,#d97706,#92400e);color:#fff;font-weight:800;cursor:pointer}
+#share,#links{display:none;margin-top:12px}
+#share button,#share a,#links a{display:inline-block;margin:4px;padding:8px 15px;border-radius:999px;border:1px solid #6b5640;background:#2a1f16;color:#f5f0e6;text-decoration:none;font-size:15px;cursor:pointer}
+#links a{color:#fbbf24}
+#toast{position:fixed;left:50%;top:96px;transform:translateX(-50%);background:rgba(0,0,0,.8);color:#fde68a;padding:8px 16px;border-radius:10px;font-size:18px;display:none;z-index:8}
+@media (max-width:520px){#bar{gap:8px;font-size:14px;padding:0 8px}#info{font-size:17px}#ctrl button{font-size:17px;padding:8px 12px;min-width:70px}}
+</style>
+</head>
+<body>
+<div id="bar">
+  <a href="../games.html">‹ 小遊戲</a>
+  <span>戰績 <b id="rec">0 勝 0 敗</b></span>
+  <span class="sp"></span>
+  <button id="mus" type="button" aria-label="背景音樂開關">🎵</button>
+  <button id="snd" type="button" aria-label="音效開關">🔊</button>
+</div>
+<div id="info"><span id="st">準備開局</span><span id="cap">黑提 0｜白提 0</span></div>
+<div id="wrap"><canvas id="bd"></canvas></div>
+<div id="ctrl">
+  <button id="undo" type="button">↶ 悔棋</button>
+  <button id="pass" type="button">虛手</button>
+  <button id="resign" type="button">認輸</button>
+  <button id="newg" type="button">新局</button>
+</div>
+<div id="scorebar"><p id="sctxt"></p><div class="btns"><button class="ok" id="scok" type="button">確認結果</button><button id="scback" type="button">繼續下棋</button></div></div>
+<div id="toast"></div>
+<div id="ov"><div class="box">
+  <h1>棋逢對手</h1>
+  <p id="msg">在木紋棋盤上來一盤圍棋吧！可以和電腦對弈，也能兩人用同一台裝置對下。</p>
+  <div id="opt">
+    <div class="row"><span>棋盤</span><div class="seg" data-k="size"><button data-v="9" type="button">9 路</button><button data-v="13" type="button">13 路</button><button data-v="19" type="button">19 路</button></div></div>
+    <div class="row"><span>對手</span><div class="seg" data-k="who"><button data-v="b" type="button">電腦（我執黑先下）</button><button data-v="w" type="button">電腦（我執白）</button><button data-v="pvp" type="button">雙人同機</button></div></div>
+    <div class="row" id="lvrow"><span>難度</span><div class="seg" data-k="level"><button data-v="0" type="button">入門</button><button data-v="1" type="button">普通</button><button data-v="2" type="button">挑戰</button></div></div>
+    <label class="row"><input type="checkbox" id="ct"> 點兩下才落子（防止手滑誤觸，手機推薦）</label>
+  </div>
+  <button class="go" id="start" type="button">開始對局</button>
+  <p id="help" style="font-size:15px;color:#bfae95">黑先白後，輪流把棋子下在交叉點上。把對方棋子周圍的空點（氣）全部堵住，就能把它提掉。雙方接連「虛手」就進入數子：採數子法，白棋另加貼目 7.5 子，子多的一方獲勝。</p>
+  <div id="share"></div>
+  <div id="links"><a href="../trends.html">看今日熱門話題 →</a><a href="mahjong.html">玩雀友 3 缺 1 →</a><a href="neon-maze.html">玩霓虹迷宮 →</a></div>
+</div></div>
+<script>
+(function(){
+"use strict";
+var GAME="go",URL="https://www.yours-news.com/games/go.html",LET="ABCDEFGHJKLMNOPQRST",KOMI=7.5;
+var $=function(i){return document.getElementById(i)};
+function ga(n,p){try{if(window.gtag)gtag("event",n,p)}catch(e){}}
+var coarse=window.matchMedia("(pointer:coarse)").matches;
+
+// ---- 音效：木頭落子聲（合成）----
+var AC=null,mute=false;
+function getAC(){try{AC=AC||new(window.AudioContext||window.webkitAudioContext)()}catch(e){}return AC}
+function wood(v){if(mute)return;var ac=getAC();if(!ac)return;try{var t=ac.currentTime,n=Math.floor(ac.sampleRate*.05),buf=ac.createBuffer(1,n,ac.sampleRate),ch=buf.getChannelData(0);for(var i=0;i<n;i++)ch[i]=(Math.random()*2-1)*Math.pow(1-i/n,6);var s=ac.createBufferSource(),f=ac.createBiquadFilter(),g=ac.createGain();f.type="bandpass";f.frequency.value=2300;f.Q.value=1.3;s.buffer=buf;g.gain.value=v||.6;s.connect(f);f.connect(g);g.connect(ac.destination);s.start(t);
+ var o=ac.createOscillator(),g2=ac.createGain();o.type="sine";o.frequency.setValueAtTime(330,t);o.frequency.exponentialRampToValueAtTime(140,t+.07);g2.gain.setValueAtTime(.14,t);g2.gain.exponentialRampToValueAtTime(.0001,t+.09);o.connect(g2);g2.connect(ac.destination);o.start(t);o.stop(t+.1)}catch(e){}}
+function capSound(n){for(var i=0;i<Math.min(n,5);i++)setTimeout(function(){wood(.25)},140+i*80)}
+function chime(up){if(mute)return;var ac=getAC();if(!ac)return;[0,1,2].forEach(function(i){setTimeout(function(){try{var o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime;o.type="triangle";o.frequency.value=(up?[523,659,784]:[392,330,262])[i];g.gain.setValueAtTime(.06,t);g.gain.exponentialRampToValueAtTime(.0001,t+.5);o.connect(g);g.connect(ac.destination);o.start(t);o.stop(t+.5)}catch(e){}},i*160)})}
+$("snd").onclick=function(){mute=!mute;this.textContent=mute?"🔇":"🔊"};
+var Music=(function(){var on=true,timer=null,step=0,next=0,ac=null,song=null,bus=null;try{on=localStorage.getItem("gameMusic")!=="off"}catch(e){}
+ function n2f(n){return 440*Math.pow(2,(n-69)/12)}
+ function note(t,f,d,type,vol){var o=ac.createOscillator(),g=ac.createGain();o.type=type;o.frequency.value=f;g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(vol,t+.015);g.gain.exponentialRampToValueAtTime(.0001,t+d);o.connect(g);g.connect(bus);o.start(t);o.stop(t+d+.03)}
+ function tick(){if(!ac)return;while(next<ac.currentTime+.3){var i=step%song.len;song.tracks.forEach(function(tr){var n=tr.notes[i%tr.notes.length];if(n)note(next,n2f(n),tr.dur*song.spb,tr.type,tr.vol)});next+=song.spb;step++}}
+ return{start:function(c,sg){if(!c)return;ac=c;song=sg;if(!bus){bus=ac.createGain();bus.gain.value=.8;bus.connect(ac.destination)}if(!on||timer)return;step=0;next=ac.currentTime+.1;timer=setInterval(tick,60)},stop:function(){if(timer){clearInterval(timer);timer=null}},set:function(v){on=v;try{localStorage.setItem("gameMusic",v?"on":"off")}catch(e){}if(!v)this.stop()},isOn:function(){return on}}})();
+// 原創曲〈松風〉：五聲音階，撥弦與低音
+var SONG={spb:.34,len:64,tracks:[
+ {type:"triangle",vol:.03,dur:2.2,notes:[72,0,69,0,67,0,69,72,74,0,72,0,69,0,0,0,67,0,64,0,62,0,64,67,69,0,67,0,64,0,0,0,74,0,76,0,74,72,69,0,72,0,69,67,64,0,0,0,62,0,64,67,69,0,67,64,62,0,0,0,60,0,0,0]},
+ {type:"sine",vol:.035,dur:5,notes:[48,0,0,0,0,0,0,0,45,0,0,0,0,0,0,0,43,0,0,0,0,0,0,0,45,0,0,0,0,0,0,0]},
+ {type:"sine",vol:.012,dur:1.2,notes:[0,0,84,0,0,0,0,0,0,0,0,0,81,0,0,0]}]};
+$("mus").textContent=Music.isOn()?"🎵":"🔕";$("mus").onclick=function(){Music.set(!Music.isOn());this.textContent=Music.isOn()?"🎵":"🔕";if(Music.isOn()&&phase!=="title")Music.start(getAC(),SONG)};
+
+// ---- 圍棋規則引擎 ----
+var N,W,SZ,NB,DG,mark,stk,markId=0,PE=[],KO=-1;
+function setSize(n){N=n;W=n+2;SZ=W*W;NB=[-W,1,W,-1];DG=[-W-1,-W+1,W-1,W+1];mark=new Int32Array(SZ);stk=new Int32Array(SZ);markId=0;PE=[];for(var y=1;y<=N;y++)for(var x=1;x<=N;x++)PE.push(y*W+x)}
+function newBoard(){var a=new Int8Array(SZ).fill(3);for(var i=0;i<PE.length;i++)a[PE[i]]=0;return a}
+function hasLib(a,p){var c=a[p],sp=0,id=++markId;mark[p]=id;stk[sp++]=p;while(sp){var q=stk[--sp];for(var k=0;k<4;k++){var r=q+NB[k],v=a[r];if(v===0)return true;if(v===c&&mark[r]!==id){mark[r]=id;stk[sp++]=r}}}return false}
+function libs(a,p,max,out){var c=a[p],sp=0,n=0,id=++markId;mark[p]=id;stk[sp++]=p;while(sp){var q=stk[--sp];for(var k=0;k<4;k++){var r=q+NB[k];if(mark[r]===id)continue;var v=a[r];if(v===0){mark[r]=id;n++;if(out)out[0]=r;if(n>=max)return n}else if(v===c){mark[r]=id;stk[sp++]=r}}}return n}
+function removeGroup(a,p,list){var c=a[p],sp=0,n=1;a[p]=0;if(list)list.push(p);stk[sp++]=p;while(sp){var q=stk[--sp];for(var k=0;k<4;k++){var r=q+NB[k];if(a[r]===c){a[r]=0;n++;if(list)list.push(r);stk[sp++]=r}}}return n}
+// 下一手：回傳提子數，-1 表示不合法（有子、禁著、打劫）
+function play(a,p,c,ko,list){if(a[p]!==0||p===ko)return -1;var o=3-c,cap=0,capP=-1;a[p]=c;
+ for(var k=0;k<4;k++){var r=p+NB[k];if(a[r]===o&&!hasLib(a,r)){capP=r;cap+=removeGroup(a,r,list)}}
+ if(cap===0&&!hasLib(a,p)){a[p]=0;return -1}
+ KO=-1;if(cap===1){var alone=true,e=0;for(k=0;k<4;k++){var v=a[p+NB[k]];if(v===c)alone=false;else if(v===0)e++}if(alone&&e===1)KO=capP}
+ return cap}
+function isEye(a,p,c){for(var k=0;k<4;k++){var v=a[p+NB[k]];if(v!==c&&v!==3)return false}var bad=0,edge=0;for(k=0;k<4;k++){var u=a[p+DG[k]];if(u===3)edge=1;else if(u===3-c)bad++}return edge?bad<1:bad<2}
+// 隨機對局模擬（蒙地卡羅）
+function playout(a,c,ko,amaf,own){var passes=0,moves=0,cap=N*N*2,last=-1,tmp=[0];
+ while(passes<2&&moves<cap){var p=-1,q,k;
+  if(last>0){
+   if(a[last]===3-c&&libs(a,last,2,tmp)===1){q=tmp[0];if(play(a,q,c,ko)>=0)p=q}
+   if(p<0)for(k=0;k<4;k++){var r=last+NB[k];if(a[r]===c&&libs(a,r,2,tmp)===1){q=tmp[0];var e=0;for(var j=0;j<4;j++)if(a[q+NB[j]]===0)e++;if(e>=2&&play(a,q,c,ko)>=0){p=q;break}}}
+  }
+  if(p<0){var len=PE.length;while(len>0){var i=(Math.random()*len)|0;q=PE[i];PE[i]=PE[len-1];PE[len-1]=q;len--;if(a[q]===0&&q!==ko&&!isEye(a,q,c)&&play(a,q,c,ko)>=0){p=q;break}}}
+  if(p<0){passes++;ko=-1;last=-1}else{passes=0;ko=KO;last=p;if(amaf&&amaf[p]===0)amaf[p]=c}
+  c=3-c;moves++}
+ var bs=0,ws=0;for(var t=0;t<PE.length;t++){var pt=PE[t],v=a[pt];if(v===1){bs++;if(own)own[pt]++}else if(v===2){ws++;if(own)own[pt]--}else{var b=0,w=0;for(var m=0;m<4;m++){var u=a[pt+NB[m]];if(u===1)b=1;else if(u===2)w=1}if(b&&!w){bs++;if(own)own[pt]++}else if(w&&!b){ws++;if(own)own[pt]--}}}
+ return bs-ws-KOMI>0?1:2}
+
+// ---- 電腦棋手：蒙地卡羅搜尋＋棋形經驗 ----
+var gen=0;
+function think(st,color,tm,done){var g=gen,root=st.a,cands=[],tmp=[0],early=st.moves<N*N/5;
+ for(var i=0;i<PE.length;i++){var p=PE[i];if(root[p]!==0||p===st.ko||isEye(root,p,color))continue;var b=root.slice(),c=play(b,p,color,st.ko);if(c<0)continue;
+  var x=p%W,y=(p/W)|0,line=Math.min(x,y,N+1-x,N+1-y);
+  if(N>=13&&st.moves>0){var near=false;for(var dy=-2;dy<=2&&!near;dy++)for(var dx=-2;dx<=2;dx++){var vv=root[p+dy*W+dx];if(vv===1||vv===2){near=true;break}}if(!near&&!(early&&(line===3||line===4)))continue}
+  var l=libs(b,p,3,tmp),pn=0,pw=0,saves=false;
+  if(c>0){pn+=12;pw+=11}
+  for(var k=0;k<4;k++){var r=p+NB[k];if(root[r]===color&&libs(root,r,2,null)===1)saves=true}
+  if(saves&&l>=2){pn+=12;pw+=11}
+  if(l===1&&c===0){pn+=20;pw+=1}
+  if(early){if(line===1){pn+=10;pw+=1}else if(line===2&&N>=13){pn+=6;pw+=2}else if((line===3||line===4)&&N>=13){pn+=6;pw+=5}}
+  if(st.last>0){var lx=st.last%W,ly=(st.last/W)|0;if(Math.abs(lx-x)+Math.abs(ly-y)<=2){pn+=4;pw+=3}}
+  cands.push({p:p,n:pn,w:pw,an:0,aw:0,rn:0,rw:0})}
+ if(!cands.length){setTimeout(function(){if(g===gen)done(-1)},200);return}
+ var own=new Float32Array(SZ),amaf=new Int8Array(SZ),tot=0,wins=0,t0=performance.now();
+ function iter(){var best=cands[0],bv=-1,lt=Math.log(tot+2);
+  for(var i=0;i<cands.length;i++){var cd=cands[i],q=cd.n?cd.w/cd.n:.5,aq=cd.an?cd.aw/cd.an:.5,beta=cd.an/(cd.n+cd.an+.04*cd.n*cd.an+1e-9),v=(1-beta)*q+beta*aq+.3*Math.sqrt(lt/(cd.n+1));if(v>bv){bv=v;best=cd}}
+  var b=root.slice();play(b,best.p,color,st.ko);amaf.fill(0);var win=playout(b,3-color,KO,amaf,own)===color;
+  best.n++;best.rn++;if(win){best.w++;best.rw++;wins++}tot++;
+  for(i=0;i<cands.length;i++){var c2=cands[i];if(amaf[c2.p]===color){c2.an++;if(win)c2.aw++}}}
+ function step(){if(g!==gen)return;var s=performance.now();while(performance.now()-s<18)iter();if(performance.now()-t0<tm)setTimeout(step,0);else fin()}
+ function settled(cd){return Math.abs(own[cd.p]/tot)>.9}
+ function fin(){cands.sort(function(a,b){return b.rn-a.rn||b.rw-a.rw});
+  var ok=cands.filter(function(cd){return cd.rn>0&&!settled(cd)}),rate=tot?wins/tot:.5;
+  if(!ok.length){done(-1);return}
+  if(st.passes===1&&rate>.5&&st.moves>N*2){done(-1);return}
+  var pick=ok[0];
+  if(pick.rn>60&&pick.rw/pick.rn<.04&&st.moves>N*N/3){done("resign");return}
+  if(level===0&&ok.length>1&&Math.random()<.45){var top=ok.slice(1,5);pick=top[(Math.random()*top.length)|0]}
+  done(pick.p)}
+ step()}
+
+// ---- 對局狀態 ----
+var cv=$("bd"),cx=cv.getContext("2d"),DPR=1,side=0,cell=0,pad=0,WOOD=null;
+var S=null,mode="ai",human=1,level=1,confirmTap=coarse,ghost=-1,pend=-1,busy=false,phase="title",dead=null,note="";
+var O={size:9,who:"b",level:1,ct:coarse};try{var sv=JSON.parse(localStorage.getItem("goOpts")||"null");if(sv)for(var kk in sv)O[kk]=sv[kk]}catch(e){}
+var REC={w:0,l:0};try{REC=JSON.parse(localStorage.getItem("goRec")||"null")||REC}catch(e){}
+function showRec(){$("rec").textContent=REC.w+" 勝 "+REC.l+" 敗"}showRec();
+function cname(c){return c===1?"黑":"白"}
+function humanTurn(){return mode==="pvp"||S.to===human}
+function snap(){return{a:S.a.slice(),ko:S.ko,to:S.to,cb:S.cb,cw:S.cw,last:S.last,passes:S.passes,moves:S.moves}}
+function restore(o){for(var k in o)S[k]=o[k]}
+function toast(t){var el=$("toast");el.textContent=t;el.style.display="block";clearTimeout(toast.t);toast.t=setTimeout(function(){el.style.display="none"},1600)}
+function status(msg){$("cap").textContent="黑提 "+S.cb+"｜白提 "+S.cw;
+ if(msg){$("st").textContent=msg}else{var who=mode==="ai"?(S.to===human?"（你）":"（電腦）"):"";$("st").textContent=(note?note+"　":"")+"第 "+(S.moves+1)+" 手：輪到"+cname(S.to)+who}
+ var can=phase==="play"&&!busy;$("undo").disabled=!can||!S.hist.length;$("pass").disabled=!can||!humanTurn();$("resign").disabled=!can}
+function newGame(){gen++;busy=false;setSize(+O.size);mode=O.who==="pvp"?"pvp":"ai";human=O.who==="w"?2:1;level=+O.level;confirmTap=!!O.ct;
+ S={a:newBoard(),ko:-1,to:1,cb:0,cw:0,last:-1,passes:0,moves:0,hist:[]};phase="play";dead=null;ghost=pend=-1;note="";
+ $("ov").classList.add("hide");$("scorebar").style.display="none";$("ctrl").style.display="flex";resize();status();
+ ga("game_start",{game:GAME,size:N,mode:mode,level:level});Music.stop();Music.start(getAC(),SONG);
+ if(mode==="ai"&&human===2)setTimeout(aiTurn,500)}
+function doMove(p){var mover=S.to;S.hist.push(snap());
+ if(p<0){S.passes++;S.ko=-1;S.last=-1;note=cname(mover)+(mode==="ai"&&mover!==human?"（電腦）":"")+"虛手了。";}
+ else{var n=play(S.a,p,S.to,S.ko,[]);if(n<0){S.hist.pop();return false}S.ko=KO;S.passes=0;S.last=p;note="";if(S.to===1)S.cb+=n;else S.cw+=n;wood(.7);if(n)capSound(n)}
+ S.to=3-S.to;S.moves++;pend=-1;draw();
+ if(S.passes>=2){startScoring();return true}
+ status();
+ if(mode==="ai"&&S.to!==human&&phase==="play")setTimeout(aiTurn,300);
+ return true}
+function aiTurn(){if(phase!=="play"||!S||S.to===human)return;busy=true;status("電腦思考中…");var g=gen;
+ var tm=[700,1600,3200][level]*(N===19?1.4:N===13?1.2:1);
+ setTimeout(function(){think(S,S.to,tm,function(res){if(g!==gen||phase!=="play")return;busy=false;if(res==="resign"){toast("電腦認輸了");finish(human,"電腦評估局勢落後太多，主動認輸。")}else doMove(res)})},30)}
+function legal(p){var b=S.a.slice();return play(b,p,S.to,S.ko)>=0}
+
+// ---- 終局數子 ----
+function startScoring(){phase="score";busy=true;status("雙方都虛手了，正在判斷死活並數子…");var g=gen,own=new Float32Array(SZ),tot=0,t0=performance.now(),tm=N===19?1600:N===13?1100:800;
+ function step(){if(g!==gen)return;var s=performance.now();while(performance.now()-s<18){playout(S.a.slice(),S.to,-1,null,own);tot++}
+  if(performance.now()-t0<tm){setTimeout(step,0);return}
+  dead=new Uint8Array(SZ);for(var i=0;i<PE.length;i++){var p=PE[i],v=S.a[p],o=own[p]/tot;if((v===1&&o<-.3)||(v===2&&o>.3))dead[p]=1}
+  busy=false;showScore()}
+ step()}
+function computeScore(){var a=S.a.slice(),bs=0,ws=0,terr=new Int8Array(SZ),seen=new Uint8Array(SZ),q=[];
+ for(var i=0;i<PE.length;i++)if(dead&&dead[PE[i]])a[PE[i]]=0;
+ for(i=0;i<PE.length;i++){var p=PE[i];if(a[p]===1)bs++;else if(a[p]===2)ws++;else if(!seen[p]){var pts=[],b=0,w=0;q=[p];seen[p]=1;while(q.length){var x=q.pop();pts.push(x);for(var k=0;k<4;k++){var r=x+NB[k],v=a[r];if(v===0&&!seen[r]){seen[r]=1;q.push(r)}else if(v===1)b=1;else if(v===2)w=1}}
+  var ow=b&&!w?1:(w&&!b?2:0);if(ow){for(var j=0;j<pts.length;j++)terr[pts[j]]=ow;if(ow===1)bs+=pts.length;else ws+=pts.length}}}
+ return{b:bs,w:ws,terr:terr}}
+function scoreText(sc){var wt=sc.w+KOMI,diff=sc.b-wt;return{txt:"黑 "+sc.b+" 子；白 "+sc.w+" 子＋貼 7.5＝"+wt+"　→　"+(diff>0?"黑勝 "+diff:"白勝 "+(-diff))+" 子",win:diff>0?1:2}}
+function showScore(){$("ctrl").style.display="none";$("scorebar").style.display="flex";resize();var r=scoreText(computeScore());$("sctxt").innerHTML=r.txt+"<br><small style='color:#bfae95'>半透明的棋子判定為死子；判斷有誤時，點一下該棋子即可切換死活。</small>";status("終局數子");draw()}
+function toggleDead(p){var v=S.a[p];if(v!==1&&v!==2)return;var to=dead[p]?0:1,q=[p],seen={};seen[p]=1;while(q.length){var x=q.pop();dead[x]=to;for(var k=0;k<4;k++){var r=x+NB[k];if(S.a[r]===v&&!seen[r]){seen[r]=1;q.push(r)}}}wood(.4);showScore()}
+$("scok").onclick=function(){var r=scoreText(computeScore());finish(r.win,r.txt.replace("　→　","<br>"))};
+$("scback").onclick=function(){phase="play";dead=null;S.passes=0;note="";$("scorebar").style.display="none";$("ctrl").style.display="flex";resize();status();if(mode==="ai"&&S.to!==human)aiTurn()};
+function finish(w,detail){phase="over";gen++;busy=false;var title,res;
+ if(mode==="ai"){res=w===human?"win":"lose";title=w===human?"你贏了！":"電腦獲勝";if(res==="win")REC.w++;else REC.l++;try{localStorage.setItem("goRec",JSON.stringify(REC))}catch(e){}showRec()}else{res="pvp";title=cname(w)+"棋獲勝！"}
+ chime(res!=="lose");ga("game_over",{game:GAME,size:N,mode:mode,level:level,result:res,moves:S.moves});
+ var lvn=["入門","普通","挑戰"][level],txt=mode==="ai"?(res==="win"?"我在「棋逢對手」圍棋贏了電腦（"+N+" 路・"+lvn+"）！你也來下一盤？":"我在「棋逢對手」和電腦下了一盤 "+N+" 路圍棋，你能贏它嗎？"):"我們在「棋逢對手」下了一盤 "+N+" 路圍棋，一起來對弈吧！";
+ setTimeout(function(){showOv(title,detail+"<br>共 "+S.moves+" 手",txt)},700)}
+
+// ---- 繪製棋盤 ----
+function resize(){if(!N)return;var wr=$("wrap"),w=wr.clientWidth-8,h=wr.clientHeight-8;side=Math.max(220,Math.min(w,h));DPR=Math.min(window.devicePixelRatio||1,2);cv.style.width=cv.style.height=side+"px";cv.width=cv.height=Math.round(side*DPR);cell=side/(N-1+1.7);pad=cell*.85;WOOD=null;draw()}
+window.addEventListener("resize",resize);
+function P(i){return pad+i*cell}
+function makeWood(){var c=document.createElement("canvas"),s=cv.width;c.width=c.height=s;var g=c.getContext("2d");var gr=g.createLinearGradient(0,0,s,s);gr.addColorStop(0,"#ecc985");gr.addColorStop(.5,"#ddb066");gr.addColorStop(1,"#cf9e55");g.fillStyle=gr;g.fillRect(0,0,s,s);
+ for(var i=0;i<110;i++){var y0=Math.random()*s,amp=(2+Math.random()*7)*DPR,f=(.003+Math.random()*.008)/DPR;g.strokeStyle="rgba(125,72,22,"+(.03+Math.random()*.08)+")";g.lineWidth=(.5+Math.random()*1.6)*DPR;g.beginPath();for(var x=0;x<=s;x+=6){var y=y0+Math.sin(x*f+i)*amp+Math.sin(x*f*3.3+i*2)*amp*.35;if(x)g.lineTo(x,y);else g.moveTo(x,y)}g.stroke()}
+ g.setTransform(DPR,0,0,DPR,0,0);g.strokeStyle="#2b1d0e";g.lineCap="square";
+ for(i=0;i<N;i++){g.lineWidth=(i===0||i===N-1)?Math.max(1.6,cell/18):Math.max(1,cell/34);g.beginPath();g.moveTo(P(0),P(i));g.lineTo(P(N-1),P(i));g.stroke();g.beginPath();g.moveTo(P(i),P(0));g.lineTo(P(i),P(N-1));g.stroke()}
+ var stars=N===9?[[2,2],[6,2],[2,6],[6,6],[4,4]]:N===13?[[3,3],[9,3],[3,9],[9,9],[6,6]]:[[3,3],[9,3],[15,3],[3,9],[9,9],[15,9],[3,15],[9,15],[15,15]];
+ g.fillStyle="#2b1d0e";stars.forEach(function(st){g.beginPath();g.arc(P(st[0]),P(st[1]),Math.max(2.5,cell*.1),0,6.283);g.fill()});
+ g.fillStyle="rgba(60,35,10,.85)";g.font="600 "+Math.max(10,Math.round(cell*.32))+"px system-ui,sans-serif";g.textAlign="center";g.textBaseline="middle";
+ for(i=0;i<N;i++){g.fillText(LET[i],P(i),pad*.4);g.fillText(LET[i],P(i),side-pad*.4);g.fillText(String(N-i),pad*.4,P(i));g.fillText(String(N-i),side-pad*.4,P(i))}
+ WOOD=c}
+function stone(g,x,y,r,c,alpha){g.globalAlpha=alpha;g.fillStyle="rgba(0,0,0,.3)";g.beginPath();g.arc(x+r*.1,y+r*.15,r,0,6.283);g.fill();
+ var gr=g.createRadialGradient(x-r*.35,y-r*.4,r*.08,x,y,r);
+ if(c===1){gr.addColorStop(0,"#707070");gr.addColorStop(.3,"#2c2c2c");gr.addColorStop(1,"#060606")}else{gr.addColorStop(0,"#ffffff");gr.addColorStop(.55,"#efede7");gr.addColorStop(1,"#bcb7aa")}
+ g.fillStyle=gr;g.beginPath();g.arc(x,y,r,0,6.283);g.fill();
+ if(c===2){g.strokeStyle="rgba(120,110,95,.5)";g.lineWidth=Math.max(.6,r*.04);g.stroke()}
+ g.globalAlpha=1}
+function draw(){if(!S||!N)return;if(!WOOD)makeWood();var g=cx;g.setTransform(1,0,0,1,0,0);g.drawImage(WOOD,0,0);g.setTransform(DPR,0,0,DPR,0,0);
+ var r=cell*.48,sc=phase==="score"&&dead?computeScore():null;
+ for(var i=0;i<PE.length;i++){var p=PE[i],v=S.a[p],X=P(p%W-1),Y=P(((p/W)|0)-1);
+  if(v===1||v===2)stone(g,X,Y,r,v,sc&&dead[p]?.38:1);
+  if(sc&&sc.terr[p]){g.fillStyle=sc.terr[p]===1?"#111":"#fafafa";g.strokeStyle=sc.terr[p]===1?"#fafafa":"#111";g.lineWidth=1;g.fillRect(X-r*.3,Y-r*.3,r*.6,r*.6);g.strokeRect(X-r*.3,Y-r*.3,r*.6,r*.6)}}
+ if(S.last>0&&!sc){var lx=P(S.last%W-1),ly=P(((S.last/W)|0)-1);g.strokeStyle="#e11d48";g.lineWidth=Math.max(2,r*.13);g.beginPath();g.arc(lx,ly,r*.38,0,6.283);g.stroke()}
+ var gp=pend>0?pend:ghost;if(gp>0&&phase==="play"&&!busy&&humanTurn()&&S.a[gp]===0){var gx=P(gp%W-1),gy=P(((gp/W)|0)-1);stone(g,gx,gy,r,S.to,pend>0?.6:.4);if(pend>0){g.strokeStyle="#f59e0b";g.lineWidth=3;g.beginPath();g.arc(gx,gy,r*1.08,0,6.283);g.stroke()}}}
+
+// ---- 操作 ----
+function ptFrom(e){var b=cv.getBoundingClientRect(),mx=e.clientX-b.left,my=e.clientY-b.top,x=Math.round((mx-pad)/cell),y=Math.round((my-pad)/cell);if(x<0||y<0||x>=N||y>=N)return -1;var dx=mx-P(x),dy=my-P(y);if(dx*dx+dy*dy>cell*cell*.3)return -1;return (y+1)*W+x+1}
+cv.addEventListener("pointermove",function(e){if(e.pointerType!=="mouse"||!S)return;var p=ptFrom(e);if(p!==ghost){ghost=p;draw()}});
+cv.addEventListener("pointerleave",function(){ghost=-1;draw()});
+cv.addEventListener("pointerdown",function(e){if(!S)return;getAC();var p=ptFrom(e);if(p<0)return;
+ if(phase==="score"&&!busy){toggleDead(p);return}
+ if(phase!=="play"||busy||!humanTurn()||S.a[p]!==0)return;
+ if(!legal(p)){toast(p===S.ko?"打劫：這一步要先在別處下一手":"這裡是禁著點，不能下");return}
+ if(confirmTap&&e.pointerType!=="mouse"&&pend!==p){pend=p;draw();status("再點一次同一點，確認落子");return}
+ doMove(p)});
+$("undo").onclick=function(){if(busy||phase!=="play"||!S.hist.length)return;restore(S.hist.pop());if(mode==="ai"&&S.to!==human&&S.hist.length)restore(S.hist.pop());note="";pend=-1;draw();status();if(mode==="ai"&&S.to!==human)aiTurn()};
+$("pass").onclick=function(){if(busy||phase!=="play"||!humanTurn())return;doMove(-1)};
+$("resign").onclick=function(){if(busy||phase!=="play")return;var b=this;if(!b.dataset.c){b.dataset.c=1;b.textContent="確定認輸？";setTimeout(function(){delete b.dataset.c;b.textContent="認輸"},3000);return}delete b.dataset.c;b.textContent="認輸";
+ var loser=mode==="ai"?human:S.to;finish(3-loser,cname(loser)+"棋認輸。")};
+$("newg").onclick=function(){showOv("棋逢對手","要換棋盤大小或對手嗎？選好後按「開始對局」。",null)};
+
+// ---- 開局設定與結束畫面 ----
+Array.prototype.forEach.call(document.querySelectorAll(".seg"),function(sg){var k=sg.dataset.k;Array.prototype.forEach.call(sg.querySelectorAll("button"),function(bt){bt.onclick=function(){O[k]=bt.dataset.v;syncOpt()}})});
+$("ct").onchange=function(){O.ct=this.checked;syncOpt()};
+function syncOpt(){Array.prototype.forEach.call(document.querySelectorAll(".seg"),function(sg){Array.prototype.forEach.call(sg.querySelectorAll("button"),function(bt){bt.classList.toggle("on",String(O[sg.dataset.k])===bt.dataset.v)})});$("ct").checked=!!O.ct;$("lvrow").style.display=O.who==="pvp"?"none":"flex";try{localStorage.setItem("goOpts",JSON.stringify(O))}catch(e){}}
+syncOpt();
+function shareBox(text){var box=$("share");box.innerHTML="";if(!text){box.style.display="none";return}
+ function btn(label,fn){var b=document.createElement("button");b.type="button";b.textContent=label;b.onclick=fn;box.appendChild(b)}
+ function link(label,href,net){var a=document.createElement("a");a.href=href;a.target="_blank";a.rel="noopener";a.textContent=label;a.onclick=function(){ga("share",{method:net,content_type:"game_score",item_id:GAME})};box.appendChild(a)}
+ if(navigator.share)btn("📤 分享",function(){navigator.share({title:"棋逢對手 圍棋",text:text,url:URL}).then(function(){ga("share",{method:"native",content_type:"game_score",item_id:GAME})}).catch(function(){})});
+ link("LINE 分享","https://social-plugins.line.me/lineit/share?url="+encodeURIComponent(URL)+"&text="+encodeURIComponent(text),"line");
+ link("Facebook 分享","https://www.facebook.com/sharer/sharer.php?u="+encodeURIComponent(URL),"facebook");
+ btn("複製連結",function(){var b=this;try{navigator.clipboard.writeText(text+" "+URL).then(function(){b.textContent="已複製！"})}catch(e){b.textContent="請手動複製網址"}ga("share",{method:"copy",content_type:"game_score",item_id:GAME})});
+ box.style.display="block"}
+function showOv(title,msg,text){var o=$("ov");o.querySelector("h1").textContent=title;$("msg").innerHTML=msg;$("help").style.display=text?"none":"block";$("start").textContent=phase==="title"?"開始對局":"開始新的一局";shareBox(text);$("links").style.display=text?"block":"none";o.classList.remove("hide")}
+$("start").onclick=function(){getAC();newGame()};
+document.addEventListener("visibilitychange",function(){if(document.hidden)Music.stop();else if(phase!=="title")Music.start(getAC(),SONG)});
+setSize(+O.size);S={a:newBoard(),ko:-1,to:1,cb:0,cw:0,last:-1,passes:0,moves:0,hist:[]};resize();
+window.__go={st:function(){return{phase:phase,to:S.to,moves:S.moves,cb:S.cb,cw:S.cw,passes:S.passes,busy:busy,N:N,a:Array.prototype.slice.call(S.a)}}};// 自動測試用
+})();
+</script>
+</body>
+</html>

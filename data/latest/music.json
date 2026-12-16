@@ -10,18 +10,18 @@
   },
   {
    "rank": 2,
-   "name": "塵埃",
-   "artist": "王菲",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f9/a3/ac/f9a3acd3-252b-e9b6-34a5-02e5f3948b12/704537426028.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/%E5%A1%B5%E5%9F%83/1806248200?i=1806248202",
-   "genre": "華語流行樂"
-  },
-  {
-   "rank": 3,
    "name": "甲乙丙丁Strangers",
    "artist": "李佳薇",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b6/e6/a5/b6e6a5ec-a86c-aece-ca1f-ee5ca56b3caf/196874568842.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/tw/album/%E7%94%B2%E4%B9%99%E4%B8%99%E4%B8%81strangers/6785801843?i=6785801848",
+   "genre": "華語流行樂"
+  },
+  {
+   "rank": 3,
+   "name": "塵埃",
+   "artist": "王菲",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f9/a3/ac/f9a3acd3-252b-e9b6-34a5-02e5f3948b12/704537426028.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/%E5%A1%B5%E5%9F%83/1806248200?i=1806248202",
    "genre": "華語流行樂"
   },
   {
@@ -74,11 +74,11 @@
   },
   {
    "rank": 10,
-   "name": "嘿",
-   "artist": "王菲",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/27/07/00/2707001b-1bec-47b9-8153-ce1b2beabb4c/26UM1IM55323.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/%E5%98%BF/6844427279?i=6844427557",
-   "genre": "華語流行樂"
+   "name": "BAD",
+   "artist": "ATEEZ",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/15/5e/a0/155ea070-3f0d-84ae-7883-128ecd9ed5bf/196874257944.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/bad/6770401924?i=6770401926",
+   "genre": "韓國流行樂"
   },
   {
    "rank": 11,
@@ -90,11 +90,11 @@
   },
   {
    "rank": 12,
-   "name": "BAD",
-   "artist": "ATEEZ",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/15/5e/a0/155ea070-3f0d-84ae-7883-128ecd9ed5bf/196874257944.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/bad/6770401924?i=6770401926",
-   "genre": "韓國流行樂"
+   "name": "嘿",
+   "artist": "王菲",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/27/07/00/2707001b-1bec-47b9-8153-ce1b2beabb4c/26UM1IM55323.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/%E5%98%BF/6844427279?i=6844427557",
+   "genre": "華語流行樂"
   },
   {
    "rank": 13,
@@ -106,11 +106,11 @@
   },
   {
    "rank": 14,
-   "name": "霧",
-   "artist": "王菲",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/27/07/00/2707001b-1bec-47b9-8153-ce1b2beabb4c/26UM1IM55323.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/%E9%9C%A7/6844427279?i=6844427559",
-   "genre": "華語流行樂"
+   "name": "You’re Under Arrest",
+   "artist": "ILLIT",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b9/40/bf/b940bf84-9f10-15e6-423f-3cdca2bbdd21/823375411949_Cover.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/youre-under-arrest/6818511623?i=6818511627",
+   "genre": "韓國流行樂"
   },
   {
    "rank": 15,
@@ -138,14 +138,6 @@
   },
   {
    "rank": 18,
-   "name": "You’re Under Arrest",
-   "artist": "ILLIT",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b9/40/bf/b940bf84-9f10-15e6-423f-3cdca2bbdd21/823375411949_Cover.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/youre-under-arrest/6818511623?i=6818511627",
-   "genre": "韓國流行樂"
-  },
-  {
-   "rank": 19,
    "name": "我不難過",
    "artist": "孫燕姿",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/24/fc/1d/24fc1d3e-b37f-968f-3d21-880edc8f8d79/mzi.ybwydvjn.jpg/200x200bb.jpg",
@@ -153,20 +145,28 @@
    "genre": "華語流行樂"
   },
   {
-   "rank": 20,
-   "name": "不無非",
+   "rank": 19,
+   "name": "霧",
    "artist": "王菲",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/27/07/00/2707001b-1bec-47b9-8153-ce1b2beabb4c/26UM1IM55323.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/%E4%B8%8D%E7%84%A1%E9%9D%9E/6844427279?i=6844427573",
+   "url": "https://music.apple.com/tw/album/%E9%9C%A7/6844427279?i=6844427559",
    "genre": "華語流行樂"
   },
   {
-   "rank": 21,
+   "rank": 20,
    "name": "Good Goodbye",
    "artist": "HWASA",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7c/bd/f4/7cbdf4a9-50e6-ec52-7e54-644c80e6b86d/cover_KM0023526_1.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/tw/album/good-goodbye/1843518967?i=1843518968",
    "genre": "韓國流行樂"
+  },
+  {
+   "rank": 21,
+   "name": "不無非",
+   "artist": "王菲",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/27/07/00/2707001b-1bec-47b9-8153-ce1b2beabb4c/26UM1IM55323.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/%E4%B8%8D%E7%84%A1%E9%9D%9E/6844427279?i=6844427573",
+   "genre": "華語流行樂"
   },
   {
    "rank": 22,
@@ -260,19 +260,19 @@
   },
   {
    "rank": 8,
-   "name": "The Christmas Song (Merry Christmas to You)",
-   "artist": "Nat \"King\" Cole",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0f/19/eb/0f19eb0e-1d72-9b00-6e3b-4a8a6fca817d/18UMGIM52342.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/the-christmas-song-merry-christmas-to-you/1435551048?i=1435551062",
-   "genre": "Holiday"
-  },
-  {
-   "rank": 9,
    "name": "Choosin' Texas",
    "artist": "Ella Langley",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/91/4d/e2914d0a-7f1d-f04c-fbf4-c50b38548838/196873638690.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/us/album/choosin-texas/1844932149?i=1844932150",
    "genre": "Country"
+  },
+  {
+   "rank": 9,
+   "name": "The Christmas Song (Merry Christmas to You)",
+   "artist": "Nat \"King\" Cole",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0f/19/eb/0f19eb0e-1d72-9b00-6e3b-4a8a6fca817d/18UMGIM52342.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/the-christmas-song-merry-christmas-to-you/1435551048?i=1435551062",
+   "genre": "Holiday"
   },
   {
    "rank": 10,
@@ -316,19 +316,19 @@
   },
   {
    "rank": 15,
-   "name": "It's Beginning To Look a Lot Like Christmas",
-   "artist": "Michael Bublé",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/37/2d/6e/372d6e16-7a32-91f0-1a03-0f2d9dbe389e/093624942788.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/its-beginning-to-look-a-lot-like-christmas/669854820?i=669854831",
-   "genre": "Holiday"
-  },
-  {
-   "rank": 16,
    "name": "MSG (feat. SZA)",
    "artist": "Don Toliver",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/us/album/msg-feat-sza/6842594048?i=6842594061",
    "genre": "Hip-Hop/Rap"
+  },
+  {
+   "rank": 16,
+   "name": "It's Beginning To Look a Lot Like Christmas",
+   "artist": "Michael Bublé",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/37/2d/6e/372d6e16-7a32-91f0-1a03-0f2d9dbe389e/093624942788.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/its-beginning-to-look-a-lot-like-christmas/669854820?i=669854831",
+   "genre": "Holiday"
   },
   {
    "rank": 17,
@@ -340,14 +340,6 @@
   },
   {
    "rank": 18,
-   "name": "Christmas (Baby Please Come Home)",
-   "artist": "Darlene Love",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2e/92/5f/2e925fa4-6a4e-a15e-7cfc-bb3f13f053e1/mzi.ermvbetx.jpg/100x99bb.jpg",
-   "url": "https://music.apple.com/us/album/christmas-baby-please-come-home/336036941?i=336037344",
-   "genre": "Music"
-  },
-  {
-   "rank": 19,
    "name": "In A Minute",
    "artist": "Lil Baby",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/9f/c0/99/9fc09958-180d-e66a-bbf7-9462289435f6/22UM1IM13098.rgb.jpg/200x200bb.jpg",
@@ -355,15 +347,15 @@
    "genre": "Hip-Hop/Rap"
   },
   {
-   "rank": 20,
-   "name": "Step into Christmas",
-   "artist": "Elton John",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/dc/02/ee/dc02ee4a-ff56-75df-64d4-9afcf8c0885d/18UMGIM35649.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/step-into-christmas/1484997755?i=1484999360",
-   "genre": "Pop"
+   "rank": 19,
+   "name": "Christmas (Baby Please Come Home)",
+   "artist": "Darlene Love",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2e/92/5f/2e925fa4-6a4e-a15e-7cfc-bb3f13f053e1/mzi.ermvbetx.jpg/100x99bb.jpg",
+   "url": "https://music.apple.com/us/album/christmas-baby-please-come-home/336036941?i=336037344",
+   "genre": "Music"
   },
   {
-   "rank": 21,
+   "rank": 20,
    "name": "Freestyle",
    "artist": "Lil Baby",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/93/e7/aa/93e7aa59-da8b-15bc-2992-5803f70fe8fa/17UM1IM55478.rgb.jpg/200x200bb.jpg",
@@ -371,12 +363,20 @@
    "genre": "Hip-Hop/Rap"
   },
   {
-   "rank": 22,
+   "rank": 21,
    "name": "Janice STFU",
    "artist": "Drake",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/35/b9/06/35b90629-a873-14f8-4789-ffc324960038/26UMGIM63614.rgb.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/us/album/janice-stfu/6769568449?i=6769568596",
    "genre": "Hip-Hop/Rap"
+  },
+  {
+   "rank": 22,
+   "name": "Step into Christmas",
+   "artist": "Elton John",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/dc/02/ee/dc02ee4a-ff56-75df-64d4-9afcf8c0885d/18UMGIM35649.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/step-into-christmas/1484997755?i=1484999360",
+   "genre": "Pop"
   },
   {
    "rank": 23,
@@ -388,19 +388,19 @@
   },
   {
    "rank": 24,
-   "name": "A Holly Jolly Christmas (Single Version)",
-   "artist": "Burl Ives",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/56/af/6a/56af6a9b-6c5c-5ce2-ca5e-76ea29bb5feb/06UMGIM17860.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/a-holly-jolly-christmas-single-version/1444213347?i=1444213351",
-   "genre": "Music"
+   "name": "Last Thing You Need",
+   "artist": "Morgan Wallen",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/last-thing-you-need/6812476961?i=6812477290",
+   "genre": "Country"
   },
   {
    "rank": 25,
-   "name": "Please Come Home for Christmas",
-   "artist": "Eagles",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/b7/b1/5a/b7b15a8e-bf61-11be-4a64-cde4904c5daa/603497214266.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/please-come-home-for-christmas/635815754?i=635815759",
-   "genre": "Holiday"
+   "name": "the cure",
+   "artist": "Olivia Rodrigo",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/1b/f9/1d1bf9b1-44c6-9a6c-6ffb-c158488c06ce/26UMGIM39303.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/the-cure/1889992111?i=1889992123",
+   "genre": "Pop"
   }
  ]
 }

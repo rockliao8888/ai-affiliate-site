@@ -266,7 +266,7 @@ $("start").onclick=function(){$("ov").classList.add("hide");score=0;level=1;hp=1
  ga("game_start",{game:GAME});Music.stop();Music.start(getAC(),SONG);tone(392,.12,"square",.04);setTimeout(function(){tone(587,.25,"square",.04)},130)};
 setInterval(function(){$("sc").textContent=score},250);
 resize();loadLevel(1);hp=100;ammo=90;mag=30;msgT=0;requestAnimationFrame(loop);
-window.__ss={st:function(){return{state:state,hp:hp,mag:mag,ammo:ammo,bots:botsLeft(),px:px,py:py,level:level,score:score}}}};// 自動測試用
+window.__ss={st:function(){return{state:state,hp:hp,mag:mag,ammo:ammo,bots:botsLeft(),px:px,py:py,level:level,score:score}}};// 自動測試用
 })();
 </script>
 </body>

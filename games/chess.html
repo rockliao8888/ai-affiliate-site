@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>王者之局｜免費線上西洋棋（可和電腦對弈）｜熱門資訊排行榜</title>
+<meta name="description" content="王者之局：免費線上西洋棋小遊戲，不用下載、不用登入。可和電腦對弈（入門／普通／挑戰）或兩人同機對下，支援入堡、吃過路兵、升變與和棋規則，可悔棋，棋子大、看得清楚。">
+<link rel="canonical" href="https://www.yours-news.com/games/chess.html">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-4XLWMTBEFS"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());gtag("config","G-4XLWMTBEFS");</script>
+<style>
+html,body{margin:0;height:100%;color:#f3efe7;font-family:system-ui,-apple-system,"Noto Sans TC","PingFang TC",sans-serif;overflow:hidden;user-select:none;-webkit-user-select:none}
+body{display:flex;flex-direction:column;background:radial-gradient(ellipse at 50% 30%,#2d3b36,#0d1311 75%)}
+#bar{flex:0 0 44px;display:flex;gap:12px;align-items:center;padding:0 12px;font-size:16px;background:rgba(0,0,0,.45)}
+#bar a{color:#fbbf24;text-decoration:none;white-space:nowrap}
+#bar .sp{flex:1}
+#bar b{color:#fde68a}
+#bar button{background:none;border:1px solid #4b5a54;color:#f3efe7;border-radius:8px;padding:3px 9px;font-size:15px;cursor:pointer}
+#info{flex:0 0 auto;display:flex;flex-wrap:wrap;justify-content:center;gap:4px 16px;padding:6px 10px;font-size:19px;text-align:center}
+#st{color:#fff;font-weight:700}
+#lm{color:#cfe3da}
+#wrap{flex:1 1 auto;min-height:0;display:flex;align-items:center;justify-content:center;padding:4px}
+#bd{display:block;touch-action:none;border-radius:6px;box-shadow:0 10px 30px rgba(0,0,0,.6)}
+#ctrl{flex:0 0 auto;display:flex;flex-wrap:wrap;justify-content:center;gap:8px;padding:8px 8px 12px}
+#ctrl button{font-size:18px;padding:9px 18px;border-radius:12px;border:1px solid #4b5a54;background:#1b2522;color:#f3efe7;cursor:pointer;min-width:84px}
+#ctrl button:disabled{opacity:.4;cursor:default}
+#promo{position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:rgba(0,0,0,.55);z-index:7}
+#promo .pb{background:#1b2522;border:1px solid #6b7f77;border-radius:16px;padding:16px;text-align:center}
+#promo p{margin:0 0 10px;font-size:19px}
+#promo canvas{margin:4px;border-radius:10px;background:#ecd8b0;cursor:pointer}
+#ov{position:fixed;inset:0;display:flex;align-items:flex-start;justify-content:center;background:rgba(6,10,9,.9);text-align:center;z-index:9;overflow:auto}
+#ov.hide{display:none}
+#ov .box{max-width:560px;padding:56px 18px 30px}
+#ov h1{margin:0 0 6px;font-size:44px;letter-spacing:8px;font-family:"Noto Serif TC","Songti TC",serif;background:linear-gradient(180deg,#fffbea,#d6c08a 55%,#8a6d2b);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 3px 0 #000)}
+#ov p{line-height:1.75;color:#dfe8e3;margin:8px 0;font-size:17px}
+.row{display:flex;align-items:center;gap:10px;margin:12px 0;justify-content:center;flex-wrap:wrap;font-size:17px}
+.row>span{color:#d6c08a;min-width:44px}
+.seg{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}
+.seg button{font-size:17px;padding:8px 14px;border-radius:999px;border:1px solid #4b5a54;background:#1b2522;color:#f3efe7;cursor:pointer}
+.seg button.on{background:#d6c08a;color:#13201c;border-color:#d6c08a;font-weight:700}
+.go{margin:14px 6px 0;font-size:21px;padding:12px 36px;border-radius:999px;border:0;background:linear-gradient(90deg,#0f766e,#134e4a);color:#fff;font-weight:800;cursor:pointer}
+#share,#links{display:none;margin-top:12px}
+#share button,#share a,#links a{display:inline-block;margin:4px;padding:8px 15px;border-radius:999px;border:1px solid #4b5a54;background:#1b2522;color:#f3efe7;text-decoration:none;font-size:15px;cursor:pointer}
+#links a{color:#fbbf24}
+#toast{position:fixed;left:50%;top:100px;transform:translateX(-50%);background:rgba(0,0,0,.82);color:#fde68a;padding:9px 18px;border-radius:10px;font-size:20px;font-weight:700;display:none;z-index:8}
+@media (max-width:520px){#bar{gap:8px;font-size:14px;padding:0 8px}#info{font-size:17px}#ctrl button{font-size:17px;padding:8px 12px;min-width:70px}}
+</style>
+</head>
+<body>
+<div id="bar">
+  <a href="../games.html">‹ 小遊戲</a>
+  <span>戰績 <b id="rec">0 勝 0 敗 0 和</b></span>
+  <span class="sp"></span>
+  <button id="mus" type="button" aria-label="背景音樂開關">🎵</button>
+  <button id="snd" type="button" aria-label="音效與語音開關">🔊</button>
+</div>
+<div id="info"><span id="st">準備開局</span><span id="lm"></span></div>
+<div id="wrap"><canvas id="bd"></canvas></div>
+<div id="ctrl">
+  <button id="undo" type="button">↶ 悔棋</button>
+  <button id="flip" type="button">⇅ 翻轉</button>
+  <button id="resign" type="button">認輸</button>
+  <button id="newg" type="button">新局</button>
+</div>
+<div id="promo"><div class="pb"><p>兵升變：請選擇要變成的棋子</p><div id="pcs"></div></div></div>
+<div id="toast"></div>
+<div id="ov"><div class="box">
+  <h1>王者之局</h1>
+  <p id="msg">來一盤西洋棋吧！可以和電腦對弈，也能兩人用同一台裝置對下。</p>
+  <div id="opt">
+    <div class="row"><span>對手</span><div class="seg" data-k="who"><button data-v="w" type="button">電腦（我執白先走）</button><button data-v="b" type="button">電腦（我執黑）</button><button data-v="pvp" type="button">雙人同機</button></div></div>
+    <div class="row" id="lvrow"><span>難度</span><div class="seg" data-k="level"><button data-v="0" type="button">入門</button><button data-v="1" type="button">普通</button><button data-v="2" type="button">挑戰</button></div></div>
+  </div>
+  <button class="go" id="start" type="button">開始對局</button>
+  <p id="help" style="font-size:15px;color:#a9bdb5">點一下自己的棋子，棋盤會用圓點標出可以走的位置，再點目的地就完成移動。將死對方國王就獲勝；支援入堡、吃過路兵、兵升變，以及逼和、三次重複、50 步、子力不足等和棋規則。</p>
+  <div id="share"></div>
+  <div id="links"><a href="../trends.html">看今日熱門話題 →</a><a href="xiangqi.html">玩楚河漢界象棋 →</a><a href="go.html">玩棋逢對手圍棋 →</a></div>
+</div></div>
+<script>
+(function(){
+"use strict";
+var GAME="chess",URL="https://www.yours-news.com/games/chess.html";
+var $=function(i){return document.getElementById(i)};
+function ga(n,p){try{if(window.gtag)gtag("event",n,p)}catch(e){}}
+
+// ---- 音效、語音與原創背景音樂 ----
+var AC=null,mute=false;
+function getAC(){try{AC=AC||new(window.AudioContext||window.webkitAudioContext)()}catch(e){}return AC}
+function wood(v,fq){if(mute)return;var ac=getAC();if(!ac)return;try{var t=ac.currentTime,n=Math.floor(ac.sampleRate*.06),buf=ac.createBuffer(1,n,ac.sampleRate),ch=buf.getChannelData(0);for(var i=0;i<n;i++)ch[i]=(Math.random()*2-1)*Math.pow(1-i/n,5);var s=ac.createBufferSource(),f=ac.createBiquadFilter(),g=ac.createGain();f.type="bandpass";f.frequency.value=fq||1500;f.Q.value=1.2;s.buffer=buf;g.gain.value=v||.6;s.connect(f);f.connect(g);g.connect(ac.destination);s.start(t);var o=ac.createOscillator(),g2=ac.createGain();o.type="sine";o.frequency.setValueAtTime(240,t);o.frequency.exponentialRampToValueAtTime(110,t+.08);g2.gain.setValueAtTime(.15,t);g2.gain.exponentialRampToValueAtTime(.0001,t+.1);o.connect(g2);g2.connect(ac.destination);o.start(t);o.stop(t+.11)}catch(e){}}
+function chime(up){if(mute)return;var ac=getAC();if(!ac)return;[0,1,2].forEach(function(i){setTimeout(function(){try{var o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime;o.type="triangle";o.frequency.value=(up?[523,659,784]:[392,330,262])[i];g.gain.setValueAtTime(.06,t);g.gain.exponentialRampToValueAtTime(.0001,t+.5);o.connect(g);g.connect(ac.destination);o.start(t);o.stop(t+.5)}catch(e){}},i*160)})}
+var zhVoice=null;function pickVoice(){try{var vs=speechSynthesis.getVoices().filter(function(v){return /zh|cmn|yue/i.test(v.lang)});zhVoice=vs.filter(function(v){return /TW|Hant/i.test(v.lang+v.name)})[0]||vs[0]||null}catch(e){}}
+try{pickVoice();speechSynthesis.onvoiceschanged=pickVoice}catch(e){}
+function say(t){if(mute)return;try{var u=new SpeechSynthesisUtterance(t);if(zhVoice){u.voice=zhVoice;u.lang=zhVoice.lang}else u.lang="zh-TW";u.rate=1.05;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}}
+$("snd").onclick=function(){mute=!mute;this.textContent=mute?"🔇":"🔊"};
+var Music=(function(){var on=true,timer=null,step=0,next=0,ac=null,song=null,bus=null;try{on=localStorage.getItem("gameMusic")!=="off"}catch(e){}
+ function n2f(n){return 440*Math.pow(2,(n-69)/12)}
+ function note(t,f,d,type,vol){var o=ac.createOscillator(),g=ac.createGain();o.type=type;o.frequency.value=f;g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(vol,t+.02);g.gain.exponentialRampToValueAtTime(.0001,t+d);o.connect(g);g.connect(bus);o.start(t);o.stop(t+d+.03)}
+ function tick(){if(!ac)return;while(next<ac.currentTime+.3){var i=step%song.len;song.tracks.forEach(function(tr){var n=tr.notes[i%tr.notes.length];if(n)note(next,n2f(n),tr.dur*song.spb,tr.type,tr.vol)});next+=song.spb;step++}}
+ return{start:function(c,sg){if(!c)return;ac=c;song=sg;if(!bus){bus=ac.createGain();bus.gain.value=.8;bus.connect(ac.destination)}if(!on||timer)return;step=0;next=ac.currentTime+.1;timer=setInterval(tick,60)},stop:function(){if(timer){clearInterval(timer);timer=null}},set:function(v){on=v;try{localStorage.setItem("gameMusic",v?"on":"off")}catch(e){}if(!v)this.stop()},isOn:function(){return on}}})();
+// 原創曲〈棋盤上的圓舞〉：三拍子小調
+var SONG={spb:.3,len:48,tracks:[
+ {type:"triangle",vol:.028,dur:2.6,notes:[72,0,0,75,0,74,72,0,0,67,0,0,68,0,0,72,0,71,68,0,0,65,0,0,67,0,0,71,0,74,77,0,75,74,0,0,72,0,0,67,0,63,62,0,0,0,0,0]},
+ {type:"sine",vol:.035,dur:2.5,notes:[48,0,0,55,0,0,44,0,0,51,0,0,41,0,0,48,0,0,43,0,0,50,0,0]},
+ {type:"sine",vol:.014,dur:.8,notes:[0,63,67,0,63,67,0,60,63,0,60,65,0,60,65,0,62,65,0,62,67,0,59,62]}]};
+$("mus").textContent=Music.isOn()?"🎵":"🔕";$("mus").onclick=function(){Music.set(!Music.isOn());this.textContent=Music.isOn()?"🎵":"🔕";if(Music.isOn()&&phase!=="title")Music.start(getAC(),SONG)};
+
+// ---- 西洋棋規則引擎（0x88 棋盤）----
+var PW=1,KN=2,BI=3,RO=4,QU=5,KG=6,VAL=[0,100,320,330,500,900,0],NAME=["","兵","騎士","主教","城堡","皇后","國王"];
+var bd=new Int8Array(128),side=1,castle=15,ep=-1,half=0,kw=4,kb=116,U=[];
+var DN=[33,31,18,14,-33,-31,-18,-14],DK=[1,-1,16,-16,15,17,-15,-17],DB=[15,17,-15,-17],DR=[1,-1,16,-16];
+var CR=new Int8Array(128).fill(15);CR[4]=12;CR[0]=13;CR[7]=14;CR[116]=3;CR[112]=7;CR[119]=11;
+function init(){bd.fill(0);var bk=[RO,KN,BI,QU,KG,BI,KN,RO];for(var f=0;f<8;f++){bd[f]=bk[f];bd[16+f]=PW;bd[96+f]=-PW;bd[112+f]=-bk[f]}side=1;castle=15;ep=-1;half=0;kw=4;kb=116;U=[]}
+function attacked(sq,by){var s,d,i,v,pd=by===1?-16:16;
+ s=sq+pd-1;if(!(s&0x88)&&bd[s]===by*PW)return true;s=sq+pd+1;if(!(s&0x88)&&bd[s]===by*PW)return true;
+ for(i=0;i<8;i++){s=sq+DN[i];if(!(s&0x88)&&bd[s]===by*KN)return true;s=sq+DK[i];if(!(s&0x88)&&bd[s]===by*KG)return true}
+ for(i=0;i<4;i++){d=DB[i];s=sq+d;while(!(s&0x88)){v=bd[s];if(v){if(v===by*BI||v===by*QU)return true;break}s+=d}
+  d=DR[i];s=sq+d;while(!(s&0x88)){v=bd[s];if(v){if(v===by*RO||v===by*QU)return true;break}s+=d}}
+ return false}
+function inCheck(s){return attacked(s===1?kw:kb,-s)}
+function gen(caps){var ms=[],sq,v,t,s,d,i;
+ function add(f,to,c,fl,pr){ms.push({f:f,t:to,c:c,fl:fl||0,pr:pr||0})}
+ for(sq=0;sq<128;sq++){if(sq&0x88){sq+=7;continue}v=bd[sq];if(v*side<=0)continue;t=v*side;
+  if(t===PW){var dir=16*side,r=sq>>4,last=side===1?7:0,st=side===1?1:6;s=sq+dir;
+   if(!(s&0x88)&&!bd[s]){if((s>>4)===last){add(sq,s,0,0,QU);if(!caps){add(sq,s,0,0,RO);add(sq,s,0,0,BI);add(sq,s,0,0,KN)}}else if(!caps){add(sq,s,0);if(r===st&&!bd[s+dir])add(sq,s+dir,0,4)}}
+   for(i=-1;i<=1;i+=2){s=sq+dir+i;if(s&0x88)continue;if(bd[s]*side<0){if((s>>4)===last){add(sq,s,bd[s],0,QU);if(!caps){add(sq,s,bd[s],0,RO);add(sq,s,bd[s],0,BI);add(sq,s,bd[s],0,KN)}}else add(sq,s,bd[s])}else if(s===ep)add(sq,s,-side*PW,1)}}
+  else if(t===KN||t===KG){var D=t===KN?DN:DK;for(i=0;i<8;i++){s=sq+D[i];if(s&0x88)continue;if(bd[s]*side>0)continue;if(caps&&!bd[s])continue;add(sq,s,bd[s])}
+   if(t===KG&&!caps){if(side===1&&sq===4){if((castle&1)&&!bd[5]&&!bd[6]&&bd[7]===RO&&!attacked(4,-1)&&!attacked(5,-1)&&!attacked(6,-1))add(4,6,0,2);if((castle&2)&&!bd[3]&&!bd[2]&&!bd[1]&&bd[0]===RO&&!attacked(4,-1)&&!attacked(3,-1)&&!attacked(2,-1))add(4,2,0,2)}
+    if(side===-1&&sq===116){if((castle&4)&&!bd[117]&&!bd[118]&&bd[119]===-RO&&!attacked(116,1)&&!attacked(117,1)&&!attacked(118,1))add(116,118,0,2);if((castle&8)&&!bd[115]&&!bd[114]&&!bd[113]&&bd[112]===-RO&&!attacked(116,1)&&!attacked(115,1)&&!attacked(114,1))add(116,114,0,2)}}}
+  else{var dirs=t===BI?DB:t===RO?DR:DK;for(i=0;i<dirs.length;i++){d=dirs[i];s=sq+d;while(!(s&0x88)){if(bd[s]*side>0)break;if(bd[s]){add(sq,s,bd[s]);break}if(!caps)add(sq,s,0);s+=d}}}}
+ return ms}
+function make(m){U.push(castle,ep,half,kw,kb);var v=bd[m.f];bd[m.t]=m.pr?side*m.pr:v;bd[m.f]=0;
+ if(m.fl&1)bd[m.t-16*side]=0;
+ if(m.fl&2){if(m.t===6){bd[7]=0;bd[5]=RO}else if(m.t===2){bd[0]=0;bd[3]=RO}else if(m.t===118){bd[119]=0;bd[117]=-RO}else{bd[112]=0;bd[115]=-RO}}
+ if(v===KG)kw=m.t;else if(v===-KG)kb=m.t;
+ castle&=CR[m.f]&CR[m.t];ep=(m.fl&4)?m.f+16*side:-1;half=(v===PW||v===-PW||m.c)?0:half+1;side=-side}
+function unmake(m){side=-side;kb=U.pop();kw=U.pop();half=U.pop();ep=U.pop();castle=U.pop();
+ bd[m.f]=m.pr?side*PW:bd[m.t];
+ if(m.fl&1){bd[m.t]=0;bd[m.t-16*side]=m.c}else bd[m.t]=m.c;
+ if(m.fl&2){if(m.t===6){bd[5]=0;bd[7]=RO}else if(m.t===2){bd[3]=0;bd[0]=RO}else if(m.t===118){bd[117]=0;bd[119]=-RO}else{bd[115]=0;bd[112]=-RO}}}
+function legalMoves(){var ms=gen(false),out=[];for(var i=0;i<ms.length;i++){make(ms[i]);if(!inCheck(-side))out.push(ms[i]);unmake(ms[i])}return out}
+
+// ---- 評估與搜尋 ----
+var PST=[];(function(){for(var t=0;t<=6;t++){PST[t]=new Int16Array(128);PST[t+7]=new Int16Array(128)}
+ for(var sq=0;sq<128;sq++){if(sq&0x88)continue;var f=sq&7,r=sq>>4,cen=(3.5-Math.abs(f-3.5))+(3.5-Math.abs(r-3.5));
+  PST[PW][sq]=[0,4,8,14,26,44,75,0][r]+((f===3||f===4)&&r>=2&&r<=4?12:0)-((f===0||f===7)?4:0);
+  PST[KN][sq]=Math.round((cen-4)*9)-(r===0?8:0);PST[BI][sq]=Math.round((cen-4)*4)-(r===0?6:0);PST[RO][sq]=(r===6?16:0)+((f===3||f===4)?5:0);PST[QU][sq]=Math.round((cen-4)*2);
+  PST[KG][sq]=r===0?[18,28,10,0,0,10,30,20][f]:-18*r;PST[13][sq]=Math.round((cen-4)*10)}})();
+var level=1;
+function evaluate(){var s=0,mat=0,bw=0,bb=0,sq,v,t;
+ for(sq=0;sq<128;sq++){if(sq&0x88){sq+=7;continue}v=bd[sq];if(!v)continue;t=v>0?v:-v;if(t!==PW&&t!==KG)mat+=VAL[t];if(t===BI){if(v>0)bw++;else bb++}}
+ var endg=mat<2600;
+ for(sq=0;sq<128;sq++){if(sq&0x88){sq+=7;continue}v=bd[sq];if(!v)continue;
+  if(v>0){t=v;s+=VAL[t]+(t===KG&&endg?PST[13][sq]:PST[t][sq])}else{t=-v;var m=sq^0x70;s-=VAL[t]+(t===KG&&endg?PST[13][m]:PST[t][m])}}
+ if(bw>1)s+=30;if(bb>1)s-=30;
+ if(level===0)s+=Math.random()*70-35;
+ return s*side}
+var MATE=100000,nodes=0,stopT=0,abortF=false,killers=[],rootBest=null;
+function order(ms,ply,first){for(var i=0;i<ms.length;i++){var m=ms[i],sc=0;if(m.c)sc=10000+10*VAL[m.c>0?m.c:-m.c]-(VAL[Math.abs(bd[m.f])]/10|0);if(m.pr)sc+=9000;var k=killers[ply];if(k&&k.f===m.f&&k.t===m.t)sc+=5000;if(first&&first.f===m.f&&first.t===m.t&&first.pr===m.pr)sc+=100000;m.s=sc}ms.sort(function(a,b){return b.s-a.s})}
+function qs(a,b,ply){nodes++;if((nodes&2047)===0&&Date.now()>stopT)abortF=true;if(abortF)return 0;
+ var sp=evaluate();if(sp>=b)return sp;if(sp>a)a=sp;if(ply>30)return sp;
+ var ms=gen(true);order(ms,ply);for(var i=0;i<ms.length;i++){var m=ms[i];make(m);if(inCheck(-side)){unmake(m);continue}var sc=-qs(-b,-a,ply+1);unmake(m);if(abortF)return 0;if(sc>=b)return sc;if(sc>a)a=sc}
+ return a}
+function ab(d,a,b,ply,first){if(d<=0)return qs(a,b,ply);nodes++;if((nodes&2047)===0&&Date.now()>stopT)abortF=true;if(abortF)return 0;
+ if(ply>0&&half>=100)return 0;
+ var ms=gen(false);order(ms,ply,ply===0?first:null);var n=0,best=-MATE*2,chk=inCheck(side);
+ for(var i=0;i<ms.length;i++){var m=ms[i];make(m);if(inCheck(-side)){unmake(m);continue}n++;var ext=(ply<8&&inCheck(side))?1:0;
+  var sc=-ab(d-1+ext,-b,-a,ply+1);unmake(m);if(abortF)return 0;
+  if(sc>best){best=sc;if(ply===0)rootBest=m}if(sc>a)a=sc;if(a>=b){if(!m.c)killers[ply]=m;break}}
+ if(!n)return chk?-MATE+ply:0;
+ return best}
+function search(ms,tm,maxD){stopT=Date.now()+tm;abortF=false;nodes=0;killers=[];var best=ms[0],prev=null;
+ for(var d=1;d<=maxD;d++){rootBest=null;var sc=ab(d,-MATE*2,MATE*2,0,prev);if(abortF)break;if(rootBest){best=rootBest;prev=rootBest}if(sc>MATE-100)break}
+ return best}
+
+// ---- 對局狀態 ----
+var cv=$("bd"),cx=cv.getContext("2d"),DPR=1,side_px=0,cell=0,flip=false;
+var mode="ai",human=1,phase="title",busy=false,sel=-1,targets=[],hist=[],reps={},anim=null,gen0=0,lastMv=null;
+var O={who:"w",level:1};try{var sv=JSON.parse(localStorage.getItem("chessOpts")||"null");if(sv)for(var k in sv)O[k]=sv[k]}catch(e){}
+var REC={w:0,l:0,d:0};try{REC=JSON.parse(localStorage.getItem("chessRec")||"null")||REC}catch(e){}
+function showRec(){$("rec").textContent=REC.w+" 勝 "+REC.l+" 敗 "+REC.d+" 和"}showRec();
+function cname(s){return s===1?"白":"黑"}
+function sqName(sq){return "abcdefgh"[sq&7]+((sq>>4)+1)}
+function key(){return bd.join(",")+"|"+side+"|"+castle+"|"+ep}
+function humanTurn(){return mode==="pvp"||side===human}
+function toast(t){var el=$("toast");el.textContent=t;el.style.display="block";clearTimeout(toast.t);toast.t=setTimeout(function(){el.style.display="none"},1500)}
+function status(msg){if(msg)$("st").textContent=msg;else{var who=mode==="ai"?(side===human?"（你）":"（電腦）"):"";$("st").textContent="輪到"+cname(side)+"方"+who+(inCheck(side)?"　⚠ 被將軍！":"")}
+ var can=phase==="play"&&!busy;$("undo").disabled=!can||!hist.length;$("resign").disabled=!can}
+function newGame(){gen0++;busy=false;init();mode=O.who==="pvp"?"pvp":"ai";human=O.who==="b"?-1:1;level=+O.level;flip=mode==="ai"&&human===-1;hist=[];reps={};reps[key()]=1;sel=-1;targets=[];lastMv=null;anim=null;phase="play";
+ $("ov").classList.add("hide");$("lm").textContent="";resize();status();ga("game_start",{game:GAME,mode:mode,level:level});Music.stop();Music.start(getAC(),SONG);
+ if(mode==="ai"&&side!==human)setTimeout(aiTurn,500)}
+function doMove(m){var mover=side,piece=Math.abs(bd[m.f]);anim={m:m,v:bd[m.f],t0:performance.now()};make(m);hist.push(m);lastMv=m;var k=key();reps[k]=(reps[k]||0)+1;
+ sel=-1;targets=[];wood(m.c?.85:.6,m.c?1100:1600);
+ var txt=cname(mover)+" "+NAME[piece]+" "+sqName(m.f)+"→"+sqName(m.t)+(m.c?"（吃"+NAME[Math.abs(m.c)]+"）":"")+(m.fl&2?"（入堡）":"")+(m.pr?"（升變為"+NAME[m.pr]+"）":"");$("lm").textContent="上一步："+txt;
+ var lm=legalMoves(),chk=inCheck(side);
+ if(!lm.length){if(chk){say("將死");finish(mover,"將死！"+cname(mover)+"方獲勝。")}else finish(0,"逼和（無子可動但未被將軍），和棋。");return}
+ if(chk){say("將軍");toast("將軍！")}
+ if(half>=100){finish(0,"連續 50 步沒有吃子或動兵，和棋。");return}
+ if(reps[k]>=3){finish(0,"同一局面重複三次，和棋。");return}
+ if(insufficient()){finish(0,"雙方子力不足以將死，和棋。");return}
+ status();if(mode==="ai"&&side!==human)setTimeout(aiTurn,350)}
+function insufficient(){var n=[],sq;for(sq=0;sq<128;sq++){if(sq&0x88){sq+=7;continue}var t=Math.abs(bd[sq]);if(t&&t!==KG)n.push(t)}return !n.length||(n.length===1&&(n[0]===KN||n[0]===BI))}
+function aiTurn(){if(phase!=="play"||side===human)return;busy=true;status("電腦思考中…");var g=gen0;
+ setTimeout(function(){if(g!==gen0)return;var ms=legalMoves();var m=search(ms,[500,1300,3000][level],[2,5,8][level]);busy=false;if(g!==gen0||phase!=="play")return;doMove(m)},60)}
+function finish(w,detail){phase="over";gen0++;busy=false;status(detail);draw();var title,res;
+ if(mode==="ai"){res=w===0?"draw":(w===human?"win":"lose");title=w===0?"和棋":(res==="win"?"你贏了！":"電腦獲勝");REC[res==="win"?"w":res==="lose"?"l":"d"]++;try{localStorage.setItem("chessRec",JSON.stringify(REC))}catch(e){}showRec()}else{res="pvp";title=w===0?"和棋":cname(w)+"方獲勝！"}
+ chime(res!=="lose");ga("game_over",{game:GAME,mode:mode,level:level,result:res,moves:hist.length});
+ var lvn=["入門","普通","挑戰"][level],txt=mode==="ai"?(res==="win"?"我在「王者之局」西洋棋贏了電腦（"+lvn+"）！你也來挑戰？":"我在「王者之局」和電腦下了一盤西洋棋，你能贏它嗎？"):"我們在「王者之局」下了一盤西洋棋，一起來對弈吧！";
+ setTimeout(function(){showOv(title,detail+"<br>共 "+hist.length+" 步",txt)},1300)}
+
+// ---- 原創棋子造型（向量繪製）----
+function pieceDraw(g,t,white,x,y,sz){var u=sz/100;g.save();g.translate(x,y);g.scale(u,u);
+ var fill=g.createLinearGradient(-30,-40,30,40);if(white){fill.addColorStop(0,"#fffdf6");fill.addColorStop(1,"#d8cdb6")}else{fill.addColorStop(0,"#4a4a4a");fill.addColorStop(1,"#0b0b0b")}
+ g.fillStyle=fill;g.strokeStyle=white?"#2a2116":"#e8dcc4";g.lineWidth=3.2;g.lineJoin="round";g.shadowColor="rgba(0,0,0,.35)";g.shadowOffsetY=3;g.shadowBlur=4;
+ function base(){g.beginPath();g.moveTo(-30,40);g.lineTo(30,40);g.quadraticCurveTo(32,30,24,28);g.lineTo(-24,28);g.quadraticCurveTo(-32,30,-30,40);g.closePath();g.fill();g.stroke()}
+ g.beginPath();
+ if(t===PW){g.moveTo(-18,28);g.quadraticCurveTo(-16,4,-8,-2);g.lineTo(8,-2);g.quadraticCurveTo(16,4,18,28);g.closePath();g.fill();g.stroke();g.beginPath();g.arc(0,-16,14,0,6.283);g.fill();g.stroke();base()}
+ else if(t===RO){g.moveTo(-18,28);g.lineTo(-15,-16);g.lineTo(15,-16);g.lineTo(18,28);g.closePath();g.fill();g.stroke();g.beginPath();g.moveTo(-24,-16);g.lineTo(-24,-38);g.lineTo(-14,-38);g.lineTo(-14,-30);g.lineTo(-5,-30);g.lineTo(-5,-38);g.lineTo(5,-38);g.lineTo(5,-30);g.lineTo(14,-30);g.lineTo(14,-38);g.lineTo(24,-38);g.lineTo(24,-16);g.closePath();g.fill();g.stroke();base()}
+ else if(t===BI){g.moveTo(-16,28);g.quadraticCurveTo(-12,8,-10,4);g.lineTo(10,4);g.quadraticCurveTo(12,8,16,28);g.closePath();g.fill();g.stroke();g.beginPath();g.moveTo(0,-36);g.bezierCurveTo(22,-22,18,0,0,4);g.bezierCurveTo(-18,0,-22,-22,0,-36);g.fill();g.stroke();g.beginPath();g.arc(0,-40,6,0,6.283);g.fill();g.stroke();g.beginPath();g.moveTo(4,-24);g.lineTo(-6,-12);g.stroke();base()}
+ else if(t===KN){g.moveTo(-22,28);g.lineTo(24,28);g.quadraticCurveTo(26,-4,14,-26);g.lineTo(10,-40);g.lineTo(2,-30);g.quadraticCurveTo(-14,-30,-24,-14);g.lineTo(-30,-2);g.quadraticCurveTo(-32,8,-22,8);g.lineTo(-10,2);g.quadraticCurveTo(-4,10,-16,20);g.closePath();g.fill();g.stroke();g.shadowColor="transparent";g.fillStyle=white?"#2a2116":"#e8dcc4";g.beginPath();g.arc(0,-18,3.5,0,6.283);g.fill();g.beginPath();g.moveTo(6,-30);g.quadraticCurveTo(18,-10,18,20);g.stroke();g.fillStyle=fill;base()}
+ else if(t===QU){g.moveTo(-18,28);g.lineTo(-26,-24);g.lineTo(-12,-6);g.lineTo(-6,-30);g.lineTo(0,-8);g.lineTo(6,-30);g.lineTo(12,-6);g.lineTo(26,-24);g.lineTo(18,28);g.closePath();g.fill();g.stroke();[[-26,-27],[-6,-33],[6,-33],[26,-27]].forEach(function(p){g.beginPath();g.arc(p[0],p[1],5,0,6.283);g.fill();g.stroke()});g.beginPath();g.moveTo(-17,16);g.lineTo(17,16);g.stroke();base()}
+ else if(t===KG){g.moveTo(-20,28);g.lineTo(-24,-10);g.quadraticCurveTo(0,-22,24,-10);g.lineTo(20,28);g.closePath();g.fill();g.stroke();g.beginPath();g.moveTo(-24,-10);g.quadraticCurveTo(-30,-30,-10,-26);g.quadraticCurveTo(0,-20,10,-26);g.quadraticCurveTo(30,-30,24,-10);g.fill();g.stroke();g.beginPath();g.rect(-3.5,-46,7,22);g.rect(-10,-39,20,7);g.fill();g.stroke();g.beginPath();g.moveTo(-18,16);g.lineTo(18,16);g.stroke();base()}
+ g.restore()}
+
+// ---- 繪製棋盤 ----
+function resize(){var wr=$("wrap"),w=wr.clientWidth-8,h=wr.clientHeight-8;side_px=Math.max(240,Math.min(w,h));DPR=Math.min(window.devicePixelRatio||1,2);cv.style.width=cv.style.height=side_px+"px";cv.width=cv.height=Math.round(side_px*DPR);cell=side_px/8;draw()}
+window.addEventListener("resize",resize);
+function sqXY(sq){var f=sq&7,r=sq>>4;if(flip){f=7-f;r=7-r}return[f*cell,(7-r)*cell]}
+function draw(){var g=cx;g.setTransform(DPR,0,0,DPR,0,0);
+ for(var r=0;r<8;r++)for(var f=0;f<8;f++){var light=(r+f)%2===1,x=(flip?7-f:f)*cell,y=(flip?r:7-r)*cell;var gr=g.createLinearGradient(x,y,x+cell,y+cell);if(light){gr.addColorStop(0,"#f1e2c0");gr.addColorStop(1,"#e4cfa2")}else{gr.addColorStop(0,"#a9784a");gr.addColorStop(1,"#946339")}g.fillStyle=gr;g.fillRect(x,y,cell,cell)}
+ g.font="700 "+Math.max(10,Math.round(cell*.18))+"px system-ui,sans-serif";
+ for(var i=0;i<8;i++){var fi=flip?7-i:i,ri=flip?i:7-i;g.fillStyle=(i%2===0)?"#946339":"#f1e2c0";g.textAlign="left";g.textBaseline="top";g.fillText(String(ri+1),3,i*cell+3);g.fillStyle=(i%2===0)?"#f1e2c0":"#946339";g.textAlign="right";g.textBaseline="bottom";g.fillText("abcdefgh"[fi],(i+1)*cell-3,side_px-2)}
+ if(lastMv){[lastMv.f,lastMv.t].forEach(function(s){var p=sqXY(s);g.fillStyle="rgba(250,204,21,.38)";g.fillRect(p[0],p[1],cell,cell)})}
+ if(sel>=0){var ps=sqXY(sel);g.fillStyle="rgba(16,185,129,.45)";g.fillRect(ps[0],ps[1],cell,cell)}
+ if(phase!=="title"&&inCheck(side)){var kp=sqXY(side===1?kw:kb),rg=g.createRadialGradient(kp[0]+cell/2,kp[1]+cell/2,cell*.1,kp[0]+cell/2,kp[1]+cell/2,cell*.7);rg.addColorStop(0,"rgba(239,68,68,.9)");rg.addColorStop(1,"rgba(239,68,68,0)");g.fillStyle=rg;g.fillRect(kp[0],kp[1],cell,cell)}
+ var now=performance.now(),ap=anim&&now-anim.t0<180?anim:null;
+ for(var sq=0;sq<128;sq++){if(sq&0x88){sq+=7;continue}var v=bd[sq];if(!v)continue;if(ap&&sq===ap.m.t)continue;var p=sqXY(sq);pieceDraw(g,Math.abs(v),v>0,p[0]+cell/2,p[1]+cell/2,cell*.86)}
+ if(ap){var a=sqXY(ap.m.f),b=sqXY(ap.m.t),k=(now-ap.t0)/180;k=k*(2-k);var pv=bd[ap.m.t];pieceDraw(g,Math.abs(pv),pv>0,a[0]+(b[0]-a[0])*k+cell/2,a[1]+(b[1]-a[1])*k+cell/2,cell*.86);requestAnimationFrame(draw)}
+ targets.forEach(function(m){var p=sqXY(m.t);g.fillStyle="rgba(16,120,90,.55)";if(m.c){g.lineWidth=cell*.08;g.strokeStyle="rgba(16,120,90,.7)";g.beginPath();g.arc(p[0]+cell/2,p[1]+cell/2,cell*.44,0,6.283);g.stroke()}else{g.beginPath();g.arc(p[0]+cell/2,p[1]+cell/2,cell*.15,0,6.283);g.fill()}})}
+
+// ---- 操作 ----
+cv.addEventListener("pointerdown",function(e){getAC();if(phase!=="play"||busy||!humanTurn())return;var b=cv.getBoundingClientRect(),f=Math.floor((e.clientX-b.left)/cell),r=7-Math.floor((e.clientY-b.top)/cell);if(f<0||f>7||r<0||r>7)return;if(flip){f=7-f;r=7-r}var sq=r*16+f;
+ var hit=targets.filter(function(m){return m.t===sq});
+ if(hit.length){if(hit.length>1)askPromo(hit);else doMove(hit[0]);draw();return}
+ if(bd[sq]*side>0){sel=sq;targets=legalMoves().filter(function(m){return m.f===sq});if(!targets.length)toast("這顆棋子現在不能走");wood(.2,2600)}else{sel=-1;targets=[]}
+ draw()});
+function askPromo(ms){var box=$("pcs");box.innerHTML="";[QU,RO,BI,KN].forEach(function(t){var c=document.createElement("canvas"),s=Math.min(110,Math.round(window.innerWidth/5));c.width=c.height=s*2;c.style.width=c.style.height=s+"px";var g=c.getContext("2d");g.scale(2,2);pieceDraw(g,t,side===1,s/2,s/2,s*.86);c.onclick=function(){$("promo").style.display="none";doMove(ms.filter(function(m){return m.pr===t})[0]);draw()};box.appendChild(c)});$("promo").style.display="flex"}
+$("undo").onclick=function(){if(busy||phase!=="play"||!hist.length)return;function back(){var m=hist.pop(),k=key();reps[k]--;unmake(m)}back();if(mode==="ai"&&side!==human&&hist.length)back();lastMv=hist[hist.length-1]||null;sel=-1;targets=[];$("lm").textContent="";draw();status();if(mode==="ai"&&side!==human)aiTurn()};
+$("flip").onclick=function(){flip=!flip;draw()};
+$("resign").onclick=function(){if(busy||phase!=="play")return;var b=this;if(!b.dataset.c){b.dataset.c=1;b.textContent="確定認輸？";setTimeout(function(){delete b.dataset.c;b.textContent="認輸"},3000);return}delete b.dataset.c;b.textContent="認輸";var loser=mode==="ai"?human:side;finish(-loser,cname(loser)+"方認輸。")};
+$("newg").onclick=function(){showOv("王者之局","要換執子顏色或難度嗎？選好後按「開始對局」。",null)};
+
+// ---- 開局設定與結束畫面 ----
+Array.prototype.forEach.call(document.querySelectorAll(".seg"),function(sg){var k=sg.dataset.k;Array.prototype.forEach.call(sg.querySelectorAll("button"),function(bt){bt.onclick=function(){O[k]=bt.dataset.v;syncOpt()}})});
+function syncOpt(){Array.prototype.forEach.call(document.querySelectorAll(".seg"),function(sg){Array.prototype.forEach.call(sg.querySelectorAll("button"),function(bt){bt.classList.toggle("on",String(O[sg.dataset.k])===bt.dataset.v)})});$("lvrow").style.display=O.who==="pvp"?"none":"flex";try{localStorage.setItem("chessOpts",JSON.stringify(O))}catch(e){}}
+syncOpt();
+function shareBox(text){var box=$("share");box.innerHTML="";if(!text){box.style.display="none";return}
+ function btn(label,fn){var b=document.createElement("button");b.type="button";b.textContent=label;b.onclick=fn;box.appendChild(b)}
+ function link(label,href,net){var a=document.createElement("a");a.href=href;a.target="_blank";a.rel="noopener";a.textContent=label;a.onclick=function(){ga("share",{method:net,content_type:"game_score",item_id:GAME})};box.appendChild(a)}
+ if(navigator.share)btn("📤 分享",function(){navigator.share({title:"王者之局 西洋棋",text:text,url:URL}).then(function(){ga("share",{method:"native",content_type:"game_score",item_id:GAME})}).catch(function(){})});
+ link("LINE 分享","https://social-plugins.line.me/lineit/share?url="+encodeURIComponent(URL)+"&text="+encodeURIComponent(text),"line");
+ link("Facebook 分享","https://www.facebook.com/sharer/sharer.php?u="+encodeURIComponent(URL),"facebook");
+ btn("複製連結",function(){var b=this;try{navigator.clipboard.writeText(text+" "+URL).then(function(){b.textContent="已複製！"})}catch(e){b.textContent="請手動複製網址"}ga("share",{method:"copy",content_type:"game_score",item_id:GAME})});
+ box.style.display="block"}
+function showOv(title,msg,text){var o=$("ov");o.querySelector("h1").textContent=title;$("msg").innerHTML=msg;$("help").style.display=text?"none":"block";$("start").textContent=phase==="title"?"開始對局":"開始新的一局";shareBox(text);$("links").style.display=text?"block":"none";o.classList.remove("hide")}
+$("start").onclick=function(){getAC();newGame()};
+document.addEventListener("visibilitychange",function(){if(document.hidden)Music.stop();else if(phase!=="title")Music.start(getAC(),SONG)});
+init();resize();
+window.__cs={st:function(){return{phase:phase,side:side,busy:busy,moves:hist.length,check:inCheck(side),legal:legalMoves().map(function(m){return[m.f,m.t,m.pr]})}},perft:function(d){function p(d){if(!d)return 1;var n=0,ms=legalMoves();if(d===1)return ms.length;for(var i=0;i<ms.length;i++){make(ms[i]);n+=p(d-1);unmake(ms[i])}return n}return p(d)},fen:function(s){/* 測試用：載入局面 */var parts=s.split(" "),rows=parts[0].split("/");bd.fill(0);var map={p:PW,n:KN,b:BI,r:RO,q:QU,k:KG};for(var i=0;i<8;i++){var r=7-i,f=0;for(var j=0;j<rows[i].length;j++){var ch=rows[i][j];if(/\d/.test(ch)){f+=+ch;continue}var t=map[ch.toLowerCase()],v=ch===ch.toUpperCase()?t:-t;bd[r*16+f]=v;if(v===KG)kw=r*16+f;if(v===-KG)kb=r*16+f;f++}}side=parts[1]==="w"?1:-1;castle=(parts[2].indexOf("K")>=0?1:0)|(parts[2].indexOf("Q")>=0?2:0)|(parts[2].indexOf("k")>=0?4:0)|(parts[2].indexOf("q")>=0?8:0);ep=parts[3]==="-"?-1:(+parts[3][1]-1)*16+"abcdefgh".indexOf(parts[3][0]);U=[]}};// 自動測試用
+})();
+</script>
+</body>
+</html>

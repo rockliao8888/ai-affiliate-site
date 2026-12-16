@@ -60,7 +60,7 @@
    "rank": 8,
    "name": "拍什麼都ok",
    "artist": "CHENG YI",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/29/ab/bb/29abbb12-a54f-15d5-8579-5a9d29fc4d26/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/200x200bb.png",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0d/f3/d8/0df3d8b3-8e24-a528-ea1d-0451cdadfbe2/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/200x200bb.png",
    "url": "https://apps.apple.com/tw/app/%E6%8B%8D%E4%BB%80%E9%BA%BC%E9%83%BDok/id6820618041",
    "genre": ""
   },
@@ -332,19 +332,19 @@
   },
   {
    "rank": 17,
-   "name": "一起說故事",
-   "artist": "一起說故事",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c9/85/f8/c985f800-a8de-3b21-7cd7-eb003fb246ed/mza_4970855239979059402.jpg/200x200bb.png",
-   "url": "https://podcasts.apple.com/tw/podcast/%E4%B8%80%E8%B5%B7%E8%AA%AA%E6%95%85%E4%BA%8B/id1530827619",
-   "genre": "兒童與家庭"
-  },
-  {
-   "rank": 18,
    "name": "唐陽雞酒屋",
    "artist": "唐綺陽",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts122/v4/2e/d9/c0/2ed9c06b-2e98-4be3-9b31-ddff2e877160/mza_5281959019959189785.jpg/200x200bb.png",
    "url": "https://podcasts.apple.com/tw/podcast/%E5%94%90%E9%99%BD%E9%9B%9E%E9%85%92%E5%B1%8B/id1536374746",
    "genre": "社會與文化"
+  },
+  {
+   "rank": 18,
+   "name": "一起說故事",
+   "artist": "一起說故事",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c9/85/f8/c985f800-a8de-3b21-7cd7-eb003fb246ed/mza_4970855239979059402.jpg/200x200bb.png",
+   "url": "https://podcasts.apple.com/tw/podcast/%E4%B8%80%E8%B5%B7%E8%AA%AA%E6%95%85%E4%BA%8B/id1530827619",
+   "genre": "兒童與家庭"
   },
   {
    "rank": 19,
@@ -380,19 +380,19 @@
   },
   {
    "rank": 23,
-   "name": "水獺媽媽巧巧話｜聽巧慧說故事學台語！",
-   "artist": "蘇巧慧",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/cd/fa/39/cdfa39fc-d8aa-ce4e-3775-017eff265c12/mza_6463128021884643891.jpg/200x200bb.png",
-   "url": "https://podcasts.apple.com/tw/podcast/%E6%B0%B4%E7%8D%BA%E5%AA%BD%E5%AA%BD%E5%B7%A7%E5%B7%A7%E8%A9%B1-%E8%81%BD%E5%B7%A7%E6%85%A7%E8%AA%AA%E6%95%85%E4%BA%8B%E5%AD%B8%E5%8F%B0%E8%AA%9E/id1525687063",
-   "genre": "兒童與家庭"
-  },
-  {
-   "rank": 24,
    "name": "茫DAY不錄",
    "artist": "Sky & 鴨肉",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/e2/b4/c8/e2b4c8a2-c5e3-67e8-746e-4187267d8c1d/mza_5641655129356067639.jpg/200x200bb.png",
    "url": "https://podcasts.apple.com/tw/podcast/%E8%8C%ABday%E4%B8%8D%E9%8C%84/id1528877811",
    "genre": "喜劇"
+  },
+  {
+   "rank": 24,
+   "name": "水獺媽媽巧巧話｜聽巧慧說故事學台語！",
+   "artist": "蘇巧慧",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/cd/fa/39/cdfa39fc-d8aa-ce4e-3775-017eff265c12/mza_6463128021884643891.jpg/200x200bb.png",
+   "url": "https://podcasts.apple.com/tw/podcast/%E6%B0%B4%E7%8D%BA%E5%AA%BD%E5%AA%BD%E5%B7%A7%E5%B7%A7%E8%A9%B1-%E8%81%BD%E5%B7%A7%E6%85%A7%E8%AA%AA%E6%95%85%E4%BA%8B%E5%AD%B8%E5%8F%B0%E8%AA%9E/id1525687063",
+   "genre": "兒童與家庭"
   },
   {
    "rank": 25,
@@ -603,6 +603,208 @@
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0c/cd/3a/0ccd3af0-c219-2d2c-54ab-b481882dc828/ProductionAppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.png",
    "url": "https://apps.apple.com/us/app/x/id333903271",
    "genre": "News"
+  }
+ ],
+ "podcasts_world": [
+  {
+   "rank": 1,
+   "name": "The Daily",
+   "artist": "The New York Times",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ab/64/66/ab6466a9-9a7d-e20e-7a3d-bc5be37d29ce/mza_15084852813176276273.jpg/200x200bb.png",
+   "url": "https://podcasts.apple.com/us/podcast/the-daily/id1200361736",
+   "genre": "News"
+  },
+  {
+   "rank": 2,
+   "name": "Crime Junkie",
+   "artist": "Audiochuck",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/8c/35/04/8c350430-2fbf-98d0-0a25-00b76550ffeb/mza_13445204151221888086.jpg/200x200bb.png",
+   "url": "https://podcasts.apple.com/us/podcast/crime-junkie/id1322200189",
+   "genre": "True Crime"
+  },
+  {
+   "rank": 3,
+   "name": "Dateline NBC",
+   "artist": "NBC News",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/8c/00/7a/8c007a42-e550-0214-d4cb-b59cd7edf194/mza_5305664083935674472.jpeg/200x200bb.png",
+   "url": "https://podcasts.apple.com/us/podcast/dateline-nbc/id1464919521",
+   "genre": "True Crime"
+  },
+  {
+   "rank": 4,
+   "name": "Up First from NPR",
+   "artist": "NPR",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/0e/35/25/0e352569-e694-81d9-ea55-5f935981c15a/mza_1788275989855583986.png/200x200bb.png",
+   "url": "https://podcasts.apple.com/us/podcast/up-first-from-npr/id1222114325",
+   "genre": "News"
+  },
+  {
+   "rank": 5,
+   "name": "Pod Save America",
+   "artist": "Pod Save America",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/44/dc/61/44dc6141-25e9-5bb3-e19e-a2337233d19e/mza_5506771870755587769.jpg/200x200bb.png",
+   "url": "https://podcasts.apple.com/us/podcast/pod-save-america/id1192761536",
+   "genre": "News"
+  },
+  {
+   "rank": 6,
+   "name": "The Joe Rogan Experience",
+   "artist": "Joe Rogan",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/d8/97/bf/d897bfdd-73ea-6a4e-5c3e-02ab30707f2b/mza_8607972238001778397.jpg/200x200bb.png",
+   "url": "https://podcasts.apple.com/us/podcast/the-joe-rogan-experience/id360084272",
+   "genre": "Comedy"
+  },
+  {
+   "rank": 7,
+   "name": "Morbid",
+   "artist": "Ash Kelley & Alaina Urquhart",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/78/e9/0e/78e90ee0-567d-1ad8-17a0-17d7c988c4bd/mza_8425901783365617933.jpg/200x200bb.png",
+   "url": "https://podcasts.apple.com/us/podcast/morbid/id1379959217",
+   "genre": "True Crime"
+  },
+  {
+   "rank": 8,
+   "name": "Good Hang with Amy Poehler",
+   "artist": "The Ringer",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/2b/94/bb/2b94bb6e-44f1-9d57-7748-b7456072806d/mza_1064202164981856225.jpg/200x200bb.png",
+   "url": "https://podcasts.apple.com/us/podcast/good-hang-with-amy-poehler/id1795483480",
+   "genre": "Comedy"
+  },
+  {
+   "rank": 9,
+   "name": "Pardon My Take",
+   "artist": "Barstool Sports",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/35/74/6a/35746a0c-7687-7dde-ff04-338d93e78303/mza_10377078556009223546.jpg/200x200bb.png",
+   "url": "https://podcasts.apple.com/us/podcast/pardon-my-take/id1089022756",
+   "genre": "Sports"
+  },
+  {
+   "rank": 10,
+   "name": "SmartLess",
+   "artist": "Jason Bateman, Sean Hayes, Will Arnett",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/b1/93/5f/b1935f9f-35be-9144-e813-626bd8dabfb4/mza_4132654708551836825.jpg/200x200bb.png",
+   "url": "https://podcasts.apple.com/us/podcast/smartless/id1521578868",
+   "genre": "Comedy"
+  },
+  {
+   "rank": 11,
+   "name": "The Toast",
+   "artist": "Dear Media",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/4e/3d/5e/4e3d5eb1-5b47-8723-f3c0-8ecf7e25d198/mza_14233415616171199300.jpeg/200x200bb.png",
+   "url": "https://podcasts.apple.com/us/podcast/the-toast/id1368081567",
+   "genre": "Comedy"
+  },
+  {
+   "rank": 12,
+   "name": "48 Hours",
+   "artist": "48 Hours",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c8/4f/8f/c84f8fa2-074d-6023-7f31-9c781b80dedc/mza_7616553513239265555.jpeg/200x200bb.png",
+   "url": "https://podcasts.apple.com/us/podcast/48-hours/id965818306",
+   "genre": "True Crime"
+  },
+  {
+   "rank": 13,
+   "name": "20/20",
+   "artist": "ABC News",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/81/6c/5d/816c5d57-7c3f-3df9-1557-08e17469dfe4/mza_1433648970787567135.jpg/200x200bb.png",
+   "url": "https://podcasts.apple.com/us/podcast/20-20/id987967575",
+   "genre": "True Crime"
+  },
+  {
+   "rank": 14,
+   "name": "The Megyn Kelly Show",
+   "artist": "SiriusXM",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/3e/9f/c1/3e9fc13c-8030-b57e-f29e-0f14dc8db10d/mza_602213930944272333.jpg/200x200bb.png",
+   "url": "https://podcasts.apple.com/us/podcast/the-megyn-kelly-show/id1532976305",
+   "genre": "News"
+  },
+  {
+   "rank": 15,
+   "name": "The Bill Simmons Podcast",
+   "artist": "The Ringer",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cc/80/7a/cc807ada-eefc-d962-fb19-514a729249ce/mza_4622982796810028676.jpg/200x200bb.png",
+   "url": "https://podcasts.apple.com/us/podcast/the-bill-simmons-podcast/id1043699613",
+   "genre": "Sports"
+  },
+  {
+   "rank": 16,
+   "name": "The Rest Is History",
+   "artist": "Goalhanger",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/12/e4/4e/12e44e6e-f250-0621-75c4-668fda6c48a3/mza_9347628783012573828.jpg/200x200bb.png",
+   "url": "https://podcasts.apple.com/us/podcast/the-rest-is-history/id1537788786",
+   "genre": "History"
+  },
+  {
+   "rank": 17,
+   "name": "This American Life",
+   "artist": "This American Life",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/b7/73/47/b773474c-0534-4e80-480c-b00aa32f25d4/mza_3756570108403768713.png/200x200bb.png",
+   "url": "https://podcasts.apple.com/us/podcast/this-american-life/id201671138",
+   "genre": "Society & Culture"
+  },
+  {
+   "rank": 18,
+   "name": "The Bulwark Daily",
+   "artist": "The Bulwark",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/93/4f/85/934f8542-7a14-cf77-7d0e-63604579de3c/mza_4576536635025194283.jpg/200x200bb.png",
+   "url": "https://podcasts.apple.com/us/podcast/the-bulwark-daily/id1447684472",
+   "genre": "News"
+  },
+  {
+   "rank": 19,
+   "name": "The Ramsey Show",
+   "artist": "Ramsey Network",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/52/5a/58/525a5881-56d7-af3a-b134-5917b08d6d0f/mza_1355546972903263890.jpg/200x200bb.png",
+   "url": "https://podcasts.apple.com/us/podcast/the-ramsey-show/id77001367",
+   "genre": "Business"
+  },
+  {
+   "rank": 20,
+   "name": "The Shawn Ryan Show",
+   "artist": "Shawn Ryan",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/d0/b3/2d/d0b32d7f-ab2d-5791-83b0-854f698a9184/mza_13561258173056659752.jpg/200x200bb.png",
+   "url": "https://podcasts.apple.com/us/podcast/the-shawn-ryan-show/id1492492083",
+   "genre": "Society & Culture"
+  },
+  {
+   "rank": 21,
+   "name": "The Dan Le Batard Show",
+   "artist": "Dan Le Batard",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/57/d7/d9/57d7d9e0-cf27-7928-0650-578623e80c29/mza_14930160221470262963.jpg/200x200bb.png",
+   "url": "https://podcasts.apple.com/us/podcast/the-dan-le-batard-show/id934820588",
+   "genre": "Sports"
+  },
+  {
+   "rank": 22,
+   "name": "Pivot",
+   "artist": "New York Magazine",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/13/22/39/1322397a-976e-3c8f-7764-91cc38d0dd70/mza_12130189257448841692.jpeg/200x200bb.png",
+   "url": "https://podcasts.apple.com/us/podcast/pivot/id1073226719",
+   "genre": "News"
+  },
+  {
+   "rank": 23,
+   "name": "This Past Weekend w/ Theo Von",
+   "artist": "Theo Von",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/9c/f6/5a/9cf65abb-f8db-fb7b-984f-b4276a1e8c85/mza_2107148709996282347.jpg/200x200bb.png",
+   "url": "https://podcasts.apple.com/us/podcast/this-past-weekend-w-theo-von/id1190981360",
+   "genre": "Comedy"
+  },
+  {
+   "rank": 24,
+   "name": "The Bible in a Year (with Fr. Mike Schmitz)",
+   "artist": "Ascension",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/ca/87/e0/ca87e07d-9d97-a433-1dc9-55dcfbd54f17/mza_9875864189557480350.jpg/200x200bb.png",
+   "url": "https://podcasts.apple.com/us/podcast/the-bible-in-a-year-with-fr-mike-schmitz/id1539568321",
+   "genre": "Religion & Spirituality"
+  },
+  {
+   "rank": 25,
+   "name": "The Mel Robbins Podcast",
+   "artist": "Mel Robbins",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ab/66/a5/ab66a5f5-b52b-c70a-227b-0721bd9dc660/mza_13546984924981879479.jpg/200x200bb.png",
+   "url": "https://podcasts.apple.com/us/podcast/the-mel-robbins-podcast/id1646101002",
+   "genre": "Education"
   }
  ]
 }

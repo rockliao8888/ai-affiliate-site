@@ -51,6 +51,14 @@
   },
   {
    "rank": 7,
+   "name": "唐诗三百首",
+   "artist": "蘅塘退士",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/e4/f2/36/e4f23662-a9a1-41fd-e7cc-d3a71f9164b2/coverArt.25e98f.jpg/100x148bb.png",
+   "url": "https://books.apple.com/tw/book/%E5%94%90%E8%AF%97%E4%B8%89%E7%99%BE%E9%A6%96/id891299235",
+   "genre": "詩歌"
+  },
+  {
+   "rank": 8,
    "name": "阿Q正傳",
    "artist": "魯迅",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/57/0a/77/570a7728-5b12-23be-53f3-f777f13181c2/coverArt.0d4fbd.jpg/100x148bb.png",
@@ -58,20 +66,12 @@
    "genre": "小說與文學"
   },
   {
-   "rank": 8,
+   "rank": 9,
    "name": "六祖壇經",
    "artist": "慧能",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/1a/5a/73/1a5a738a-3398-6a3e-53ab-097eca862400/coverArt.4cc34a.jpg/100x148bb.png",
    "url": "https://books.apple.com/tw/book/%E5%85%AD%E7%A5%96%E5%A3%87%E7%B6%93/id878187928",
    "genre": "佛教"
-  },
-  {
-   "rank": 9,
-   "name": "唐诗三百首",
-   "artist": "蘅塘退士",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/e4/f2/36/e4f23662-a9a1-41fd-e7cc-d3a71f9164b2/coverArt.25e98f.jpg/100x148bb.png",
-   "url": "https://books.apple.com/tw/book/%E5%94%90%E8%AF%97%E4%B8%89%E7%99%BE%E9%A6%96/id891299235",
-   "genre": "詩歌"
   },
   {
    "rank": 10,
@@ -91,18 +91,18 @@
   },
   {
    "rank": 12,
-   "name": "論語",
-   "artist": "孔子",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/dc/b2/db/dcb2dbee-ad4b-0e16-5bcc-26e1d3ec7ca3/coverArt.0c0b73.jpg/100x148bb.png",
-   "url": "https://books.apple.com/tw/book/%E8%AB%96%E8%AA%9E/id881907797",
-   "genre": "哲學"
-  },
-  {
-   "rank": 13,
    "name": "鬼谷子",
    "artist": "王诩",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/2c/71/df/2c71df58-9d0c-7f28-d22c-1eeffb257a48/coverArt.1c95fb.jpg/100x148bb.png",
    "url": "https://books.apple.com/tw/book/%E9%AC%BC%E8%B0%B7%E5%AD%90/id879388834",
+   "genre": "哲學"
+  },
+  {
+   "rank": 13,
+   "name": "論語",
+   "artist": "孔子",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/dc/b2/db/dcb2dbee-ad4b-0e16-5bcc-26e1d3ec7ca3/coverArt.0c0b73.jpg/100x148bb.png",
+   "url": "https://books.apple.com/tw/book/%E8%AB%96%E8%AA%9E/id881907797",
    "genre": "哲學"
   },
   {
@@ -131,19 +131,19 @@
   },
   {
    "rank": 17,
-   "name": "古文观止",
-   "artist": "吴乘权",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication6/v4/a5/5f/06/a55f0635-1b78-8614-1818-c1699b9df79f/50060.jpg/100x154bb.png",
-   "url": "https://books.apple.com/tw/book/%E5%8F%A4%E6%96%87%E8%A7%82%E6%AD%A2/id894590128",
-   "genre": "小說與文學"
-  },
-  {
-   "rank": 18,
    "name": "菜根譚",
    "artist": "洪自誠",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/8d/fa/83/8dfa8307-18ed-a0dc-4c1d-6ae95ed32656/coverArt.f66eb9.jpg/100x148bb.png",
    "url": "https://books.apple.com/tw/book/%E8%8F%9C%E6%A0%B9%E8%AD%9A/id881462721",
    "genre": "哲學"
+  },
+  {
+   "rank": 18,
+   "name": "古文观止",
+   "artist": "吴乘权",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication6/v4/a5/5f/06/a55f0635-1b78-8614-1818-c1699b9df79f/50060.jpg/100x154bb.png",
+   "url": "https://books.apple.com/tw/book/%E5%8F%A4%E6%96%87%E8%A7%82%E6%AD%A2/id894590128",
+   "genre": "小說與文學"
   },
   {
    "rank": 19,

@@ -10,6 +10,14 @@
   },
   {
    "rank": 2,
+   "name": "塵埃",
+   "artist": "王菲",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f9/a3/ac/f9a3acd3-252b-e9b6-34a5-02e5f3948b12/704537426028.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/%E5%A1%B5%E5%9F%83/1806248200?i=1806248202",
+   "genre": "華語流行樂"
+  },
+  {
+   "rank": 3,
    "name": "甲乙丙丁Strangers",
    "artist": "李佳薇",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b6/e6/a5/b6e6a5ec-a86c-aece-ca1f-ee5ca56b3caf/196874568842.jpg/200x200bb.jpg",
@@ -17,20 +25,12 @@
    "genre": "華語流行樂"
   },
   {
-   "rank": 3,
+   "rank": 4,
    "name": "NEON",
    "artist": "A2O & A2O LITE",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/9c/af/479caf36-9941-3b8e-51f5-98e761463502/888272190403_Cover.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/tw/album/neon/6820428726?i=6820428730",
    "genre": "韓國流行樂"
-  },
-  {
-   "rank": 4,
-   "name": "塵埃",
-   "artist": "王菲",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f9/a3/ac/f9a3acd3-252b-e9b6-34a5-02e5f3948b12/704537426028.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/%E5%A1%B5%E5%9F%83/1806248200?i=1806248202",
-   "genre": "華語流行樂"
   },
   {
    "rank": 5,
@@ -42,19 +42,19 @@
   },
   {
    "rank": 6,
-   "name": "Heavy Serenade",
-   "artist": "NMIXX",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d4/4b/ad/d44bad0b-9d7b-f68c-f6d7-3eca7036036d/8809928958262_Cover.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/heavy-serenade/1892154305?i=1892154309",
-   "genre": "韓國流行樂"
-  },
-  {
-   "rank": 7,
    "name": "不該 (with 張惠妹)",
    "artist": "周杰倫",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/58/28/f4/5828f491-62ab-61b6-25b4-23838e4f1dcf/dj.sxbqzong.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/tw/album/%E4%B8%8D%E8%A9%B2-with-%E5%BC%B5%E6%83%A0%E5%A6%B9/1118757859?i=1118757873",
    "genre": "華語流行樂"
+  },
+  {
+   "rank": 7,
+   "name": "Heavy Serenade",
+   "artist": "NMIXX",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d4/4b/ad/d44bad0b-9d7b-f68c-f6d7-3eca7036036d/8809928958262_Cover.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/heavy-serenade/1892154305?i=1892154309",
+   "genre": "韓國流行樂"
   },
   {
    "rank": 8,
@@ -98,6 +98,14 @@
   },
   {
    "rank": 13,
+   "name": "嘿",
+   "artist": "王菲",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/27/07/00/2707001b-1bec-47b9-8153-ce1b2beabb4c/26UM1IM55323.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/%E5%98%BF/6844427279?i=6844427557",
+   "genre": "華語流行樂"
+  },
+  {
+   "rank": 14,
    "name": "SWIM",
    "artist": "防彈少年團",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/83/cb/bc/83cbbc49-cfad-aeaf-3292-0dd428290d81/198704942365_Cover.jpg/200x200bb.jpg",
@@ -105,7 +113,7 @@
    "genre": "流行樂"
   },
   {
-   "rank": 14,
+   "rank": 15,
    "name": "You’re Under Arrest",
    "artist": "ILLIT",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b9/40/bf/b940bf84-9f10-15e6-423f-3cdca2bbdd21/823375411949_Cover.jpg/200x200bb.jpg",
@@ -113,19 +121,11 @@
    "genre": "韓國流行樂"
   },
   {
-   "rank": 15,
+   "rank": 16,
    "name": "Love is Blind",
    "artist": "CODE KUNST & Jung Kook",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5b/7d/f8/5b7df8d8-091e-748c-f992-5994f9650738/FrontCoverImage_1.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/tw/album/love-is-blind/6841269747?i=6841269754",
-   "genre": "韓國流行樂"
-  },
-  {
-   "rank": 16,
-   "name": "Good Goodbye",
-   "artist": "HWASA",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7c/bd/f4/7cbdf4a9-50e6-ec52-7e54-644c80e6b86d/cover_KM0023526_1.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/good-goodbye/1843518967?i=1843518968",
    "genre": "韓國流行樂"
   },
   {
@@ -138,14 +138,6 @@
   },
   {
    "rank": 18,
-   "name": "嘿",
-   "artist": "王菲",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/27/07/00/2707001b-1bec-47b9-8153-ce1b2beabb4c/26UM1IM55323.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/%E5%98%BF/6844427279?i=6844427557",
-   "genre": "華語流行樂"
-  },
-  {
-   "rank": 19,
    "name": "我不難過",
    "artist": "孫燕姿",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/24/fc/1d/24fc1d3e-b37f-968f-3d21-880edc8f8d79/mzi.ybwydvjn.jpg/200x200bb.jpg",
@@ -153,15 +145,15 @@
    "genre": "華語流行樂"
   },
   {
-   "rank": 20,
-   "name": "稻香",
-   "artist": "周杰倫",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/1b/63/9e/1b639e5b-f8ca-a6e1-8612-6396bc9ff0eb/4711448407424.jpg/100x134bb.jpg",
-   "url": "https://music.apple.com/tw/album/%E7%A8%BB%E9%A6%99/1624000713?i=1624001324",
-   "genre": "華語流行樂"
+   "rank": 19,
+   "name": "Good Goodbye",
+   "artist": "HWASA",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7c/bd/f4/7cbdf4a9-50e6-ec52-7e54-644c80e6b86d/cover_KM0023526_1.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/good-goodbye/1843518967?i=1843518968",
+   "genre": "韓國流行樂"
   },
   {
-   "rank": 21,
+   "rank": 20,
    "name": "如果雨之後",
    "artist": "周興哲",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e9/7f/5c/e97f5cd3-b170-62d8-5695-57054dcafe54/886446853208.jpg/200x200bb.jpg",
@@ -169,19 +161,27 @@
    "genre": "華語流行樂"
   },
   {
-   "rank": 22,
-   "name": "海嶼你",
-   "artist": "馬也_Crabbit & Cole先生",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/45/7d/82/457d82fa-8193-6c46-f01f-28d7adf4cd48/150006421.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/%E6%B5%B7%E5%B6%BC%E4%BD%A0/1692508526?i=1692508528",
+   "rank": 21,
+   "name": "稻香",
+   "artist": "周杰倫",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/1b/63/9e/1b639e5b-f8ca-a6e1-8612-6396bc9ff0eb/4711448407424.jpg/100x134bb.jpg",
+   "url": "https://music.apple.com/tw/album/%E7%A8%BB%E9%A6%99/1624000713?i=1624001324",
    "genre": "華語流行樂"
   },
   {
-   "rank": 23,
+   "rank": 22,
    "name": "給我一首歌的時間",
    "artist": "周杰倫",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/1b/63/9e/1b639e5b-f8ca-a6e1-8612-6396bc9ff0eb/4711448407424.jpg/100x134bb.jpg",
    "url": "https://music.apple.com/tw/album/%E7%B5%A6%E6%88%91%E4%B8%80%E9%A6%96%E6%AD%8C%E7%9A%84%E6%99%82%E9%96%93/1624000713?i=1624000715",
+   "genre": "華語流行樂"
+  },
+  {
+   "rank": 23,
+   "name": "海嶼你",
+   "artist": "馬也_Crabbit & Cole先生",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/45/7d/82/457d82fa-8193-6c46-f01f-28d7adf4cd48/150006421.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/%E6%B5%B7%E5%B6%BC%E4%BD%A0/1692508526?i=1692508528",
    "genre": "華語流行樂"
   },
   {
@@ -194,11 +194,11 @@
   },
   {
    "rank": 25,
-   "name": "K21 Cypher: 饒舌歌",
-   "artist": "蛋堡, 國蛋, Miss Ko 葛仲珊, 李英宏, Leo王, 春艷, 李權哲, PUZZLEMAN, DJ MR. GIN, 陳嫺靜, 趙翊帆 & 方品融",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7f/a4/8b/7fa48b7f-a005-cb60-ef39-0b40c24db3b1/4712862000918.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/k21-cypher-%E9%A5%92%E8%88%8C%E6%AD%8C/6839103264?i=6839103265",
-   "genre": "音樂"
+   "name": "你就不要想起我",
+   "artist": "田馥甄",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/12/31/75/123175fd-d416-da11-ea2f-39a5b113c3f8/dj.zyncqluo.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/%E4%BD%A0%E5%B0%B1%E4%B8%8D%E8%A6%81%E6%83%B3%E8%B5%B7%E6%88%91/744962939?i=744963040",
+   "genre": "華語流行樂"
   }
  ],
  "en": [

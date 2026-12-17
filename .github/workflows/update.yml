@@ -21,6 +21,9 @@ on:
     paths:
       - "articles/**"
       - "config/**"
+      # 小遊戲與頁面產生程式合併後也立刻發布，不必等下一次排程
+      - "games/**"
+      - "scripts/**"
 
 permissions:
   contents: write

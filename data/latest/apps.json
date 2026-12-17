@@ -494,19 +494,19 @@
   },
   {
    "rank": 12,
-   "name": "BlinkDrama - HD Short Dramas",
-   "artist": "Atlas Ventures Culture & Technology Limited",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7b/c7/ed/7bc7ed36-277e-3b36-f54a-fb06f53b9af2/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/blinkdrama-hd-short-dramas/id6768593043",
-   "genre": "Entertainment"
-  },
-  {
-   "rank": 13,
    "name": "CapCut: Video & Photo Editor",
    "artist": "Bytedance Pte. Ltd",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/72/5d/1c/725d1c54-a7c4-931a-8728-b78120a643d2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.png",
    "url": "https://apps.apple.com/us/app/capcut-video-photo-editor/id1500855883",
    "genre": "Photo & Video"
+  },
+  {
+   "rank": 13,
+   "name": "BlinkDrama - HD Short Dramas",
+   "artist": "Atlas Ventures Culture & Technology Limited",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7b/c7/ed/7bc7ed36-277e-3b36-f54a-fb06f53b9af2/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/blinkdrama-hd-short-dramas/id6768593043",
+   "genre": "Entertainment"
   },
   {
    "rank": 14,
@@ -518,30 +518,6 @@
   },
   {
    "rank": 15,
-   "name": "Netflix Game Controller",
-   "artist": "Netflix, Inc.",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/50/27/cf/5027cffb-9e65-52c1-b04d-334beae082f4/AppIcon-0-0-1x_U007epad-0-1-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/netflix-game-controller/id6447582581",
-   "genre": "Entertainment"
-  },
-  {
-   "rank": 16,
-   "name": "Walmart: Shopping & Savings",
-   "artist": "Walmart",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/84/23/80/842380a0-b7da-8a5f-2865-b1a2248df91c/AppIconHolidays-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/walmart-shopping-savings/id338137227",
-   "genre": "Shopping"
-  },
-  {
-   "rank": 17,
-   "name": "Whatnot: Shop, Sell, Connect",
-   "artist": "Whatnot Inc.",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/15/6f/8d/156f8d2f-7552-7753-8470-3013dca08388/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/whatnot-shop-sell-connect/id1488269261",
-   "genre": "Shopping"
-  },
-  {
-   "rank": 18,
    "name": "Threads",
    "artist": "Instagram, Inc.",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/42/39/5f/42395f1e-b9ea-7d8f-6795-35f45885f59c/Prod-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/200x200bb.png",
@@ -549,7 +525,7 @@
    "genre": "Social Networking"
   },
   {
-   "rank": 19,
+   "rank": 16,
    "name": "Google Chrome",
    "artist": "Google",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9d/73/13/9d73139c-5b2b-1196-dfb9-29c1defe095e/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/200x200bb.png",
@@ -557,12 +533,36 @@
    "genre": "Utilities"
   },
   {
-   "rank": 20,
+   "rank": 17,
+   "name": "Netflix Game Controller",
+   "artist": "Netflix, Inc.",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/50/27/cf/5027cffb-9e65-52c1-b04d-334beae082f4/AppIcon-0-0-1x_U007epad-0-1-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/netflix-game-controller/id6447582581",
+   "genre": "Entertainment"
+  },
+  {
+   "rank": 18,
    "name": "Gmail - Email by Google",
    "artist": "Google",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1c/e8/97/1ce897e9-f41e-1997-be2c-7e59182a76ea/gmail_2026_ios-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/200x200bb.png",
    "url": "https://apps.apple.com/us/app/gmail-email-by-google/id422689480",
    "genre": "Productivity"
+  },
+  {
+   "rank": 19,
+   "name": "Whatnot: Shop, Sell, Connect",
+   "artist": "Whatnot Inc.",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/15/6f/8d/156f8d2f-7552-7753-8470-3013dca08388/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/whatnot-shop-sell-connect/id1488269261",
+   "genre": "Shopping"
+  },
+  {
+   "rank": 20,
+   "name": "Walmart: Shopping & Savings",
+   "artist": "Walmart",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/84/23/80/842380a0-b7da-8a5f-2865-b1a2248df91c/AppIconHolidays-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/walmart-shopping-savings/id338137227",
+   "genre": "Shopping"
   },
   {
    "rank": 21,
@@ -574,19 +574,19 @@
   },
   {
    "rank": 22,
-   "name": "KICK - Live Streaming",
-   "artist": "Kick Streaming",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c4/89/83/c48983a4-0c17-af81-1902-0bc8bfd78a12/AppIcon-0-0-1x_U007epad-0-1-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/kick-live-streaming/id6446202561",
-   "genre": "Photo & Video"
-  },
-  {
-   "rank": 23,
    "name": "TikTok - Videos, Shop & LIVE",
    "artist": "TikTok Ltd.",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2e/20/ec/2e20ecc9-1caf-b099-b143-d540af099f78/TikTok_AppIcon26-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
    "url": "https://apps.apple.com/us/app/tiktok-videos-shop-live/id835599320",
    "genre": "Entertainment"
+  },
+  {
+   "rank": 23,
+   "name": "Telegram Messenger",
+   "artist": "Telegram FZ-LLC",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/86/65/85/866585fb-bc8a-cdfd-df18-759409d68938/Telegram-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/telegram-messenger/id686449807",
+   "genre": "Social Networking"
   },
   {
    "rank": 24,
@@ -598,11 +598,11 @@
   },
   {
    "rank": 25,
-   "name": "Telegram Messenger",
-   "artist": "Telegram FZ-LLC",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/86/65/85/866585fb-bc8a-cdfd-df18-759409d68938/Telegram-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/telegram-messenger/id686449807",
-   "genre": "Social Networking"
+   "name": "KICK - Live Streaming",
+   "artist": "Kick Streaming",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c4/89/83/c48983a4-0c17-af81-1902-0bc8bfd78a12/AppIcon-0-0-1x_U007epad-0-1-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/kick-live-streaming/id6446202561",
+   "genre": "Photo & Video"
   }
  ],
  "podcasts_world": [

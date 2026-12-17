@@ -125,6 +125,11 @@ if(coarse&&!window.matchMedia("(hover:hover)").matches){$("start2").style.displa
 var AC=null,mute=false,blip=0;
 function tone(f,d,type,vol,slide){if(mute)return;try{AC=AC||new(window.AudioContext||window.webkitAudioContext)();var o=AC.createOscillator(),g=AC.createGain(),t=AC.currentTime;o.type=type||"square";o.frequency.setValueAtTime(f,t);if(slide)o.frequency.exponentialRampToValueAtTime(slide,t+d);g.gain.setValueAtTime(vol||.05,t);g.gain.exponentialRampToValueAtTime(.0001,t+d);o.connect(g);g.connect(AC.destination);o.start(t);o.stop(t+d)}catch(e){}}
 $("snd").onclick=function(){mute=!mute;this.textContent=mute?"🔇":"🔊"};
+// 手機震動：Android 等支援 Vibration API 的瀏覽器直接震動；iPhone Safari 不支援此 API，改用 iOS 18 起系統開關的觸覺回饋（不支援的裝置就安靜略過）
+var HAP=null;function buzz(ms){try{if(navigator.vibrate){navigator.vibrate(ms);return}if(!window.matchMedia("(pointer:coarse)").matches)return;
+ if(!HAP){HAP=document.createElement("label");HAP.setAttribute("aria-hidden","true");HAP.style.cssText="position:fixed;left:-200px;top:0;opacity:0;pointer-events:none";var i=document.createElement("input");i.type="checkbox";i.setAttribute("switch","");i.tabIndex=-1;HAP.appendChild(i);document.body.appendChild(HAP)}
+ HAP.click()}catch(e){}}
+
 function getAC(){try{AC=AC||new(window.AudioContext||window.webkitAudioContext)();if(AC.state==="suspended")AC.resume()}catch(e){}return AC}
 // ---- 背景音樂（本站原創曲，WebAudio 即時合成，不使用任何音檔）----
 var Music=(function(){var on=true,timer=null,step=0,next=0,ac=null,song=null,bus=null;
@@ -244,7 +249,7 @@ function update(dt){
  var top=topScore();if(top>hi){hi=top;$("hi").textContent=hi;try{localStorage.setItem("neonMazeHi",hi)}catch(e){}}
  $("sc").textContent=players[0].score;if(players[1])$("sc2").textContent=players[1].score}
 function burst(x,z,c,n){for(var i=0;i<n;i++){var a=Math.random()*6.28,s=1+Math.random()*3;parts.push({x:x,y:.5,z:z,vx:Math.cos(a)*s,vy:2+Math.random()*3,vz:Math.sin(a)*s,t:.6+Math.random()*.4,c:c})}}
-function die(p){var w=wpos(p);burst(w.x,w.z,p.look.burst,30);tone(440,.8,"sawtooth",.06,60);p.lives--;p.alive=false;drawLives();
+function die(p){var w=wpos(p);burst(w.x,w.z,p.look.burst,30);tone(440,.8,"sawtooth",.06,60);buzz([220,90,320]);p.lives--;p.alive=false;drawLives();
  if(mode===1){state="dying";timer=1.6;return}
  p.respawn=2.5;if(players.every(function(q){return q.lives<=0})){state="dying";timer=1.6}}
 function gameOver(){state="over";

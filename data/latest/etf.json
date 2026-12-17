@@ -1,7 +1,7 @@
 {
  "date": "2026-12-16",
- "updated": "2026-12-17 07:01",
- "universe": 131,
+ "updated": "2026-12-17 10:41",
+ "universe": 133,
  "top_premium": [
   {
    "code": "00947",
@@ -261,6 +261,23 @@
  ],
  "top_discount": [
   {
+   "code": "00402A",
+   "name": "主動安聯美國科技",
+   "issuer": "安聯投信",
+   "market": "上市",
+   "close": 8.38,
+   "chg_pct": 0.12,
+   "nav": 8.49,
+   "premium": -1.3,
+   "value_m": 13,
+   "div_last": null,
+   "div_date": null,
+   "div_n": 0,
+   "yield_12m": null,
+   "div_dates": [],
+   "accounts": null
+  },
+  {
    "code": "00641R",
    "name": "富邦日本反1",
    "issuer": "富邦投信",
@@ -509,23 +526,6 @@
     "2026-12-16"
    ],
    "accounts": null
-  },
-  {
-   "code": "0052",
-   "name": "富邦科技",
-   "issuer": "富邦投信",
-   "market": "上市",
-   "close": 50.2,
-   "chg_pct": 2.05,
-   "nav": 50.3,
-   "premium": -0.2,
-   "value_m": 2296,
-   "div_last": null,
-   "div_date": null,
-   "div_n": 0,
-   "yield_12m": null,
-   "div_dates": [],
-   "accounts": 72360
   }
  ],
  "top_value": [

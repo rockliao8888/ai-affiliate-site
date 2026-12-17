@@ -71,6 +71,11 @@ var AC=null,mute=false;
 function tone(f,d,type,vol,slide){if(mute)return;try{AC=AC||new(window.AudioContext||window.webkitAudioContext)();var o=AC.createOscillator(),g=AC.createGain(),t=AC.currentTime;o.type=type||"square";o.frequency.setValueAtTime(f,t);if(slide)o.frequency.exponentialRampToValueAtTime(slide,t+d);g.gain.setValueAtTime(vol||.04,t);g.gain.exponentialRampToValueAtTime(.0001,t+d);o.connect(g);g.connect(AC.destination);o.start(t);o.stop(t+d)}catch(e){}}
 function noise(d,vol){if(mute)return;try{AC=AC||new(window.AudioContext||window.webkitAudioContext)();var n=AC.sampleRate*d,buf=AC.createBuffer(1,n,AC.sampleRate),ch=buf.getChannelData(0);for(var i=0;i<n;i++)ch[i]=(Math.random()*2-1)*(1-i/n);var s=AC.createBufferSource(),g=AC.createGain();s.buffer=buf;g.gain.value=vol||.12;s.connect(g);g.connect(AC.destination);s.start()}catch(e){}}
 $("snd").onclick=function(){mute=!mute;this.textContent=mute?"🔇":"🔊"};
+// 手機震動：Android 等支援 Vibration API 的瀏覽器直接震動；iPhone Safari 不支援此 API，改用 iOS 18 起系統開關的觸覺回饋（不支援的裝置就安靜略過）
+var HAP=null;function buzz(ms){try{if(navigator.vibrate){navigator.vibrate(ms);return}if(!window.matchMedia("(pointer:coarse)").matches)return;
+ if(!HAP){HAP=document.createElement("label");HAP.setAttribute("aria-hidden","true");HAP.style.cssText="position:fixed;left:-200px;top:0;opacity:0;pointer-events:none";var i=document.createElement("input");i.type="checkbox";i.setAttribute("switch","");i.tabIndex=-1;HAP.appendChild(i);document.body.appendChild(HAP)}
+ HAP.click()}catch(e){}}
+
 function getAC(){try{AC=AC||new(window.AudioContext||window.webkitAudioContext)()}catch(e){}return AC}
 // ---- 背景音樂（本站原創曲，WebAudio 即時合成，不使用任何音檔）----
 var Music=(function(){var on=true,timer=null,step=0,next=0,ac=null,song=null,bus=null;
@@ -178,7 +183,7 @@ function boom(x,y,z,big){for(var f2=0;f2<3+big*2;f2++){var lf=.35+Math.random()*
  for(var i=0;i<14*big;i++){var a=Math.random()*6.28,s=(1+Math.random()*4)*Math.sqrt(big);fx.push({x:x,y:y,z:z,vx:Math.cos(a)*s,vy:Math.random()*3,vz:Math.sin(a)*s,t:.5+Math.random()*.6*big,c:Math.random()<.5?"#fbbf24":"#f97316",r:.12+.1*big})}
  fx.push({x:x,y:y,z:z,ring:1,t:.45,r:.5*big});noise(.25*big,.08+.03*big);shake=Math.max(shake,.12*big)}
 function stageClear(){state="clear";t=0;tone(523,.15,"square",.05);setTimeout(function(){tone(659,.15,"square",.05)},160);setTimeout(function(){tone(784,.35,"square",.05)},320)}
-function hurt(p,d){if(p.inv>0||p.rolling>0||!p.alive)return;p.energy-=d;hurtFx=.35;p.inv=1.2;shake=.25;tone(150,.3,"sawtooth",.06,60);
+function hurt(p,d){if(p.inv>0||p.rolling>0||!p.alive)return;p.energy-=d;hurtFx=.35;p.inv=1.2;shake=.25;tone(150,.3,"sawtooth",.06,60);buzz(p.energy<=0?[250,90,400]:120);
  if(p.energy<=0){p.energy=0;p.alive=false;boom(p.x,0,p.z,3);if(!alivePls().length){state="over";setTimeout(gameOver,1200)}}hud()}
 function gameOver(){var s,msg;
  if(mode===1){s=pls[0].score;msg="這次拿到 <b style='color:#fde68a'>"+s+"</b> 分，飛到第 "+stage+" 關。最高紀錄 "+hi+" 分。"}

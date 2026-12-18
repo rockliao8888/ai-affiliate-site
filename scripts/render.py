@@ -89,12 +89,13 @@ class Ctx(object):
         tag = self.aff.get("amazon_tag")
         return "https://www.amazon.com/s?k=%s&tag=%s" % (quote(q), quote(tag)) if tag else None
 
-    def pick_products(self, page, n=2, ids=None, exclude=()):
+    def pick_products(self, page, n=2, ids=None, exclude=(), allow=None):
+        prods = [p for p in self.products if allow is None or shop_kind(p.get("url")) in allow]
         if ids:
-            pool = [p for p in self.products if p["id"] in ids]
+            pool = [p for p in prods if p["id"] in ids]
         else:
-            pool = [p for p in self.products if page in p.get("pages", []) and p["id"] not in exclude] \
-                or [p for p in self.products if p["id"] not in exclude]
+            pool = [p for p in prods if page in p.get("pages", []) and p["id"] not in exclude] \
+                or [p for p in prods if p["id"] not in exclude]
         # 依日期輪播，讓每天推薦組合不同
         seed = int(hashlib.md5((page + self.now.strftime("%Y%m%d")).encode()).hexdigest(), 16)
         if pool:
@@ -103,9 +104,64 @@ class Ctx(object):
         return pool[:n]
 
 
+# ── 蝦皮聯盟條款 5.2(d)：放蝦皮推廣連結的內容，不得同時有導向其他電商平台的連結 ──
+# 每個商品區塊先準備「蝦皮版」與「其他平台版」兩種，page() 依該頁內容只留下一種：
+# 頁面本身有 momo、PChome、博客來、全聯等連結（排行、優惠）→ 只留其他平台版，不放蝦皮；否則只留蝦皮版。
+OTHER_SHOPS = ("momoshop.com.tw", "pchome.com.tw", "ibestfun.net", "buyforfun.biz", "books.com.tw", "pxmart.com.tw",
+               "carrefour.com.tw", "costco.com.tw", "rt-mart.com.tw", "tw.buy.yahoo.com", "tw.bid.yahoo.com", "coupang.com",
+               "ruten.com.tw", "rakuten.com.tw", "etmall.com.tw", "friday.tw", "eslite.com", "kobo.com", "readmoo.com",
+               "amazon.", "sogo.com.tw", "skm.com.tw", "shopping.friday", "watsons.com.tw", "cosmed.com.tw", "pcone.com.tw", "iherb.com",
+               "kkday.com", "klook.com", "booking.com", "agoda.com", "trip.com", "hotels.com", "expedia.")
+SHOPEE_AFF = ("s.shopee.tw", "shope.ee", "shopee.tw/universal-link", "affiliate.shopee")
+
+
+def shop_kind(url):
+    """s＝蝦皮推廣連結、o＝其他電商平台、n＝都不是（券商、串流…）。"""
+    u = (url or "").lower()
+    if "shopee" in u or "shope.ee" in u:
+        return "s"
+    return "o" if any(d in u for d in OTHER_SHOPS) else "n"
+
+
+def shop_variants(make_s, make_o):
+    """make_s/make_o 分別產生只含蝦皮／只含其他平台商品的 HTML；兩者相同就不用標記。"""
+    a, b = make_s(), make_o()
+    return a if a == b else "<!--V:s-->%s<!--/V--><!--V:o-->%s<!--/V-->" % (a, b)
+
+
+def _href_kinds(html):
+    import re as _re
+    ks = set()
+    for u in _re.findall(r'href="(https?://[^"]+)"', html):
+        k = shop_kind(u)
+        if k == "s" and not any(x in u.lower() for x in SHOPEE_AFF):
+            continue  # 蝦皮首頁等一般連結不是推廣連結
+        ks.add(k)
+    return ks
+
+
+def apply_shop_rule(html, path=""):
+    """依頁面內容決定只留蝦皮版或其他平台版，最後再檢查一次沒有混放。"""
+    import re as _re
+    plain = _re.sub(r"<!--V:[so]-->.*?<!--/V-->", "", html, flags=_re.S)
+    mode = "o" if "o" in _href_kinds(plain) else "s"
+    drop = "o" if mode == "s" else "s"
+    html = _re.sub(r"<!--V:%s-->.*?<!--/V-->" % drop, "", html, flags=_re.S)
+    html = _re.sub(r"<!--V:[so]-->|<!--/V-->", "", html)
+    ks = _href_kinds(html)
+    if "s" in ks and "o" in ks:
+        print("[警告] %s 同時有蝦皮推廣連結與其他電商連結，請檢查（蝦皮聯盟條款 5.2(d)）" % path)
+    return html
+
+
 def aff_box(ctx, page, n=2, ids=None, exclude=()):
+    return shop_variants(lambda: _aff_cards(ctx, page, n, ids, exclude, {"s", "n"}),
+                         lambda: _aff_cards(ctx, page, n, ids, exclude, {"o", "n"}))
+
+
+def _aff_cards(ctx, page, n, ids, exclude, allow):
     out = []
-    for p in ctx.pick_products(page, n, ids, exclude):
+    for p in ctx.pick_products(page, n, ids, exclude, allow):
         img = (p.get("img") or "").strip()
         if img and not img.startswith(("https://", "http://")):
             img = "/images/" + img.lstrip("/")  # articles/images/ 裡的檔案
@@ -182,8 +238,14 @@ def prod_img(p):
 
 
 def promo_ticker(ctx):
-    """全站跑馬燈：聯盟推廣商品（標示贊助），滑鼠移上去會暫停，點擊前往商品頁。"""
-    items = list(getattr(ctx, "products", []) or [])[:16]  # 跑馬燈最多 16 個，避免太長
+    """全站跑馬燈：聯盟推廣商品（標示贊助），滑鼠移上去會暫停，點擊前往商品頁。蝦皮與其他平台各做一版，依頁面只留一種。"""
+    prods = list(getattr(ctx, "products", []) or [])
+    return shop_variants(lambda: _ticker([x for x in prods if shop_kind(x.get("url")) != "o"]),
+                         lambda: _ticker([x for x in prods if shop_kind(x.get("url")) != "s"]))
+
+
+def _ticker(items):
+    items = items[:16]  # 跑馬燈最多 16 個，避免太長
     if not items:
         return ""
     links = "".join('<a href="%s" target="_blank" rel="sponsored nofollow noopener">%s%s%s</a>' % (
@@ -211,7 +273,12 @@ def news_block(ctx, n=12):
 
 
 def support_cards(ctx, limit=None):
-    items = list(getattr(ctx, "products", []) or [])[:limit]
+    prods = list(getattr(ctx, "products", []) or [])
+    return shop_variants(lambda: _support_cards([x for x in prods if shop_kind(x.get("url")) != "o"][:limit]),
+                         lambda: _support_cards([x for x in prods if shop_kind(x.get("url")) != "s"][:limit]))
+
+
+def _support_cards(items):
     return "".join(
         '<a class="card spc" href="%s" target="_blank" rel="sponsored nofollow noopener">%s<span class="tag">贊助</span><h3>%s</h3>%s<p>%s</p><span class="btn">%s →</span></a>'
         % (e(x["url"]), ('<span class="spi"><img src="%s" alt="%s" loading="lazy"></span>' % (e(prod_img(x)), e(x["name"]))) if prod_img(x) else '<span class="spi none">🛒</span>',
@@ -340,7 +407,7 @@ def page(ctx, path, title, body, desc="", side="", top=""):
             "potentialAction": {"@type": "SearchAction", "target": canonical + "search.html?q={search_term_string}",
                                 "query-input": "required name=search_term_string"}}, ensure_ascii=False).replace("</", "<\\/")
     content = ('<div class="layout"><div>%s</div><aside>%s</aside></div>' % (body, side)) if side else body
-    return """<!doctype html><html lang="%(lang)s"><head><meta charset="utf-8">
+    html = """<!doctype html><html lang="%(lang)s"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>%(t)s</title>
 <meta name="description" content="%(d)s"><link rel="canonical" href="%(c)s">
 <meta property="og:title" content="%(t)s"><meta property="og:description" content="%(d)s"><meta property="og:type" content="website">
@@ -363,6 +430,7 @@ def page(ctx, path, title, body, desc="", side="", top=""):
         "en_logo": (' <small style="font-weight:700;color:var(--mute)">%s</small>' % e(site["brand_en"])) if site.get("brand_en") else "",
         "nav": nav, "content": content, "top": top, "tick": promo_ticker(ctx), "tl": "<style>%s</style>%s" % (TRANSLATE_CSS, TRANSLATE_JS), "now": ctx.now.strftime("%Y-%m-%d %H:%M"), "visits": visits_badge(ctx.visits),
     }
+    return apply_shop_rule(html, path)
 
 
 def visits_badge(v):
@@ -1427,7 +1495,13 @@ def home_page(ctx, d, brief, posts):
     post_li = '<ul class="lst">%s</ul>' % ("".join(
         '<li><a href="blog/%s.html">%s</a><small>%s · %s</small></li>' % (e(p["slug"]), e(p["title"]), e(p.get("label", "")), e(p["date"]))
         for p in posts[:6]) or "<li>文章即將上線</li>")
-    affs = ctx.pick_products("home", 3) + ctx.pick_products("health", 1) + ctx.pick_products("movies", 1)
+    def _affs(allow):
+        return ctx.pick_products("home", 3, allow=allow) + ctx.pick_products("health", 1, allow=allow) + ctx.pick_products("movies", 1, allow=allow)
+    affs_s, affs_o = _affs({"s", "n"}), _affs({"o", "n"})
+
+    def aff_tile_at(i):
+        return shop_variants(lambda: _aff_tile(affs_s[i], gcls[i]) if len(affs_s) > i else "",
+                             lambda: _aff_tile(affs_o[i], gcls[i]) if len(affs_o) > i else "")
     gcls = ["g4", "g3", "g1", "g2", "g5"]
 
     tiles = [
@@ -1437,7 +1511,7 @@ def home_page(ctx, d, brief, posts):
         _tile("📈 潛力觀察股", "stocks.html", stock_li + CLOSE_BADGE_JS),
         _tile("⚖️ ETF 折溢價", "etf.html", '<p class="mini">買 ETF 前，先確認市價有沒有偏離淨值太多。</p>'
               '<p><a class="btn" href="%s" target="_blank" rel="noopener">證交所即時折溢價 →</a></p>' % e(ETF_MIS)),
-        _aff_tile(affs[0], gcls[0]) if affs else "",
+        aff_tile_at(0),
         _tile("🎤 華語熱歌", "music.html", thumbs(m.get("zh", []), lambda x: ctx.apple(x["url"]), lambda x: x.get("artist") or "")),
         _tile("🎧 英文熱歌", "music.html", thumbs(m.get("en", []), lambda x: ctx.apple(x["url"]), lambda x: x.get("artist") or "")),
         _tile("🎬 熱門電影", "movies.html", thumbs(mv.get("items", []), lambda x: ctx.apple(tv_movie_url(x["url"])), lambda x: (x.get("genre") or "") + " · Apple TV 租借／購買")),
@@ -1448,7 +1522,7 @@ def home_page(ctx, d, brief, posts):
             for x in items[:5]))
         for k, t, ic, desc, items, sub in top10_sets(d)
     ] + [
-        _aff_tile(affs[1], gcls[1]) if len(affs) > 1 else "",
+        aff_tile_at(1),
         _tile("🏆 人氣排行榜", "rankings.html", '<ul class="lst">%s</ul>' % "".join(
             '<li><a href="rankings.html#%s">%s %s</a><span class="mini">第 1 名：%s</span></li>' % (e(x["key"]), x.get("icon", ""), e(x["title"]), e(x["items"][0]["name"]))
             for x in (d.get("rankings") or {}).get("lists", [])[:6])) if (d.get("rankings") or {}).get("lists") else "",
@@ -1467,11 +1541,11 @@ def home_page(ctx, d, brief, posts):
             % (e(x["url"]), x["rank"], e(x["name"]), e(x.get("city") or ""), "{:,}".format(x["visitors"]))
             for x in (d.get("spots") or {}).get("items", [])[:6])) if (d.get("spots") or {}).get("items") else "",
         _tile("💱 今日匯率", "fx.html", fx_li),
-        _aff_tile(affs[2], gcls[2]) if len(affs) > 2 else "",
+        aff_tile_at(2),
         _tile("🎙️ 熱門 Podcast", "apps.html", thumbs(ap.get("podcasts", []), lambda x: ctx.apple(x["url"]), lambda x: x.get("artist") or "")),
         _tile("📱 熱門 App", "apps.html", thumbs(ap.get("apps", []), lambda x: ctx.apple(x["url"]), lambda x: x.get("genre") or "")),
         _tile("✍️ 最新專欄", "blog/index.html", post_li),
-        _aff_tile(affs[3], gcls[3]) if len(affs) > 3 else "",
+        aff_tile_at(3),
     ]
     tabs = [("index.html", "探索"), ("trends.html", "熱門話題"), ("stocks.html", "財經"), ("etf.html", "ETF"), ("music.html", "音樂"), ("movies.html", "影音"), ("top10.html", "10大熱門"), ("popular.html", "美食運動旅遊"), ("rankings.html", "人氣排行"), ("deals.html", "優惠"),
             ("books.html", "閱讀"), ("health.html", "健康"), ("blog/index.html", "專欄")]

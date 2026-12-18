@@ -1,165 +1,165 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "hot": [
   {
    "rank": 1,
    "q": "復仇者聯盟：末日崛起",
-   "views": 32226,
+   "views": 28432,
    "desc": "2026年美國超級英雄電影",
    "url": "https://zh.wikipedia.org/zh-tw/%E5%BE%A9%E4%BB%87%E8%80%85%E8%81%AF%E7%9B%9F%EF%BC%9A%E6%9C%AB%E6%97%A5%E5%B4%9B%E8%B5%B7",
    "rising": false
   },
   {
    "rank": 2,
-   "q": "悠長假期 (香港電視劇)",
-   "views": 12690,
-   "desc": "",
-   "url": "https://zh.wikipedia.org/zh-tw/%E6%82%A0%E9%95%B7%E5%81%87%E6%9C%9F_%28%E9%A6%99%E6%B8%AF%E9%9B%BB%E8%A6%96%E5%8A%87%29",
+   "q": "荣梓杉",
+   "views": 23478,
+   "desc": "中国男演员",
+   "url": "https://zh.wikipedia.org/zh-tw/%E8%8D%A3%E6%A2%93%E6%9D%89",
    "rising": false
   },
   {
    "rank": 3,
-   "q": "復仇者聯盟：秘密戰爭",
-   "views": 12451,
-   "desc": "2027年电影",
-   "url": "https://zh.wikipedia.org/zh-tw/%E5%BE%A9%E4%BB%87%E8%80%85%E8%81%AF%E7%9B%9F%EF%BC%9A%E7%A7%98%E5%AF%86%E6%88%B0%E7%88%AD",
+   "q": "唐華",
+   "views": 13145,
+   "desc": "中華民國海軍將領",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%94%90%E8%8F%AF",
    "rising": true
   },
   {
    "rank": 4,
+   "q": "復仇者聯盟：秘密戰爭",
+   "views": 12481,
+   "desc": "2027年电影",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%BE%A9%E4%BB%87%E8%80%85%E8%81%AF%E7%9B%9F%EF%BC%9A%E7%A7%98%E5%AF%86%E6%88%B0%E7%88%AD",
+   "rising": false
+  },
+  {
+   "rank": 5,
    "q": "我們的藍調時光 (臺灣電視劇)",
-   "views": 11958,
+   "views": 11058,
    "desc": "",
    "url": "https://zh.wikipedia.org/zh-tw/%E6%88%91%E5%80%91%E7%9A%84%E8%97%8D%E8%AA%BF%E6%99%82%E5%85%89_%28%E8%87%BA%E7%81%A3%E9%9B%BB%E8%A6%96%E5%8A%87%29",
    "rising": false
   },
   {
-   "rank": 5,
-   "q": "悠長假期",
-   "views": 11751,
-   "desc": "1996年日本電視劇",
-   "url": "https://zh.wikipedia.org/zh-tw/%E6%82%A0%E9%95%B7%E5%81%87%E6%9C%9F",
-   "rising": false
-  },
-  {
    "rank": 6,
-   "q": "荣梓杉",
-   "views": 9517,
-   "desc": "中国男演员",
-   "url": "https://zh.wikipedia.org/zh-tw/%E8%8D%A3%E6%A2%93%E6%9D%89",
-   "rising": true
+   "q": "悠長假期 (香港電視劇)",
+   "views": 9694,
+   "desc": "",
+   "url": "https://zh.wikipedia.org/zh-tw/%E6%82%A0%E9%95%B7%E5%81%87%E6%9C%9F_%28%E9%A6%99%E6%B8%AF%E9%9B%BB%E8%A6%96%E5%8A%87%29",
+   "rising": false
   },
   {
    "rank": 7,
    "q": "兰香如故",
-   "views": 9359,
+   "views": 9683,
    "desc": "2026年中国戏剧",
    "url": "https://zh.wikipedia.org/zh-tw/%E5%85%B0%E9%A6%99%E5%A6%82%E6%95%85",
    "rising": false
   },
   {
    "rank": 8,
+   "q": "悠長假期",
+   "views": 9281,
+   "desc": "1996年日本電視劇",
+   "url": "https://zh.wikipedia.org/zh-tw/%E6%82%A0%E9%95%B7%E5%81%87%E6%9C%9F",
+   "rising": false
+  },
+  {
+   "rank": 9,
    "q": "夢響年代",
-   "views": 9246,
+   "views": 8426,
    "desc": "2026年Netflix原創韓國劇集",
    "url": "https://zh.wikipedia.org/zh-tw/%E5%A4%A2%E9%9F%BF%E5%B9%B4%E4%BB%A3",
    "rising": false
   },
   {
-   "rank": 9,
-   "q": "汪志冰",
-   "views": 9016,
-   "desc": "台湾政治人物",
-   "url": "https://zh.wikipedia.org/zh-tw/%E6%B1%AA%E5%BF%97%E5%86%B0",
-   "rising": false
-  },
-  {
    "rank": 10,
-   "q": "娜然",
-   "views": 8558,
-   "desc": "",
-   "url": "https://zh.wikipedia.org/zh-tw/%E5%A8%9C%E7%84%B6",
-   "rising": false
-  },
-  {
-   "rank": 11,
-   "q": "习近平",
-   "views": 8093,
-   "desc": "中国共产党中央委员会总书记（2012年至今）",
-   "url": "https://zh.wikipedia.org/zh-tw/%E4%B9%A0%E8%BF%91%E5%B9%B3",
-   "rising": false
-  },
-  {
-   "rank": 12,
-   "q": "二十國集團",
-   "views": 7892,
-   "desc": "国际经济合作论坛",
-   "url": "https://zh.wikipedia.org/zh-tw/%E4%BA%8C%E5%8D%81%E5%9C%8B%E9%9B%86%E5%9C%98",
-   "rising": false
-  },
-  {
-   "rank": 13,
    "q": "警是個大佬",
-   "views": 7778,
+   "views": 8390,
    "desc": "2026年香港電視劇集",
    "url": "https://zh.wikipedia.org/zh-tw/%E8%AD%A6%E6%98%AF%E5%80%8B%E5%A4%A7%E4%BD%AC",
    "rising": false
   },
   {
-   "rank": 14,
-   "q": "梁傑財遇害案",
-   "views": 7694,
-   "desc": "2026年美国纽约地铁的謀殺案",
-   "url": "https://zh.wikipedia.org/zh-tw/%E6%A2%81%E5%82%91%E8%B2%A1%E9%81%87%E5%AE%B3%E6%A1%88",
-   "rising": false
-  },
-  {
-   "rank": 15,
-   "q": "TWS (團體)",
-   "views": 7295,
-   "desc": "韩国男子演唱组合",
-   "url": "https://zh.wikipedia.org/zh-tw/TWS_%28%E5%9C%98%E9%AB%94%29",
-   "rising": false
-  },
-  {
-   "rank": 16,
+   "rank": 11,
    "q": "末日博士",
-   "views": 7143,
+   "views": 7351,
    "desc": "",
    "url": "https://zh.wikipedia.org/zh-tw/%E6%9C%AB%E6%97%A5%E5%8D%9A%E5%A3%AB",
-   "rising": true
+   "rising": false
   },
   {
-   "rank": 17,
+   "rank": 12,
    "q": "六四事件",
-   "views": 7110,
+   "views": 7239,
    "desc": "1989年4月开始的中华人民共和国抗议示威活动，当年6月4日始遭到中国人民解放军武力镇压",
    "url": "https://zh.wikipedia.org/zh-tw/%E5%85%AD%E5%9B%9B%E4%BA%8B%E4%BB%B6",
    "rising": false
   },
   {
-   "rank": 18,
-   "q": "秘密戰爭 (2015年漫畫)",
-   "views": 6067,
+   "rank": 13,
+   "q": "功夫 (2026年電影)",
+   "views": 6729,
    "desc": "",
-   "url": "https://zh.wikipedia.org/zh-tw/%E7%A7%98%E5%AF%86%E6%88%B0%E7%88%AD_%282015%E5%B9%B4%E6%BC%AB%E7%95%AB%29",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%8A%9F%E5%A4%AB_%282026%E5%B9%B4%E9%9B%BB%E5%BD%B1%29",
    "rising": true
   },
   {
-   "rank": 19,
+   "rank": 14,
+   "q": "习近平",
+   "views": 6630,
+   "desc": "中国共产党中央委员会总书记（2012年至今）",
+   "url": "https://zh.wikipedia.org/zh-tw/%E4%B9%A0%E8%BF%91%E5%B9%B3",
+   "rising": false
+  },
+  {
+   "rank": 15,
+   "q": "娜然",
+   "views": 5910,
+   "desc": "",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%A8%9C%E7%84%B6",
+   "rising": false
+  },
+  {
+   "rank": 16,
+   "q": "新聊斋",
+   "views": 5542,
+   "desc": "",
+   "url": "https://zh.wikipedia.org/zh-tw/%E6%96%B0%E8%81%8A%E6%96%8B",
+   "rising": false
+  },
+  {
+   "rank": 17,
    "q": "百日謊言",
-   "views": 5947,
+   "views": 5537,
    "desc": "2026年南韓電視劇",
    "url": "https://zh.wikipedia.org/zh-tw/%E7%99%BE%E6%97%A5%E8%AC%8A%E8%A8%80",
    "rising": false
   },
   {
-   "rank": 20,
-   "q": "2026年二十國集團邁亞密峰會",
-   "views": 5882,
-   "desc": "2026年於美國舉行之二十國集團領袖會議",
-   "url": "https://zh.wikipedia.org/zh-tw/2026%E5%B9%B4%E4%BA%8C%E5%8D%81%E5%9C%8B%E9%9B%86%E5%9C%98%E9%82%81%E4%BA%9E%E5%AF%86%E5%B3%B0%E6%9C%83",
+   "rank": 18,
+   "q": "陳致中",
+   "views": 5117,
+   "desc": "台湾政治人物",
+   "url": "https://zh.wikipedia.org/zh-tw/%E9%99%B3%E8%87%B4%E4%B8%AD",
+   "rising": true
+  },
+  {
+   "rank": 19,
+   "q": "TWS (團體)",
+   "views": 4795,
+   "desc": "韩国男子演唱组合",
+   "url": "https://zh.wikipedia.org/zh-tw/TWS_%28%E5%9C%98%E9%AB%94%29",
    "rising": false
+  },
+  {
+   "rank": 20,
+   "q": "管中閔",
+   "views": 4713,
+   "desc": "台湾经济学者",
+   "url": "https://zh.wikipedia.org/zh-tw/%E7%AE%A1%E4%B8%AD%E9%96%94",
+   "rising": true
   }
  ],
  "faq": [
@@ -286,171 +286,171 @@
  ],
  "onthisday": [
   {
-   "year": 2010,
-   "text": "突尼斯街头摊贩穆罕默德·布瓦集集不满警方骚扰而自焚抗议，进而引发大规模反政府示威，最终迫使总统本·阿里下台。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E8%87%AA%E7%84%9A"
+   "year": 1972,
+   "text": "美国空军对北越首都河内及其周边地区展开大规模轰炸，以争取在巴黎和平谈判的主动权。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E7%BE%8E%E5%9B%BD%E7%A9%BA%E5%86%9B"
   },
   {
-   "year": 1989,
-   "text": "美国漫画家马特·格勒宁创作的成人动画《辛普森一家》在福斯广播公司首次播出。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E9%A9%AC%E7%89%B9%C2%B7%E6%A0%BC%E5%8B%92%E5%AE%81"
+   "year": 1939,
+   "text": "杜聿明率领的中国国民革命军第五军反攻日本军队占领的昆仑关，昆仑关战役爆发。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E6%9D%9C%E8%81%BF%E6%98%8E"
   },
   {
-   "year": 1931,
-   "text": "中国南京市3万馀名学生发起游行，与军警发生严重冲突，造成数名学生死亡，次日军警即包围中央大学并强制遣送学生返乡。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E5%8D%97%E4%BA%AC%E5%B8%82"
+   "year": 1916,
+   "text": "法国军队在东北部城镇凡尔登附近击败德军，结束了第一次世界大战中持续时间最长，最血腥的战斗之一。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E7%AC%AC%E4%B8%80%E6%AC%A1%E4%B8%96%E7%95%8C%E5%A4%A7%E6%88%98"
   },
   {
-   "year": 1903,
-   "text": "美国航空工程师莱特兄弟的固定翼飞机莱特飞行器（图）在北卡罗来纳州完成人类首次有动力飞行器飞行。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E8%8E%B1%E7%89%B9%E5%85%84%E5%BC%9F"
+   "year": 1892,
+   "text": "俄国作曲家彼得·柴可夫斯基（图）作曲的芭蕾舞剧《胡桃夹子》于圣彼得堡马林斯基剧院首次公演。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%BD%BC%E5%BE%97%C2%B7%E6%9F%B4%E5%8F%AF%E5%A4%AB%E6%96%AF%E5%9F%BA"
   },
   {
-   "year": 1819,
-   "text": "拉丁美洲革命家西蒙·玻利瓦尔在安格斯图拉宣布自西班牙独立，建立大哥伦比亚共和国。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E6%8B%89%E4%B8%81%E7%BE%8E%E6%B4%B2"
+   "year": 1271,
+   "text": "蒙古帝国可汗忽必烈下诏更改国号为“大元”，建立疆域横跨蒙古与中国的元朝。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E8%92%99%E5%8F%A4%E5%B8%9D%E5%9B%BD"
   }
  ],
  "hot_world": [
   {
    "rank": 1,
    "q": "Avengers: Doomsday",
-   "views": 1499071,
+   "views": 1370914,
    "desc": "2026 Marvel Studios film",
    "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday"
   },
   {
    "rank": 2,
-   "q": "Ah Meng",
-   "views": 383741,
-   "desc": "Female Sumatran orangutan (1960–2008)",
-   "url": "https://en.wikipedia.org/wiki/Ah_Meng"
-  },
-  {
-   "rank": 3,
-   "q": "Killing of JonBenét Ramsey",
-   "views": 210496,
-   "desc": "1996 unsolved murder in Boulder, Colorado, US",
-   "url": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey"
-  },
-  {
-   "rank": 4,
-   "q": "Dune: Part Three",
-   "views": 188172,
-   "desc": "2026 film by Denis Villeneuve",
-   "url": "https://en.wikipedia.org/wiki/Dune%3A_Part_Three"
-  },
-  {
-   "rank": 5,
-   "q": "Anna's Archive",
-   "views": 174912,
-   "desc": "Shadow library search engine",
-   "url": "https://en.wikipedia.org/wiki/Anna%27s_Archive"
-  },
-  {
-   "rank": 6,
    "q": "Avengers: Secret Wars",
-   "views": 163040,
+   "views": 231356,
    "desc": "Upcoming Marvel Studios film",
    "url": "https://en.wikipedia.org/wiki/Avengers%3A_Secret_Wars"
   },
   {
+   "rank": 3,
+   "q": "Anna's Archive",
+   "views": 229018,
+   "desc": "Shadow library search engine",
+   "url": "https://en.wikipedia.org/wiki/Anna%27s_Archive"
+  },
+  {
+   "rank": 4,
+   "q": "Killing of JonBenét Ramsey",
+   "views": 199747,
+   "desc": "1996 unsolved murder in Boulder, Colorado, US",
+   "url": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey"
+  },
+  {
+   "rank": 5,
+   "q": "Dune: Part Three",
+   "views": 199139,
+   "desc": "2026 film by Denis Villeneuve",
+   "url": "https://en.wikipedia.org/wiki/Dune%3A_Part_Three"
+  },
+  {
+   "rank": 6,
+   "q": "Ah Meng",
+   "views": 171958,
+   "desc": "Female Sumatran orangutan (1960–2008)",
+   "url": "https://en.wikipedia.org/wiki/Ah_Meng"
+  },
+  {
    "rank": 7,
-   "q": "Bucky Irving",
-   "views": 160013,
-   "desc": "American football player (born 2002)",
-   "url": "https://en.wikipedia.org/wiki/Bucky_Irving"
+   "q": "Howard Lutnick",
+   "views": 153606,
+   "desc": "American businessman and government official (born 1961)",
+   "url": "https://en.wikipedia.org/wiki/Howard_Lutnick"
   },
   {
    "rank": 8,
    "q": "Deaths in 2026",
-   "views": 140260,
+   "views": 138255,
    "desc": "",
    "url": "https://en.wikipedia.org/wiki/Deaths_in_2026"
   },
   {
    "rank": 9,
-   "q": "Jeff Bezos",
-   "views": 97143,
-   "desc": "American businessman (born 1964)",
-   "url": "https://en.wikipedia.org/wiki/Jeff_Bezos"
+   "q": "Library Genesis",
+   "views": 116417,
+   "desc": "File-sharing website for publications",
+   "url": "https://en.wikipedia.org/wiki/Library_Genesis"
   },
   {
    "rank": 10,
-   "q": ".xyz",
-   "views": 89637,
-   "desc": "Internet top-level domain",
-   "url": "https://en.wikipedia.org/wiki/.xyz"
+   "q": "Harvest now, decrypt later",
+   "views": 110187,
+   "desc": "Surveillance strategy",
+   "url": "https://en.wikipedia.org/wiki/Harvest_now%2C_decrypt_later"
   },
   {
    "rank": 11,
    "q": "List of Marvel Cinematic Universe films",
-   "views": 85027,
+   "views": 101834,
    "desc": "American superhero media franchise films",
    "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_films"
   },
   {
    "rank": 12,
-   "q": "Robert Downey Jr.",
-   "views": 83047,
-   "desc": "American actor (born 1965)",
-   "url": "https://en.wikipedia.org/wiki/Robert_Downey_Jr."
-  },
-  {
-   "rank": 13,
    "q": "Ramayana (2026 film)",
-   "views": 76048,
+   "views": 99511,
    "desc": "Indian film by Nitesh Tiwari",
    "url": "https://en.wikipedia.org/wiki/Ramayana_%282026_film%29"
   },
   {
+   "rank": 13,
+   "q": "Jeff Bezos",
+   "views": 94883,
+   "desc": "American businessman (born 1964)",
+   "url": "https://en.wikipedia.org/wiki/Jeff_Bezos"
+  },
+  {
    "rank": 14,
+   "q": "Survivor 51",
+   "views": 92633,
+   "desc": "Season of television series",
+   "url": "https://en.wikipedia.org/wiki/Survivor_51"
+  },
+  {
+   "rank": 15,
+   "q": "Sara Duterte",
+   "views": 86664,
+   "desc": "Vice President of the Philippines from 2022 to 2026",
+   "url": "https://en.wikipedia.org/wiki/Sara_Duterte"
+  },
+  {
+   "rank": 16,
    "q": "2027 PDC World Darts Championship",
-   "views": 71720,
+   "views": 72202,
    "desc": "Darts tournament",
    "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
   },
   {
-   "rank": 15,
-   "q": "Killing of Jacky Liang",
-   "views": 71228,
-   "desc": "2026 killing in Brooklyn, New York",
-   "url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Liang"
-  },
-  {
-   "rank": 16,
+   "rank": 17,
    "q": "Ansel Adams",
-   "views": 69571,
+   "views": 71607,
    "desc": "American photographer and environmentalist (1902–1984)",
    "url": "https://en.wikipedia.org/wiki/Ansel_Adams"
   },
   {
-   "rank": 17,
-   "q": "Killing of Alex Pretti",
-   "views": 66010,
-   "desc": "2026 shooting by US Border Patrol agents",
-   "url": "https://en.wikipedia.org/wiki/Killing_of_Alex_Pretti"
-  },
-  {
    "rank": 18,
-   "q": "Patsy Ramsey",
-   "views": 65310,
-   "desc": "American beauty pageant winner (1956–2006)",
-   "url": "https://en.wikipedia.org/wiki/Patsy_Ramsey"
+   "q": ".xyz",
+   "views": 70721,
+   "desc": "Internet top-level domain",
+   "url": "https://en.wikipedia.org/wiki/.xyz"
   },
   {
    "rank": 19,
-   "q": "King (2026 film)",
-   "views": 63332,
-   "desc": "Upcoming Indian film by Siddharth Anand",
-   "url": "https://en.wikipedia.org/wiki/King_%282026_film%29"
+   "q": "Bucky Irving",
+   "views": 70462,
+   "desc": "American football player (born 2002)",
+   "url": "https://en.wikipedia.org/wiki/Bucky_Irving"
   },
   {
    "rank": 20,
-   "q": "John Bennett Ramsey",
-   "views": 61881,
-   "desc": "American businessman and father of JonBenèt Ramsey (born 1943)",
-   "url": "https://en.wikipedia.org/wiki/John_Bennett_Ramsey"
+   "q": "Robert Downey Jr.",
+   "views": 68708,
+   "desc": "American actor (born 1965)",
+   "url": "https://en.wikipedia.org/wiki/Robert_Downey_Jr."
   }
  ]
 }

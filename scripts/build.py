@@ -232,6 +232,10 @@ def main():
     # 自動解讀官網活動期間、推估明年週年慶、產生固定購物節（scripts/calendar_auto.py，不使用付費 AI）
     calendar = calendar_auto.build((config("sales_calendar.json") or {}).get("items", []), now_tw().date(),
                                    do_network=not args.no_fetch)
+    # 蝦皮聯盟條款 5.4(j)：網站不得放抽獎、機會中獎活動，自動搜尋到的這類優惠一律不顯示
+    def _no_lottery(xs):
+        return [x for x in xs if not any(k in json.dumps(x, ensure_ascii=False) for k in ("抽獎", "中獎", "摸彩", "抽大獎"))]
+    deals, calendar = _no_lottery(list(deals)), _no_lottery(calendar)
     ctx = R.Ctx(site, products, now_tw(), list(deals) + calendar)
     ctx.calendar = calendar
     ctx.visits = d.get("visits")

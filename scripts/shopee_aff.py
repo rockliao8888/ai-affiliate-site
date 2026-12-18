@@ -46,7 +46,7 @@ def _price(n):
     except (TypeError, ValueError):
         return ""
     s = "NT$%s" % "{:,.0f}".format(lo) if lo == hi else "NT$%s～%s" % ("{:,.0f}".format(lo), "{:,.0f}".format(hi))
-    return s + "（以蝦皮頁面為準）"
+    return s + "（以商品頁面為準）"
 
 
 def fetch():
@@ -71,11 +71,11 @@ def fetch():
             img = (n.get("imageUrl") or "").strip()
             out.append({
                 "id": "shopee-api-%s" % n.get("itemId"), "name": n["productName"][:60],
-                "desc": "%s%s蝦皮聯盟推薦商品，價格與庫存以蝦皮頁面為準。" % (
+                "desc": "%s%s精選推薦商品，價格與庫存以商品頁面為準。" % (
                     ("%s・" % n["shopName"]) if n.get("shopName") else "",
                     ("已售 %s・" % n["sales"]) if n.get("sales") else ""),
                 "url": url, "img": img if img.startswith("https://") else "", "price": _price(n),
-                "tags": g.get("tags", []), "pages": g.get("pages", ["home"]), "cta": "到蝦皮看看", "auto": True,
+                "tags": g.get("tags", []), "pages": g.get("pages", ["home"]), "cta": "看商品詳情", "auto": True,
                 "group": g.get("title") or g["keyword"]})
         print("[shopee] %s：%d 個" % (g["keyword"], len(nodes)))
     if not out:

@@ -1481,9 +1481,15 @@ def home_page(ctx, d, brief, posts):
     carousel = carousel.replace('class="slide ', 'class="slide on ', 1)
 
     def thumbs(items, link, sub, k=5):
+        def a(u):
+            return ' target="_blank" rel="sponsored nofollow noopener"' if u.startswith("http") else ""
         return '<ul class="lst thumbs">%s</ul>' % "".join(
-            '<li>%s<div><a href="%s" target="_blank" rel="sponsored nofollow noopener">%d. %s</a><small>%s</small></div></li>'
-            % ('<img loading="lazy" alt="" src="%s">' % e(x["img"]) if x.get("img") else "", e(link(x) or "#"), x["rank"], e(x["name"]), e(sub(x))) for x in items[:k])
+            '<li>%s<div><a href="%s"%s>%d. %s</a><small>%s</small></div></li>'
+            % ('<img loading="lazy" alt="" src="%s">' % e(x["img"]) if x.get("img") else "", e(link(x) or "#"), a(link(x) or "#"), x["rank"], e(x["name"]), e(sub(x))) for x in items[:k])
+
+    def onsite(url, page_):
+        """首頁放蝦皮推廣商品，依蝦皮聯盟條款 5.2(d) 不能同時連到其他電商；這類連結改連站內對應頁面。"""
+        return page_ if shop_kind(url) == "o" else url
 
     stock_li = ('<p class="mini" style="margin:0 0 4px">%s</p>' % close_badge(s.get("date", ""), ctx.now) if s.get("date") else "") + \
         '<ul class="lst">%s</ul>' % "".join(
@@ -1527,10 +1533,10 @@ def home_page(ctx, d, brief, posts):
             '<li><a href="rankings.html#%s">%s %s</a><span class="mini">第 1 名：%s</span></li>' % (e(x["key"]), x.get("icon", ""), e(x["title"]), e(x["items"][0]["name"]))
             for x in (d.get("rankings") or {}).get("lists", [])[:6])) if (d.get("rankings") or {}).get("lists") else "",
         _tile("📚 暢銷書", "books.html", thumbs([dict(x, img="") for x in b.get("items", [])] if ctx.book("x") else b.get("items", []),
-                                             lambda x: ctx.book(x["name"]) or ctx.apple(x["url"]), lambda x: x.get("artist") or "")),
+                                             lambda x: onsite(ctx.book(x["name"]) or ctx.apple(x["url"]), "books.html"), lambda x: x.get("artist") or "")),
         _tile("🎁 優惠活動", "deals.html", '<ul class="lst">%s</ul>' % "".join(
-            '<li><a href="%s" target="_blank" rel="%s">%s</a><small>%s · %s</small></li>'
-            % (e(x["url"]), "sponsored nofollow noopener" if x.get("affiliate") else "noopener", e(x["title"]),
+            '<li><a href="%s"%s>%s</a><small>%s · %s</small></li>'
+            % (e(onsite(x["url"], "deals.html")), "" if shop_kind(x["url"]) == "o" else ' target="_blank" rel="%s"' % ("sponsored nofollow noopener" if x.get("affiliate") else "noopener"), e(x["title"]),
                e(x.get("store") or ""), e(_deal_left(ctx, x)[0])) for x in active_deals(ctx)[:6])) if active_deals(ctx) else "",
         _tile("🎉 近期假日熱門活動", "popular.html#events", '<ul class="lst">%s</ul>' % "".join(
             '<li><a href="%s" target="_blank" rel="noopener">%s</a> <small>%s・%s</small></li>' % (

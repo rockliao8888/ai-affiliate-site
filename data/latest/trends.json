@@ -164,6 +164,10 @@
  ],
  "faq": [
   {
+   "q": "哪位平安時代的女歌人是《蜻蛉日記》的作者，啟發了後世日人女性日記文學並私小說，位列女房三十六歌仙與小倉百人一首？",
+   "url": "https://zh.wikipedia.org/zh-tw/%E8%97%A4%E5%8E%9F%E9%81%93%E7%B6%B1%E6%AF%8D"
+  },
+  {
    "q": "新疆新和縣的哪一座古城遺址是漢代西域都護府的駐地之一它乾城？",
    "url": "https://zh.wikipedia.org/zh-tw/%E4%B9%8C%E4%BB%80%E5%96%80%E7%89%B9%E5%8F%A4%E5%9F%8E%E9%81%97%E5%9D%80"
   },
@@ -278,10 +282,6 @@
   {
    "q": "哪一座位於臺灣新竹縣湖口鄉波羅村的窯，為以登窯為基礎作八卦窯的改造，長年軍事管制，今列新竹縣歷史建築？",
    "url": "https://zh.wikipedia.org/zh-tw/%E6%B9%96%E5%8F%A3%E6%B3%A2%E7%BE%85%E6%B1%B6%E9%8D%BE%E5%AE%B6%E5%9C%93%E7%92%B0%E7%AA%AF"
-  },
-  {
-   "q": "哪座改造後用以生產黑瓦的包子窯在鶯歌陶瓷博物館園區重建後，因未以原貌復舊，被評論是「讓人誤認是廁所」？",
-   "url": "https://zh.wikipedia.org/zh-tw/%E5%8D%94%E8%88%88%E5%8C%85%E5%AD%90%E7%AA%AF"
   }
  ],
  "onthisday": [
@@ -323,7 +323,7 @@
    "rank": 2,
    "q": "Ah Meng",
    "views": 383741,
-   "desc": "Specific female Sumatran orangutan",
+   "desc": "Female Sumatran orangutan (1960–2008)",
    "url": "https://en.wikipedia.org/wiki/Ah_Meng"
   },
   {

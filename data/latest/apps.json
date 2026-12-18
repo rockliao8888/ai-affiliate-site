@@ -438,18 +438,18 @@
   },
   {
    "rank": 5,
-   "name": "Trump Accounts: Official App",
-   "artist": "U.S. Department of the Treasury",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4a/e2/29/4ae229c9-3063-0d72-134e-6896941b4e69/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/trump-accounts-official-app/id6767364919",
-   "genre": ""
-  },
-  {
-   "rank": 6,
    "name": "Claude by Anthropic",
    "artist": "Anthropic PBC",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f2/1b/0a/f21b0af5-031b-1505-3213-3c0e53354ed8/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/200x200bb.png",
    "url": "https://apps.apple.com/us/app/claude-by-anthropic/id6473753684",
+   "genre": ""
+  },
+  {
+   "rank": 6,
+   "name": "Trump Accounts: Official App",
+   "artist": "U.S. Department of the Treasury",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4a/e2/29/4ae229c9-3063-0d72-134e-6896941b4e69/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/trump-accounts-official-app/id6767364919",
    "genre": ""
   },
   {
@@ -518,30 +518,6 @@
   },
   {
    "rank": 15,
-   "name": "Amazon Prime Video",
-   "artist": "AMZN Mobile LLC",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/eb/cc/ce/ebccce0a-aa03-fe29-16e2-49c709f12266/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/amazon-prime-video/id545519333",
-   "genre": "Entertainment"
-  },
-  {
-   "rank": 16,
-   "name": "Whatnot: Shop, Sell, Connect",
-   "artist": "Whatnot Inc.",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/da/aa/fa/daaafa19-591d-e943-1920-bfcab1232ced/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/whatnot-shop-sell-connect/id1488269261",
-   "genre": "Shopping"
-  },
-  {
-   "rank": 17,
-   "name": "Walmart: Shopping & Savings",
-   "artist": "Walmart",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/84/23/80/842380a0-b7da-8a5f-2865-b1a2248df91c/AppIconHolidays-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/walmart-shopping-savings/id338137227",
-   "genre": "Shopping"
-  },
-  {
-   "rank": 18,
    "name": "Threads",
    "artist": "Instagram, Inc.",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/42/39/5f/42395f1e-b9ea-7d8f-6795-35f45885f59c/Prod-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/200x200bb.png",
@@ -549,7 +525,23 @@
    "genre": "Social Networking"
   },
   {
-   "rank": 19,
+   "rank": 16,
+   "name": "Amazon Prime Video",
+   "artist": "AMZN Mobile LLC",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/eb/cc/ce/ebccce0a-aa03-fe29-16e2-49c709f12266/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/amazon-prime-video/id545519333",
+   "genre": "Entertainment"
+  },
+  {
+   "rank": 17,
+   "name": "Whatnot: Shop, Sell, Connect",
+   "artist": "Whatnot Inc.",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/da/aa/fa/daaafa19-591d-e943-1920-bfcab1232ced/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/whatnot-shop-sell-connect/id1488269261",
+   "genre": "Shopping"
+  },
+  {
+   "rank": 18,
    "name": "Gmail - Email by Google",
    "artist": "Google",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1c/e8/97/1ce897e9-f41e-1997-be2c-7e59182a76ea/gmail_2026_ios-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/200x200bb.png",
@@ -557,12 +549,20 @@
    "genre": "Productivity"
   },
   {
-   "rank": 20,
+   "rank": 19,
    "name": "WhatsApp",
    "artist": "WhatsApp Inc.",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/23/2f/43/232f435a-134a-6d3c-19c4-89b50bf25852/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/200x200bb.png",
    "url": "https://apps.apple.com/us/app/whatsapp/id310633997",
    "genre": "Social Networking"
+  },
+  {
+   "rank": 20,
+   "name": "Walmart: Shopping & Savings",
+   "artist": "Walmart",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/84/23/80/842380a0-b7da-8a5f-2865-b1a2248df91c/AppIconHolidays-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/walmart-shopping-savings/id338137227",
+   "genre": "Shopping"
   },
   {
    "rank": 21,
@@ -582,14 +582,6 @@
   },
   {
    "rank": 23,
-   "name": "X",
-   "artist": "X Corp.",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e4/8f/2f/e48f2fcc-d17c-0f27-1cb0-dec11d4cf809/ProductionAppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/x/id333903271",
-   "genre": "News"
-  },
-  {
-   "rank": 24,
    "name": "Telegram Messenger",
    "artist": "Telegram FZ-LLC",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/86/65/85/866585fb-bc8a-cdfd-df18-759409d68938/Telegram-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
@@ -597,12 +589,20 @@
    "genre": "Social Networking"
   },
   {
+   "rank": 24,
+   "name": "X",
+   "artist": "X Corp.",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e4/8f/2f/e48f2fcc-d17c-0f27-1cb0-dec11d4cf809/ProductionAppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/x/id333903271",
+   "genre": "News"
+  },
+  {
    "rank": 25,
-   "name": "Microsoft Authenticator",
-   "artist": "Microsoft Corporation",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/02/3c/cc/023cccfc-63e1-776d-f7d6-af8ac47e3353/AppIcon-0-1x_U007emarketing-0-11-0-sRGB-85-220-0.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/microsoft-authenticator/id983156458",
-   "genre": "Productivity"
+   "name": "Google Maps",
+   "artist": "Google",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c6/e9/65/c6e9659d-5554-35a8-5b67-d500214c93c3/maps_2025-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/google-maps/id585027354",
+   "genre": "Navigation"
   }
  ],
  "podcasts_world": [

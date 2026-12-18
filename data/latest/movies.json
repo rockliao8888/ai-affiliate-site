@@ -34,14 +34,6 @@
   },
   {
    "rank": 5,
-   "name": "The Godfather",
-   "genre": "劇情片",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/b1/6e/80/b16e8059-04d0-f486-94e2-71eb42565d8a/pr_source.jpg/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id534906082",
-   "summary": "Francis Ford Coppola's epic masterpiece features Marlon Brando in his Oscar©-winning role as the patriarch of the Corleo"
-  },
-  {
-   "rank": 6,
    "name": "驕陽似我",
    "genre": "劇情片",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/9b/06/1a/9b061a1f-3ddf-be46-d056-8754eb7f1cf1/pr_source.jpg/115x170bb.png",
@@ -49,15 +41,15 @@
    "summary": "這部成功的電影掀起一波狂潮，獲得九項奧斯卡提名，以及奧斯卡羅賓威廉斯（最佳男配角）和熱門新秀麥特戴蒙和班艾佛列克（最佳原創劇本）。全美頂尖大學裡最聰明的人不是學生，而是清理地板的清潔工！威爾杭特（戴蒙飾）是個頑固的藍領階級天才，人生一蹶不振"
   },
   {
-   "rank": 7,
-   "name": "霸道橫行",
+   "rank": 6,
+   "name": "The Godfather",
    "genre": "劇情片",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video/v4/0d/b5/c9/0db5c944-3ccc-5945-3bcf-1acfada187f2/ReservoirDogs_1992_1400x2100_HK.jpg/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id950560363",
-   "summary": "四名完美殺手，一名完美罪犯，導演兼編劇的昆汀·塔倫提諾最傑出的美國經典幫派電影，其中有令人讚歎的蠻力和暴力行動，讓影評者讚譽不絕。他們是完全陌生的一群人，集合起來準備進行完美的犯罪。後來他們單純的搶案，變成血腥突襲，這幾名無情的殺手發現他們"
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/b1/6e/80/b16e8059-04d0-f486-94e2-71eb42565d8a/pr_source.jpg/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id534906082",
+   "summary": "Francis Ford Coppola's epic masterpiece features Marlon Brando in his Oscar©-winning role as the patriarch of the Corleo"
   },
   {
-   "rank": 8,
+   "rank": 7,
    "name": "讓子彈飛",
    "genre": "劇情片",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/4a/7c/e3/4a7ce3ed-35c1-08d8-37ef-9531d32e28bd/let_the_bullets_fly_poster_p3.lsr/115x170bb.png",
@@ -65,7 +57,7 @@
    "summary": "民國年間，花錢捐得縣長的馬邦德攜妻及隨從走馬上任，途經南國某地，遭劫匪張麻子一夥伏擊，隨從盡死，只夫妻二人僥倖活命；馬為保命，竟謊稱自己是縣長的湯師爺。為湯師爺許下的財富所動，張麻子搖身一變化身縣長，帶著手下趕赴鵝城上任。有道是天高皇帝遠，"
   },
   {
-   "rank": 9,
+   "rank": 8,
    "name": "阿瑪迪斯",
    "genre": "特別專題",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/43/e6/fe/43e6fe2e-c017-d92b-790c-5403021a990d/Amadeus_TC_4K_V_DD_KA_TT_2000x3000_300dpi_TW.jpg/115x170bb.png",
@@ -73,15 +65,7 @@
    "summary": "年邁的作曲家薩列里在瘋人院回憶起往事，當時的年輕莫札特在宮廷中備受皇帝約瑟夫二世的青睞。薩列里內心充滿了嫉妒，他對自己的平庸感到懊悔，並怨恨上帝賜予庸俗的莫札特有如神助的才華。由於無法比肩莫札特的才華，薩列里破壞了莫札特的職業生涯，並暗中委"
   },
   {
-   "rank": 10,
-   "name": "Creed II",
-   "genre": "劇情片",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/ad/99/5a/ad995a44-63d1-aef5-fad5-f9f898abaffd/pr_source.lsr/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id1440204355",
-   "summary": "Life has become a balancing act for Adonis Creed (Michael B. Jordan). Between personal obligations and training for his "
-  },
-  {
-   "rank": 11,
+   "rank": 9,
    "name": "飛越杜鵑窩",
    "genre": "喜劇",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/55/29/34/5529341f-0074-5d8d-95d0-dba45f81de12/One_Flew_Over_Cuckoos_Nest_4K_V_KA_TT_2000x3000_300dpi_TW.jpg/115x170bb.png",
@@ -89,15 +73,23 @@
    "summary": "一名脾氣不好的異類被送進精神病院，他激勵其他病人勇敢表達自我，卻因此惹惱了強勢的護士長，她比任何一名病人都更加危險。"
   },
   {
-   "rank": 12,
-   "name": "不羈夜",
-   "genre": "喜劇",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/dd/79/62/dd796293-2762-b6eb-5934-c409596f95c1/Boogie_Nights_4K_V_KA_TT_2000x3000_300DPI_TW.jpg/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id345892608",
-   "summary": "1977年，性愛非常安全；性歡愉是一種商業…而這種商業正蓬勃發展。這部電影由馬克·華伯格、畢·雷諾士、茱莉安·摩亞、唐·奇鐸和威廉·梅西連袂主演，講述某個電影製作家族，在不羈夜中歷經掙扎，想重新定義並改革成人娛樂業的故事。 理想主義製片人傑"
+   "rank": 10,
+   "name": "霸道橫行",
+   "genre": "劇情片",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video/v4/0d/b5/c9/0db5c944-3ccc-5945-3bcf-1acfada187f2/ReservoirDogs_1992_1400x2100_HK.jpg/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id950560363",
+   "summary": "四名完美殺手，一名完美罪犯，導演兼編劇的昆汀·塔倫提諾最傑出的美國經典幫派電影，其中有令人讚歎的蠻力和暴力行動，讓影評者讚譽不絕。他們是完全陌生的一群人，集合起來準備進行完美的犯罪。後來他們單純的搶案，變成血腥突襲，這幾名無情的殺手發現他們"
   },
   {
-   "rank": 13,
+   "rank": 11,
+   "name": "Creed II",
+   "genre": "劇情片",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/ad/99/5a/ad995a44-63d1-aef5-fad5-f9f898abaffd/pr_source.lsr/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id1440204355",
+   "summary": "Life has become a balancing act for Adonis Creed (Michael B. Jordan). Between personal obligations and training for his "
+  },
+  {
+   "rank": 12,
    "name": "The Godfather, Part II",
    "genre": "劇情片",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/56/3b/11/563b11e6-7264-e05a-525f-e22ae233cb03/pr_source.jpg/115x170bb.png",
@@ -105,12 +97,20 @@
    "summary": "This brilliant companion piece to the original The Godfather continues the saga of two generations of successive power w"
   },
   {
-   "rank": 14,
-   "name": "金牌拳手3",
+   "rank": 13,
+   "name": "娛樂大亨",
    "genre": "劇情片",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/e8/0b/31/e80b316d-fda6-8d11-eadc-def2e49d0c2e/pr_source.lsr/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id1671249235",
-   "summary": "稱霸拳壇後，阿丹尼斯奎德事業與家庭兩得意。但他現在要賭上自己的未來，迎戰另一個拳手。這個敵手曾是他的朋友，並且一無所有，打算透過這場決鬥翻身。"
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/ed/bb/ac/edbbaca7-efe0-1359-90ea-df6a1524669e/AviatorThe_2004_2000x3000_TW-TC.jpg/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id1228956154",
+   "summary": "霍華休斯是位老奸巨猾的實業家、華麗的電影製作人以及勢不可擋的美國創新者，但他視自己為首開先例的飛行員。這部壯觀的史詩巨作著重在他人生的精華時段：1920年代中期到1940年代。這是個有著許多輝煌的航空發明、動盪的愛情故事以及殘酷的企業戰爭的"
+  },
+  {
+   "rank": 14,
+   "name": "不羈夜",
+   "genre": "喜劇",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/dd/79/62/dd796293-2762-b6eb-5934-c409596f95c1/Boogie_Nights_4K_V_KA_TT_2000x3000_300DPI_TW.jpg/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id345892608",
+   "summary": "1977年，性愛非常安全；性歡愉是一種商業…而這種商業正蓬勃發展。這部電影由馬克·華伯格、畢·雷諾士、茱莉安·摩亞、唐·奇鐸和威廉·梅西連袂主演，講述某個電影製作家族，在不羈夜中歷經掙扎，想重新定義並改革成人娛樂業的故事。 理想主義製片人傑"
   },
   {
    "rank": 15,
@@ -122,19 +122,19 @@
   },
   {
    "rank": 16,
-   "name": "娛樂大亨",
-   "genre": "劇情片",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/ed/bb/ac/edbbaca7-efe0-1359-90ea-df6a1524669e/AviatorThe_2004_2000x3000_TW-TC.jpg/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id1228956154",
-   "summary": "霍華休斯是位老奸巨猾的實業家、華麗的電影製作人以及勢不可擋的美國創新者，但他視自己為首開先例的飛行員。這部壯觀的史詩巨作著重在他人生的精華時段：1920年代中期到1940年代。這是個有著許多輝煌的航空發明、動盪的愛情故事以及殘酷的企業戰爭的"
-  },
-  {
-   "rank": 17,
    "name": "挑戰者",
    "genre": "劇情片",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/d8/df/90/d8df9091-6a6d-0f47-7ff1-838567fd06c9/CHALLENGERS_POSTER_2X3_MTR_HK_MO_ARTWORK_2000x3000_4CHE9V000001U0.lsr/115x170bb.png",
    "url": "https://tv.apple.com/tw/movie/id1738954838",
    "summary": "為了讓先生從最近的連敗中振作起來，從網球員轉任教練的她，讓舉世聞名的大滿貫冠軍丈夫參加「挑戰賽」，結果對上他的昔日死黨…同時也是她的前男友。"
+  },
+  {
+   "rank": 17,
+   "name": "金牌拳手3",
+   "genre": "劇情片",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/e8/0b/31/e80b316d-fda6-8d11-eadc-def2e49d0c2e/pr_source.lsr/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id1671249235",
+   "summary": "稱霸拳壇後，阿丹尼斯奎德事業與家庭兩得意。但他現在要賭上自己的未來，迎戰另一個拳手。這個敵手曾是他的朋友，並且一無所有，打算透過這場決鬥翻身。"
   },
   {
    "rank": 18,
@@ -162,30 +162,6 @@
   },
   {
    "rank": 21,
-   "name": "沙丘：第二部",
-   "genre": "動作與歷險",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/57/d6/8c/57d68c7f-4711-0736-737f-295f09ee0a3a/b1ebf15d-d04d-49bd-93af-f98e570fbfd7_DUNE_PART2_PVOD_V_DD_KA_TT_2000x3000_300dpi_TW-srgb.lsr/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id1725365997",
-   "summary": "《沙丘：第二部》將探索保羅亞崔迪的偉大神祕之旅，他將和荃妮以及弗瑞曼人聯手，對毀滅其家族的陰謀者展開報復。保羅必須在他的畢生摯愛與宇宙命運之間做出抉擇，並努力阻止只有他能預見的可怕未來。"
-  },
-  {
-   "rank": 22,
-   "name": "怒火邊界",
-   "genre": "動作與歷險",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video113/v4/32/78/14/32781482-e92f-5d4f-b21e-010a989bbba4/pr_source.lsr/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id1460138119",
-   "summary": "無法無天的美國與墨西哥交界區邊界，滿懷理想的聯邦調查局探員凱特梅瑟（艾蜜莉布·朗 飾），一步步闖進查緝國際毒品走私的殘酷世界。\n凱特是聯邦調查局綁架應變小組組長，她在美墨邊界查到墨西哥毒梟以凶殘手法處決受害者的地點，這個意外發現，將對她個人"
-  },
-  {
-   "rank": 23,
-   "name": "深海浩劫",
-   "genre": "劇情片",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/c9/49/4f/c9494fd5-2492-bf53-fb4e-38c2271cf43c/6853b41a-a019-435f-8067-72a61b0754fe_Deepwater-Horizon_itunes_2000x3000.png/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id1150747400",
-   "summary": "2010年4月20日，在墨西哥灣的「深水地平線」發生了世界上最大的人為災難。"
-  },
-  {
-   "rank": 24,
    "name": "心計",
    "genre": "劇情片",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video113/v4/b8/88/eb/b888eb9a-cd89-2947-b33a-1c3527667c20/2490173LGINT_TW_HK.jpg/115x170bb.png",
@@ -193,12 +169,36 @@
    "summary": "湯姆雷普利是一位工於心計的年輕人，他寧願假冒身份也不想當平凡人。湯姆受一名美國造船富商之託前往義大利遊說他放蕩不羈的兒子迪基回國。雷普利一點一滴滲入迪基和他女友的生活，展開一場大膽、充滿謊言和欺騙與謀殺的詭計。"
   },
   {
+   "rank": 22,
+   "name": "沙丘：第二部",
+   "genre": "動作與歷險",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/57/d6/8c/57d68c7f-4711-0736-737f-295f09ee0a3a/b1ebf15d-d04d-49bd-93af-f98e570fbfd7_DUNE_PART2_PVOD_V_DD_KA_TT_2000x3000_300dpi_TW-srgb.lsr/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id1725365997",
+   "summary": "《沙丘：第二部》將探索保羅亞崔迪的偉大神祕之旅，他將和荃妮以及弗瑞曼人聯手，對毀滅其家族的陰謀者展開報復。保羅必須在他的畢生摯愛與宇宙命運之間做出抉擇，並努力阻止只有他能預見的可怕未來。"
+  },
+  {
+   "rank": 23,
+   "name": "怒火邊界",
+   "genre": "動作與歷險",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video113/v4/32/78/14/32781482-e92f-5d4f-b21e-010a989bbba4/pr_source.lsr/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id1460138119",
+   "summary": "無法無天的美國與墨西哥交界區邊界，滿懷理想的聯邦調查局探員凱特梅瑟（艾蜜莉布·朗 飾），一步步闖進查緝國際毒品走私的殘酷世界。\n凱特是聯邦調查局綁架應變小組組長，她在美墨邊界查到墨西哥毒梟以凶殘手法處決受害者的地點，這個意外發現，將對她個人"
+  },
+  {
+   "rank": 24,
+   "name": "深海浩劫",
+   "genre": "劇情片",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/c9/49/4f/c9494fd5-2492-bf53-fb4e-38c2271cf43c/6853b41a-a019-435f-8067-72a61b0754fe_Deepwater-Horizon_itunes_2000x3000.png/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id1150747400",
+   "summary": "2010年4月20日，在墨西哥灣的「深水地平線」發生了世界上最大的人為災難。"
+  },
+  {
    "rank": 25,
-   "name": "徵人啟弒",
-   "genre": "驚悚片",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/7b/46/9d/7b469d00-3ef1-8c9e-20e4-ffbf9a858e4b/no_other_choice_poster_p3.lsr/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id1856833567",
-   "summary": "擁有25年造紙經驗的資深技師萬洙（李炳憲 飾），一直以來對自己的人生感 到十分滿意，甚至能發自內心地說：「我已經擁有一切了。」他與妻子美莉 （孫藝珍 飾）、兩個孩子和兩隻狗過著平凡幸福的日子。然而某天，公司卻突 然通知他被解雇。「很抱歉，我"
+   "name": "英倫情人",
+   "genre": "劇情片",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/7a/53/1b/7a531b2f-ecff-bd5d-044d-fb9b2cdff54f/pr_source.jpg/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id1520502078",
+   "summary": "1996年榮獲奧斯卡九項大獎，包括最佳電影、最佳導演（安東尼明格拉）、最佳女配角（茱麗葉畢諾許），這是一部令人印象深刻的強檔動作片。在二次世界大戰期間，一名神秘的陌生人（雷夫范恩斯飾）被美軍收留，沒注意到他危險的過去。然而當他的身份之謎揭曉"
   }
  ],
  "world": [
@@ -316,19 +316,19 @@
   },
   {
    "rank": 15,
-   "name": "The Hunger Games: The Ballad of Songbirds and Snakes",
-   "genre": "Action & Adventure",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/5e/05/a9/5e05a98f-1a69-cb03-38d7-30560cb5d566/THG_BSS_iTunes_Transactional-Movies-Cover.png/115x170bb.png",
-   "url": "https://tv.apple.com/us/movie/id1715087295",
-   "summary": "In this prequel to The Hunger Games, a young Coriolanus (Tom Blyth) is the last hope for the once-proud Snow family that"
-  },
-  {
-   "rank": 16,
    "name": "Clayface",
    "genre": "Horror",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/61/80/60/6180607b-8c74-3c21-3dee-6cd9b9e7be90/Clayface_STD_PREM_V_KA_TT_2000x3000_300dpi_EN.jpg/115x170bb.png",
    "url": "https://tv.apple.com/us/movie/id6820783850",
    "summary": "“Clayface” unravels one man’s horrifying descent from rising Hollywood star to revenge-filled monster in a story that ex"
+  },
+  {
+   "rank": 16,
+   "name": "The Hunger Games: The Ballad of Songbirds and Snakes",
+   "genre": "Action & Adventure",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/5e/05/a9/5e05a98f-1a69-cb03-38d7-30560cb5d566/THG_BSS_iTunes_Transactional-Movies-Cover.png/115x170bb.png",
+   "url": "https://tv.apple.com/us/movie/id1715087295",
+   "summary": "In this prequel to The Hunger Games, a young Coriolanus (Tom Blyth) is the last hope for the once-proud Snow family that"
   },
   {
    "rank": 17,
@@ -396,11 +396,11 @@
   },
   {
    "rank": 25,
-   "name": "The Holiday",
+   "name": "Home Alone 2: Lost In New York",
    "genre": "Comedy",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/55/5c/dd/555cdd75-aaf0-596d-384e-e88605c75da2/DP_10385383_HOLIDAYTHE_U00282006_U0029_2000x3000_HEwithredbowKeyArt.jpg/115x170bb.png",
-   "url": "https://tv.apple.com/us/movie/id271282883",
-   "summary": "In Nancy Meyers' The Holiday, a romantic comedy from the director of Something's Gotta Give and What Women Want, two wom"
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video124/v4/da/2d/95/da2d9531-f63a-50e8-7fcc-631c82980fa6/FOX_HOME_ALONE_2_ENGLISH_POST_HOLIDAY_WW_ARTWORK_EN_2000x3000_2K36LY000000LP.png/115x170bb.png",
+   "url": "https://tv.apple.com/us/movie/id581019360",
+   "summary": "Great news – Kevin McCallister (Macaulay Culkin) is spending the holidays in New York City! Bad news – his parents are s"
   }
  ]
 }

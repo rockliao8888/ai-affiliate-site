@@ -53,7 +53,7 @@
    "rank": 7,
    "q": "兰香如故",
    "views": 9683,
-   "desc": "2026年中国戏剧",
+   "desc": "2026年中国电视剧",
    "url": "https://zh.wikipedia.org/zh-tw/%E5%85%B0%E9%A6%99%E5%A6%82%E6%95%85",
    "rising": false
   },
@@ -85,7 +85,7 @@
    "rank": 11,
    "q": "末日博士",
    "views": 7351,
-   "desc": "",
+   "desc": "漫威漫畫虛構角色",
    "url": "https://zh.wikipedia.org/zh-tw/%E6%9C%AB%E6%97%A5%E5%8D%9A%E5%A3%AB",
    "rising": false
   },
@@ -93,7 +93,7 @@
    "rank": 12,
    "q": "六四事件",
    "views": 7239,
-   "desc": "1989年4月开始的中华人民共和国抗议示威活动，当年6月4日始遭到中国人民解放军武力镇压",
+   "desc": "1989年4月開始的中華人民共和國抗議示威活動，當年6月4日始遭到中國人民解放軍武力鎮壓",
    "url": "https://zh.wikipedia.org/zh-tw/%E5%85%AD%E5%9B%9B%E4%BA%8B%E4%BB%B6",
    "rising": false
   },
@@ -109,7 +109,7 @@
    "rank": 14,
    "q": "习近平",
    "views": 6630,
-   "desc": "中国共产党中央委员会总书记（2012年至今）",
+   "desc": "中國共產黨中央委員會總書記（2012年至今）",
    "url": "https://zh.wikipedia.org/zh-tw/%E4%B9%A0%E8%BF%91%E5%B9%B3",
    "rising": false
   },
@@ -141,7 +141,7 @@
    "rank": 18,
    "q": "陳致中",
    "views": 5117,
-   "desc": "台湾政治人物",
+   "desc": "前任高雄市議員",
    "url": "https://zh.wikipedia.org/zh-tw/%E9%99%B3%E8%87%B4%E4%B8%AD",
    "rising": true
   },
@@ -149,7 +149,7 @@
    "rank": 19,
    "q": "TWS (團體)",
    "views": 4795,
-   "desc": "韩国男子演唱组合",
+   "desc": "韓國男子演唱組合",
    "url": "https://zh.wikipedia.org/zh-tw/TWS_%28%E5%9C%98%E9%AB%94%29",
    "rising": false
   },
@@ -157,7 +157,7 @@
    "rank": 20,
    "q": "管中閔",
    "views": 4713,
-   "desc": "台湾经济学者",
+   "desc": "經濟學者 和前任國立臺灣大學校長",
    "url": "https://zh.wikipedia.org/zh-tw/%E7%AE%A1%E4%B8%AD%E9%96%94",
    "rising": true
   }
@@ -287,28 +287,28 @@
  "onthisday": [
   {
    "year": 1972,
-   "text": "美国空军对北越首都河内及其周边地区展开大规模轰炸，以争取在巴黎和平谈判的主动权。",
+   "text": "美國空軍對北越首都河內及其周邊地區展開大規模轟炸，以爭取在巴黎和平談判的主動權。",
    "url": "https://zh.wikipedia.org/zh-tw/%E7%BE%8E%E5%9B%BD%E7%A9%BA%E5%86%9B"
   },
   {
    "year": 1939,
-   "text": "杜聿明率领的中国国民革命军第五军反攻日本军队占领的昆仑关，昆仑关战役爆发。",
+   "text": "杜聿明率領的中國國民革命軍第五軍反攻日本軍隊佔領的崑崙關，崑崙關戰役爆發。",
    "url": "https://zh.wikipedia.org/zh-tw/%E6%9D%9C%E8%81%BF%E6%98%8E"
   },
   {
    "year": 1916,
-   "text": "法国军队在东北部城镇凡尔登附近击败德军，结束了第一次世界大战中持续时间最长，最血腥的战斗之一。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E7%AC%AC%E4%B8%80%E6%AC%A1%E4%B8%96%E7%95%8C%E5%A4%A7%E6%88%98"
+   "text": "法國軍隊在東北部城鎮凡爾登附近擊敗德軍，結束了第一次世界大戰中持續時間最長，最血腥的戰鬥之一。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%87%A1%E5%B0%94%E7%99%BB%E6%88%98%E5%BD%B9"
   },
   {
    "year": 1892,
-   "text": "俄国作曲家彼得·柴可夫斯基（图）作曲的芭蕾舞剧《胡桃夹子》于圣彼得堡马林斯基剧院首次公演。",
+   "text": "俄國作曲家彼得·柴可夫斯基作曲的芭蕾舞劇《胡桃夾子》於聖彼得堡馬林斯基劇院首次公演。",
    "url": "https://zh.wikipedia.org/zh-tw/%E5%BD%BC%E5%BE%97%C2%B7%E6%9F%B4%E5%8F%AF%E5%A4%AB%E6%96%AF%E5%9F%BA"
   },
   {
    "year": 1271,
-   "text": "蒙古帝国可汗忽必烈下诏更改国号为“大元”，建立疆域横跨蒙古与中国的元朝。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E8%92%99%E5%8F%A4%E5%B8%9D%E5%9B%BD"
+   "text": "蒙古帝國可汗忽必烈下詔更改國號為「大元」，建立疆域橫跨蒙古與中國的元朝。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%BF%BD%E5%BF%85%E7%83%88"
   }
  ],
  "hot_world": [

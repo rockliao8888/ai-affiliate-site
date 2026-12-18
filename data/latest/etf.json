@@ -1,7 +1,7 @@
 {
  "date": "2026-12-17",
- "updated": "2026-12-18 13:10",
- "universe": 132,
+ "updated": "2026-12-18 16:03",
+ "universe": 128,
  "top_premium": [
   {
    "code": "00686R",
@@ -13,23 +13,6 @@
    "nav": 1.13,
    "premium": 0.88,
    "value_m": 18,
-   "div_last": null,
-   "div_date": null,
-   "div_n": 0,
-   "yield_12m": null,
-   "div_dates": [],
-   "accounts": null
-  },
-  {
-   "code": "006201",
-   "name": "元大富櫃50",
-   "issuer": "元大投信",
-   "market": "上櫃",
-   "close": 31.38,
-   "chg_pct": 5.59,
-   "nav": 31.11,
-   "premium": 0.87,
-   "value_m": 17,
    "div_last": null,
    "div_date": null,
    "div_n": 0,
@@ -259,6 +242,23 @@
    "yield_12m": null,
    "div_dates": [],
    "accounts": null
+  },
+  {
+   "code": "00692",
+   "name": "富邦公司治理",
+   "issuer": "富邦投信",
+   "market": "上市",
+   "close": 76.55,
+   "chg_pct": 3.94,
+   "nav": 76.19,
+   "premium": 0.47,
+   "value_m": 30,
+   "div_last": null,
+   "div_date": null,
+   "div_n": 0,
+   "yield_12m": null,
+   "div_dates": [],
+   "accounts": 25523
   }
  ],
  "top_discount": [

@@ -195,7 +195,7 @@ def write_articles(site, d, products, posts, n):
 
 def write_feeds(ctx, posts):
     base = ctx.site["base_url"].rstrip("/")
-    urls = [h for h, _ in R.NAV] + ["about.html", "privacy.html"] + ["blog/%s.html" % p["slug"] for p in posts]
+    urls = [h for h, _ in R.NAV] + ["about.html", "privacy.html"] + [g[0] for g in R.GAMES] + ["blog/%s.html" % p["slug"] for p in posts]
     write_text(os.path.join(PUBLIC_DIR, "sitemap.xml"),
                '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">%s</urlset>'
                % "".join("<url><loc>%s</loc><lastmod>%s</lastmod></url>" % (e(R.page_url(ctx.site, u)), ctx.now.strftime("%Y-%m-%d")) for u in urls))

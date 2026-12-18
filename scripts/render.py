@@ -294,7 +294,10 @@ SUPPORT_CSS = (".spg{display:grid;grid-template-columns:repeat(auto-fill,minmax(
                ".newsb h2,.sup h2{font-size:19px;margin:0 0 4px}@media(max-width:720px){.newsb ul{columns:1}}")
 
 
-GAMES = [("games/neon-maze.html", "🟦 霓虹迷宮 Neon Maze", "3D 迷宮追逐",
+GAMES = [("games/moto-rally.html", "🏍️ 山海疾風 Moto Rally", "3D 重機拉力賽",
+          "以騎士第一人稱視角跨上重型機車，和 7 名車手競速穿越海岸公路或山野荒地，沿途有湖岸、溪流、大橋與遠山。白天、黃昏、夜晚與雨天任選，連續彎道、髮夾彎、上下坡，還有加速換檔的引擎聲與收油回火聲。撞到障礙物或對手時手機會震動。",
+          "鍵盤：↑ 油門、↓ 煞車、←→ 轉向（手動換檔 E／Q）｜手機：◀ ▶ 轉向、煞車，可選傾斜手機轉向；建議橫放並開聲音"),
+         ("games/neon-maze.html", "🟦 霓虹迷宮 Neon Maze", "3D 迷宮追逐",
           "操控發光的光球，在霓虹迷宮裡收集所有星光種子，可切換 3D 立體或 2D 俯視畫面。四名巡邏警察各有不同的追蹤方式，吃下大力丸就能反過來吃掉警察（附音效）。手機直式會換成放大的長版迷宮，格子填滿整個螢幕。關卡越後面，警察越快。",
           "單人：方向鍵／WASD，手機可滑動或用方向鍵｜雙人同機：P1 WASD、P2 方向鍵"),
          ("games/sky-falcon.html", "✈️ 雲霄戰鷹 Sky Falcon", "3D 飛行射擊",
@@ -324,8 +327,8 @@ def games_page(ctx):
             '<div class="games">%s</div>'
             '<p class="note">遊戲由本站原創設計（角色、關卡、畫面與音效），只在你的瀏覽器裡執行，不收集任何個人資料；最高分只存在你自己的裝置上。'
             '建議使用電腦或較新的手機遊玩。</p>' % cards)
-    return page(ctx, "games.html", "免費線上小遊戲｜3D 迷宮・飛行射擊・台灣麻將 3 缺 1", body,
-                "免費線上小遊戲：霓虹迷宮、雲霄戰鷹與雀友 3 缺 1 台灣麻將，原創遊戲與背景音樂，支援電腦鍵盤與手機觸控，不用下載。")
+    return page(ctx, "games.html", "免費線上小遊戲｜3D 重機拉力賽・迷宮・飛行射擊・台灣麻將 3 缺 1", body,
+                "免費線上小遊戲：山海疾風重機拉力賽、霓虹迷宮、雲霄戰鷹與雀友 3 缺 1 台灣麻將，原創遊戲與背景音樂，支援電腦鍵盤與手機觸控，不用下載。")
 
 
 def support_page(ctx):

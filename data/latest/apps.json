@@ -50,14 +50,6 @@
   },
   {
    "rank": 7,
-   "name": "麥當勞APP",
-   "artist": "McDonald's Global Markets LLC",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fc/92/0b/fc920b44-c045-5927-5391-13d06fdfcf05/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/%E9%BA%A5%E7%95%B6%E5%8B%9Eapp/id1217507712",
-   "genre": ""
-  },
-  {
-   "rank": 8,
    "name": "土銀行動銀行",
    "artist": "臺灣土地銀行",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6f/de/6e/6fde6edc-0192-3090-02a7-fdeaab6da6d7/AppIcon-0-1x_U007emarketing-0-6-0-85-220-0.jpeg/200x200bb.png",
@@ -65,7 +57,23 @@
    "genre": ""
   },
   {
+   "rank": 8,
+   "name": "麥當勞APP",
+   "artist": "McDonald's Global Markets LLC",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fc/92/0b/fc920b44-c045-5927-5391-13d06fdfcf05/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/%E9%BA%A5%E7%95%B6%E5%8B%9Eapp/id1217507712",
+   "genre": ""
+  },
+  {
    "rank": 9,
+   "name": "Bump - 好友地圖",
+   "artist": "amo",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/58/b3/cd/58b3cd1a-27f2-db5f-cd51-c072bbad9b27/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/bump-%E5%A5%BD%E5%8F%8B%E5%9C%B0%E5%9C%96/id6471519217",
+   "genre": ""
+  },
+  {
+   "rank": 10,
    "name": "Claude Duet by Anthropic",
    "artist": "Anthropic PBC",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1b/00/e2/1b00e236-b7b9-b51c-86a8-b19ebd5bcb81/AppIcon-0-0-1x_U007epad-0-1-85-220.png/200x200bb.png",
@@ -73,31 +81,7 @@
    "genre": ""
   },
   {
-   "rank": 10,
-   "name": "遠東商銀行動銀行APP2.0",
-   "artist": "Far Eastern International Bank",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a2/9d/f5/a29df550-acdd-ff09-2045-40fc3cfae0bd/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/%E9%81%A0%E6%9D%B1%E5%95%86%E9%8A%80%E8%A1%8C%E5%8B%95%E9%8A%80%E8%A1%8Capp2-0/id6760087198",
-   "genre": ""
-  },
-  {
    "rank": 11,
-   "name": "Hi-Life VIP",
-   "artist": "Hi-Life",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/53/56/b7/5356b759-b059-4f00-a482-9d0628cf221d/AppIcon_Formal-0-0-1x_U007emarketing-0-7-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/hi-life-vip/id1194351058",
-   "genre": "生活風格"
-  },
-  {
-   "rank": 12,
-   "name": "Bump - 好友地圖",
-   "artist": "amo",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/58/b3/cd/58b3cd1a-27f2-db5f-cd51-c072bbad9b27/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/bump-%E5%A5%BD%E5%8F%8B%E5%9C%B0%E5%9C%96/id6471519217",
-   "genre": "工具程式"
-  },
-  {
-   "rank": 13,
    "name": "bilibili-追番追劇彈幕",
    "artist": "BILIBILI SINGAPORE PTE. LTD.",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cf/ef/7a/cfef7a60-242e-217e-ccb1-4df13abbd1d5/appicon-inter-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/200x200bb.png",
@@ -105,7 +89,31 @@
    "genre": "娛樂"
   },
   {
+   "rank": 12,
+   "name": "Hi-Life VIP",
+   "artist": "Hi-Life",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/53/56/b7/5356b759-b059-4f00-a482-9d0628cf221d/AppIcon_Formal-0-0-1x_U007emarketing-0-7-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/hi-life-vip/id1194351058",
+   "genre": "生活風格"
+  },
+  {
+   "rank": 13,
+   "name": "Threads",
+   "artist": "Instagram, Inc.",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/42/39/5f/42395f1e-b9ea-7d8f-6795-35f45885f59c/Prod-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/threads/id6446901002",
+   "genre": "社交"
+  },
+  {
    "rank": 14,
+   "name": "遠東商銀行動銀行APP2.0",
+   "artist": "Far Eastern International Bank",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a2/9d/f5/a29df550-acdd-ff09-2045-40fc3cfae0bd/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/%E9%81%A0%E6%9D%B1%E5%95%86%E9%8A%80%E8%A1%8C%E5%8B%95%E9%8A%80%E8%A1%8Capp2-0/id6760087198",
+   "genre": "財經"
+  },
+  {
+   "rank": 15,
    "name": "PK雙饗卡-必勝客x肯德基KFC 行動會員卡",
    "artist": "Jardine Food Services(Taiwan) Co., Ltd.",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a7/70/1c/a7701c1d-ddff-abfc-19c8-6ba5cd6e4c53/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/200x200bb.png",
@@ -113,20 +121,12 @@
    "genre": "美食佳飲"
   },
   {
-   "rank": 15,
+   "rank": 16,
    "name": "永豐銀行行動銀行",
    "artist": "Bank SinoPac",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ff/56/1f/ff561f3f-02c0-c219-4320-c9fa57a3c841/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/200x200bb.png",
    "url": "https://apps.apple.com/tw/app/%E6%B0%B8%E8%B1%90%E9%8A%80%E8%A1%8C%E8%A1%8C%E5%8B%95%E9%8A%80%E8%A1%8C/id393497156",
    "genre": "財經"
-  },
-  {
-   "rank": 16,
-   "name": "Threads",
-   "artist": "Instagram, Inc.",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/42/39/5f/42395f1e-b9ea-7d8f-6795-35f45885f59c/Prod-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/threads/id6446901002",
-   "genre": "社交"
   },
   {
    "rank": 17,
@@ -138,22 +138,6 @@
   },
   {
    "rank": 18,
-   "name": "Microsoft Authenticator",
-   "artist": "Microsoft Corporation",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/02/3c/cc/023cccfc-63e1-776d-f7d6-af8ac47e3353/AppIcon-0-1x_U007emarketing-0-11-0-sRGB-85-220-0.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/microsoft-authenticator/id983156458",
-   "genre": "生產力工具"
-  },
-  {
-   "rank": 19,
-   "name": "TW投資人行動網",
-   "artist": "TWCA",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f0/30/30/f03030b3-3c84-3c31-5c2c-8e3cdcc94ac2/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/tw%E6%8A%95%E8%B3%87%E4%BA%BA%E8%A1%8C%E5%8B%95%E7%B6%B2/id971043141",
-   "genre": "財經"
-  },
-  {
-   "rank": 20,
    "name": "萬家福 PROSPERiTY PLAZA",
    "artist": "Uni-Prosperity Lifestyle Corp.",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/db/6c/e2/db6ce284-38ea-454c-8f63-362a77319fb7/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
@@ -161,15 +145,7 @@
    "genre": "購物"
   },
   {
-   "rank": 21,
-   "name": "行動自然人憑證",
-   "artist": "The Ministry of the Interior",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e4/e6/ce/e4e6ce01-21f4-3801-08bc-696406cb5914/AppIcon-1x_U007emarketing-0-6-0-85-220-0.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/%E8%A1%8C%E5%8B%95%E8%87%AA%E7%84%B6%E4%BA%BA%E6%86%91%E8%AD%89/id1462866416",
-   "genre": "工具程式"
-  },
-  {
-   "rank": 22,
+   "rank": 19,
    "name": "EZ WAY 易利委",
    "artist": "Trade-Van Information Services Co.",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1a/90/cd/1a90cd0e-0939-157a-c79d-d7590eee1364/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.png",
@@ -177,7 +153,7 @@
    "genre": "商業"
   },
   {
-   "rank": 23,
+   "rank": 20,
    "name": "LINE Pay - 支付體驗 煥然一新",
    "artist": "LINE Pay Taiwan Limited",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/57/71/8b/57718be3-395e-fbef-da9e-5582f53df27b/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/200x200bb.png",
@@ -185,20 +161,44 @@
    "genre": "財經"
   },
   {
-   "rank": 24,
-   "name": "Edenred Taiwan",
-   "artist": "Edenred",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3a/2b/89/3a2b8965-3a3a-d884-3856-9067f23fa938/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/edenred-taiwan/id1504478215",
-   "genre": "生活風格"
+   "rank": 21,
+   "name": "YouBike微笑單車 官方版",
+   "artist": "YouBike Co., Ltd",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b5/6d/7c/b56d7c4f-1f07-545d-e24e-d42ed22e47c5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/youbike%E5%BE%AE%E7%AC%91%E5%96%AE%E8%BB%8A-%E5%AE%98%E6%96%B9%E7%89%88/id1483423095",
+   "genre": "旅遊"
   },
   {
-   "rank": 25,
+   "rank": 22,
+   "name": "行動自然人憑證",
+   "artist": "The Ministry of the Interior",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e4/e6/ce/e4e6ce01-21f4-3801-08bc-696406cb5914/AppIcon-1x_U007emarketing-0-6-0-85-220-0.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/%E8%A1%8C%E5%8B%95%E8%87%AA%E7%84%B6%E4%BA%BA%E6%86%91%E8%AD%89/id1462866416",
+   "genre": "工具程式"
+  },
+  {
+   "rank": 23,
+   "name": "Microsoft Authenticator",
+   "artist": "Microsoft Corporation",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/02/3c/cc/023cccfc-63e1-776d-f7d6-af8ac47e3353/AppIcon-0-1x_U007emarketing-0-11-0-sRGB-85-220-0.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/microsoft-authenticator/id983156458",
+   "genre": "生產力工具"
+  },
+  {
+   "rank": 24,
    "name": "CLIFF: AI Drama",
    "artist": "Netty Co., Ltd.",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a6/70/1f/a6701fd4-67ae-b318-86ce-c9202f205226/AppIcon-0-0-1x_U007epad-0-1-85-220.png/200x200bb.png",
    "url": "https://apps.apple.com/tw/app/cliff-ai-drama/id6810959713",
    "genre": "娛樂"
+  },
+  {
+   "rank": 25,
+   "name": "Manus AI",
+   "artist": "BUTTERFLY EFFECT PTE. LTD.",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1f/24/f0/1f24f02c-6f19-f0e8-c3f3-4ce81e4e736b/IconManus-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/manus-ai/id6740909540",
+   "genre": "生產力工具"
   }
  ],
  "podcasts": [
@@ -454,18 +454,18 @@
   },
   {
    "rank": 7,
-   "name": "Vinted: Pre-loved marketplace",
-   "artist": "Vinted Limited",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4e/e1/6d/4ee16dce-22c8-780b-af2f-9e4a63ff2734/VintedAppIcon-0-0-1x_U007epad-0-1-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/vinted-pre-loved-marketplace/id632064380",
-   "genre": ""
-  },
-  {
-   "rank": 8,
    "name": "Shop: Track, Pay, Discover",
    "artist": "Shopify Inc.",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8b/27/e0/8b27e0d6-4211-2af4-39e6-edf62c445cd9/AppIconProduction-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/200x200bb.png",
    "url": "https://apps.apple.com/us/app/shop-track-pay-discover/id1223471316",
+   "genre": ""
+  },
+  {
+   "rank": 8,
+   "name": "Vinted: Pre-loved marketplace",
+   "artist": "Vinted Limited",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4e/e1/6d/4ee16dce-22c8-780b-af2f-9e4a63ff2734/VintedAppIcon-0-0-1x_U007epad-0-1-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/vinted-pre-loved-marketplace/id632064380",
    "genre": ""
   },
   {
@@ -494,78 +494,6 @@
   },
   {
    "rank": 12,
-   "name": "Google",
-   "artist": "Google",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b8/46/ba/b846ba8e-5fec-0db3-290f-d779a78f016d/SuperG_ios26-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/google/id284815942",
-   "genre": "Utilities"
-  },
-  {
-   "rank": 13,
-   "name": "BlinkDrama - HD Short Dramas",
-   "artist": "Atlas Ventures Culture & Technology Limited",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7b/c7/ed/7bc7ed36-277e-3b36-f54a-fb06f53b9af2/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/blinkdrama-hd-short-dramas/id6768593043",
-   "genre": "Entertainment"
-  },
-  {
-   "rank": 14,
-   "name": "Netflix Game Controller",
-   "artist": "Netflix, Inc.",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/50/27/cf/5027cffb-9e65-52c1-b04d-334beae082f4/AppIcon-0-0-1x_U007epad-0-1-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/netflix-game-controller/id6447582581",
-   "genre": "Entertainment"
-  },
-  {
-   "rank": 15,
-   "name": "Threads",
-   "artist": "Instagram, Inc.",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/42/39/5f/42395f1e-b9ea-7d8f-6795-35f45885f59c/Prod-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/threads/id6446901002",
-   "genre": "Social Networking"
-  },
-  {
-   "rank": 16,
-   "name": "Amazon Prime Video",
-   "artist": "AMZN Mobile LLC",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/72/40/2a/72402a2e-2d1c-3fdc-8df0-cf763901294a/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/amazon-prime-video/id545519333",
-   "genre": "Entertainment"
-  },
-  {
-   "rank": 17,
-   "name": "Whatnot: Shop, Sell, Connect",
-   "artist": "Whatnot Inc.",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/da/aa/fa/daaafa19-591d-e943-1920-bfcab1232ced/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/whatnot-shop-sell-connect/id1488269261",
-   "genre": "Shopping"
-  },
-  {
-   "rank": 18,
-   "name": "Gmail - Email by Google",
-   "artist": "Google",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1c/e8/97/1ce897e9-f41e-1997-be2c-7e59182a76ea/gmail_2026_ios-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/gmail-email-by-google/id422689480",
-   "genre": "Productivity"
-  },
-  {
-   "rank": 19,
-   "name": "WhatsApp",
-   "artist": "WhatsApp Inc.",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/23/2f/43/232f435a-134a-6d3c-19c4-89b50bf25852/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/whatsapp/id310633997",
-   "genre": "Social Networking"
-  },
-  {
-   "rank": 20,
-   "name": "Walmart: Shopping & Savings",
-   "artist": "Walmart",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/84/23/80/842380a0-b7da-8a5f-2865-b1a2248df91c/AppIconHolidays-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/walmart-shopping-savings/id338137227",
-   "genre": "Shopping"
-  },
-  {
-   "rank": 21,
    "name": "TikTok - Videos, Shop & LIVE",
    "artist": "TikTok Ltd.",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2e/20/ec/2e20ecc9-1caf-b099-b143-d540af099f78/TikTok_AppIcon26-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
@@ -573,12 +501,84 @@
    "genre": "Entertainment"
   },
   {
-   "rank": 22,
+   "rank": 13,
+   "name": "Google",
+   "artist": "Google",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b8/46/ba/b846ba8e-5fec-0db3-290f-d779a78f016d/SuperG_ios26-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/google/id284815942",
+   "genre": "Utilities"
+  },
+  {
+   "rank": 14,
+   "name": "WhatsApp",
+   "artist": "WhatsApp Inc.",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/23/2f/43/232f435a-134a-6d3c-19c4-89b50bf25852/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/whatsapp/id310633997",
+   "genre": "Social Networking"
+  },
+  {
+   "rank": 15,
+   "name": "Gmail - Email by Google",
+   "artist": "Google",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1c/e8/97/1ce897e9-f41e-1997-be2c-7e59182a76ea/gmail_2026_ios-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/gmail-email-by-google/id422689480",
+   "genre": "Productivity"
+  },
+  {
+   "rank": 16,
+   "name": "Capital One Shopping: Save Now",
+   "artist": "Wikibuy, LLC",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e0/fe/04/e0fe040c-a564-5942-03e6-4b45ebf2077e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/capital-one-shopping-save-now/id1089294040",
+   "genre": "Shopping"
+  },
+  {
+   "rank": 17,
+   "name": "Instagram",
+   "artist": "Instagram, Inc.",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1b/15/ca/1b15ca99-146f-2c38-6670-7c7d6ae91f5b/Prod-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/instagram/id389801252",
+   "genre": "Photo & Video"
+  },
+  {
+   "rank": 18,
+   "name": "BlinkDrama - HD Short Dramas",
+   "artist": "Atlas Ventures Culture & Technology Limited",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7b/c7/ed/7bc7ed36-277e-3b36-f54a-fb06f53b9af2/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/blinkdrama-hd-short-dramas/id6768593043",
+   "genre": "Entertainment"
+  },
+  {
+   "rank": 19,
+   "name": "YouTube",
+   "artist": "Google",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/01/77/e7/0177e7c3-4911-c8e3-3a9f-c3b4c25ccad0/logo_youtube_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/youtube/id544007664",
+   "genre": "Photo & Video"
+  },
+  {
+   "rank": 20,
    "name": "Google Chrome",
    "artist": "Google",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9d/73/13/9d73139c-5b2b-1196-dfb9-29c1defe095e/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/200x200bb.png",
    "url": "https://apps.apple.com/us/app/google-chrome/id535886823",
    "genre": "Utilities"
+  },
+  {
+   "rank": 21,
+   "name": "Threads",
+   "artist": "Instagram, Inc.",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/42/39/5f/42395f1e-b9ea-7d8f-6795-35f45885f59c/Prod-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/threads/id6446901002",
+   "genre": "Social Networking"
+  },
+  {
+   "rank": 22,
+   "name": "Facebook",
+   "artist": "Meta Platforms, Inc.",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e5/3b/aa/e53baaed-2cb9-2fea-c17c-44ae9755e437/Icon-Production-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/facebook/id284882215",
+   "genre": "Social Networking"
   },
   {
    "rank": 23,
@@ -590,19 +590,19 @@
   },
   {
    "rank": 24,
-   "name": "X",
-   "artist": "X Corp.",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e4/8f/2f/e48f2fcc-d17c-0f27-1cb0-dec11d4cf809/ProductionAppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/x/id333903271",
-   "genre": "News"
-  },
-  {
-   "rank": 25,
    "name": "Google Maps",
    "artist": "Google",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c6/e9/65/c6e9659d-5554-35a8-5b67-d500214c93c3/maps_2025-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-85-220.png/200x200bb.png",
    "url": "https://apps.apple.com/us/app/google-maps/id585027354",
    "genre": "Navigation"
+  },
+  {
+   "rank": 25,
+   "name": "X",
+   "artist": "X Corp.",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e4/8f/2f/e48f2fcc-d17c-0f27-1cb0-dec11d4cf809/ProductionAppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/x/id333903271",
+   "genre": "News"
   }
  ],
  "podcasts_world": [
@@ -618,7 +618,7 @@
    "rank": 2,
    "name": "The Joe Rogan Experience",
    "artist": "Joe Rogan",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/d8/97/bf/d897bfdd-73ea-6a4e-5c3e-02ab30707f2b/mza_8607972238001778397.jpg/200x200bb.png",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ed/2c/28/ed2c28d6-d22d-e888-f961-03c8f0e54998/mza_14998430693762801306.jpg/200x200bb.png",
    "url": "https://podcasts.apple.com/us/podcast/the-joe-rogan-experience/id360084272",
    "genre": "Comedy"
   },

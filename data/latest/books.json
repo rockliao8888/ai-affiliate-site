@@ -35,19 +35,19 @@
   },
   {
    "rank": 5,
-   "name": "阿Q正傳",
-   "artist": "魯迅",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/57/0a/77/570a7728-5b12-23be-53f3-f777f13181c2/coverArt.0d4fbd.jpg/100x148bb.png",
-   "url": "https://books.apple.com/tw/book/%E9%98%BFq%E6%AD%A3%E5%82%B3/id887371775",
-   "genre": "小說與文學"
-  },
-  {
-   "rank": 6,
    "name": "易經",
    "artist": "無名氏",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/d7/6c/69/d76c69bb-0cd1-da61-b60f-72b584c1e272/coverArt.bcbc69.jpg/100x148bb.png",
    "url": "https://books.apple.com/tw/book/%E6%98%93%E7%B6%93/id883132621",
    "genre": "宗教與靈修"
+  },
+  {
+   "rank": 6,
+   "name": "阿Q正傳",
+   "artist": "魯迅",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/57/0a/77/570a7728-5b12-23be-53f3-f777f13181c2/coverArt.0d4fbd.jpg/100x148bb.png",
+   "url": "https://books.apple.com/tw/book/%E9%98%BFq%E6%AD%A3%E5%82%B3/id887371775",
+   "genre": "小說與文學"
   },
   {
    "rank": 7,
@@ -59,14 +59,6 @@
   },
   {
    "rank": 8,
-   "name": "世說新語",
-   "artist": "劉義慶",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/70/2a/47/702a47c7-6946-489a-4821-9950d2d99c53/coverArt.459199.jpg/100x148bb.png",
-   "url": "https://books.apple.com/tw/book/%E4%B8%96%E8%AA%AA%E6%96%B0%E8%AA%9E/id881459397",
-   "genre": "小說與文學"
-  },
-  {
-   "rank": 9,
    "name": "鬼谷子",
    "artist": "王诩",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/2c/71/df/2c71df58-9d0c-7f28-d22c-1eeffb257a48/coverArt.1c95fb.jpg/100x148bb.png",
@@ -74,31 +66,15 @@
    "genre": "哲學"
   },
   {
+   "rank": 9,
+   "name": "世說新語",
+   "artist": "劉義慶",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/70/2a/47/702a47c7-6946-489a-4821-9950d2d99c53/coverArt.459199.jpg/100x148bb.png",
+   "url": "https://books.apple.com/tw/book/%E4%B8%96%E8%AA%AA%E6%96%B0%E8%AA%9E/id881459397",
+   "genre": "小說與文學"
+  },
+  {
    "rank": 10,
-   "name": "Little Women",
-   "artist": "Louisa May Alcott",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication123/v4/49/fa/eb/49faebf7-204a-8c61-af4d-1c00f2145330/PD_Little_Women-Adj.jpg/100x156bb.png",
-   "url": "https://books.apple.com/tw/book/little-women/id392614050",
-   "genre": "古典名著"
-  },
-  {
-   "rank": 11,
-   "name": "iPad 使用手冊(iOS 8.1 適用)",
-   "artist": "Apple Inc.",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/2e/43/aa/2e43aa3d-9df7-a067-cc73-8aa54cd0c39e/ePubCoveriPad.png/100x145bb.png",
-   "url": "https://books.apple.com/tw/book/ipad-%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8A-ios-8-1-%E9%81%A9%E7%94%A8/id931104844",
-   "genre": "電腦"
-  },
-  {
-   "rank": 12,
-   "name": "狂人日記",
-   "artist": "魯迅",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/c7/2d/fe/c72dfe73-f378-921b-23dd-372fdf65c0d2/coverArt.458c76.jpg/100x148bb.png",
-   "url": "https://books.apple.com/tw/book/%E7%8B%82%E4%BA%BA%E6%97%A5%E8%A8%98/id882739466",
-   "genre": "文學小說"
-  },
-  {
-   "rank": 13,
    "name": "論語",
    "artist": "孔子",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/dc/b2/db/dcb2dbee-ad4b-0e16-5bcc-26e1d3ec7ca3/coverArt.0c0b73.jpg/100x148bb.png",
@@ -106,47 +82,15 @@
    "genre": "哲學"
   },
   {
-   "rank": 14,
-   "name": "辛棄疾詞選",
-   "artist": "辛棄疾",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/45/d5/28/45d52872-57ac-cc69-ba2c-f24c98f84f79/coverArt.d8a94e.jpg/100x148bb.png",
-   "url": "https://books.apple.com/tw/book/%E8%BE%9B%E6%A3%84%E7%96%BE%E8%A9%9E%E9%81%B8/id881459198",
-   "genre": "小說與文學"
+   "rank": 11,
+   "name": "Little Women",
+   "artist": "Louisa May Alcott",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication123/v4/49/fa/eb/49faebf7-204a-8c61-af4d-1c00f2145330/PD_Little_Women-Adj.jpg/100x156bb.png",
+   "url": "https://books.apple.com/tw/book/little-women/id392614050",
+   "genre": "古典名著"
   },
   {
-   "rank": 15,
-   "name": "古文观止",
-   "artist": "吴乘权",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication6/v4/a5/5f/06/a55f0635-1b78-8614-1818-c1699b9df79f/50060.jpg/100x154bb.png",
-   "url": "https://books.apple.com/tw/book/%E5%8F%A4%E6%96%87%E8%A7%82%E6%AD%A2/id894590128",
-   "genre": "小說與文學"
-  },
-  {
-   "rank": 16,
-   "name": "菜根譚",
-   "artist": "洪自誠",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/8d/fa/83/8dfa8307-18ed-a0dc-4c1d-6ae95ed32656/coverArt.f66eb9.jpg/100x148bb.png",
-   "url": "https://books.apple.com/tw/book/%E8%8F%9C%E6%A0%B9%E8%AD%9A/id881462721",
-   "genre": "哲學"
-  },
-  {
-   "rank": 17,
-   "name": "The Adventures of Sherlock Holmes",
-   "artist": "Arthur Conan Doyle",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/0d/7e/3b/0d7e3b0b-2f13-2440-1adc-4d348cf4ca10/Adventures_of_Sherlock_Holmes_The_-_Arthur_Conan_Doyle.jpg/100x156bb.png",
-   "url": "https://books.apple.com/tw/book/the-adventures-of-sherlock-holmes/id395536306",
-   "genre": "偵探小說"
-  },
-  {
-   "rank": 18,
-   "name": "山海经",
-   "artist": "無名氏",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication3/v4/bd/d6/89/bdd6898c-2f7e-5d63-465e-ab5b238a2770/50061.jpg/100x154bb.png",
-   "url": "https://books.apple.com/tw/book/%E5%B1%B1%E6%B5%B7%E7%BB%8F/id894594034",
-   "genre": "亞洲旅遊"
-  },
-  {
-   "rank": 19,
+   "rank": 12,
    "name": "封神演義",
    "artist": "陸西星",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/41/1e/fb/411efbd1-69cd-cc17-619d-ac85222b1deb/coverArt.1076fa.jpg/100x148bb.png",
@@ -154,7 +98,15 @@
    "genre": "社會科學"
   },
   {
-   "rank": 20,
+   "rank": 13,
+   "name": "iPad 使用手冊(iOS 8.1 適用)",
+   "artist": "Apple Inc.",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/2e/43/aa/2e43aa3d-9df7-a067-cc73-8aa54cd0c39e/ePubCoveriPad.png/100x145bb.png",
+   "url": "https://books.apple.com/tw/book/ipad-%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8A-ios-8-1-%E9%81%A9%E7%94%A8/id931104844",
+   "genre": "電腦"
+  },
+  {
+   "rank": 14,
    "name": "浮生六記",
    "artist": "沈複",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/3c/30/33/3c30337b-a526-2720-9af8-ecf5abd1b324/coverArt.b2cff3.jpg/100x148bb.png",
@@ -162,28 +114,84 @@
    "genre": "小說與文學"
   },
   {
-   "rank": 21,
-   "name": "The Tale of Peter Rabbit",
-   "artist": "Beatrix Potter",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication3/v4/cf/eb/91/cfeb91b0-8e39-6f13-482d-beee426d1a7c/cover.png/100x150bb.png",
-   "url": "https://books.apple.com/tw/book/the-tale-of-peter-rabbit/id395687517",
+   "rank": 15,
+   "name": "狂人日記",
+   "artist": "魯迅",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/c7/2d/fe/c72dfe73-f378-921b-23dd-372fdf65c0d2/coverArt.458c76.jpg/100x148bb.png",
+   "url": "https://books.apple.com/tw/book/%E7%8B%82%E4%BA%BA%E6%97%A5%E8%A8%98/id882739466",
+   "genre": "文學小說"
+  },
+  {
+   "rank": 16,
+   "name": "六祖壇經",
+   "artist": "慧能",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/1a/5a/73/1a5a738a-3398-6a3e-53ab-097eca862400/coverArt.4cc34a.jpg/100x148bb.png",
+   "url": "https://books.apple.com/tw/book/%E5%85%AD%E7%A5%96%E5%A3%87%E7%B6%93/id878187928",
+   "genre": "佛教"
+  },
+  {
+   "rank": 17,
+   "name": "辛棄疾詞選",
+   "artist": "辛棄疾",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/45/d5/28/45d52872-57ac-cc69-ba2c-f24c98f84f79/coverArt.d8a94e.jpg/100x148bb.png",
+   "url": "https://books.apple.com/tw/book/%E8%BE%9B%E6%A3%84%E7%96%BE%E8%A9%9E%E9%81%B8/id881459198",
    "genre": "小說與文學"
   },
   {
+   "rank": 18,
+   "name": "古文观止",
+   "artist": "吴乘权",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication6/v4/a5/5f/06/a55f0635-1b78-8614-1818-c1699b9df79f/50060.jpg/100x154bb.png",
+   "url": "https://books.apple.com/tw/book/%E5%8F%A4%E6%96%87%E8%A7%82%E6%AD%A2/id894590128",
+   "genre": "小說與文學"
+  },
+  {
+   "rank": 19,
+   "name": "A Little Princess",
+   "artist": "法蘭西絲·愛麗莎·霍森·柏納特",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/ef/91/84/ef9184d5-1ad5-d71c-f289-5961f1e2efa8/ABC_A_Little_Princess.jpg/100x156bb.png",
+   "url": "https://books.apple.com/tw/book/a-little-princess/id498469215",
+   "genre": "兒童歷史創作"
+  },
+  {
+   "rank": 20,
+   "name": "菜根譚",
+   "artist": "洪自誠",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/8d/fa/83/8dfa8307-18ed-a0dc-4c1d-6ae95ed32656/coverArt.f66eb9.jpg/100x148bb.png",
+   "url": "https://books.apple.com/tw/book/%E8%8F%9C%E6%A0%B9%E8%AD%9A/id881462721",
+   "genre": "哲學"
+  },
+  {
+   "rank": 21,
+   "name": "金剛般若波羅蜜經",
+   "artist": "黃崑山",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/c1/8e/ba/c18eba65-145b-4316-9767-9f26b8ddf0a3/coverArt.73b48e.jpg/100x148bb.png",
+   "url": "https://books.apple.com/tw/book/%E9%87%91%E5%89%9B%E8%88%AC%E8%8B%A5%E6%B3%A2%E7%BE%85%E8%9C%9C%E7%B6%93/id878640645",
+   "genre": "佛教"
+  },
+  {
    "rank": 22,
-   "name": "西游记",
-   "artist": "吳承恩",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication6/v4/66/cf/26/66cf2672-83b0-fa17-eaa5-ebdfbb36f757/50171.jpg/100x154bb.png",
-   "url": "https://books.apple.com/tw/book/%E8%A5%BF%E6%B8%B8%E8%AE%B0/id895412916",
-   "genre": "童話、神話與寓言"
+   "name": "The Adventures of Sherlock Holmes",
+   "artist": "Arthur Conan Doyle",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/0d/7e/3b/0d7e3b0b-2f13-2440-1adc-4d348cf4ca10/Adventures_of_Sherlock_Holmes_The_-_Arthur_Conan_Doyle.jpg/100x156bb.png",
+   "url": "https://books.apple.com/tw/book/the-adventures-of-sherlock-holmes/id395536306",
+   "genre": "偵探小說"
   },
   {
    "rank": 23,
-   "name": "The Call of the Wild",
-   "artist": "Jack London",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/c0/c2/b4/c0c2b49c-e66a-0499-4b65-69022e265de3/ABC_The_Call_of_the_Wild.jpg/100x156bb.png",
-   "url": "https://books.apple.com/tw/book/the-call-of-the-wild/id395537492",
-   "genre": "動作與歷險小說"
+   "name": "山海经",
+   "artist": "無名氏",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication3/v4/bd/d6/89/bdd6898c-2f7e-5d63-465e-ab5b238a2770/50061.jpg/100x154bb.png",
+   "url": "https://books.apple.com/tw/book/%E5%B1%B1%E6%B5%B7%E7%BB%8F/id894594034",
+   "genre": "亞洲旅遊"
+  },
+  {
+   "rank": 24,
+   "name": "官場現形記",
+   "artist": "李伯元",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/79/ed/7a/79ed7acb-6974-1ed5-e05d-5fd3f9a2489a/coverArt.477880.jpg/100x148bb.png",
+   "url": "https://books.apple.com/tw/book/%E5%AE%98%E5%A0%B4%E7%8F%BE%E5%BD%A2%E8%A8%98/id881076356",
+   "genre": "歷史創作"
   }
  ],
  "world": [
@@ -237,14 +245,6 @@
   },
   {
    "rank": 7,
-   "name": "Blood Money",
-   "artist": "Fern Michaels",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/b7/3a/eb/b73aeb25-3efa-bfc1-f22e-f1a7b001deaa/9781496762429.jpg/100x150bb.png",
-   "url": "https://books.apple.com/us/book/blood-money/id6761282567",
-   "genre": "Mysteries & Thrillers"
-  },
-  {
-   "rank": 8,
    "name": "Sunrise on the Reaping (The Hunger Games)",
    "artist": "Suzanne Collins",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/b2/44/87/b244876f-b6e1-fc67-a11e-d36fb41d3948/9781546171478.jpg/100x152bb.png",
@@ -252,23 +252,15 @@
    "genre": "Dystopian Fiction for Young Adults"
   },
   {
+   "rank": 8,
+   "name": "Blood Money",
+   "artist": "Fern Michaels",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/b7/3a/eb/b73aeb25-3efa-bfc1-f22e-f1a7b001deaa/9781496762429.jpg/100x150bb.png",
+   "url": "https://books.apple.com/us/book/blood-money/id6761282567",
+   "genre": "Mysteries & Thrillers"
+  },
+  {
    "rank": 9,
-   "name": "Skinwalkers",
-   "artist": "Tony Hillerman",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/a4/2a/6c/a42a6c02-e2e7-cc34-2617-69b717d45e77/9780061796715.jpg/100x151bb.png",
-   "url": "https://books.apple.com/us/book/skinwalkers/id360603745",
-   "genre": "Police Procedural"
-  },
-  {
-   "rank": 10,
-   "name": "In Every Future, It's Us: Reese's Book Club",
-   "artist": "Katie Naymon",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/03/51/c0/0351c009-7beb-f0cd-4ee8-2efd767fcb52/9798217189953.d.jpg/100x154bb.png",
-   "url": "https://books.apple.com/us/book/in-every-future-its-us-reeses-book-club/id6759895892",
-   "genre": "Romance"
-  },
-  {
-   "rank": 11,
    "name": "Secret Wars",
    "artist": "Jonathan Hickman",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication118/v4/3d/f9/75/3df975f6-8875-84c8-e9d1-6b2db6abbf33/9781302482732_frontcover.jpg/100x154bb.png",
@@ -276,20 +268,36 @@
    "genre": "Graphic Novels"
   },
   {
-   "rank": 12,
-   "name": "The French Illusion",
-   "artist": "John Grisham",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/98/75/fe/9875fece-5c92-f168-a676-a891ffe1492b/9780385550550.d.jpg/100x152bb.png",
-   "url": "https://books.apple.com/us/book/the-french-illusion/id6759477110",
-   "genre": "Mysteries & Thrillers"
+   "rank": 10,
+   "name": "Whistler",
+   "artist": "Ann Patchett",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/e1/f4/a5/e1f4a502-9136-f220-0c92-facdfaa78e58/9780063511651.jpg/100x152bb.png",
+   "url": "https://books.apple.com/us/book/whistler/id6753892862",
+   "genre": "Literary Fiction"
   },
   {
-   "rank": 13,
+   "rank": 11,
    "name": "Adam and Eve",
    "artist": "Jeffrey Archer",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/31/dc/96/31dc9699-c34e-2422-75d8-ca0e03abc3ea/9780008640392.jpg/100x154bb.png",
    "url": "https://books.apple.com/us/book/adam-and-eve/id6758039683",
    "genre": "Historical Fiction"
+  },
+  {
+   "rank": 12,
+   "name": "Skinwalkers",
+   "artist": "Tony Hillerman",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/a4/2a/6c/a42a6c02-e2e7-cc34-2617-69b717d45e77/9780061796715.jpg/100x151bb.png",
+   "url": "https://books.apple.com/us/book/skinwalkers/id360603745",
+   "genre": "Police Procedural"
+  },
+  {
+   "rank": 13,
+   "name": "The French Illusion",
+   "artist": "John Grisham",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/98/75/fe/9875fece-5c92-f168-a676-a891ffe1492b/9780385550550.d.jpg/100x152bb.png",
+   "url": "https://books.apple.com/us/book/the-french-illusion/id6759477110",
+   "genre": "Mysteries & Thrillers"
   },
   {
    "rank": 14,
@@ -301,27 +309,27 @@
   },
   {
    "rank": 15,
-   "name": "Merry Christmas, Alex Cross",
-   "artist": "James Patterson",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/04/24/32/04243290-10cd-f9ad-e7d3-11eb0d7cce70/9780316210690.jpg/100x150bb.png",
-   "url": "https://books.apple.com/us/book/merry-christmas-alex-cross/id500864559",
-   "genre": "Mysteries & Thrillers"
-  },
-  {
-   "rank": 16,
-   "name": "Whistler",
-   "artist": "Ann Patchett",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/e1/f4/a5/e1f4a502-9136-f220-0c92-facdfaa78e58/9780063511651.jpg/100x152bb.png",
-   "url": "https://books.apple.com/us/book/whistler/id6753892862",
-   "genre": "Literary Fiction"
-  },
-  {
-   "rank": 17,
    "name": "Red Rising",
    "artist": "Pierce Brown",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/10/1f/b7/101fb78b-a06b-3427-8876-773ed9bc8351/9780345539793.jpg/100x151bb.png",
    "url": "https://books.apple.com/us/book/red-rising/id650564636",
    "genre": "Adventure Sci-Fi"
+  },
+  {
+   "rank": 16,
+   "name": "In Every Future, It's Us: Reese's Book Club",
+   "artist": "Katie Naymon",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/03/51/c0/0351c009-7beb-f0cd-4ee8-2efd767fcb52/9798217189953.d.jpg/100x154bb.png",
+   "url": "https://books.apple.com/us/book/in-every-future-its-us-reeses-book-club/id6759895892",
+   "genre": "Romance"
+  },
+  {
+   "rank": 17,
+   "name": "Chain Reaction",
+   "artist": "Lee Child & Andrew Child",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/e7/66/72/e76672df-1d1c-efb2-a2ad-71b5772770f0/9798217375165.d.jpg/100x150bb.png",
+   "url": "https://books.apple.com/us/book/chain-reaction/id6758229442",
+   "genre": "Mysteries & Thrillers"
   },
   {
    "rank": 18,
@@ -341,38 +349,22 @@
   },
   {
    "rank": 20,
-   "name": "Chain Reaction",
-   "artist": "Lee Child & Andrew Child",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/e7/66/72/e76672df-1d1c-efb2-a2ad-71b5772770f0/9798217375165.d.jpg/100x150bb.png",
-   "url": "https://books.apple.com/us/book/chain-reaction/id6758229442",
+   "name": "Merry Christmas, Alex Cross",
+   "artist": "James Patterson",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/04/24/32/04243290-10cd-f9ad-e7d3-11eb0d7cce70/9780316210690.jpg/100x150bb.png",
+   "url": "https://books.apple.com/us/book/merry-christmas-alex-cross/id500864559",
    "genre": "Mysteries & Thrillers"
   },
   {
    "rank": 21,
-   "name": "The Pirate Queen",
-   "artist": "Ariel Lawhon",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/21/89/79/21897962-7a92-c27e-9003-1abc83ec6a60/9780385550352.d.jpg/100x152bb.png",
-   "url": "https://books.apple.com/us/book/the-pirate-queen/id6740551819",
-   "genre": "Historical Fiction"
-  },
-  {
-   "rank": 22,
-   "name": "Tom Clancy The Coldest War",
-   "artist": "M.P. Woodward",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/19/a7/31/19a73164-883c-5869-ca27-efe945c006c7/9798217183364.d.jpg/100x151bb.png",
-   "url": "https://books.apple.com/us/book/tom-clancy-the-coldest-war/id6759635583",
+   "name": "The Hard Line",
+   "artist": "Mark Greaney",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/b0/c4/67/b0c467b5-e39b-525b-7178-91c449b0a829/9780593954829.d.jpg/100x151bb.png",
+   "url": "https://books.apple.com/us/book/the-hard-line/id6746371538",
    "genre": "Mysteries & Thrillers"
   },
   {
-   "rank": 23,
-   "name": "Rabbit Rabbit",
-   "artist": "Jennifer E. Smith",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/74/80/32/7480323d-46dc-b52f-5c50-094964f099e5/9798217375202.d.jpg/100x152bb.png",
-   "url": "https://books.apple.com/us/book/rabbit-rabbit/id6762079623",
-   "genre": "Fiction & Literature"
-  },
-  {
-   "rank": 24,
+   "rank": 22,
    "name": "Switchwords",
    "artist": "Liz Dean",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication41/v4/71/bc/fd/71bcfd6a-3ea1-9e9b-6bfe-ad48a7b550d4/mzm.vnzhyzxk.jpg/100x154bb.png",
@@ -380,12 +372,28 @@
    "genre": "Spirituality"
   },
   {
-   "rank": 25,
-   "name": "Hollow Bones",
-   "artist": "Jodi Picoult",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f6/a3/34/f6a33418-a7d9-6ba7-e2a4-c6881b883ed6/9780593726266.d.jpg/100x151bb.png",
-   "url": "https://books.apple.com/us/book/hollow-bones/id6756904796",
+   "rank": 23,
+   "name": "Dune",
+   "artist": "Frank Herbert",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/85/70/2f/85702f34-2982-e2ee-d883-b5ffc3ae0897/9781101658055.d.jpg/100x179bb.png",
+   "url": "https://books.apple.com/us/book/dune/id597944491",
+   "genre": "Science Fiction"
+  },
+  {
+   "rank": 24,
+   "name": "Rabbit Rabbit",
+   "artist": "Jennifer E. Smith",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/74/80/32/7480323d-46dc-b52f-5c50-094964f099e5/9798217375202.d.jpg/100x152bb.png",
+   "url": "https://books.apple.com/us/book/rabbit-rabbit/id6762079623",
    "genre": "Fiction & Literature"
+  },
+  {
+   "rank": 25,
+   "name": "Tom Clancy The Coldest War",
+   "artist": "M.P. Woodward",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/19/a7/31/19a73164-883c-5869-ca27-efe945c006c7/9798217183364.d.jpg/100x151bb.png",
+   "url": "https://books.apple.com/us/book/tom-clancy-the-coldest-war/id6759635583",
+   "genre": "Mysteries & Thrillers"
   }
  ]
 }

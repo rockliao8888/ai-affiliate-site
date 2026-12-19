@@ -1,12 +1,23 @@
-import json, urllib.request, urllib.parse
-UA={"User-Agent":"yours-news-bot/1.0"}
-def q(lang, titles):
-    u="https://%s.wikipedia.org/w/api.php?action=query&format=json&redirects=1&titles=%s"%(lang,urllib.parse.quote("|".join(titles)))
-    j=json.loads(urllib.request.urlopen(urllib.request.Request(u,headers=UA),timeout=30).read())
-    pages=j["query"]["pages"]; red={r["from"]:r["to"] for r in j["query"].get("redirects",[])}; norm={n["from"]:n["to"] for n in j["query"].get("normalized",[])}
-    for t in titles:
-        tt=norm.get(t,t); tt=red.get(tt,tt)
-        ok=any(p.get("title")==tt and "missing" not in p for p in pages.values())
-        print("[link]",lang,ok,t,"->",tt)
-q("en",["SPDR S&P 500 Trust ETF","SPDR S&P 500 ETF Trust","Vanguard S&P 500 ETF","Invesco QQQ","Vanguard Total Stock Market Index Fund","Vanguard Total Stock Market ETF","IShares Core S&P 500 ETF","ARK Innovation ETF","SPDR Gold Shares","IShares Bitcoin Trust","Vanguard Total World Stock ETF","Schwab U.S. Dividend Equity ETF","IShares MSCI EAFE ETF","Financial Select Sector SPDR Fund","Technology Select Sector SPDR Fund","Invesco QQQ Trust","IShares Russell 2000 ETF","Grayscale Bitcoin Trust","Vanguard Total Bond Market Index Fund","SPDR Dow Jones Industrial Average ETF Trust"])
-q("zh",["元大台灣卓越50證券投資信託基金","元大台灣50","元大台灣高股息證券投資信託基金","元大高股息","國泰台灣ESG永續高股息ETF證券投資信託基金","國泰永續高股息","群益台灣精選高息ETF證券投資信託基金","復華台灣科技優息ETF證券投資信託基金","富邦台灣采吉50證券投資信託基金","富邦台50","元大台灣高息低波ETF證券投資信託基金","元大美國政府20年期(以上)債券證券投資信託基金","台灣50指數","元大寶來台灣卓越50證券投資信託基金","臺灣50指數","台灣高股息指數"])
+import urllib.request, time, re, collections, json
+UA = {"User-Agent": "Mozilla/5.0 (site-bot)"}
+def get(u, t=40):
+    r = urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=t)
+    return r.read().decode("utf-8", "replace")
+for u in ["https://free.taiwanjobs.gov.tw/WebService_Taipei/Webservice.ashx?city=01&count=3",
+          "https://free.taiwanjobs.gov.tw/WebService_Taipei/Webservice.ashx?count=1000&T=CSV",
+          "https://free.taiwanjobs.gov.tw/WebService_Taipei/Webservice.ashx?jobno=05&count=1000"]:
+    t = time.time()
+    try:
+        s = get(u)
+        print("[link] OK %s len=%d %.1fs" % (u, len(s), time.time() - t))
+        print("[link] HEAD", s[:1500].replace("\n", " "))
+        n = len(re.findall(r"<Data>", s)) or s.count("\n")
+        print("[link] records", n)
+        occ = collections.Counter(re.findall(r"<OCCU_DESC>(.*?)</OCCU_DESC>", s))
+        print("[link] occ", json.dumps(occ.most_common(15), ensure_ascii=False))
+        print("[link] trandates", sorted(set(re.findall(r"<TRANDATE>(.*?)</TRANDATE>", s)))[:3], sorted(set(re.findall(r"<TRANDATE>(.*?)</TRANDATE>", s)))[-3:])
+    except Exception as ex:
+        print("[link] FAIL %s %s" % (u, ex))
+for u in ["https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/zh.wikipedia/all-access/user/%E8%BB%9F%E9%AB%94%E5%B7%A5%E7%A8%8B%E5%B8%AB/daily/20261101/20261130"]:
+    try: print("[link] wiki", get(u)[:200])
+    except Exception as ex: print("[link] wiki FAIL", ex)

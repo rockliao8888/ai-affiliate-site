@@ -9,7 +9,7 @@ from util import tv_movie_url
 
 NAV = [("index.html", "首頁"), ("trends.html", "熱門話題"), ("stocks.html", "潛力觀察股"), ("etf.html", "ETF 折溢價"),
        ("fx.html", "匯率"), ("music.html", "音樂榜"), ("books.html", "暢銷書"),
-       ("movies.html", "電影榜"), ("top10.html", "10大熱門"), ("popular.html", "美食運動旅遊"), ("rankings.html", "人氣排行"), ("jobs.html", "熱門工作"), ("deals.html", "優惠活動"), ("apps.html", "App/Podcast"),
+       ("movies.html", "電影榜"), ("top10.html", "10大熱門"), ("popular.html", "美食運動旅遊"), ("rankings.html", "人氣排行"), ("deals.html", "優惠活動"), ("apps.html", "App/Podcast"),
        ("health.html", "健康小百科"), ("games.html", "小遊戲"), ("blog/index.html", "專欄"), ("support.html", "支持本站")]
 
 CSS = """
@@ -1169,12 +1169,10 @@ def _bls_list(items, most=False):
            x["pct"], "{:,}".format(x["wage"])) for i, x in enumerate(items))
 
 
-def jobs_page(ctx, d):
+def _job_cards(ctx, d):
     from util import config
     j, w = d.get("jobs") or {}, config("jobs_world.json") or {}
     lists = {x["key"]: x for x in (d.get("rankings") or {}).get("lists", [])}
-    src = ('<a href="https://data.gov.tw/dataset/44062" target="_blank" rel="noopener">勞動部勞動力發展署「台灣就業通網站職缺清單」</a>'
-           '（政府資料開放授權條款第 1 版）')
     tw = []
     if j.get("demand"):
         tw.append('<div class="card" id="job_demand"><h3>🔥 徵才人數最多的工作</h3><p class="mini">全國有效職缺的徵才人數加總</p>%s</div>' % _job_list(j["demand"], "demand"))
@@ -1197,6 +1195,18 @@ def jobs_page(ctx, d):
     if lists.get("job_world"):
         x = lists["job_world"]
         world.append('<div class="card" id="job_world"><h3>🧳 %s</h3><p class="mini">英文維基百科近 30 天瀏覽次數</p>%s</div>' % (e(x["title"]), _pv_list(ctx, x["items"], "job")))
+    return tw, world, j, w
+
+
+JOB_CSS = ('.jtag{font-size:12px;color:var(--mute);background:var(--brand2);border-radius:6px;padding:1px 6px;white-space:nowrap}'
+           '.jobs .rank .t div{white-space:normal}.jobs .mlinks a{line-height:1.5}'
+           '.jbar{height:6px;background:var(--line);border-radius:4px;margin-top:4px;overflow:hidden}.jbar i{display:block;height:100%;background:var(--brand)}')
+
+
+def jobs_page(ctx, d):
+    tw, world, j, w = _job_cards(ctx, d)
+    src = ('<a href="https://data.gov.tw/dataset/44062" target="_blank" rel="noopener">勞動部勞動力發展署「台灣就業通網站職缺清單」</a>'
+           '（政府資料開放授權條款第 1 版）')
     summary = ('<p class="sub">台灣就業通目前有效職缺 <b>%s</b> 筆、徵才 <b>%s</b> 人（%s 更新）｜國外看美國官方就業推估與英文維基關注度</p>'
                % ("{:,}".format(j["n"]), "{:,}".format(j["p"]), e(j.get("date", ""))) if j.get("n") else '<p class="sub">國內看台灣就業通職缺統計，國外看美國官方就業推估</p>')
     body = ('<style>.mlinks{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;margin-top:2px}.jtag{font-size:12px;color:var(--mute);background:var(--brand2);border-radius:6px;padding:1px 6px;white-space:nowrap}'
@@ -1217,11 +1227,11 @@ def jobs_page(ctx, d):
 
 
 # ------------------------------------------------------------- 人氣排行榜 ----
-RANK_GROUPS = [("ktv", "🎤 KTV 點歌排行"), ("health", "🩺 健康生活大小事"), ("anisong", "🎵 動漫主題曲"), ("game", "🎮 電玩遊戲"), ("oldies", "📻 經典老歌"),
+RANK_GROUPS = [("ktv", "🎤 KTV 點歌排行"), ("health", "🩺 健康生活大小事"), ("jobs", "💼 熱門工作"), ("anisong", "🎵 動漫主題曲"), ("game", "🎮 電玩遊戲"), ("oldies", "📻 經典老歌"),
                ("hokkien", "🎙️ 經典在地語言歌曲（閩南語／日本演歌）"), ("presale", "🏠 新建案銷售"), ("car", "🚗 汽車車款"), ("mustsee", "🏞️ 此生必訪景點"), ("hidden", "🌿 私房景點"),
                ("foodstreet", "🏮 美食街・老街"), ("trail", "🥾 步道・健行"), ("nightmarket", "🌃 夜市"),
                ("tech", "📱 3C 產品"), ("snack", "🍘 零嘴"), ("noodle", "🍜 泡麵"), ("bucket", "✨ 此生必做的願望"),
-               ("job", "💼 熱門職業（關注度）"), ("shopping", "🛒 購物網站"), ("dating", "💞 交友軟體"), ("stock", "📈 熱門股（關注度）"), ("etf", "📊 熱門 ETF（關注度）")]
+               ("shopping", "🛒 購物網站"), ("dating", "💞 交友軟體"), ("stock", "📈 熱門股（關注度）"), ("etf", "📊 熱門 ETF（關注度）")]
 RANK_LINKS = {"car": "car", "anisong": "song", "mustsee": "map", "hidden": "map", "foodstreet": "map", "trail": "map", "nightmarket": "map", "oldies": "song", "hokkien": "song",
               "game": "game", "tech": "shop", "snack": "shop", "noodle": "shop", "shopping": "", "dating": "", "stock": "", "etf": "", "health": "", "job": "job"}
 
@@ -1297,25 +1307,31 @@ HEALTH_NOTE = ('<p class="mini">國內看中文維基百科、國外看英文維
                '排行只代表關注度，不是醫療或營養建議；身體不適請諮詢醫師。</p>')
 
 
+JOB_NOTE = ('<p class="mini">國內看勞動部「台灣就業通」全國有效職缺每天統計（政府開放資料，以公立就業服務的基層、製造業職缺為主），'
+            '國外看美國勞工統計局 2025–2035 就業推估，另附國內外職業關注度。<a href="jobs.html">看熱門工作排行的資料說明與站長解析 →</a></p>')
+
+
 def rankings_page(ctx, d):
     rk, m = d.get("rankings") or {}, d.get("music") or {}
     lists = {x["key"]: x for x in rk.get("lists", [])}
     cards = {"ktv": ['<div class="card" id="ktv_tw"><h3>🎤 國內 KTV 熱門點歌參考</h3><p class="mini">依 Apple Music 台灣熱門歌曲排行</p>%s</div>' % _ktv_list(ctx, m.get("zh", [])),
                      '<div class="card" id="ktv_world"><h3>🎤 國外 KTV 熱門點歌參考</h3><p class="mini">依 Apple Music 美國熱門歌曲排行</p>%s</div>' % _ktv_list(ctx, m.get("en", []))]}
     cards["presale"] = _presale_cards(d.get("presale") or {})
+    jt, jw, _, _ = _job_cards(ctx, d)
+    cards["jobs"] = ['<div class="jobs" style="display:contents">%s</div>' % "".join(jt + jw)] if jt or jw else []
     for g, _ in RANK_GROUPS[1:]:
-        if g == "presale":
+        if g in ("presale", "jobs"):
             continue
         cards[g] = ['<div class="card" id="%s"><h3>%s %s</h3><p class="mini">%s維基百科近 30 天瀏覽次數</p>%s</div>'
                     % (e(x["key"]), x.get("icon", ""), e(x["title"]), "中文" if x.get("project") == "zh" else "英文", _pv_list(ctx, x["items"], RANK_LINKS.get(g, "")))
                     for x in ([y for k, y in lists.items() if k.startswith("health_")] if g == "health"
                               else (lists.get(g + "_tw"), lists.get(g + "_world"))) if x]
     jump = " ".join('<a class="chip" href="#g-%s">%s</a>' % (g, t) for g, t in RANK_GROUPS if cards.get(g))
-    secs = "".join('<h2 id="g-%s">%s</h2>%s<div class="grid">%s</div>' % (g, t, HEALTH_NOTE if g == "health" else "", "".join(cards[g]))
+    secs = "".join('<h2 id="g-%s">%s</h2>%s<div class="grid">%s</div>' % (g, t, HEALTH_NOTE if g == "health" else (JOB_NOTE if g == "jobs" else ""), "".join(cards[g]))
                    for g, t in RANK_GROUPS if cards.get(g))
-    body = ('<style>.mlinks{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;margin-top:2px}'
+    body = ('<style>' + JOB_CSS.replace('%', '%%') + '.mlinks{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;margin-top:2px}'
             '.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px}.chip{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:14px;color:var(--ink)}</style>'
-            '<h1>人氣排行榜：KTV、動漫歌、電玩、老歌、新建案、汽車、必訪與私房景點、夜市、3C、美食、願望清單</h1>'
+            '<h1>人氣排行榜：KTV、熱門工作、動漫歌、電玩、老歌、新建案、汽車、必訪與私房景點、夜市、3C、美食、願望清單</h1>'
             '<p class="sub">國內外人氣排行，每日自動更新｜點名稱直接用 Google 搜尋，下方有聽歌、地圖、比價等相關連結</p>%s<div class="chips">%s</div>%s%s'
             '<p class="note">KTV 點歌排行目前沒有可合法使用的 KTV 業者點播資料，因此以 Apple Music 熱門歌曲作為「熱門點歌參考」。'
             'KTV 與新建案以外的榜單，依維基百科條目近 30 天（%s）的瀏覽次數排名（<a href="https://wikimedia.org/api/rest_v1/" target="_blank" rel="noopener">Wikimedia Pageviews API</a>，CC0），'
@@ -1643,7 +1659,7 @@ def home_page(ctx, d, brief, posts):
         _tile("✍️ 最新專欄", "blog/index.html", post_li),
         aff_tile_at(3),
     ]
-    tabs = [("index.html", "探索"), ("trends.html", "熱門話題"), ("stocks.html", "財經"), ("etf.html", "ETF"), ("music.html", "音樂"), ("movies.html", "影音"), ("top10.html", "10大熱門"), ("popular.html", "美食運動旅遊"), ("rankings.html", "人氣排行"), ("jobs.html", "熱門工作"), ("deals.html", "優惠"),
+    tabs = [("index.html", "探索"), ("trends.html", "熱門話題"), ("stocks.html", "財經"), ("etf.html", "ETF"), ("music.html", "音樂"), ("movies.html", "影音"), ("top10.html", "10大熱門"), ("popular.html", "美食運動旅遊"), ("rankings.html", "人氣排行"), ("deals.html", "優惠"),
             ("books.html", "閱讀"), ("health.html", "健康"), ("blog/index.html", "專欄")]
     # 影音輪播放在整個網站最上方（標題列選單之前），手機一打開就看到
     top = '<style>%s</style><div class="hero">%s</div>' % (HOME_CSS + SEARCH_CSS, carousel)

@@ -2,41 +2,41 @@
  "food": [
   {
    "rank": 1,
-   "name": "#可愛又治癒的甜品 #治癒系美食分享 #給美味加點想像力 #有趣的美食新吃法 #創意美食製作",
-   "artist": "Helen Thomas",
-   "views": 2015100,
-   "img": "https://i.ytimg.com/vi/HWOWs9t-b-A/mqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=HWOWs9t-b-A"
-  },
-  {
-   "rank": 2,
    "name": "探秘全球排名第一餐厅！提前180天预定，到底有多好吃？？",
    "artist": "觅食Meetfood",
-   "views": 682618,
+   "views": 683041,
    "img": "https://i.ytimg.com/vi/F110wRAehGs/mqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=F110wRAehGs"
   },
   {
-   "rank": 3,
+   "rank": 2,
    "name": "#你家娃早餐喫什麼 #寶寶愛喫的餛飩 #餛飩太好喫了 #美食 #美食",
    "artist": "esdahsj",
-   "views": 640553,
+   "views": 641133,
    "img": "https://i.ytimg.com/vi/6PcC3TNa4Ho/mqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=6PcC3TNa4Ho"
   },
   {
-   "rank": 4,
+   "rank": 3,
    "name": "台灣半夜超危險😱美國大兵上街竟嚇出一身冷汗🚨特種兵都擋不住的致命危機🍗#台灣 #台灣美食 #台灣宵夜 #鹹酥雞 #珍珠奶茶 #加熱滷味 #美國軍人 #老外看台灣 #台灣治安",
    "artist": "寶島修煉手冊",
-   "views": 538038,
+   "views": 539010,
    "img": "https://i.ytimg.com/vi/N48Fg8-Z5r0/mqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=N48Fg8-Z5r0"
+  },
+  {
+   "rank": 4,
+   "name": "网友：我要不切的，老板：懂你意思 #美食 #街头小吃 #糍粑 #万万没想到 #娱乐评论大赏",
+   "artist": "娱你有瓜",
+   "views": 504827,
+   "img": "https://i.ytimg.com/vi/n-lqHH6f_6g/mqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=n-lqHH6f_6g"
   },
   {
    "rank": 5,
    "name": "在氣味爭議水果聯合封鎖區喫一頓熱帶水果宴是什麼體驗？ #奇幻 #美食",
    "artist": "Allison Brown",
-   "views": 500196,
+   "views": 502413,
    "img": "https://i.ytimg.com/vi/HnA-F-vK2_o/mqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=HnA-F-vK2_o"
   },
@@ -44,7 +44,7 @@
    "rank": 6,
    "name": "小姨妹带来一条羊后腿，给她做个枣庄羊肉汤。山东煮羊看枣庄。#乡村守护人  #我的乡村生活  #cooking #food #delicious",
    "artist": "董姐夫美食",
-   "views": 398845,
+   "views": 399419,
    "img": "https://i.ytimg.com/vi/g0g-AdtovOA/mqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=g0g-AdtovOA"
   },
@@ -52,7 +52,7 @@
    "rank": 7,
    "name": "#美食日常分享",
    "artist": "芳芳美食劇場",
-   "views": 394047,
+   "views": 394372,
    "img": "https://i.ytimg.com/vi/kkTS_GUdcU4/mqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=kkTS_GUdcU4"
   },
@@ -60,7 +60,7 @@
    "rank": 8,
    "name": "朋友聚餐不知道吃什麼，貴陽這家海鮮可以安排 #貴陽#貴陽美食#貴陽美食推薦#貴陽吃喝玩樂#同城好店推薦",
    "artist": "Helen Schneider",
-   "views": 388029,
+   "views": 389024,
    "img": "https://i.ytimg.com/vi/0e98kb-sl_8/mqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=0e98kb-sl_8"
   },
@@ -68,7 +68,7 @@
    "rank": 9,
    "name": "鸡蛋不愧为美食界的混凝土 #万万没想到  #离谱  #鸡蛋羹 #鸡蛋",
    "artist": "555grtg",
-   "views": 354267,
+   "views": 354482,
    "img": "https://i.ytimg.com/vi/8HeO7i72o-8/mqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=8HeO7i72o-8"
   },
@@ -76,7 +76,7 @@
    "rank": 10,
    "name": "去地下3000米草莓粉沙漠啃爆漿奶油泡芙 #奇幻 #美食",
    "artist": "Allison Brown",
-   "views": 295078,
+   "views": 296591,
    "img": "https://i.ytimg.com/vi/iDv0sj9bZPU/mqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=iDv0sj9bZPU"
   }
@@ -86,7 +86,7 @@
    "rank": 1,
    "name": "梨山竟然這麼好玩！福壽山農場完整攻略，入住梨山賓館一泊二食，遇見全台最高聖誕樹！",
    "artist": "菜苔苔與菜生生",
-   "views": 207610,
+   "views": 207700,
    "img": "https://i.ytimg.com/vi/gfk1dztUkgg/mqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=gfk1dztUkgg"
   },
@@ -94,7 +94,7 @@
    "rank": 2,
    "name": "馬來西亞「最退流行」的10大景點！從年吸1000萬遊客到空無一人，“大馬之眼”只排第3，第一名結局實在太慘！|#世界之最top #世界之最 #環球之最 #腦洞大開 #top10 #馬來西亞 #最慘景點",
    "artist": "世界之最TOP",
-   "views": 188183,
+   "views": 188323,
    "img": "https://i.ytimg.com/vi/jmDLNKmGjX8/mqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=jmDLNKmGjX8"
   },
@@ -102,7 +102,7 @@
    "rank": 3,
    "name": "台灣最夯十大老街！淡水才第五，第一名年吸800萬人！？#台灣老街 #台灣旅遊 #台灣景點 #十大老街 #鹿港老街 #淡水老街 #內灣老街 #九份老街 #台灣美食 #假日好去處",
    "artist": "小王愛生活鴨",
-   "views": 124646,
+   "views": 124797,
    "img": "https://i.ytimg.com/vi/9uLsOzOc52w/mqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=9uLsOzOc52w"
   },
@@ -110,7 +110,7 @@
    "rank": 4,
    "name": "北海道5天遊❄️突然大暴雪?!發掘新景點!💓吃爆海膽!!一次玩齊小樽|富良野|札幌|美瑛❄️星野浪漫度假村?🧸Heyman Lam🧸",
    "artist": "HEYMAN LAM",
-   "views": 101626,
+   "views": 101829,
    "img": "https://i.ytimg.com/vi/1oCqd-WEADs/mqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=1oCqd-WEADs"
   },
@@ -118,7 +118,7 @@
    "rank": 5,
    "name": "[MULTI SUB]北京大降温，真是太冷了，大街上真实现状如何【北京旅游等着瞧】 #vlog #景区 #旅行 #颐和园",
    "artist": "北京旅游等着瞧",
-   "views": 78286,
+   "views": 78350,
    "img": "https://i.ytimg.com/vi/DtIg3RlKMhg/mqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=DtIg3RlKMhg"
   },
@@ -126,41 +126,41 @@
    "rank": 6,
    "name": "【仙台自由行2026】第一次去仙台這樣玩！必吃牛舌、景點美食、機場交通、購物攻略一次看 [ENG SUB]",
    "artist": "Lester 萊斯特",
-   "views": 75737,
+   "views": 75826,
    "img": "https://i.ytimg.com/vi/e2GZk0_Q0mw/mqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=e2GZk0_Q0mw"
   },
   {
    "rank": 7,
+   "name": "2026香港聖誕攻略｜實測港島9大聖誕景點逐一評分｜避免中伏必睇！+哪個最值得去？哪個最不值得？ #香港聖誕節 #聖誕燈飾 #打卡 #聖誕節",
+   "artist": "Sanses Studio",
+   "views": 75808,
+   "img": "https://i.ytimg.com/vi/yDeRj9rbdV4/mqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=yDeRj9rbdV4"
+  },
+  {
+   "rank": 8,
    "name": "花蓮一日遊！終於有共享單車，實測一天優缺點大公開！意外嚐到在地人認證花蓮市區必吃的玉里麵",
    "artist": "旅圖奶爸",
-   "views": 75329,
+   "views": 75398,
    "img": "https://i.ytimg.com/vi/vACntqHn7TY/mqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=vACntqHn7TY"
   },
   {
-   "rank": 8,
+   "rank": 9,
    "name": "重慶會懲罰每一個不聽勸的人｜第一次來重慶必看的6個避坑建議",
    "artist": "喜遊重慶",
-   "views": 74874,
+   "views": 74876,
    "img": "https://i.ytimg.com/vi/aiLMP_FfVoE/mqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=aiLMP_FfVoE"
   },
   {
-   "rank": 9,
-   "name": "为爱情隐居深山五十多年！ 徒手凿出6028级天梯！如果你不再相信爱情，一定要来看看重庆的“爱情天梯”",
-   "artist": "Jennifer Garcia",
-   "views": 64576,
-   "img": "https://i.ytimg.com/vi/46llyV3Lz5A/mqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=46llyV3Lz5A"
-  },
-  {
    "rank": 10,
-   "name": "BANFF VLOG｜放慢脚步的旅行❄️ 最后一天下雪啦！Kaia的滑雪初体验🎿圣诞集市｜体验Alberta牛排🥩",
-   "artist": "Vicky Soupsss",
-   "views": 63877,
-   "img": "https://i.ytimg.com/vi/WJbCOo9fhl8/mqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=WJbCOo9fhl8"
+   "name": "【嘉義梅山】360度茶園秘境！走油車寮步道登「大風埕觀日峰」｜下山直衝80年木造老宅「郭邸」吃高山火鍋，回停車場手沖咖啡太享受！",
+   "artist": "小賴-于理小旅遊",
+   "views": 66063,
+   "img": "https://i.ytimg.com/vi/sNb3v1IKfes/mqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=sNb3v1IKfes"
   }
  ],
  "sports": [
@@ -168,7 +168,7 @@
    "rank": 1,
    "name": "教練只教會了這個孩子如何贏，卻沒有教會他如何有尊嚴的輸 #格鬥 #KO",
    "artist": "nokuthula jacobs",
-   "views": 1632184,
+   "views": 1635451,
    "img": "https://i.ytimg.com/vi/kpWBFV5ASMY/mqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=kpWBFV5ASMY"
   },
@@ -176,7 +176,7 @@
    "rank": 2,
    "name": "好球！兄弟！#投篮 打篮球#运球 抽象#意想不到 水球",
    "artist": "555grtg",
-   "views": 815443,
+   "views": 818487,
    "img": "https://i.ytimg.com/vi/I79opvMz3Ws/mqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=I79opvMz3Ws"
   },
@@ -184,7 +184,7 @@
    "rank": 3,
    "name": "後勁蝴蝶再現 打者看到一臉矇 #中華職棒 #cpbl",
    "artist": "野球吼起來",
-   "views": 708307,
+   "views": 708457,
    "img": "https://i.ytimg.com/vi/6cKa-32tJKI/mqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=6cKa-32tJKI"
   },
@@ -192,7 +192,7 @@
    "rank": 4,
    "name": "空手道女選手一腳KO對手，下一秒的舉動卻讓人敬佩！ #shorts",
    "artist": "快樂每一天",
-   "views": 669330,
+   "views": 670642,
    "img": "https://i.ytimg.com/vi/uQPiKoFJc9w/mqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=uQPiKoFJc9w"
   },
@@ -200,7 +200,7 @@
    "rank": 5,
    "name": "林立叫三壘指導教練快讓開",
    "artist": "棒球Master",
-   "views": 444785,
+   "views": 446909,
    "img": "https://i.ytimg.com/vi/8NHtGMbYVQ0/mqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=8NHtGMbYVQ0"
   },
@@ -208,7 +208,7 @@
    "rank": 6,
    "name": "這到底是怎麼辦到的？太不可思議了！🏌😲",
    "artist": "莊稼漢傑克",
-   "views": 1451582,
+   "views": 1452278,
    "img": "https://i.ytimg.com/vi/dSd0oJToWtc/mqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=dSd0oJToWtc"
   },
@@ -216,7 +216,7 @@
    "rank": 7,
    "name": "這些球員這樣做對嗎？#nba  #stephencurry #籃球",
    "artist": "BALLER主場",
-   "views": 988541,
+   "views": 988992,
    "img": "https://i.ytimg.com/vi/ItfNAgzyXSU/mqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=ItfNAgzyXSU"
   },
@@ -224,25 +224,25 @@
    "rank": 8,
    "name": "標槍出手揚起白煙，鎂粉製造震撼畫面 #賽事 #解析 #標槍 #真相",
    "artist": "mbali plessis",
-   "views": 928904,
+   "views": 931315,
    "img": "https://i.ytimg.com/vi/gm7RilwdSxU/mqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=gm7RilwdSxU"
   },
   {
    "rank": 9,
-   "name": "今年の漢字「嵐」×転んでも立ち上がるペア演技⛸️🔥『Rise togetherー輝きの証明－』あのりくりゅうの感動【AIフィギュアスケート】",
-   "artist": "AI_Uchi",
-   "views": 12155657,
-   "img": "https://i.ytimg.com/vi/rFOxQHtmUXg/mqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=rFOxQHtmUXg"
+   "name": "美國道奇簽大谷7億美元，這3年只付他600萬？",
+   "artist": "42街看世界",
+   "views": 225440,
+   "img": "https://i.ytimg.com/vi/bF84D6_hOW0/mqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=bF84D6_hOW0"
   },
   {
    "rank": 10,
-   "name": "美國道奇簽大谷7億美元，這3年只付他600萬？",
-   "artist": "42街看世界",
-   "views": 224386,
-   "img": "https://i.ytimg.com/vi/bF84D6_hOW0/mqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=bF84D6_hOW0"
+   "name": "今年の漢字「嵐」×転んでも立ち上がるペア演技⛸️🔥『Rise togetherー輝きの証明－』あのりくりゅうの感動【AIフィギュアスケート】",
+   "artist": "AI_Uchi",
+   "views": 12195831,
+   "img": "https://i.ytimg.com/vi/rFOxQHtmUXg/mqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=rFOxQHtmUXg"
   }
  ],
  "english": [
@@ -258,7 +258,7 @@
    "rank": 2,
    "name": "英語聽力練習及測試 English Listening Practice & Assessment - Harrison Ford 哈里遜福特罕見講笑話 你絕對猜不到最後結局",
    "artist": "老馬識途 App English",
-   "views": 221162,
+   "views": 221166,
    "img": "https://i.ytimg.com/vi/YHPt8ECxYWY/mqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=YHPt8ECxYWY"
   },
@@ -266,7 +266,7 @@
    "rank": 3,
    "name": "從黃仁勳學 5 句萬能回答！#英文口說",
    "artist": "Evo English",
-   "views": 118832,
+   "views": 118831,
    "img": "https://i.ytimg.com/vi/YBumUBwEols/mqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=YBumUBwEols"
   },
@@ -274,7 +274,7 @@
    "rank": 4,
    "name": "英文冠詞怎麼用？a、an、the 差別一次搞懂，零基礎必學英文文法",
    "artist": "英语学习-母语思维",
-   "views": 113143,
+   "views": 113182,
    "img": "https://i.ytimg.com/vi/v89vALNJrZA/mqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=v89vALNJrZA"
   },
@@ -282,7 +282,7 @@
    "rank": 5,
    "name": "英文語序怎麼排？別再死背「主謂賓方地時」，一次搞懂英文句子結構",
    "artist": "英语学习-母语思维",
-   "views": 93276,
+   "views": 93328,
    "img": "https://i.ytimg.com/vi/rJaDATOKPf8/mqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=rJaDATOKPf8"
   },
@@ -290,7 +290,7 @@
    "rank": 6,
    "name": "#每天簡單學習英文~單字後面+ass居然馬上要變罵人的話?！ #零基礎英語 .#每天學習英文口語.#英文會話.#英語聽力及口語練習",
    "artist": "心美人生自然美",
-   "views": 79785,
+   "views": 79860,
    "img": "https://i.ytimg.com/vi/TmdXJBhJebk/mqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=TmdXJBhJebk"
   },
@@ -298,7 +298,7 @@
    "rank": 7,
    "name": "學了自然發音還是唸不準？搞懂英文發音不能只靠拼讀規則的原因",
    "artist": "英语学习-母语思维",
-   "views": 71743,
+   "views": 71899,
    "img": "https://i.ytimg.com/vi/ZGcqW0ilGZA/mqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=ZGcqW0ilGZA"
   },
@@ -314,7 +314,7 @@
    "rank": 9,
    "name": "#每天睡前練習3句英文口語吧!~#1分鐘輕鬆複習.#每天學習英文口語. #零基礎英語.#每天學英語. #英語聽力",
    "artist": "心美人生自然美",
-   "views": 57175,
+   "views": 57188,
    "img": "https://i.ytimg.com/vi/GbjzT6N1kUU/mqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=GbjzT6N1kUU"
   },
@@ -322,7 +322,7 @@
    "rank": 10,
    "name": "#每天簡單學習英文~聖誕英語速遞.#1分鐘輕鬆複習~和字面意思不一樣的英語.#零基礎英語 .#每天學習英文口語.#英文會話.#英語聽力及口語練習",
    "artist": "心美人生自然美",
-   "views": 48381,
+   "views": 48395,
    "img": "https://i.ytimg.com/vi/dXXjr-SSMFo/mqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=dXXjr-SSMFo"
   }
@@ -332,7 +332,7 @@
    "rank": 1,
    "name": "Ruby and Rey Love Story! (Brawl Stars Animation)",
    "artist": "Brawl Stars",
-   "views": 21088206,
+   "views": 21092414,
    "img": "https://i.ytimg.com/vi/BQmJMrhHOK0/mqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=BQmJMrhHOK0"
   },
@@ -340,7 +340,7 @@
    "rank": 2,
    "name": "IU ‘stranger’ Trailer",
    "artist": "이지금 [IU Official]",
-   "views": 961147,
+   "views": 961483,
    "img": "https://i.ytimg.com/vi/6aXfyTDQIno/mqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=6aXfyTDQIno"
   },
@@ -348,7 +348,7 @@
    "rank": 3,
    "name": "【魔戒：獵捕咕嚕】前導預告，2027年12月大銀幕鉅獻",
    "artist": "華納兄弟台灣",
-   "views": 624503,
+   "views": 624753,
    "img": "https://i.ytimg.com/vi/9vT5FyIowB0/mqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=9vT5FyIowB0"
   },
@@ -364,7 +364,7 @@
    "rank": 5,
    "name": "Vindictus: Defying Fate - Open Beta Test Trailer",
    "artist": "Vindictus: Defying Fate",
-   "views": 295482,
+   "views": 300472,
    "img": "https://i.ytimg.com/vi/4G1sxBlWb0A/mqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=4G1sxBlWb0A"
   },
@@ -372,7 +372,7 @@
    "rank": 6,
    "name": "世界最深的峽灣，藏著一頭巨獸【海怪克拉肯】2027.1.8 (五) 全台戲院上映 | Kraken",
    "artist": "GaragePlay 車庫娛樂",
-   "views": 169143,
+   "views": 169348,
    "img": "https://i.ytimg.com/vi/NOFHrom6uEE/mqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=NOFHrom6uEE"
   },
@@ -380,7 +380,7 @@
    "rank": 7,
    "name": "【野蠻遊戲：虛實世界】終極官方預告 - 2027年1月27日（週三）寒假春節娛樂首選",
    "artist": "Sony Pictures 索尼影業",
-   "views": 9336,
+   "views": 9451,
    "img": "https://i.ytimg.com/vi/I_qq6LF43aE/mqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=I_qq6LF43aE"
   }
@@ -390,7 +390,7 @@
    "rank": 1,
    "name": "PLAY HOUSE - Official Trailer [HD] - Only In Theaters April 2",
    "artist": "Focus Features",
-   "views": 6547420,
+   "views": 6758028,
    "img": "https://i.ytimg.com/vi/UYVF-4ZTXFw/mqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=UYVF-4ZTXFw"
   },
@@ -398,7 +398,7 @@
    "rank": 2,
    "name": "JUMANJI: OPEN WORLD - Final Trailer (4K)",
    "artist": "Sony Pictures Entertainment",
-   "views": 1138940,
+   "views": 1168376,
    "img": "https://i.ytimg.com/vi/SLiWA0DIMQw/mqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=SLiWA0DIMQw"
   },
@@ -406,7 +406,7 @@
    "rank": 3,
    "name": "Reality Movie Official Trailer | Kiran Abbavaram, Devika Bhatt",
    "artist": "Mana Stars Plus",
-   "views": 918293,
+   "views": 926429,
    "img": "https://i.ytimg.com/vi/1iUie_I094s/mqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=1iUie_I094s"
   },
@@ -414,7 +414,7 @@
    "rank": 4,
    "name": "Adhure Hum Adhure Tum | Official Trailer | Imran Khan, Bhumi Satish Pednekkar, Gurfateh Pirzada",
    "artist": "Netflix India",
-   "views": 874217,
+   "views": 882838,
    "img": "https://i.ytimg.com/vi/M2wxzsMf7Fw/mqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=M2wxzsMf7Fw"
   },
@@ -422,7 +422,7 @@
    "rank": 5,
    "name": "PLAY HOUSE | Official Trailer",
    "artist": "Blumhouse",
-   "views": 794606,
+   "views": 801758,
    "img": "https://i.ytimg.com/vi/BebPcLANCgg/mqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=BebPcLANCgg"
   },
@@ -430,7 +430,7 @@
    "rank": 6,
    "name": "PAYDAY",
    "artist": "WICKED OUTSIDE - Topic",
-   "views": 498336,
+   "views": 517811,
    "img": "https://i.ytimg.com/vi/OZPo0WFrxk4/mqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=OZPo0WFrxk4"
   },
@@ -438,7 +438,7 @@
    "rank": 7,
    "name": "AMP 7 DAYS OF CHRISTMAS | Official Trailer",
    "artist": "Kai Cenat Live",
-   "views": 400679,
+   "views": 402187,
    "img": "https://i.ytimg.com/vi/U5C6_AITC8I/mqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=U5C6_AITC8I"
   },
@@ -446,7 +446,7 @@
    "rank": 8,
    "name": "Rony Alca - Desahogo La Casa Alofoke 3",
    "artist": "Rony Alca",
-   "views": 292319,
+   "views": 313682,
    "img": "https://i.ytimg.com/vi/u_GLOHNE0O8/mqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=u_GLOHNE0O8"
   },
@@ -454,7 +454,7 @@
    "rank": 9,
    "name": "Sean Rii - Meme Tonight (Official Music Video)",
    "artist": "Sean Rii",
-   "views": 291212,
+   "views": 292881,
    "img": "https://i.ytimg.com/vi/Z1jtavBTw7U/mqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=Z1jtavBTw7U"
   },
@@ -462,7 +462,7 @@
    "rank": 10,
    "name": "Y No Es Mentira",
    "artist": "LOS DOS DE TAMAULIPAS - Topic",
-   "views": 240682,
+   "views": 255432,
    "img": "https://i.ytimg.com/vi/aqc7Le9biKA/mqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=aqc7Le9biKA"
   }
@@ -472,81 +472,81 @@
    "rank": 1,
    "name": "Dekhte hai kse kholte hai phone ka Lock😂 #cooking #food #recipe #foodie #vlog #funny #shorts",
    "artist": "Loveneet Valecha",
-   "views": 24128224,
+   "views": 24130874,
    "img": "https://i.ytimg.com/vi/f-a-w1eHyQE/mqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=f-a-w1eHyQE"
   },
   {
    "rank": 2,
+   "name": "Everything I Ate In 2026",
+   "artist": "Nick DiGiovanni",
+   "views": 17216426,
+   "img": "https://i.ytimg.com/vi/D8Cq6mFNfBs/mqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=D8Cq6mFNfBs"
+  },
+  {
+   "rank": 3,
    "name": "Sausage vs Oil 😱",
    "artist": "Danny Cooks",
-   "views": 15703237,
+   "views": 15715196,
    "img": "https://i.ytimg.com/vi/CUhX6_aPLk8/mqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=CUhX6_aPLk8"
   },
   {
-   "rank": 3,
+   "rank": 4,
    "name": "Ikku Ko Daantna Rana Ji Ko Pada Mehenga 😆 | Aloo Naan Recipe #naanroti #indianfood #recipe #food",
    "artist": "The Pahadi Family",
-   "views": 11504429,
+   "views": 11505896,
    "img": "https://i.ytimg.com/vi/h9O5v6x3wLM/mqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=h9O5v6x3wLM"
   },
   {
-   "rank": 4,
+   "rank": 5,
    "name": "Jadui Dish for winter cravings 🤤 | #shorts #minivlog",
    "artist": "The Roamer Amit",
-   "views": 11486718,
+   "views": 11492231,
    "img": "https://i.ytimg.com/vi/towEMADnYMk/mqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=towEMADnYMk"
   },
   {
-   "rank": 5,
+   "rank": 6,
    "name": "Food from the shower😋🫧",
    "artist": "di.whitestar",
-   "views": 10295874,
+   "views": 10308693,
    "img": "https://i.ytimg.com/vi/HO9xdggFbfQ/mqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=HO9xdggFbfQ"
   },
   {
-   "rank": 6,
+   "rank": 7,
    "name": "Chachi aaj thand bhaut hai☹️#food #shorts #winter",
    "artist": "Dono bhai vlogs",
-   "views": 8694142,
+   "views": 8697543,
    "img": "https://i.ytimg.com/vi/ZhSyofi0Q-g/mqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=ZhSyofi0Q-g"
   },
   {
-   "rank": 7,
+   "rank": 8,
    "name": "Trying @zackdfilms’ Chipotle Hack",
    "artist": "Milad Mirg",
-   "views": 8313664,
+   "views": 8314320,
    "img": "https://i.ytimg.com/vi/JfNtRUcp5N4/mqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=JfNtRUcp5N4"
   },
   {
-   "rank": 8,
+   "rank": 9,
    "name": "EVERY INDIAN MOM EVER 🍕😭#childhood #mom #comedy #food #relatable #indianmom #funny #foryou #viral",
    "artist": "Akku Patil2",
-   "views": 7645636,
+   "views": 7657366,
    "img": "https://i.ytimg.com/vi/_yHwoUea7-w/mqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=_yHwoUea7-w"
   },
   {
-   "rank": 9,
-   "name": "Bts vs final ✨❤️ guess which is my favourite shot #bts #creative #cinematic",
-   "artist": "Food for shot",
-   "views": 6797911,
-   "img": "https://i.ytimg.com/vi/FLys-QsXtGc/mqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=FLys-QsXtGc"
-  },
-  {
    "rank": 10,
-   "name": "I Surprised This Father-Daughter Duo With 2 X Money 😱😱 #shorts",
-   "artist": "ARE YOU HUNGRY",
-   "views": 5361514,
-   "img": "https://i.ytimg.com/vi/WFV7Er9fIEo/mqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=WFV7Er9fIEo"
+   "name": "COCONUT CHICKEN | Pallipalayam Chicken Recipe Cooking In Village | Simple and Easy Chicken Recipe",
+   "artist": "Village Cooking Channel",
+   "views": 7602050,
+   "img": "https://i.ytimg.com/vi/a_5PX5OmSs0/mqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=a_5PX5OmSs0"
   }
  ],
  "travel_world": [
@@ -554,7 +554,7 @@
    "rank": 1,
    "name": "Life in the Himalayas 🏔️😍 #himalayas #cold #snow #rural #travel #nepal #villagelife #desi #shorts",
    "artist": "яємємвєя me ",
-   "views": 8363039,
+   "views": 8366051,
    "img": "https://i.ytimg.com/vi/h1_E4kSzCtA/mqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=h1_E4kSzCtA"
   },
@@ -562,7 +562,7 @@
    "rank": 2,
    "name": "The guy working on time travel...",
    "artist": "I am MoBo",
-   "views": 5482022,
+   "views": 5490935,
    "img": "https://i.ytimg.com/vi/00CgSkYgsUA/mqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=00CgSkYgsUA"
   },
@@ -570,7 +570,7 @@
    "rank": 3,
    "name": "Why are hotel sheets so tight? 😩 🛌 #travel #sleep",
    "artist": "Jessica Reed",
-   "views": 4898102,
+   "views": 4902885,
    "img": "https://i.ytimg.com/vi/fr9fZtFyIUA/mqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=fr9fZtFyIUA"
   },
@@ -578,7 +578,7 @@
    "rank": 4,
    "name": "¡Este Desierto Brasileño Es Único en el Mundo! 😳",
    "artist": "Sigma Dude",
-   "views": 4412111,
+   "views": 4431579,
    "img": "https://i.ytimg.com/vi/2iDSDHlxi7Y/mqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=2iDSDHlxi7Y"
   },
@@ -586,7 +586,7 @@
    "rank": 5,
    "name": "Groom's Reaction After Seeing Wife's Travel Bucket List | Wedding Fun | Husband Wife | Couple Goals",
    "artist": "Fab Occasions",
-   "views": 4350076,
+   "views": 4350613,
    "img": "https://i.ytimg.com/vi/ObcGcxs2Ye0/mqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=ObcGcxs2Ye0"
   },
@@ -594,41 +594,41 @@
    "rank": 6,
    "name": "Travel Places That Fooled Everyone #bts #core",
    "artist": "Abhi ytstunt ",
-   "views": 4164073,
+   "views": 4164298,
    "img": "https://i.ytimg.com/vi/MB1Y3E5Ys3o/mqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=MB1Y3E5Ys3o"
   },
   {
    "rank": 7,
-   "name": "Traveling Couples Will Love This!❤️✈️ #sleep #cozy #travel #couple #flight #gift #christmas",
-   "artist": "SkyHug",
-   "views": 4129654,
-   "img": "https://i.ytimg.com/vi/RoopZzSJTXA/mqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=RoopZzSJTXA"
-  },
-  {
-   "rank": 8,
    "name": "Winter is here ❄️|| #pawanthakurvlogs #travel #spiti #snow",
    "artist": "Pawan Thakur Vlogs",
-   "views": 3921930,
+   "views": 3925048,
    "img": "https://i.ytimg.com/vi/Fy7rTEnlris/mqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=Fy7rTEnlris"
   },
   {
+   "rank": 8,
+   "name": "Jalan jalan ke China 😎 #THOLOL",
+   "artist": "Kelvin Steviano",
+   "views": 3462858,
+   "img": "https://i.ytimg.com/vi/0UGLoDUURC4/mqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=0UGLoDUURC4"
+  },
+  {
    "rank": 9,
-   "name": "A FREE Trip With a Catch… 151 Strangers Have to Agree😳✈️",
-   "artist": "Grindpeakz",
-   "views": 3627447,
-   "img": "https://i.ytimg.com/vi/hWvxuUXCyaU/mqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=hWvxuUXCyaU"
+   "name": "Our Gate Said North Pole Today 😭✈️",
+   "artist": "Tearfully Sweet",
+   "views": 3397794,
+   "img": "https://i.ytimg.com/vi/rtGWN6Kv0lA/mqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=rtGWN6Kv0lA"
   },
   {
    "rank": 10,
-   "name": "doomsday #like #fireworks #youtube #automobile #youtubeshorts  #travel #travel #doomsday #doom #new",
-   "artist": "wonder & wander",
-   "views": 3531074,
-   "img": "https://i.ytimg.com/vi/B4ARf-HARlc/mqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=B4ARf-HARlc"
+   "name": "Hot chocolate and whipped cream for the COSIEST night in our @airbnb  home in the Swiss Alps!",
+   "artist": "Priya and Sid",
+   "views": 3275810,
+   "img": "https://i.ytimg.com/vi/IYSO4tqKO0s/mqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=IYSO4tqKO0s"
   }
  ],
  "sports_world": [
@@ -636,7 +636,7 @@
    "rank": 1,
    "name": "IShowSpeed Is Actually Training for the 2028 Olympics…😳🏃",
    "artist": "ATLASMotivation",
-   "views": 21235506,
+   "views": 21246197,
    "img": "https://i.ytimg.com/vi/iciR0wYgyfs/mqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=iciR0wYgyfs"
   },
@@ -644,7 +644,7 @@
    "rank": 2,
    "name": "Yes, North Korea is in Beast Games",
    "artist": "John Casterline",
-   "views": 7794417,
+   "views": 7836774,
    "img": "https://i.ytimg.com/vi/5ta8C-2V7Rs/mqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=5ta8C-2V7Rs"
   },
@@ -652,7 +652,7 @@
    "rank": 3,
    "name": "He did the Most SAVAGE Celebration😭🔥 #shorts",
    "artist": "DunkPrød",
-   "views": 34542489,
+   "views": 34565958,
    "img": "https://i.ytimg.com/vi/5X8G2P5p9QE/mqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=5X8G2P5p9QE"
   },
@@ -660,7 +660,7 @@
    "rank": 4,
    "name": "The smoothest betrayal ever 💀 #mrbeast #beastgames3 #mrbeastpartner",
    "artist": "ExosVerse",
-   "views": 5743478,
+   "views": 5862009,
    "img": "https://i.ytimg.com/vi/6KdbIO_lh_w/mqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=6KdbIO_lh_w"
   },
@@ -668,7 +668,7 @@
    "rank": 5,
    "name": "Aries Spears Calls Angel Reese GARBAGE 😂😂 #nba #shorts",
    "artist": "RmaagzHoopz",
-   "views": 4169243,
+   "views": 4187285,
    "img": "https://i.ytimg.com/vi/m7S_180Mc-8/mqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=m7S_180Mc-8"
   },
@@ -676,7 +676,7 @@
    "rank": 6,
    "name": "Now we know why the 49ers are the best team in the league 😂😂",
    "artist": "Mike Daddino",
-   "views": 2458531,
+   "views": 2481260,
    "img": "https://i.ytimg.com/vi/ehf3ghHtQ78/mqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=ehf3ghHtQ78"
   },
@@ -684,7 +684,7 @@
    "rank": 7,
    "name": "The crowd knows 😂",
    "artist": "Benny Yinzer | Hail Mary Media",
-   "views": 5177437,
+   "views": 5229845,
    "img": "https://i.ytimg.com/vi/H83fIIv7B7w/mqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=H83fIIv7B7w"
   },
@@ -692,7 +692,7 @@
    "rank": 8,
    "name": "You got it bro😭😭",
    "artist": "House of Highlights",
-   "views": 17732797,
+   "views": 17745308,
    "img": "https://i.ytimg.com/vi/w_XauHBZ8rY/mqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=w_XauHBZ8rY"
   },
@@ -700,7 +700,7 @@
    "rank": 9,
    "name": "Fletcher Cox called 911 to confirm his kill... 😈😳",
    "artist": "𝐇𝐀𝐋𝐅𝐓𝐈𝐌𝐄",
-   "views": 2406607,
+   "views": 2424336,
    "img": "https://i.ytimg.com/vi/gPQQqcoIXlA/mqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=gPQQqcoIXlA"
   },
@@ -708,7 +708,7 @@
    "rank": 10,
    "name": "They Were So Hype When It Happened🤣🙌",
    "artist": "Peakzmotivation",
-   "views": 3301083,
+   "views": 3379898,
    "img": "https://i.ytimg.com/vi/nu30t9DDvmk/mqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=nu30t9DDvmk"
   }

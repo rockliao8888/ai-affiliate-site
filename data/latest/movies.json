@@ -170,19 +170,19 @@
   },
   {
    "rank": 22,
-   "name": "怒火邊界",
-   "genre": "動作與歷險",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video113/v4/32/78/14/32781482-e92f-5d4f-b21e-010a989bbba4/pr_source.lsr/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id1460138119",
-   "summary": "無法無天的美國與墨西哥交界區邊界，滿懷理想的聯邦調查局探員凱特梅瑟（艾蜜莉布·朗 飾），一步步闖進查緝國際毒品走私的殘酷世界。\n凱特是聯邦調查局綁架應變小組組長，她在美墨邊界查到墨西哥毒梟以凶殘手法處決受害者的地點，這個意外發現，將對她個人"
-  },
-  {
-   "rank": 23,
    "name": "心計",
    "genre": "劇情片",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video113/v4/b8/88/eb/b888eb9a-cd89-2947-b33a-1c3527667c20/2490173LGINT_TW_HK.jpg/115x170bb.png",
    "url": "https://tv.apple.com/tw/movie/id1520765519",
    "summary": "湯姆雷普利是一位工於心計的年輕人，他寧願假冒身份也不想當平凡人。湯姆受一名美國造船富商之託前往義大利遊說他放蕩不羈的兒子迪基回國。雷普利一點一滴滲入迪基和他女友的生活，展開一場大膽、充滿謊言和欺騙與謀殺的詭計。"
+  },
+  {
+   "rank": 23,
+   "name": "怒火邊界",
+   "genre": "動作與歷險",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video113/v4/32/78/14/32781482-e92f-5d4f-b21e-010a989bbba4/pr_source.lsr/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id1460138119",
+   "summary": "無法無天的美國與墨西哥交界區邊界，滿懷理想的聯邦調查局探員凱特梅瑟（艾蜜莉布·朗 飾），一步步闖進查緝國際毒品走私的殘酷世界。\n凱特是聯邦調查局綁架應變小組組長，她在美墨邊界查到墨西哥毒梟以凶殘手法處決受害者的地點，這個意外發現，將對她個人"
   },
   {
    "rank": 24,
@@ -252,19 +252,19 @@
   },
   {
    "rank": 7,
-   "name": "Dune: Part Two",
-   "genre": "Action & Adventure",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/71/a8/31/71a8312e-a20a-29b2-af70-5cab08908657/aca7621e-74e7-419a-96cd-5aaff99fb0cc_DUNE_PART2_V_DD_KA_TT_2000x3000_300dpi_EN-srgb.lsr/115x170bb.png",
-   "url": "https://tv.apple.com/us/movie/id1725365997",
-   "summary": "Dune: Part Two explores the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a warpath of"
-  },
-  {
-   "rank": 8,
    "name": "Dr. Seuss' How the Grinch Stole Christmas",
    "genre": "Comedy",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video118/v4/bf/0b/e1/bf0be135-a099-6281-4a63-84faf9ac15be/contsched.kgbrgwoe.lsr/115x170bb.png",
    "url": "https://tv.apple.com/us/movie/id286621192",
    "summary": "Discover the magic of the Mean One this holiday season! Oscar-winning director Ron Howard and Oscar®-winning producer Br"
+  },
+  {
+   "rank": 8,
+   "name": "Dune: Part Two",
+   "genre": "Action & Adventure",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/71/a8/31/71a8312e-a20a-29b2-af70-5cab08908657/aca7621e-74e7-419a-96cd-5aaff99fb0cc_DUNE_PART2_V_DD_KA_TT_2000x3000_300dpi_EN-srgb.lsr/115x170bb.png",
+   "url": "https://tv.apple.com/us/movie/id1725365997",
+   "summary": "Dune: Part Two explores the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a warpath of"
   },
   {
    "rank": 9,
@@ -284,6 +284,14 @@
   },
   {
    "rank": 11,
+   "name": "Illumination Presents: Dr. Seuss' The Grinch",
+   "genre": "Kids & Family",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/3b/ff/bb/3bffbba0-0e10-ec77-26a3-6b8561739de5/Grinch_Holiday_LSR_2000x3000.png/115x170bb.png",
+   "url": "https://tv.apple.com/us/movie/id1440401528",
+   "summary": "Illumination and Universal Pictures present The Grinch, based on Dr. Seuss' beloved classic. The Grinch tells the story "
+  },
+  {
+   "rank": 12,
    "name": "Heart of the Beast",
    "genre": "Action & Adventure",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/66/4c/c9/664cc989-15d8-c0b0-f272-848ce2ea11af/Heart_of_the_Beast_EN_2000x3000.jpg/115x170bb.png",
@@ -291,20 +299,12 @@
    "summary": "After a harrowing plane crash, Special Forces veteran James Belmont (Brad Pitt) and his loyal combat dog, Odin, are stra"
   },
   {
-   "rank": 12,
+   "rank": 13,
    "name": "Dune",
    "genre": "Sci-Fi & Fantasy",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/15/53/b9/1553b93b-25b7-cbed-eff5-34d8efe8e09a/pr_source.lsr/115x170bb.png",
    "url": "https://tv.apple.com/us/movie/id1585877256",
    "summary": "A mythic and emotionally charged hero’s journey, “Dune” tells the story of Paul Atreides, a brilliant and gifted young m"
-  },
-  {
-   "rank": 13,
-   "name": "Illumination Presents: Dr. Seuss' The Grinch",
-   "genre": "Kids & Family",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/3b/ff/bb/3bffbba0-0e10-ec77-26a3-6b8561739de5/Grinch_Holiday_LSR_2000x3000.png/115x170bb.png",
-   "url": "https://tv.apple.com/us/movie/id1440401528",
-   "summary": "Illumination and Universal Pictures present The Grinch, based on Dr. Seuss' beloved classic. The Grinch tells the story "
   },
   {
    "rank": 14,
@@ -332,19 +332,19 @@
   },
   {
    "rank": 17,
-   "name": "Home Alone",
-   "genre": "Comedy",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video114/v4/8d/3c/95/8d3c9554-9e51-5d6b-3e22-62949d73aa68/FOX_HOME_ALONE_ENGLISH_POST_HOLIDAY_WW_ARTWORK_EN_2000x3000_2EBTV7000000NK.png/115x170bb.png",
-   "url": "https://tv.apple.com/us/movie/id344796733",
-   "summary": "Eight-year-old Kevin McCallister (Macaulay Culkin) has become the man of the house, overnight! Accidentally left behind "
-  },
-  {
-   "rank": 18,
    "name": "Wildwood",
    "genre": "Action & Adventure",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/55/09/54/55095453-24d1-d810-aa82-9ab84cd058a7/Wildwood_iTunes_BoxArt_2000x3000.jpg/115x170bb.png",
    "url": "https://tv.apple.com/us/movie/id6819998893",
    "summary": "Wildwood is a handcrafted epic fantasy that transports audiences into a secret, dangerously alive world. A girl's desper"
+  },
+  {
+   "rank": 18,
+   "name": "Home Alone",
+   "genre": "Comedy",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video114/v4/8d/3c/95/8d3c9554-9e51-5d6b-3e22-62949d73aa68/FOX_HOME_ALONE_ENGLISH_POST_HOLIDAY_WW_ARTWORK_EN_2000x3000_2EBTV7000000NK.png/115x170bb.png",
+   "url": "https://tv.apple.com/us/movie/id344796733",
+   "summary": "Eight-year-old Kevin McCallister (Macaulay Culkin) has become the man of the house, overnight! Accidentally left behind "
   },
   {
    "rank": 19,
@@ -356,19 +356,19 @@
   },
   {
    "rank": 20,
-   "name": "The Hunger Games: Mockingjay - Part 2",
-   "genre": "Action & Adventure",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/b2/81/6d/b2816df7-5427-dadb-037c-1995a6539b66/THG_Mockingjay-Pt2_iTunes_Transactional-Movies-Cover.png/115x170bb.png",
-   "url": "https://tv.apple.com/us/movie/id1055440915",
-   "summary": "With the nation of Panem in a full-scale war, Katniss confronts President Snow [Donald Sutherland] in the final showdown"
-  },
-  {
-   "rank": 21,
    "name": "The Hunger Games",
    "genre": "Action & Adventure",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/a6/f7/0b/a6f70b6f-4633-1fdb-826c-6a14236ea505/HungerGamesThe_iTunes_Transactional-Movies-Cover.jpg/115x170bb.png",
    "url": "https://tv.apple.com/us/movie/id521035514",
    "summary": "Based on the best-selling books by Suzanne Collins, The Hunger Games is the first film in the franchise. Every year in t"
+  },
+  {
+   "rank": 21,
+   "name": "The Hunger Games: Mockingjay - Part 2",
+   "genre": "Action & Adventure",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/b2/81/6d/b2816df7-5427-dadb-037c-1995a6539b66/THG_Mockingjay-Pt2_iTunes_Transactional-Movies-Cover.png/115x170bb.png",
+   "url": "https://tv.apple.com/us/movie/id1055440915",
+   "summary": "With the nation of Panem in a full-scale war, Katniss confronts President Snow [Donald Sutherland] in the final showdown"
   },
   {
    "rank": 22,

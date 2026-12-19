@@ -106,6 +106,105 @@ def twse_day_all():
     return (date if out else ""), out
 
 
+# ------------------------------------------------------------- ETF 折溢價排行 ----
+SITCA_NAV = "https://www.sitca.org.tw/MemberK0000/F/03/nav.csv"  # 投信投顧公會「基金淨值」，政府資料開放平臺 11109（OGDL 第 1 版）
+ETF_DIV = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data", "latest", "etf_div.json")
+
+
+def _etf_dividends(today):
+    """證交所＋櫃買中心「除權除息預告表」（OpenAPI）裡的 ETF 現金配息，逐日累積成近一年的配息紀錄。"""
+    import json
+    from util import load_json, save_json
+    hist = load_json(ETF_DIV) or {}
+    rows = []
+    try:
+        for r in http_json("https://openapi.twse.com.tw/v1/exchangeReport/TWT48U_ALL"):
+            rows.append((r.get("Code"), r.get("Date"), r.get("CashDividend")))
+    except Exception as ex:  # noqa: BLE001
+        print("[fetch] TWT48U failed: %s" % ex)
+    try:
+        for r in http_json("https://www.tpex.org.tw/openapi/v1/tpex_exright_prepost"):
+            r = {str(k).strip(): v for k, v in r.items()}
+            code = r.get("SecuritiesCompanyCode") or r.get("Code") or r.get("股票代號")
+            dt = r.get("ExRrightsExDividendDate") or r.get("ExRightsExDividendDate") or r.get("Date") or r.get("除權息日期")
+            cash = r.get("CashDividend") or r.get("現金股利") or r.get("CashDividendPerShare")
+            rows.append((code, dt, cash))
+    except Exception as ex:  # noqa: BLE001
+        print("[fetch] tpex exright failed: %s" % ex)
+    for code, dt, cash in rows:
+        code, dt = str(code or "").strip(), roc_to_iso(str(dt or "").strip().replace("/", ""))
+        c = to_float(cash)
+        if not (code.startswith("00") and c and len(dt) == 10):
+            continue
+        hist.setdefault(code, {})[dt] = c
+    cut = (today - timedelta(days=366)).isoformat()
+    hist = {k: {d: c for d, c in v.items() if d >= cut} for k, v in hist.items()}
+    hist = {k: v for k, v in hist.items() if v}
+    save_json(ETF_DIV, hist)
+    return hist
+
+
+def fetch_etf():
+    """ETF 收盤折溢價排行：投信投顧公會每日淨值 × 證交所／櫃買中心收盤價（同一天）計算，加上配息、成交值與定期定額人數。"""
+    from util import now_tw
+    raw = urllib.request.urlopen(urllib.request.Request(SITCA_NAV, headers={"User-Agent": "Mozilla/5.0"}), timeout=120).read()
+    for enc in ("utf-8-sig", "cp950", "big5"):
+        try:
+            text = raw.decode(enc)
+            break
+        except UnicodeDecodeError:
+            continue
+    nav_rows = [r for r in csv.DictReader(io.StringIO(text)) if (r.get("受益憑證代號") or "").strip()]
+    nav = {}
+    for r in nav_rows:  # 同一檔取最新日期
+        code, dt = r["受益憑證代號"].strip(), r.get("日期", "").strip()
+        v = to_float(r.get("基金淨值"))
+        if v and (code not in nav or dt > nav[code]["date"]) and (r.get("幣別") or "TWD").strip() == "TWD":
+            nav[code] = {"date": dt, "nav": v, "issuer": (r.get("公司名稱") or "").strip(), "fund": (r.get("基金名稱") or "").strip()}
+    px = {}
+    for r in http_json("https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL"):
+        px[r.get("Code")] = (roc_to_iso(r.get("Date", "")).replace("-", ""), to_float(r.get("ClosingPrice")), to_float(r.get("Change"), 0),
+                             to_float(r.get("TradeValue"), 0), r.get("Name"), "上市")
+    try:
+        for r in http_json("https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes"):
+            c = r.get("SecuritiesCompanyCode", "")
+            if c.startswith("00"):
+                px[c] = (roc_to_iso(r.get("Date", "")).replace("-", ""), to_float(r.get("Close")), to_float(str(r.get("Change", "")).replace("+", ""), 0),
+                         to_float(r.get("TransactionAmount"), 0), r.get("CompanyName"), "上櫃")
+    except Exception as ex:  # noqa: BLE001
+        print("[fetch] tpex close failed: %s" % ex)
+    acct = {}  # 證交所「定期定額交易戶數統計排行月報表」前 20 名 ETF
+    try:
+        for r in http_json("https://openapi.twse.com.tw/v1/ETFReport/ETFRank"):
+            acct[r.get("ETFsSecurityCode")] = int(to_float(r.get("ETFsNumberofTradingAccounts"), 0))
+    except Exception as ex:  # noqa: BLE001
+        print("[fetch] ETFRank failed: %s" % ex)
+    today = now_tw().date()
+    divs = _etf_dividends(today)
+    items = []
+    for code, n in nav.items():
+        p = px.get(code)
+        if not p or p[0] != n["date"] or not p[1]:
+            continue  # 收盤價和淨值必須是同一天才能算折溢價
+        close, chg, tv, name, mkt = p[1], p[2], p[3], p[4], p[5]
+        d = divs.get(code, {})
+        last = max(d) if d else None
+        yr = round(sum(d.values()) / close * 100, 2) if d else None
+        items.append({"code": code, "name": name or n["fund"], "issuer": n["issuer"], "market": mkt,
+                      "close": close, "chg_pct": round(chg / (close - chg) * 100, 2) if close != chg else 0,
+                      "nav": n["nav"], "premium": round((close / n["nav"] - 1) * 100, 2), "value_m": round(tv / 1e6),
+                      "div_last": d.get(last) if last else None, "div_date": last, "div_n": len(d), "yield_12m": yr, "div_dates": sorted(d),
+                      "accounts": acct.get(code)})
+    if not items:
+        return None
+    liquid = [x for x in items if x["value_m"] >= 10]  # 單日成交值 ≥ 1,000 萬才列入折溢價排行，避免冷門檔的價格失真
+    date = max(x for x in (n["date"] for n in nav.values()))
+    return {"date": "%s-%s-%s" % (date[:4], date[4:6], date[6:]), "updated": now_tw().strftime("%Y-%m-%d %H:%M"), "universe": len(items),
+            "top_premium": sorted(liquid, key=lambda x: -x["premium"])[:15],
+            "top_discount": sorted(liquid, key=lambda x: x["premium"])[:15],
+            "top_value": sorted(items, key=lambda x: -x["value_m"])[:20]}
+
+
 def fetch_fx():
     j = http_json("https://open.er-api.com/v6/latest/TWD")
     r = j.get("rates", {})
@@ -686,6 +785,146 @@ def fetch_rankings():
     return {"date": today, "range": "%s～%s" % (start.strftime("%m/%d"), end.strftime("%m/%d")), "lists": out, "canon": cache}
 
 
+# ------------------------------------------------------------- 熱門工作排行 ----
+# 勞動部勞動力發展署「台灣就業通網站職缺清單」開放資料（政府資料開放授權條款第 1 版，可商業使用，需標示來源）。
+# 每次查詢最多 1000 筆，所以先依縣市查詢，筆數到上限的縣市再改用 3 碼郵遞區號逐區查詢。
+TWJ = "https://free.taiwanjobs.gov.tw/WebService_Taipei/Webservice.ashx?T=CSV&count=1000&"
+TWJ_CITY = {
+    "01": "100 103 104 105 106 108 110 111 112 114 115 116",
+    "02": "800 801 802 803 804 805 806 807 811 812 813 814 815 820 821 822 823 824 825 826 827 828 829 830 831 832 833 840 842 843 844 845 846 847 848 849 851 852",
+    "11": "200 201 202 203 204 205 206", "12": "300",
+    "13": "400 401 402 403 404 406 407 408 411 412 413 414 420 421 422 423 424 426 427 428 429 432 433 434 435 436 437 438 439",
+    "14": "600",
+    "15": "700 701 702 704 708 709 710 711 712 713 714 715 716 717 718 719 720 721 722 723 724 725 726 727 730 731 732 733 734 735 736 737 741 742 743 744 745",
+    "23": "890 891 892 893 894 896", "24": "209 210 211 212",
+    "31": "207 208 220 221 222 223 224 226 227 228 231 232 233 234 235 236 237 238 239 241 242 243 244 247 248 249 251 252 253",
+    "32": "260 261 262 263 264 265 266 267 268 269 270 272",
+    "33": "320 324 325 326 327 328 330 333 334 335 336 337 338",
+    "34": "302 303 304 305 306 307 308 310 311 312 313 314 315",
+    "35": "350 351 352 353 354 356 357 358 360 361 362 363 364 365 366 367 368 369",
+    "37": "500 502 503 504 505 506 507 508 509 510 511 512 513 514 515 516 520 521 522 523 524 525 526 527 528 530",
+    "38": "540 541 542 544 545 546 551 552 553 555 556 557 558",
+    "39": "630 631 632 633 634 635 636 637 638 640 643 646 647 648 649 651 652 653 654 655",
+    "40": "602 603 604 605 606 607 608 611 612 613 614 615 616 621 622 623 624 625",
+    "43": "900 901 902 903 904 905 906 907 908 909 911 912 913 920 921 922 923 924 925 926 927 928 929 931 932 940 941 942 943 944 945 946 947",
+    "44": "880 881 882 883 884 885", "45": "970 971 972 973 974 975 976 977 978 979 981 982 983",
+    "46": "950 951 952 953 954 955 956 957 958 959 961 962 963 964 965 966",
+}
+
+
+def _twj(q):
+    req = urllib.request.Request(TWJ + q, headers={"User-Agent": "Mozilla/5.0 (compatible; YoursNewsBot/1.0; +https://www.yours-news.com/about.html)"})
+    for n in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                rows = list(csv.reader(io.StringIO(r.read().decode("utf-8-sig", errors="replace"))))
+            return [x for x in rows[1:] if len(x) >= 19]
+        except Exception:  # noqa: BLE001
+            if n == 2:
+                raise
+            import time
+            time.sleep(3 * (n + 1))
+
+
+def _wan(v):
+    """月薪換成「3.2 萬」的寫法。"""
+    return ("%.1f" % (v / 10000)).rstrip("0").rstrip(".") + " 萬"
+
+
+def _median(v):
+    v = sorted(v)
+    return v[len(v) // 2] if v else None
+
+
+def fetch_jobs():
+    """熱門工作排行：台灣就業通全國職缺，統計各職務的徵才人數、起薪中位數、兼職時薪與縣市分布。一天更新一次。"""
+    import collections
+    from concurrent.futures import ThreadPoolExecutor
+    from util import DATA_DIR, load_json, now_tw
+    now = now_tw()
+    today = now.strftime("%Y-%m-%d")
+    old = load_json(os.path.join(DATA_DIR, "latest", "jobs.json")) or {}
+    if old.get("date") == today:
+        return old
+    rows, fails = {}, 0
+    zips = []
+    for city, zs in TWJ_CITY.items():
+        try:
+            got = _twj("city=" + city)
+        except Exception as ex:  # noqa: BLE001
+            print("[jobs] city %s 失敗：%s" % (city, ex))
+            got, fails = [], fails + 1
+        for x in got:
+            rows[x[16]] = x
+        if len(got) >= 1000 or not got:
+            zips += zs.split()
+    def one(z):
+        try:
+            return _twj("zipno=" + z)
+        except Exception as ex:  # noqa: BLE001
+            print("[jobs] zip %s 失敗：%s" % (z, ex))
+            return None
+    with ThreadPoolExecutor(4) as pool:
+        for got in pool.map(one, zips):
+            if got is None:
+                fails += 1
+                continue
+            for x in got:
+                rows[x[16]] = x
+    cut, tdy = (now - timedelta(days=120)).strftime("%Y%m%d"), now.strftime("%Y%m%d")
+    live = [x for x in rows.values() if x[18] >= cut and (not x[7].strip() or x[7] >= tdy)]
+    print("[jobs] 取得 %d 筆，有效 %d 筆，失敗查詢 %d 次" % (len(rows), len(live), fails))
+    if len(live) < 3000 or fails > 30:
+        return None  # 資料明顯不完整就沿用上次快照
+    cats = {}
+    bigp, cityp = collections.Counter(), collections.Counter()
+    total_p = 0
+    for x in live:
+        name = x[5].strip() or x[0].strip()
+        try:
+            p = max(1, min(50, int(x[6] or 1)))
+        except ValueError:
+            p = 1
+        c = cats.setdefault(name, {"name": name, "big": x[3].strip(), "n": 0, "p": 0, "lo": [], "hi": [], "pt": 0, "hr": [], "city": collections.Counter(), "new": None})
+        c["n"] += 1
+        c["p"] += p
+        total_p += p
+        bigp[x[3].strip() or "其他職類"] += p
+        cityp[x[9][:3]] += p
+        c["city"][x[9][:3]] += p
+        lo, hi = to_float(x[13]), to_float(x[14])
+        if x[12].strip() == "月薪" and lo and 20000 <= lo <= 500000:
+            c["lo"].append(lo)
+            if hi and lo <= hi <= 1000000:
+                c["hi"].append(hi)
+        if x[1].strip() == "兼職":
+            c["pt"] += 1
+            if x[12].strip() == "時薪" and lo and 150 <= lo <= 2000:
+                c["hr"].append(lo)
+        sal = ""
+        if lo and x[12].strip() in ("月薪", "時薪", "日薪"):
+            sal = "%s %s%s" % (x[12].strip(), "{:,}".format(int(lo)), ("～" + "{:,}".format(int(hi))) if hi and hi > lo else "")
+        if not c["new"] or x[18] > c["new"]["d"]:
+            c["new"] = {"title": x[0].strip()[:40], "city": x[9].strip()[:12], "sal": sal, "url": x[16].strip(), "d": x[18]}
+
+    def row(c, i):
+        lo, hi = _median(c["lo"]), _median(c["hi"])
+        return {"rank": i + 1, "name": c["name"], "big": c["big"], "n": c["n"], "p": c["p"],
+                "lo": _wan(lo) if lo and len(c["lo"]) >= 3 else "", "hi": _wan(hi) if hi and len(c["hi"]) >= 3 else "",
+                "hr": int(_median(c["hr"])) if len(c["hr"]) >= 3 else None, "pt": c["pt"],
+                "cities": [k for k, _ in c["city"].most_common(3)], "new": c["new"]}
+    allc = list(cats.values())
+    demand = sorted([c for c in allc if c["name"] != "兼職人員"], key=lambda c: -c["p"])[:10]
+    pay = sorted([c for c in allc if len(c["lo"]) >= 15], key=lambda c: -_median(c["lo"]))[:10]
+    part = sorted([c for c in allc if c["pt"] >= 5], key=lambda c: -c["pt"])[:10]
+    return {"date": today, "n": len(live), "p": total_p,
+            "demand": [row(c, i) for i, c in enumerate(demand)],
+            "pay": [row(c, i) for i, c in enumerate(pay)],
+            "part": [row(c, i) for i, c in enumerate(part)],
+            "big": [{"rank": i + 1, "name": k, "p": v, "pct": round(v * 100 / total_p, 1)} for i, (k, v) in enumerate(bigp.most_common(10))],
+            "city": [{"rank": i + 1, "name": k, "p": v, "pct": round(v * 100 / total_p, 1)} for i, (k, v) in enumerate(cityp.most_common(10))]}
+
+
 # ------------------------------------------------------------- 預售屋建案排行 ----
 LVR = "https://plvr.land.moi.gov.tw/"  # 內政部不動產交易實價查詢服務網（政府資料開放授權條款）
 
@@ -938,7 +1177,9 @@ ALL = {
     "rankings": fetch_rankings,
     "news": fetch_news,
     "presale": fetch_presale,
+    "jobs": fetch_jobs,
     "stocks": fetch_stock_screen,
+    "etf": fetch_etf,
     "mops": fetch_mops_news,
     "fx": fetch_fx,
     "music": fetch_music,

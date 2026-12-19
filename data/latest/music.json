@@ -50,19 +50,19 @@
   },
   {
    "rank": 7,
-   "name": "BAD",
-   "artist": "ATEEZ",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/15/5e/a0/155ea070-3f0d-84ae-7883-128ecd9ed5bf/196874257944.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/bad/6770401924?i=6770401926",
-   "genre": "韓國流行樂"
-  },
-  {
-   "rank": 8,
    "name": "晴天",
    "artist": "周杰倫",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/45/8a/e4/458ae484-dc8b-5683-ce04-8d2948346462/JAY.jpg/100x109bb.jpg",
    "url": "https://music.apple.com/tw/album/%E6%99%B4%E5%A4%A9/535824731?i=535824738",
    "genre": "華語流行樂"
+  },
+  {
+   "rank": 8,
+   "name": "BAD",
+   "artist": "ATEEZ",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/15/5e/a0/155ea070-3f0d-84ae-7883-128ecd9ed5bf/196874257944.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/bad/6770401924?i=6770401926",
+   "genre": "韓國流行樂"
   },
   {
    "rank": 9,
@@ -98,18 +98,18 @@
   },
   {
    "rank": 13,
-   "name": "太陽與地球",
-   "artist": "盧廣仲",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ee/85/8f/ee858f39-7c88-5390-4061-6f2de8c43279/4711508138732.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/%E5%A4%AA%E9%99%BD%E8%88%87%E5%9C%B0%E7%90%83/1839368226?i=1839368232",
-   "genre": "華語流行樂"
-  },
-  {
-   "rank": 14,
    "name": "稻香",
    "artist": "周杰倫",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/1b/63/9e/1b639e5b-f8ca-a6e1-8612-6396bc9ff0eb/4711448407424.jpg/100x134bb.jpg",
    "url": "https://music.apple.com/tw/album/%E7%A8%BB%E9%A6%99/1624000713?i=1624001324",
+   "genre": "華語流行樂"
+  },
+  {
+   "rank": 14,
+   "name": "太陽與地球",
+   "artist": "盧廣仲",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ee/85/8f/ee858f39-7c88-5390-4061-6f2de8c43279/4711508138732.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/%E5%A4%AA%E9%99%BD%E8%88%87%E5%9C%B0%E7%90%83/1839368226?i=1839368232",
    "genre": "華語流行樂"
   },
   {
@@ -162,14 +162,6 @@
   },
   {
    "rank": 21,
-   "name": "Love is Blind",
-   "artist": "CODE KUNST & Jung Kook",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5b/7d/f8/5b7df8d8-091e-748c-f992-5994f9650738/FrontCoverImage_1.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/love-is-blind/6841269747?i=6841269754",
-   "genre": "韓國流行樂"
-  },
-  {
-   "rank": 22,
    "name": "告白氣球",
    "artist": "周杰倫",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/58/28/f4/5828f491-62ab-61b6-25b4-23838e4f1dcf/dj.sxbqzong.jpg/200x200bb.jpg",
@@ -177,15 +169,15 @@
    "genre": "華語流行樂"
   },
   {
-   "rank": 23,
-   "name": "嗯",
-   "artist": "王菲",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/27/07/00/2707001b-1bec-47b9-8153-ce1b2beabb4c/26UM1IM55323.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/%E5%97%AF/6844427279?i=6844427556",
-   "genre": "華語流行樂"
+   "rank": 22,
+   "name": "Love is Blind",
+   "artist": "CODE KUNST & Jung Kook",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5b/7d/f8/5b7df8d8-091e-748c-f992-5994f9650738/FrontCoverImage_1.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/love-is-blind/6841269747?i=6841269754",
+   "genre": "韓國流行樂"
   },
   {
-   "rank": 24,
+   "rank": 23,
    "name": "Golden",
    "artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI & KPop Demon Hunters Cast",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e1/15/42/e1154273-8ecd-5702-e6e6-597f28001681/25UMGIM82363.rgb.jpg/200x200bb.jpg",
@@ -193,11 +185,19 @@
    "genre": "韓國流行樂"
   },
   {
-   "rank": 25,
+   "rank": 24,
    "name": "如果雨之後",
    "artist": "周興哲",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e9/7f/5c/e97f5cd3-b170-62d8-5695-57054dcafe54/886446853208.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/tw/album/%E5%A6%82%E6%9E%9C%E9%9B%A8%E4%B9%8B%E5%BE%8C/1321295182?i=1321295662",
+   "genre": "華語流行樂"
+  },
+  {
+   "rank": 25,
+   "name": "嗯",
+   "artist": "王菲",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/27/07/00/2707001b-1bec-47b9-8153-ce1b2beabb4c/26UM1IM55323.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/%E5%97%AF/6844427279?i=6844427556",
    "genre": "華語流行樂"
   }
  ],

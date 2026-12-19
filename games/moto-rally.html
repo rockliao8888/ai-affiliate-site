@@ -37,19 +37,17 @@ canvas{position:fixed;top:40px;left:0;width:100%;height:calc(100% - 40px);displa
 #res tr.me td{color:#fde68a;font-weight:700}
 .tc{position:fixed;z-index:6;display:none;border-radius:50%;border:2px solid rgba(255,255,255,.55);background:rgba(15,23,42,.38);color:#fff;font-weight:700;font-size:15px;-webkit-tap-highlight-color:transparent}
 .tc.dn{background:rgba(245,158,11,.55)}
-#tl{left:14px;bottom:20px;width:84px;height:84px;font-size:30px}
-#tr{left:110px;bottom:20px;width:84px;height:84px;font-size:30px}
-#tg{right:14px;bottom:20px;width:84px;height:84px}
-#tb{right:108px;bottom:20px;width:76px;height:76px}
-#gu{right:18px;bottom:118px;width:58px;height:58px}
-#gd{right:84px;bottom:118px;width:58px;height:58px}
+/* 左右手各控制一邊：左側 ◀（上方油門、降檔），右側 ▶（上方煞車、升檔） */
+#tl{left:max(12px,env(safe-area-inset-left));bottom:18px;width:96px;height:96px;font-size:34px}
+#tr{right:max(12px,env(safe-area-inset-right));bottom:18px;width:96px;height:96px;font-size:34px}
+#tg{left:max(18px,env(safe-area-inset-left));bottom:126px;width:78px;height:78px}
+#tb{right:max(18px,env(safe-area-inset-right));bottom:126px;width:78px;height:78px}
+#gd{left:max(120px,calc(env(safe-area-inset-left) + 120px));bottom:24px;width:60px;height:60px}
+#gu{right:max(120px,calc(env(safe-area-inset-right) + 120px));bottom:24px;width:60px;height:60px}
 body.touch #tl,body.touch #tr,body.touch #tb{display:block}
 body.touch.mthr #tg{display:block}
 body.touch.mgear #gu,body.touch.mgear #gd{display:block}
 body.touch.tilt #tl,body.touch.tilt #tr{display:none}
-body.touch:not(.mthr) #tb{right:18px}
-body.touch:not(.mthr) #gu{right:110px;bottom:20px}
-body.touch:not(.mthr) #gd{right:110px;bottom:86px}
 @media (max-width:520px){#bar{gap:8px;font-size:13px;padding:0 8px}#bar .hi{display:none}#ov h1{font-size:36px}}
 </style>
 </head>
@@ -74,7 +72,7 @@ body.touch:not(.mthr) #gd{right:110px;bottom:86px}
   <div id="opts"></div>
   <p id="jn"></p>
   <button class="go" id="start" type="button">出發！</button>
-  <p id="help">鍵盤：↑／W 油門、↓／S 煞車、←→／AD 轉向，手動換檔 E 升檔、Q 降檔（共 9 檔），P 暫停<br>手機：左下 ◀ ▶ 轉向、右下煞車（可選傾斜手機轉向）；建議橫放手機、開啟聲音</p>
+  <p id="help">鍵盤：↑／W 油門、↓／S 煞車、←→／AD 轉向，手動換檔 E 升檔、Q 降檔（共 9 檔），P 暫停<br>手機：左右兩側 ◀ ▶ 轉向、右側上方煞車（可選傾斜手機轉向）；建議橫放手機、開啟聲音</p>
   <div id="share"></div>
   <div id="links"><a href="sky-falcon.html">玩雲霄戰鷹 →</a><a href="neon-maze.html">玩霓虹迷宮 →</a><a href="../trends.html">看今日熱門話題 →</a></div>
 </div></div>
@@ -92,11 +90,11 @@ var HAP=null;function buzz(ms){try{if(navigator.vibrate){navigator.vibrate(ms);r
  HAP.click()}catch(e){}}
 
 // ================= 設定 =================
-var OPT={terrain:"journey",time:"day",weather:"sun",gear:"auto",thr:coarse?"auto":"hold",steer:"btn"};
+var OPT={terrain:"journey",time:"day",weather:"sun",gear:"auto",thr:coarse?"auto":"hold",steer:"btn",dash:"mini"};
 try{var so=JSON.parse(localStorage.getItem("motoRallyOpt2")||"{}");for(var k in so)if(OPT.hasOwnProperty(k))OPT[k]=so[k]}catch(e){}
 var GROUPS=[["terrain","路線",[["journey","🔄 旅程（自動換景）"],["road","🌊 海岸公路"],["city","🏙️ 市區"],["wild","⛰️ 山野荒地"]]],
  ["time","時段",[["dawn","🌅 清晨"],["day","☀️ 白天"],["dusk","🌇 黃昏"],["night","🌙 夜晚"]]],
- ["weather","天氣",[["sun","晴天"],["rain","🌧️ 雨天"],["storm","⛈️ 暴風雨"]]],["gear","換檔",[["auto","自動 9 速"],["manual","手動 9 速"]]],["thr","油門",[["auto","自動催油"],["hold","按住加速"]]]];
+ ["weather","天氣",[["sun","晴天"],["rain","🌧️ 雨天"],["storm","⛈️ 暴風雨"]]],["gear","換檔",[["auto","自動 9 速"],["manual","手動 9 速"]]],["thr","油門",[["auto","自動催油"],["hold","按住加速"]]],["dash","儀表",[["mini","精簡"],["full","完整（含把手）"],["off","隱藏"]]]];
 if(coarse)GROUPS.push(["steer","轉向",[["btn","按鈕"],["tilt","傾斜手機"]]]);
 function drawOpts(){var h="",jr=OPT.terrain==="journey";GROUPS.forEach(function(g){h+='<div class="opt'+(jr&&(g[0]==="time"||g[0]==="weather")?" dim":"")+'"><span>'+g[1]+'</span>'+g[2].map(function(o){return'<button type="button" data-k="'+g[0]+'" data-v="'+o[0]+'"'+(OPT[g[0]]===o[0]?' class="on"':"")+'>'+o[1]+'</button>'}).join("")+'</div>'});$("opts").innerHTML=h;
  $("jn").textContent=jr?"旅程：🌅清晨 → ☀️白天 → 🌧️雨天 → ⛈️暴風雨 → 🏙️市區 → 🌲野地（時段與天氣自動切換）":"";
@@ -107,13 +105,13 @@ function fmt(t){var m=Math.floor(t/60),s=t-m*60;return m+":"+(s<10?"0":"")+s.toF
 function showBest(){var b=getBest();$("hi").textContent=b?fmt(b):"-"}
 
 // ================= 常數 =================
-var SEG=200,RUMB=3,ROADW=2000,CAMH=1000,FOV=100,CD=1/Math.tan(FOV/2*Math.PI/180),DRAW=coarse?200:230,PZ=SEG*1.4;
+var SEG=200,RUMB=3,ROADW=2300,CAMH=820,FOV=100,CD=1/Math.tan(FOV/2*Math.PI/180),DRAW=coarse?200:230,PZ=SEG*1.4;
 // 9 段變速：各檔紅線時的時速（km/h）與推力
 var MAXS=SEG*60,KMH=290/MAXS,REDLINE=11000,IDLE=1100,NG=9,
  GEAR_TOP=[0,50,80,108,135,162,190,220,253,290],GEAR_F=[0,1.55,1.38,1.24,1.12,1.0,.9,.8,.71,.63],TEETH=[0,13,15,17,19,21,23,25,27,29];
 var DPR=1,CW=0,CH=0,K=1,CX0=0,CY0=0,U=1;
 function resize(){DPR=Math.min(window.devicePixelRatio||1,coarse?1.5:2);CW=cv.clientWidth;CH=cv.clientHeight;cv.width=Math.round(CW*DPR);cv.height=Math.round(CH*DPR);
- var portrait=CH>CW;K=Math.max(CW,CH*.9)*.5;CX0=CW/2;CY0=CH*(portrait?.42:.45);U=portrait?CW/1050:Math.min(CW/1500,CH/900)}
+ var portrait=CH>CW;K=Math.max(CW,CH*.9)*.5;CX0=CW/2;CY0=CH*(portrait?.38:.4);U=portrait?CW/1050:Math.min(CW/1500,CH/900)}
 window.addEventListener("resize",resize);
 
 // ================= 音效：低沉重機引擎（WebAudio 即時合成，不用任何音檔）=================
@@ -238,22 +236,22 @@ function genZone(R,ter,LEN){var end=segs.length+LEN;
  while(segs.length<end){var r=R(),dir=R()<.5?-1:1,h=(R()-.5)*(ter==="wild"?26:ter==="city"?5:16);
   if(ter==="road"){
    if(r<.16)addRoad(20,30+R()*40|0,20,0,h,0);
-   else if(r<.42)addRoad(25,40+R()*60|0,25,dir*(1.5+R()*2.5),h,0);
-   else if(r<.58){addRoad(20,30,20,dir*(2+R()*2),h*.5,0);addRoad(20,30,20,-dir*(2+R()*2),-h*.5,0)}
+   else if(r<.42)addRoad(25,40+R()*60|0,25,dir*(2.5+R()*3.5),h,0);
+   else if(r<.58){addRoad(20,30,20,dir*(3+R()*3),h*.5,0);addRoad(20,30,20,-dir*(3+R()*3),-h*.5,0)}
    else if(r<.70)addRoad(40,110,40,dir*(1.2+R()),h,dir<0?2:1);
    else if(r<.78)addRoad(10,50+R()*30|0,10,0,0,3);
    else if(r<.90){for(var j=0;j<3;j++)addRoad(18,20,18,0,(j%2?-1:1)*(4+R()*4),0)}
-   else addRoad(30,60,30,dir*(3.5+R()*1.5),h,0)}
+   else addRoad(25,50,25,dir*(5.5+R()*2.5),h,0)}
   else if(ter==="city"){
    if(r<.45)addRoad(15,60+R()*60|0,15,0,h,0);
-   else if(r<.75)addRoad(25,40+R()*40|0,25,dir*(.8+R()*1.6),h,0);
+   else if(r<.75)addRoad(25,40+R()*40|0,25,dir*(1.5+R()*2.5),h,0);
    else if(r<.85)addRoad(10,40+R()*20|0,10,0,0,3);
    else{addRoad(15,25,15,dir*(2+R()),0,0);addRoad(15,25,15,-dir*(2+R()),0,0)}}
   else{
    if(r<.12)addRoad(15,25+R()*25|0,15,0,h,0);
-   else if(r<.40)addRoad(18,30+R()*40|0,18,dir*(2.5+R()*3),h,0);
+   else if(r<.40)addRoad(18,30+R()*40|0,18,dir*(3.5+R()*4),h,0);
    else if(r<.58){addRoad(15,22,15,dir*(3+R()*2.5),h*.5,0);addRoad(15,22,15,-dir*(3+R()*2.5),-h*.5,0)}
-   else if(r<.68)addRoad(12,30,12,dir*(6+R()*1.5),h*.3,0);
+   else if(r<.68)addRoad(12,30,12,dir*(8+R()*2),h*.3,0);
    else if(r<.76)addRoad(10,40+R()*20|0,10,dir*.8,0,3);
    else if(r<.86)addRoad(30,70,30,dir*(1.5+R()*1.5),h,dir<0?2:1);
    else{for(var j2=0;j2<4;j2++)addRoad(12,12,12,dir*(j2%2?1.5:-1.5),(j2%2?-1:1)*(3+R()*4),0)}}}}
@@ -297,7 +295,7 @@ function decorate(R){var n=segs.length,nextB=[0,0];
   if(t2==="wild"){var q3=R();addObs(i,q3<.5?"rockS":"log",q3<.5?lane:lane*.6)}
   else if(R()<.6){for(var c=0;c<4;c++)addObs(i+c*3,"cone",lane+(c%2?.12:-.12))}else addObs(i,"barrel",lane)}
  for(i=150;i<FIN-40;i++){var zt=ZT[segs[i].z];if(!zt.rain||segs[i].water===3)continue;
-  if(R()<(zt.storm?.009:.006)){var w=R()<.3?2:1;addObs(i,w>1?"puddleL":"puddle",(R()-.5)*1.4);i+=40}}}
+  if(R()<(zt.storm?.006:.004)){var w=R()<.3?2:1;addObs(i,w>1?"puddleL":"puddle",(R()-.5)*1.4);i+=40}}}
 function segAt(z){return segs[Math.max(0,Math.min(segs.length-1,Math.floor(z/SEG)))]}
 function zoneAt(i){for(var z=ZONES.length-1;z>=0;z--)if(i>=ZONES[z].s0)return z;return 0}
 
@@ -430,7 +428,7 @@ var state="menu",paused=false,pos=0,px=0,speed=0,gear=1,rpm=IDLE,shiftT=0,lean=0
 function resetRace(){buildTrack();SPZ=[];RSPZ=[];BGZ=[];QUEUE=[];QSET={};ensureZone(0,true);ensureZone(1,false);
  TH=ZT[0];pos=0;px=-.45;speed=0;pitch=0;gear=1;rpm=IDLE;shiftT=0;lean=0;raceT=0;countT=3.2;skyOff=0;shake=0;hurt=0;finT=0;cpFlash=0;lastCP=-1;results=null;doneT=0;
  slipT=0;crashT=0;camDrop=0;gust=0;gustT=3;gustTarget=0;zoneNow=0;bannerT=ZONES[0].b?2.5:0;bannerTxt=ZONES[0].b;warnT=0;sparks=[];EFX=[];bolt=null;lightning=0;flashT=6;crashes=0;
- rivals=RIV.map(function(r,k){var row=Math.floor(k/2)+1;return{i:k,name:r[0],num:r[3],z:PZ+row*SEG*5+(k%2)*SEG*2.5,x:(k%2?.45:-.45)+(k===6?.45:0),speed:0,skill:[.87,.85,.83,.81,.79,.77,.75][k],tx:0,fin:0,lean:0,
+ rivals=RIV.map(function(r,k){var row=Math.floor(k/2)+1;return{i:k,name:r[0],num:r[3],z:PZ+row*SEG*5+(k%2)*SEG*2.5,x:(k%2?.45:-.45)+(k===6?.45:0),speed:0,skill:[.85,.83,.81,.79,.77,.75,.73][k],tx:0,fin:0,lean:0,
   aggr:[.5,.9,.4,1,.6,.8,.7][k],dropCD:10+k*3,block:0,blockCD:4+k}});
  rivals.forEach(function(r){r.tx=r.x});
  rainDrops=[];for(var i=0;i<380;i++)rainDrops.push([Math.random(),Math.random(),.6+Math.random()*.6]);
@@ -485,7 +483,7 @@ function update(dt){t+=dt;var s0=segAt(pos+PZ),sp=speed/MAXS;TH=camTheme();var r
  // 摔車中：失去控制、滑行、重新上路
  var crashing=crashT>0;
  if(crashing){crashT-=dt;var p=3.2-crashT;thr=false;brake=false;left=right=false;
-  if(p<1.4){speed=Math.max(0,speed-MAXS*.75*dt);lean+=((crashDir*3.2)-lean)*Math.min(1,dt*3.5);camDrop+=(650-camDrop)*Math.min(1,dt*4);if(speed>500&&Math.random()<dt*14)burst(.12,.25,"highpass",2500,.8)}
+  if(p<1.4){speed=Math.max(0,speed-MAXS*.75*dt);lean+=((crashDir*2.3)-lean)*Math.min(1,dt*3.5);camDrop+=(650-camDrop)*Math.min(1,dt*4);if(speed>500&&Math.random()<dt*14)burst(.12,.25,"highpass",2500,.8)}
   if(p>=2.1&&!crashDone){crashDone=true;speed=0;gear=1;rpm=IDLE;lean=0;camDrop=0;px=Math.max(-.6,Math.min(.6,px));slipT=0;
    for(var cq=0;cq<5;cq++){var cs=segAt(pos+PZ+cq*SEG);cs.obs.forEach(function(o){if(o.n!=="bomb")o.hit=1})}}
   if(crashT<=0)crashT=0}
@@ -509,7 +507,7 @@ function update(dt){t+=dt;var s0=segAt(pos+PZ),sp=speed/MAXS;TH=camTheme();var r
  var load=thr&&!cut?(limiter?.6:1):0;
  engineSound(rpm,crashing?0:load,cut||limiter&&Math.random()<.5,sp,off&&speed>100,dt);
  // ---- 轉向、離心力、打滑、強風 ----
- var dx=dt*2.1*Math.max(.25,sp);px+=steerIn*dx*(slipT>0?.3:1);
+ var dx=dt*2.6*Math.max(.25,sp);px+=steerIn*dx*(slipT>0?.3:1);
  var cent=(.3/grip)*(road==="wild"?1.08:1);px-=dx*sp*s0.curve*cent;
  if(slipT>0){slipT-=dt;px+=slipDir*dt*1.1*Math.max(.3,sp);lean+=Math.sin(t*25)*dt*1.5}
  // 暴風雨的側風
@@ -518,7 +516,7 @@ function update(dt){t+=dt;var s0=segAt(pos+PZ),sp=speed/MAXS;TH=camTheme();var r
  px=Math.max(-2.6,Math.min(2.6,px));
  var wl=s0.water&1,wr=s0.water&2;railCD-=dt;
  if((wl&&px<-1.02)||(wr&&px>1.02)){px=wl&&px<0?-0.98:.98;speed*=.82;if(railCD<=0){railCD=.4;crashSound(false);buzz(60);shake=.25}}
- if(!crashing)lean+=((steerIn*.32+s0.curve*sp*.075)-lean)*Math.min(1,dt*5);
+ if(!crashing)lean+=(Math.max(-1,Math.min(1,steerIn*.34+s0.curve*sp*.11))-lean)*Math.min(1,dt*4);// 壓車：彎越急、速度越快，車身壓得越低
  updPitch(dt);skyOff+=s0.curve*sp*dt*.0016*60;
  pos+=speed*dt;if(pos>(segs.length-DRAW-2)*SEG)pos=(segs.length-DRAW-2)*SEG;
  shake=Math.max(0,shake-dt);hurt=Math.max(0,hurt-dt);cpFlash=Math.max(0,cpFlash-dt);bannerT=Math.max(0,bannerT-dt);warnT=Math.max(0,warnT-dt);
@@ -526,9 +524,10 @@ function update(dt){t+=dt;var s0=segAt(pos+PZ),sp=speed/MAXS;TH=camTheme();var r
  var pz=pos+PZ;if(!crashing)for(var q=-1;q<=1;q++){var sg=segAt(pz+q*SEG*.6);for(var oi=0;oi<sg.obs.length;oi++){var o=sg.obs[oi];if(o.hit)continue;var a=spr(sg.z)[o.n],hw=(a?a.col:.2)+.11;
    if(Math.abs(px-o.o)<hw&&Math.abs(sg.i*SEG-pz)<SEG*.9){kmh=speed*KMH;
     if(o.n==="puddle"||o.n==="puddleL"||o.n==="oil"){o.hit=1;burst(.35,.45,"highpass",1400,.7);
-     var lim=o.n==="oil"?140:o.n==="puddleL"?150:165;
-     if(kmh>lim||(kmh>95&&Math.abs(steerIn)>.35))crash(o.n==="oil"?"壓到油漬打滑摔車！":"積水打滑摔車！");
-     else{slipT=.85;slipDir=(Math.random()<.5?-1:1);speed*=.9;buzz(50);warnT=1.3;warnTxt="💧 打滑了！快放慢速度"}}
+     // 只有在高速又同時用力轉向時才會摔車，直線全速壓過只會打滑
+     var lim=o.n==="oil"?190:o.n==="puddleL"?200:215;
+     if(kmh>lim&&Math.abs(steerIn)>.55)crash(o.n==="oil"?"壓到油漬打滑摔車！":"積水打滑摔車！");
+     else{slipT=.6;slipDir=(Math.random()<.5?-1:1);speed*=.95;buzz(50);warnT=1.3;warnTxt="💧 打滑了！快放慢速度"}}
     else if(o.n==="bomb"){explode(sg,o)}
     else if(o.n==="cone"){o.hit=1;o.fly=1;speed*=.82;crashSound(false);buzz(70);shake=.2;hurt=.25}
     else{o.hit=1;o.fly=o.n==="crate"||o.n==="tire"?1:0;speed*=o.n==="barrel"||o.n==="crate"?.45:o.n==="tire"?.55:.3;crashSound(true);buzz([140,60,200]);shake=.55;hurt=.6;px+=(px>o.o?.25:-.25)}}}}
@@ -591,7 +590,7 @@ function render(){if(!TH)TH=ZT[0];var base=segAt(pos),bpct=(pos%SEG)/SEG,pseg=se
  var bob=pseg.P.ter==="wild"?Math.sin(t*23)*speed/MAXS*14+(Math.random()-.5)*speed/MAXS*10:Math.sin(t*14)*speed/MAXS*4;
  var camY=py+CAMH+bob-camDrop,camX=px*ROADW,shk=shake>0?(Math.random()-.5)*shake*24:0;
  cx.setTransform(DPR,0,0,DPR,0,0);cx.fillStyle="#000";cx.fillRect(0,0,CW,CH);
- cx.save();cx.translate(CW/2+shk,CH*.92+shk*.5);cx.rotate(-lean*.42);cx.translate(-CW/2,-CH*.92);
+ cx.save();cx.translate(CW/2+shk,CH*.92+shk*.5);cx.rotate(-lean*.6);cx.translate(-CW/2,-CH*.92);
  var maxy=CH*1.6,x=0,dx=-(base.curve*bpct),n,s,hY;
  var vis=[];
  for(n=0;n<DRAW;n++){s=segs[base.i+n];if(!s)break;
@@ -660,12 +659,15 @@ function drawWeather(){var sp=speed/MAXS,ri=TH.rain;
  // 摔車：畫面變黑再重新上路
  if(crashT>0){var p2=3.2-crashT,al=p2<1.3?0:p2<2.1?(p2-1.3)/.8:Math.max(0,1-(p2-2.1)/1.1);if(al>0){cx.fillStyle="rgba(0,0,0,"+al+")";cx.fillRect(0,0,CW,CH)}}}
 function rr(x,y,w,h,r){cx.beginPath();cx.moveTo(x+r,y);cx.arcTo(x+w,y,x+w,y+h,r);cx.arcTo(x+w,y+h,x,y+h,r);cx.arcTo(x,y+h,x,y,r);cx.arcTo(x,y,x+w,y,r);cx.closePath()}
-function drawCockpit(){var u=U,cxm=CW/2,by=CH,st=steerIn*.05,kmh=Math.round(speed*KMH),night=TH.head>.5||TH.amb<.3,P=segAt(pos+PZ).P;
+function drawCockpit(){var mode=OPT.dash,u=U*(mode==="full"?.85:.6),cxm=CW/2,by=CH,st=steerIn*.05,kmh=Math.round(speed*KMH),night=TH.head>.5||TH.amb<.3,P=segAt(pos+PZ).P;
+ if(mode==="off"){var bw2=Math.max(130,CW*.16),bh2=44;cx.fillStyle="rgba(5,8,16,.55)";rr(cxm-bw2/2,by-bh2-8,bw2,bh2,12);cx.fill();cx.textBaseline="middle";cx.textAlign="right";cx.fillStyle="#f8fafc";cx.font="900 26px ui-monospace,Menlo,monospace";cx.fillText(kmh,cxm+8,by-bh2/2-8);
+  cx.font="bold 11px system-ui";cx.fillStyle="#94a3b8";cx.textAlign="left";cx.fillText("km/h",cxm+11,by-bh2/2-1);cx.fillStyle=shiftT>0?"#fbbf24":"#fde68a";cx.font="900 22px ui-monospace,Menlo,monospace";cx.fillText(gear,cxm+bw2/2-26,by-bh2/2-8);
+  var fr=Math.min(1,rpm/REDLINE);cx.fillStyle=fr>.93?"#ef4444":fr>.8?"#facc15":"#22c55e";cx.fillRect(cxm-bw2/2+10,by-14,(bw2-20)*fr,4);drawVisor(u);return}
  cx.save();
  cx.fillStyle=grad(cx,cxm-u*230,0,cxm+u*230,0,[[0,"#4a0d12"],[.3,"#b91c1c"],[.5,"#ef4444"],[.7,"#b91c1c"],[1,"#4a0d12"]]);
  cx.beginPath();cx.moveTo(cxm-u*250,by);cx.quadraticCurveTo(cxm,by-u*120,cxm+u*250,by);cx.closePath();cx.fill();
  cx.fillStyle="rgba(255,255,255,.85)";cx.beginPath();cx.moveTo(cxm-u*16,by);cx.quadraticCurveTo(cxm-u*10,by-u*70,cxm-u*4,by-u*92);cx.lineTo(cxm+u*4,by-u*92);cx.quadraticCurveTo(cxm+u*10,by-u*70,cxm+u*16,by);cx.fill();
- cx.translate(cxm,by-u*60);cx.rotate(st);cx.translate(-cxm,-(by-u*60));
+ if(mode==="full"){cx.translate(cxm,by-u*60);cx.rotate(st);cx.translate(-cxm,-(by-u*60));
  [-1,1].forEach(function(sd){cx.strokeStyle="#111827";cx.lineWidth=u*26;cx.lineCap="round";cx.beginPath();cx.moveTo(cxm+sd*u*120,by-u*150);cx.lineTo(cxm+sd*u*420,by-u*96);cx.stroke();
   cx.strokeStyle="#9ca3af";cx.lineWidth=u*8;cx.beginPath();cx.moveTo(cxm+sd*u*130,by-u*156);cx.lineTo(cxm+sd*u*400,by-u*106);cx.stroke();
   var gx=cxm+sd*u*470,gy=by-u*86;cx.fillStyle=grad(cx,gx-u*70,0,gx+u*70,0,[[0,"#0f0f12"],[.5,"#2b2b33"],[1,"#0f0f12"]]);rr(gx-u*75,gy-u*55,u*150,u*120,u*45);cx.fill();
@@ -677,7 +679,8 @@ function drawCockpit(){var u=U,cxm=CW/2,by=CH,st=steerIn*.05,kmh=Math.round(spee
    cx.fillStyle=RIV[r.i][1];cx.fillRect(rx-u*5*k2-1,ry-u*12*k2-1,u*10*k2+2,u*14*k2+2);if(TH.head>.3||TH.rain>.3){cx.fillStyle="rgba(255,250,220,.95)";cx.beginPath();cx.arc(rx,ry,u*3+u*4*k2,0,6.283);cx.fill()}}});
   cx.fillStyle="rgba(255,255,255,.12)";cx.fillRect(mx-u*64,my-u*29,u*128,u*10);cx.restore()});
  cx.fillStyle="rgba(20,30,45,.38)";cx.beginPath();cx.moveTo(cxm-u*230,by-u*170);cx.quadraticCurveTo(cxm-u*200,by-u*350,cxm,by-u*380);cx.quadraticCurveTo(cxm+u*200,by-u*350,cxm+u*230,by-u*170);cx.closePath();cx.fill();
- cx.strokeStyle="rgba(255,255,255,.25)";cx.lineWidth=u*3;cx.beginPath();cx.moveTo(cxm-u*200,by-u*300);cx.quadraticCurveTo(cxm,by-u*390,cxm+u*200,by-u*300);cx.stroke();
+ cx.strokeStyle="rgba(255,255,255,.25)";cx.lineWidth=u*3;cx.beginPath();cx.moveTo(cxm-u*200,by-u*300);cx.quadraticCurveTo(cxm,by-u*390,cxm+u*200,by-u*300);cx.stroke()}
+ else cx.translate(0,u*110);
  cx.fillStyle="#0b0d12";rr(cxm-u*190,by-u*300,u*380,u*150,u*30);cx.fill();cx.strokeStyle="#374151";cx.lineWidth=u*4;cx.stroke();
  var TMAX=12000,tx=cxm-u*95,ty=by-u*210,trd=u*68,frac=Math.min(1,rpm/TMAX),a0=Math.PI*.8,a1=Math.PI*2.2;
  cx.fillStyle=night?"#0f1a2e":"#111827";cx.beginPath();cx.arc(tx,ty,trd,0,6.283);cx.fill();
@@ -694,8 +697,8 @@ function drawCockpit(){var u=U,cxm=CW/2,by=CH,st=steerIn*.05,kmh=Math.round(spee
  // 9 檔位置指示
  for(i=1;i<=NG;i++){cx.fillStyle=i===gear?"#fbbf24":i<gear?"#64748b":"#1f2937";cx.fillRect(cxm+u*(-150+i*30),by-u*176,u*22,u*8)}
  cx.font="bold "+(u*12|0)+"px system-ui";cx.fillStyle="#94a3b8";cx.fillText(OPT.gear==="auto"?"AUTO 9":"MANUAL 9",cxm+u*20,by-u*160);cx.fillText("GEAR",cxm+u*155,by-u*282);
- cx.restore();
- if(TH.rain>.05){var sp=speed/MAXS,nv=Math.min(visor.length,(TH.rain*18)|0);for(var vi=0;vi<nv;vi++){var d=visor[vi];d[1]+=(d[3]*.002+sp*.012)*(.5+d[3]);d[0]+=(d[0]-.5)*sp*.01;if(d[1]>.8||d[0]<0||d[0]>1){d[1]=Math.random()*.3;d[0]=Math.random()}
+ cx.restore();drawVisor(u)}
+function drawVisor(u){if(TH.rain>.05){var sp=speed/MAXS,nv=Math.min(visor.length,(TH.rain*18)|0);for(var vi=0;vi<nv;vi++){var d=visor[vi];d[1]+=(d[3]*.002+sp*.012)*(.5+d[3]);d[0]+=(d[0]-.5)*sp*.01;if(d[1]>.8||d[0]<0||d[0]>1){d[1]=Math.random()*.3;d[0]=Math.random()}
   var x=d[0]*CW,y=d[1]*CH,r=d[2]*u*2.2;cx.fillStyle=rgrad(cx,x-r*.3,y-r*.3,0,x,y,r,[[0,"rgba(255,255,255,.35)"],[.7,"rgba(180,200,220,.12)"],[1,"rgba(255,255,255,.3)"]]);cx.beginPath();cx.arc(x,y,r,0,6.283);cx.fill()}}}
 function bigText(txt,y,size,fill,alpha){cx.font="900 "+size+"px system-ui";cx.fillStyle=fill;cx.strokeStyle="rgba(0,0,0,"+(.6*alpha)+")";cx.lineWidth=Math.max(4,size*.1);cx.globalAlpha=alpha;cx.strokeText(txt,CW/2,y);cx.fillText(txt,CW/2,y);cx.globalAlpha=1}
 var ZCOL={road:"#22c55e",city:"#a78bfa",wild:"#f59e0b"};

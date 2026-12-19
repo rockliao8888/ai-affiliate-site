@@ -107,7 +107,7 @@ function showBest(){var b=getBest();$("hi").textContent=b?fmt(b):"-"}
 // ================= 常數 =================
 var SEG=200,RUMB=3,ROADW=2300,CAMH=820,FOV=100,CD=1/Math.tan(FOV/2*Math.PI/180),DRAW=coarse?200:230,PZ=SEG*1.4;
 // 9 段變速：各檔紅線時的時速（km/h）與推力
-var MAXS=SEG*60,KMH=290/MAXS,REDLINE=11000,IDLE=1100,NG=9,
+var MAXS=SEG*60,KMH=290/MAXS,REDLINE=13000,IDLE=1300,NG=9,
  GEAR_TOP=[0,50,80,108,135,162,190,220,253,290],GEAR_F=[0,1.55,1.38,1.24,1.12,1.0,.9,.8,.71,.63],TEETH=[0,13,15,17,19,21,23,25,27,29];
 var DPR=1,CW=0,CH=0,K=1,CX0=0,CY0=0,U=1;
 function resize(){DPR=Math.min(window.devicePixelRatio||1,coarse?1.5:2);CW=cv.clientWidth;CH=cv.clientHeight;cv.width=Math.round(CW*DPR);cv.height=Math.round(CH*DPR);
@@ -120,59 +120,56 @@ function getAC(){try{AC=AC||new(window.AudioContext||window.webkitAudioContext)(
 function noiseBuf(ac,sec){var n=ac.sampleRate*sec|0,b=ac.createBuffer(1,n,ac.sampleRate),d=b.getChannelData(0),last=0;for(var i=0;i<n;i++){var w=Math.random()*2-1;last=last*.6+w*.4;d[i]=last}return b}
 function loopNoise(ac){var s=ac.createBufferSource();s.buffer=E.nb;s.loop=true;return s}
 function curve(drive){var c=new Float32Array(1024);for(var i=0;i<1024;i++){var x=i/512-1;c[i]=Math.tanh(x*drive)/Math.tanh(drive)}return c}
-var CURVES=null;
-// 9 個檔位各自的音色：低檔粗獷嘶吼、中檔飽滿、高檔低沉巡航
-var GT=[null];for(var gi=1;gi<=9;gi++)GT.push({mul:.9+gi*.022,pk:250+gi*14,lp:420-gi*22,sub:.3+gi*.025,intake:.11-gi*.008,cur:gi<=3?0:gi<=6?1:2});
+// 直列四缸高轉嘶吼（PR80 的音色），9 個檔位各自有一點音高、亮度與齒輪聲差異，聽得出 9 段加速
+var GT=[null];for(var gi=1;gi<=9;gi++)GT.push({mul:.95+gi*.012,pk:860+gi*22,lp:gi*25,intake:.09-gi*.004});
 function buildEngine(){var ac=getAC();if(!ac||E)return;
  var master=ac.createGain();master.gain.value=mute?0:VOL;var comp=ac.createDynamicsCompressor();comp.threshold.value=-20;comp.ratio.value=6;comp.knee.value=8;comp.attack.value=.004;comp.release.value=.12;
  master.connect(comp);comp.connect(ac.destination);
- E={ac:ac,master:master,nb:noiseBuf(ac,2)};CURVES=[curve(4.2),curve(3.2),curve(2.4)];
- // V 型雙缸感：點火頻率＝轉速/60×1.25，低次諧波飽滿；加上半頻次低音與略微走音的鋸齒波產生「噗噗」的拍頻
- var real=new Float32Array(16),imag=new Float32Array(16),amps=[0,1,.92,.72,.58,.46,.36,.27,.21,.15,.11,.08,.06,.04,.03,.02];
- for(var i=1;i<16;i++)imag[i]=amps[i]*(i%2?1:-.85);
+ E={ac:ac,master:master,nb:noiseBuf(ac,2)};
+ // 直列四缸：點火頻率＝轉速/60×2；主波形用自訂諧波，加上曲軸低頻與進氣嘯音
+ var real=new Float32Array(16),imag=new Float32Array(16),amps=[0,1,.75,.55,.5,.28,.32,.16,.18,.09,.1,.05,.06,.03,.03,.02];
+ for(var i=1;i<16;i++)imag[i]=amps[i]*(i%2?1:-.8);
  var o1=ac.createOscillator();o1.setPeriodicWave(ac.createPeriodicWave(real,imag));
- var o2=ac.createOscillator();o2.type="sine";var o3=ac.createOscillator();o3.type="sawtooth";
- var g1=ac.createGain(),g2=ac.createGain(),g3=ac.createGain();g1.gain.value=.6;g2.gain.value=.35;g3.gain.value=.22;
- var shaper=ac.createWaveShaper();shaper.curve=CURVES[0];shaper.oversample="2x";
- var lp=ac.createBiquadFilter();lp.type="lowpass";lp.Q.value=2.2;
- var pk=ac.createBiquadFilter();pk.type="peaking";pk.frequency.value=280;pk.Q.value=1.2;pk.gain.value=9;
- var bark=ac.createBiquadFilter();bark.type="peaking";bark.frequency.value=720;bark.Q.value=1.4;bark.gain.value=3;
- var lope=ac.createGain();lope.gain.value=1;var lfo=ac.createOscillator();lfo.type="sine";var lfoG=ac.createGain();lfoG.gain.value=.2;lfo.connect(lfoG);lfoG.connect(lope.gain);
+ var o2=ac.createOscillator();o2.type="sawtooth";var o3=ac.createOscillator();o3.type="square";
+ var g1=ac.createGain(),g2=ac.createGain(),g3=ac.createGain();g1.gain.value=.55;g2.gain.value=.28;g3.gain.value=.06;
+ var shaper=ac.createWaveShaper(),cur=new Float32Array(1024);for(i=0;i<1024;i++){var x=i/512-1;cur[i]=Math.tanh(x*2.6)/Math.tanh(2.6)}shaper.curve=cur;shaper.oversample="2x";
+ var lp=ac.createBiquadFilter();lp.type="lowpass";lp.Q.value=3.2;
+ var pk=ac.createBiquadFilter();pk.type="peaking";pk.frequency.value=1400;pk.Q.value=1.1;pk.gain.value=7;
+ var lope=ac.createGain();lope.gain.value=1;var lfo=ac.createOscillator();lfo.type="sine";var lfoG=ac.createGain();lfoG.gain.value=.12;lfo.connect(lfoG);lfoG.connect(lope.gain);
  var eg=ac.createGain();eg.gain.value=0;
- o1.connect(g1);o2.connect(g2);o3.connect(g3);g1.connect(shaper);g3.connect(shaper);shaper.connect(lp);g2.connect(lp);lp.connect(pk);pk.connect(bark);bark.connect(lope);lope.connect(eg);eg.connect(master);
+ o1.connect(g1);o2.connect(g2);o3.connect(g3);g1.connect(shaper);g2.connect(shaper);g3.connect(shaper);shaper.connect(lp);lp.connect(pk);pk.connect(lope);lope.connect(eg);eg.connect(master);
  // 變速箱齒輪聲：每一檔齒數不同，音高各異
  var o4=ac.createOscillator();o4.type="triangle";var g4=ac.createGain();g4.gain.value=0;o4.connect(g4);g4.connect(master);
- // 進氣／排氣氣流、風切、輪胎碎石、雨聲
- var ns=loopNoise(ac),bp=ac.createBiquadFilter();bp.type="bandpass";bp.Q.value=1.3;var ng=ac.createGain();ng.gain.value=0;ns.connect(bp);bp.connect(ng);ng.connect(master);
- var ws=loopNoise(ac),wf=ac.createBiquadFilter();wf.type="bandpass";wf.frequency.value=700;wf.Q.value=.6;var wg=ac.createGain();wg.gain.value=0;ws.connect(wf);wf.connect(wg);wg.connect(master);
+ // 排氣／進氣氣流、風切、輪胎碎石、雨聲
+ var ns=loopNoise(ac),bp=ac.createBiquadFilter();bp.type="bandpass";bp.Q.value=1.4;var ng=ac.createGain();ng.gain.value=0;ns.connect(bp);bp.connect(ng);ng.connect(master);
+ var ws=loopNoise(ac),wf=ac.createBiquadFilter();wf.type="bandpass";wf.frequency.value=900;wf.Q.value=.6;var wg=ac.createGain();wg.gain.value=0;ws.connect(wf);wf.connect(wg);wg.connect(master);
  var ts=loopNoise(ac),tf=ac.createBiquadFilter();tf.type="lowpass";tf.frequency.value=420;var tg=ac.createGain();tg.gain.value=0;ts.connect(tf);tf.connect(tg);tg.connect(master);
- var rs=loopNoise(ac),rf=ac.createBiquadFilter();rf.type="highpass";rf.frequency.value=2200;var rg=ac.createGain();rg.gain.value=0;rs.connect(rf);rf.connect(rg);rg.connect(master);
+ var rs=loopNoise(ac),rf=ac.createBiquadFilter();rf.type="highpass";rf.frequency.value=2500;var rg=ac.createGain();rg.gain.value=0;rs.connect(rf);rf.connect(rg);rg.connect(master);
  [o1,o2,o3,o4,lfo,ns,ws,ts,rs].forEach(function(n){n.start()});
- E.o1=o1;E.o2=o2;E.o3=o3;E.o4=o4;E.g2=g2;E.g4=g4;E.lfo=lfo;E.lfoG=lfoG;E.lp=lp;E.pk=pk;E.eg=eg;E.bp=bp;E.ng=ng;E.wg=wg;E.wf=wf;E.tg=tg;E.rg=rg;E.shaper=shaper;E.cur=0}
+ E.o1=o1;E.o2=o2;E.o3=o3;E.o4=o4;E.g4=g4;E.lfo=lfo;E.lfoG=lfoG;E.lp=lp;E.pk=pk;E.eg=eg;E.bp=bp;E.ng=ng;E.wg=wg;E.wf=wf;E.tg=tg;E.rg=rg}
 function setP(p,v,tc){p.setTargetAtTime(v,E.ac.currentTime,tc||.03)}
 var popCD=0;
-function engineSound(rpm,load,cut,spd,offr,dt){if(!E)return;var G=GT[gear],f=rpm/60*1.25*G.mul;
- if(E.cur!==G.cur){E.cur=G.cur;E.shaper.curve=CURVES[G.cur]}
- setP(E.o1.frequency,f,.025);setP(E.o2.frequency,f*.5,.025);setP(E.o3.frequency,f+2.5,.025);setP(E.lfo.frequency,f/2,.05);setP(E.lfoG.gain,rpm<3500?.16:.07,.1);
- setP(E.g2.gain,G.sub,.1);
+function engineSound(rpm,load,cut,spd,offr,dt){if(!E)return;var G=GT[gear],f=rpm/60*2*G.mul;
+ setP(E.o1.frequency,f,.025);setP(E.o2.frequency,f*.5,.025);setP(E.o3.frequency,f*2.01,.025);setP(E.lfo.frequency,f/4,.05);setP(E.lfoG.gain,rpm<4000?.12:.04,.1);
  var on=state==="race"||state==="count"||state==="done";
- var vol=on?(.2+.22*load+.05*rpm/REDLINE)*(cut?.3:1):0;setP(E.eg.gain,vol,cut?.012:.04);
- setP(E.lp.frequency,G.lp+rpm*.2+load*1000,.04);setP(E.pk.frequency,G.pk+rpm*.012,.08);
- setP(E.o4.frequency,Math.max(40,rpm/60*TEETH[gear]*.5),.03);setP(E.g4.gain,on&&spd>.03?(.012+.02*load):0,.06);
- setP(E.bp.frequency,Math.max(90,f*3.5),.05);setP(E.ng.gain,on?(G.intake*.4+G.intake*load)*rpm/REDLINE:0,.05);
- var gst=Math.abs(gust);setP(E.wg.gain,on?Math.min(.3,spd*spd*.2+gst*.25+TH.rain*.03):0,.1);setP(E.wf.frequency,700+gst*900,.2);
+ var vol=on?(.16+.2*load+.06*rpm/REDLINE)*(cut?.28:1):0;setP(E.eg.gain,vol,cut?.012:.04);
+ setP(E.lp.frequency,500+G.lp+rpm*.42+load*2600,.04);setP(E.pk.frequency,G.pk+rpm*.09,.08);
+ setP(E.o4.frequency,Math.max(60,rpm/60*TEETH[gear]*.5),.03);setP(E.g4.gain,on&&spd>.03?(.01+.018*load):0,.06);
+ setP(E.bp.frequency,Math.max(120,f*2.5),.05);setP(E.ng.gain,on?(.02+G.intake*load)*rpm/REDLINE:0,.05);
+ var gst=Math.abs(gust);setP(E.wg.gain,on?Math.min(.3,spd*spd*.2+gst*.25+TH.rain*.03):0,.1);setP(E.wf.frequency,900+gst*900,.2);
  setP(E.tg.gain,on?(offr?.22:segAt(pos+PZ).P.ter==="wild"?.06:.015)*Math.min(1,spd*1.6):0,.06);
- setP(E.rg.gain,on?.045*TH.rain:0,.3);
- popCD-=dt;if(on&&load<.1&&rpm>5500&&popCD<=0&&Math.random()<dt*7*rpm/REDLINE){popCD=.07;crackle(.5+Math.random()*.6)}}
+ setP(E.rg.gain,on?.05*TH.rain:0,.3);
+ // 收油時的排氣回火爆裂聲
+ popCD-=dt;if(on&&load<.1&&rpm>6500&&popCD<=0&&Math.random()<dt*7*rpm/REDLINE){popCD=.07;crackle(.5+Math.random()*.6)}}
 function burst(dur,vol,ftype,freq,q,delay){if(!E||mute)return;var ac=E.ac,s=ac.createBufferSource(),f=ac.createBiquadFilter(),g=ac.createGain(),t=ac.currentTime+(delay||0);
  s.buffer=E.nb;f.type=ftype;f.frequency.value=freq;f.Q.value=q||1;g.gain.setValueAtTime(vol,t);g.gain.exponentialRampToValueAtTime(.0001,t+dur);s.connect(f);f.connect(g);g.connect(E.master);s.start(t,Math.random()*1.5);s.stop(t+dur+.02)}
 function tone(f,d,type,vol,slide,delay){if(!E||mute)return;var ac=E.ac,o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime+(delay||0);o.type=type||"square";o.frequency.setValueAtTime(f,t);if(slide)o.frequency.exponentialRampToValueAtTime(slide,t+d);
  g.gain.setValueAtTime(vol||.05,t);g.gain.exponentialRampToValueAtTime(.0001,t+d);o.connect(g);g.connect(E.master);o.start(t);o.stop(t+d+.02)}
-function crackle(v){burst(.06,.35*v,"bandpass",800+Math.random()*700,1.2);tone(50+Math.random()*25,.07,"sine",.3*v,30)}
-function crackleAt(d){burst(.06,.3,"bandpass",800+Math.random()*800,1.3,d);tone(45+Math.random()*30,.06,"sine",.26,30,d)}
+function crackle(v){burst(.05,.35*v,"bandpass",1300+Math.random()*900,1.2);tone(70+Math.random()*30,.06,"sine",.25*v,40)}
+function crackleAt(d){burst(.05,.3,"bandpass",1200+Math.random()*1000,1.3,d);tone(60+Math.random()*40,.05,"sine",.22,40,d)}
 // 換檔：升檔「斷火＋低沉排氣啪聲＋該檔的齒輪聲」，降檔「補油＋回火」
-function shiftUpSound(g){burst(.09,.5,"lowpass",420,1);tone(90,.05,"square",.06,60);tone(110+g*24,.07,"triangle",.05,0,.03);burst(.05,.22,"bandpass",1400,2,.04)}
-function shiftDownSound(g){tone(80,.05,"square",.06,50);tone(110+g*24,.06,"triangle",.04);for(var i=0;i<3+Math.random()*3;i++)crackleAt(.05+i*.07+Math.random()*.05)}
+function shiftUpSound(g){burst(.08,.45,"lowpass",700,1);tone(140,.035,"square",.05,90);tone(170+g*32,.06,"triangle",.05,0,.03);burst(.04,.25,"bandpass",2200,2,.04)}
+function shiftDownSound(g){tone(110,.04,"square",.05,70);tone(170+g*32,.05,"triangle",.04);for(var i=0;i<3+Math.random()*3;i++)crackleAt(.05+i*.07+Math.random()*.05)}
 function crashSound(big){burst(big?.45:.22,big?.9:.6,"lowpass",big?450:800,.8);tone(big?70:130,big?.4:.2,"sawtooth",.18,35);if(big)burst(.3,.4,"bandpass",3000,3,.03)}
 function thunder(dist){var d=.25+dist*1.2;burst(.35,.7,"lowpass",900,.7,d);burst(2.4,.8,"lowpass",120,.6,d+.05);burst(1.6,.5,"lowpass",220,.8,d+.5)}
 function boom(near){burst(.6,near?1:.6,"lowpass",300,.7);tone(55,.6,"sine",near?.5:.3,28);burst(.25,.5,"bandpass",2200,1.5,.02)}
@@ -464,7 +461,7 @@ function dropItem(r){var types=["bomb","bomb","crate","tire","oil","crate"],nm=t
 
 // ================= 更新 =================
 function updPitch(dt){var a=segAt(pos+PZ),b=segAt(pos+PZ+SEG*6),slope=((a.y2-a.y1)+(b.y2-b.y1))/2/SEG;pitch+=(slope*.85-pitch)*Math.min(1,dt*5)}
-function torque(r){var x=(r-900)/10100;return .55+.55*Math.sin(Math.min(1,Math.max(0,x))*Math.PI*.92)}
+function torque(r){var x=(r-1000)/12000;return .55+.55*Math.sin(Math.min(1,Math.max(0,x))*Math.PI*.92)}
 function camTheme(){var i=Math.floor((pos+PZ)/SEG),z=zoneAt(i),T=ZT[z];if(z+1<ZONES.length){var b=ZONES[z+1].s0;if(i>b-TR)T=blendTheme(ZT[z],ZT[z+1],(i-(b-TR))/(2*TR))}
  if(z>0){var b0=ZONES[z].s0;if(i<b0+TR)T=blendTheme(ZT[z-1],ZT[z],(i-(b0-TR))/(2*TR))}return T}
 function update(dt){t+=dt;var s0=segAt(pos+PZ),sp=speed/MAXS;TH=camTheme();var road=s0.P.ter,grip=TH.grip;
@@ -472,8 +469,8 @@ function update(dt){t+=dt;var s0=segAt(pos+PZ),sp=speed/MAXS;TH=camTheme();var r
  var thr=OPT.thr==="auto"?!brake:(keys.ArrowUp||keys.KeyW||tbtn.tg);
  pumpQueue(state==="count"?12:5);
  if(state==="count"){countT-=dt;var tick=Math.ceil(countT);if(tick!==update.lt&&tick>=0&&tick<=3){update.lt=tick;if(tick>0)tone(660,.18,"sine",.12);else tone(1320,.45,"sine",.14)}
-  var tr=thr?7800:IDLE;rpm+=(tr-rpm)*Math.min(1,dt*(thr?5:2.5));if(rpm>7600&&thr)rpm=7400+Math.random()*400;
-  engineSound(rpm,thr?.85:.05,false,0,false,dt);if(countT<=0){state="race";if(thr&&rpm>5000)speed=MAXS*.05}return}
+  var tr=thr?9000:IDLE;rpm+=(tr-rpm)*Math.min(1,dt*(thr?5:2.5));if(rpm>8800&&thr)rpm=8600+Math.random()*400;
+  engineSound(rpm,thr?.85:.05,false,0,false,dt);if(countT<=0){state="race";if(thr&&rpm>6000)speed=MAXS*.05}return}
  if(state==="done"){thr=false;brake=true;left=right=false}
  // 場景切換
  var zc=zoneAt(s0.i);if(zc!==zoneNow){zoneNow=zc;if(ZONES[zc].b){bannerT=3;bannerTxt=ZONES[zc].b;tone(523,.15,"sine",.08);tone(784,.25,"sine",.08,0,.15)}}
@@ -494,8 +491,8 @@ function update(dt){t+=dt;var s0=segAt(pos+PZ),sp=speed/MAXS;TH=camTheme();var r
  target=Math.max(IDLE,target);
  if(shiftT>0){shiftT-=dt;rpm+=(target-rpm)*Math.min(1,dt*28)}else rpm+=(target-rpm)*Math.min(1,dt*20);
  if(limT>0){limT-=dt;rpm+=800*limT}
- var limiter=false;if(rpm>=REDLINE-50&&thr){limiter=true;rpm=REDLINE-120-Math.random()*350}
- if(OPT.gear==="auto"&&shiftT<=0&&state==="race"&&!crashing){if(thr&&rpm>10300&&gear<NG)doShift(gear+1);else if(gear>1&&rpm<(brake?6200:4600))doShift(gear-1)}
+ var limiter=false;if(rpm>=REDLINE-50&&thr){limiter=true;rpm=REDLINE-150-Math.random()*400}
+ if(OPT.gear==="auto"&&shiftT<=0&&state==="race"&&!crashing){if(thr&&rpm>12300&&gear<NG)doShift(gear+1);else if(gear>1&&rpm<(brake?7200:5400))doShift(gear-1)}
  var acc=0,off=Math.abs(px)>1.02,cut=shiftT>0&&shiftT>.04;
  if(thr&&!cut&&!limiter)acc=MAXS/6.6*GEAR_F[gear]*torque(rpm);
  if(brake)acc=-MAXS*.85*Math.min(1,grip+.05)*(sp>.02?1:0);
@@ -682,7 +679,7 @@ function drawCockpit(){var mode=OPT.dash,u=U*(mode==="full"?.85:.6),cxm=CW/2,by=
  cx.strokeStyle="rgba(255,255,255,.25)";cx.lineWidth=u*3;cx.beginPath();cx.moveTo(cxm-u*200,by-u*300);cx.quadraticCurveTo(cxm,by-u*390,cxm+u*200,by-u*300);cx.stroke()}
  else cx.translate(0,u*110);
  cx.fillStyle="#0b0d12";rr(cxm-u*190,by-u*300,u*380,u*150,u*30);cx.fill();cx.strokeStyle="#374151";cx.lineWidth=u*4;cx.stroke();
- var TMAX=12000,tx=cxm-u*95,ty=by-u*210,trd=u*68,frac=Math.min(1,rpm/TMAX),a0=Math.PI*.8,a1=Math.PI*2.2;
+ var TMAX=14000,tx=cxm-u*95,ty=by-u*210,trd=u*68,frac=Math.min(1,rpm/TMAX),a0=Math.PI*.8,a1=Math.PI*2.2;
  cx.fillStyle=night?"#0f1a2e":"#111827";cx.beginPath();cx.arc(tx,ty,trd,0,6.283);cx.fill();
  cx.lineWidth=u*7;cx.strokeStyle="#334155";cx.beginPath();cx.arc(tx,ty,trd*.82,a0,a1);cx.stroke();
  cx.strokeStyle=night?"#38bdf8":"#e5e7eb";cx.beginPath();cx.arc(tx,ty,trd*.82,a0,a0+(a1-a0)*Math.min(frac,REDLINE/TMAX));cx.stroke();

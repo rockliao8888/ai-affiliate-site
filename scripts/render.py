@@ -9,7 +9,7 @@ from util import tv_movie_url
 
 NAV = [("index.html", "首頁"), ("trends.html", "熱門話題"), ("stocks.html", "潛力觀察股"), ("etf.html", "ETF 折溢價"),
        ("fx.html", "匯率"), ("music.html", "音樂榜"), ("books.html", "暢銷書"),
-       ("movies.html", "電影榜"), ("top10.html", "10大熱門"), ("popular.html", "美食運動旅遊"), ("rankings.html", "人氣排行"), ("deals.html", "優惠活動"), ("apps.html", "App/Podcast"),
+       ("movies.html", "電影榜"), ("top10.html", "10大熱門"), ("popular.html", "美食運動旅遊"), ("rankings.html", "人氣排行"), ("jobs.html", "熱門工作"), ("deals.html", "優惠活動"), ("apps.html", "App/Podcast"),
        ("health.html", "健康小百科"), ("games.html", "小遊戲"), ("blog/index.html", "專欄"), ("support.html", "支持本站")]
 
 CSS = """
@@ -1131,14 +1131,99 @@ def popular_page(ctx, d):
                 "美食排行榜：台灣近 7 天最熱門美食影片，以及運動、旅遊熱門影片與景點遊客人次排行", aff_box(ctx, "home", 2))
 
 
+# ------------------------------------------------------------- 熱門工作排行榜 ----
+def _job_new(x, pt=False):
+    n = (x.get("newpt") if pt else None) or x.get("new")
+    if not n or not n.get("url", "").startswith("https://job.taiwanjobs.gov.tw/"):
+        return ""
+    return ('<div class="mlinks"><a href="%s" target="_blank" rel="noopener">📋 台灣就業通最新%s職缺：%s（%s）%s →</a></div>'
+            % (e(n["url"]), "兼職" if pt and x.get("newpt") else "", e(n["title"]), e(n["city"]), (" " + e(n["sal"])) if n.get("sal") else ""))
+
+
+def _job_list(items, kind):
+    out = []
+    for x in items:
+        if kind == "pay":
+            info = "起薪中位數 %s%s・%s 筆職缺" % (x["lo"], "（上限中位數 %s）" % x["hi"] if x.get("hi") else "", "{:,}".format(x["n"]))
+        elif kind == "part":
+            info = "兼職 %s 筆%s・全職兼職合計徵才 %s 人" % ("{:,}".format(x["pt"]), "・時薪中位數 %d 元" % x["hr"] if x.get("hr") else "", "{:,}".format(x["p"]))
+        else:
+            sal = ("%s～%s" % (x["lo"].replace(" 萬", ""), x["hi"]) if x.get("hi") and x["hi"] != x["lo"] else x["lo"]) if x.get("lo") else ""
+            info = "徵才 %s 人・%s 筆職缺%s・多在%s" % ("{:,}".format(x["p"]), "{:,}".format(x["n"]), "・月薪中位數 %s" % sal if sal else "", "、".join(x.get("cities") or []))
+        out.append('<li><b>%d</b><div class="t"><div><a href="%s" target="_blank" rel="noopener">%s</a> <span class="jtag">%s</span></div><small>%s</small>%s</div></li>'
+                   % (x["rank"], e(_sq(x["name"] + " 職缺")), e(x["name"]), e(x.get("big") or ""), info, _job_new(x, kind == "part")))
+    return '<ol class="rank">%s</ol>' % "".join(out)
+
+
+def _share_list(items):
+    top = max([x["pct"] for x in items] or [1])
+    return '<ol class="rank">%s</ol>' % "".join(
+        '<li><b>%d</b><div class="t"><div>%s</div><small>徵才 %s 人・占 %s%%</small><div class="jbar"><i style="width:%.0f%%"></i></div></div></li>'
+        % (x["rank"], e(x["name"]), "{:,}".format(x["p"]), x["pct"], x["pct"] * 100 / top) for x in items)
+
+
+def _bls_list(items, most=False):
+    return '<ol class="rank">%s</ol>' % "".join(
+        '<li><b>%d</b><div class="t"><div><a href="%s" target="_blank" rel="noopener">%s</a> <span class="jtag">%s</span></div><small>%s10 年成長 %s%%・年薪中位數 US$%s</small></div></li>'
+        % (i + 1, e(_sq(x["en"] + " career outlook")), e(x["name"]), e(x["en"]), ("新增 %s 萬個工作・" % ("%.1f" % (x["add"] / 10)).rstrip("0").rstrip(".")) if most else "",
+           x["pct"], "{:,}".format(x["wage"])) for i, x in enumerate(items))
+
+
+def jobs_page(ctx, d):
+    from util import config
+    j, w = d.get("jobs") or {}, config("jobs_world.json") or {}
+    lists = {x["key"]: x for x in (d.get("rankings") or {}).get("lists", [])}
+    src = ('<a href="https://data.gov.tw/dataset/44062" target="_blank" rel="noopener">勞動部勞動力發展署「台灣就業通網站職缺清單」</a>'
+           '（政府資料開放授權條款第 1 版）')
+    tw = []
+    if j.get("demand"):
+        tw.append('<div class="card" id="job_demand"><h3>🔥 徵才人數最多的工作</h3><p class="mini">全國有效職缺的徵才人數加總</p>%s</div>' % _job_list(j["demand"], "demand"))
+    if j.get("pay"):
+        tw.append('<div class="card" id="job_pay"><h3>💰 起薪最高的工作</h3><p class="mini">月薪職缺的薪資下限中位數（至少 15 筆職缺）</p>%s</div>' % _job_list(j["pay"], "pay"))
+    if j.get("part"):
+        tw.append('<div class="card" id="job_part"><h3>⏰ 兼職職缺最多的工作</h3><p class="mini">兼職（部分工時）職缺筆數</p>%s</div>' % _job_list(j["part"], "part"))
+    if j.get("big"):
+        tw.append('<div class="card" id="job_big"><h3>🏭 各職類徵才人數占比</h3><p class="mini">依台灣就業通職務大類別</p>%s</div>' % _share_list(j["big"]))
+    if j.get("city"):
+        tw.append('<div class="card" id="job_city"><h3>📍 各縣市徵才人數</h3><p class="mini">依工作地點</p>%s</div>' % _share_list(j["city"]))
+    if lists.get("job_tw"):
+        x = lists["job_tw"]
+        tw.append('<div class="card" id="job_tw"><h3>💼 %s</h3><p class="mini">中文維基百科近 30 天瀏覽次數</p>%s</div>' % (e(x["title"]), _pv_list(ctx, x["items"], "job")))
+    world = []
+    if w.get("fastest"):
+        world.append('<div class="card" id="job_fast"><h3>📈 美國成長最快的工作</h3><p class="mini">美國勞工統計局 %s 年就業推估・成長率</p>%s</div>' % (e(w.get("period", "")), _bls_list(w["fastest"])))
+    if w.get("most"):
+        world.append('<div class="card" id="job_most"><h3>🧑‍💼 美國新增工作最多的職業</h3><p class="mini">美國勞工統計局 %s 年就業推估・新增人數</p>%s</div>' % (e(w.get("period", "")), _bls_list(w["most"], True)))
+    if lists.get("job_world"):
+        x = lists["job_world"]
+        world.append('<div class="card" id="job_world"><h3>🧳 %s</h3><p class="mini">英文維基百科近 30 天瀏覽次數</p>%s</div>' % (e(x["title"]), _pv_list(ctx, x["items"], "job")))
+    summary = ('<p class="sub">台灣就業通目前有效職缺 <b>%s</b> 筆、徵才 <b>%s</b> 人（%s 更新）｜國外看美國官方就業推估與英文維基關注度</p>'
+               % ("{:,}".format(j["n"]), "{:,}".format(j["p"]), e(j.get("date", ""))) if j.get("n") else '<p class="sub">國內看台灣就業通職缺統計，國外看美國官方就業推估</p>')
+    body = ('<style>.mlinks{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;margin-top:2px}.jtag{font-size:12px;color:var(--mute);background:var(--brand2);border-radius:6px;padding:1px 6px;white-space:nowrap}'
+            '.jobs .rank .t div{white-space:normal}.jobs .mlinks a{line-height:1.5}.jbar{height:6px;background:var(--line);border-radius:4px;margin-top:4px;overflow:hidden}.jbar i{display:block;height:100%%;background:var(--brand)}'
+            '.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px}.chip{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:14px;color:var(--ink)}</style>'
+            '<div class="jobs"><h1>熱門工作排行榜：徵才最多、起薪最高、兼職熱門的工作</h1>%s%s'
+            '<div class="chips"><a class="chip" href="#g-tw">🇹🇼 國內熱門工作</a><a class="chip" href="#g-world">🌍 國外熱門工作</a></div>'
+            '<h2 id="g-tw">🇹🇼 國內熱門工作</h2><div class="grid">%s</div>%s<h2 id="g-world">🌍 國外熱門工作</h2><div class="grid">%s</div>'
+            '<p class="note">國內排行依%s每天統計：只計算近 120 天內更新、尚未截止的職缺；徵才人數以每筆職缺的「雇用人數」加總（單筆最多計 50 人）。'
+            '台灣就業通是政府的公立就業服務網站，製造、照顧服務、餐飲等基層職缺比例較高，不包含民間人力銀行的職缺，所以排行代表「公立就業服務的徵才需求」，不是全體就業市場。'
+            '薪資為雇主刊登的薪資範圍，實際薪資以面試與勞動契約為準。「最新職缺」連結會開啟台灣就業通的官方職缺頁，職缺可能隨時額滿或下架。'
+            '國外排行依<a href="%s" target="_blank" rel="noopener">美國勞工統計局（BLS）就業推估</a>（美國聯邦政府資料，屬公共領域），每年更新一次；年薪為 %s 年中位數。'
+            '職業關注度榜依維基百科條目近 30 天瀏覽次數（Wikimedia Pageviews API，CC0），代表大家對這個職業的好奇程度，不是職缺數或薪資。'
+            '點職業名稱會開啟 Google 搜尋。</p></div>'
+            % (summary, note_stale(d, "jobs"), "".join(tw), ad_slot(ctx), "".join(world), src, e(w.get("src_fast", "https://www.bls.gov/emp/")), e(w.get("wage_year", ""))))
+    return page(ctx, "jobs.html", "熱門工作排行榜｜徵才最多・起薪最高・兼職熱門工作", body,
+                "熱門工作排行榜：台灣就業通全國職缺每天統計，徵才人數最多、起薪最高、兼職熱門的工作與縣市分布，加上美國成長最快的職業", aff_box(ctx, "home", 2))
+
+
 # ------------------------------------------------------------- 人氣排行榜 ----
 RANK_GROUPS = [("ktv", "🎤 KTV 點歌排行"), ("health", "🩺 健康生活大小事"), ("anisong", "🎵 動漫主題曲"), ("game", "🎮 電玩遊戲"), ("oldies", "📻 經典老歌"),
                ("hokkien", "🎙️ 經典在地語言歌曲（閩南語／日本演歌）"), ("presale", "🏠 新建案銷售"), ("car", "🚗 汽車車款"), ("mustsee", "🏞️ 此生必訪景點"), ("hidden", "🌿 私房景點"),
                ("foodstreet", "🏮 美食街・老街"), ("trail", "🥾 步道・健行"), ("nightmarket", "🌃 夜市"),
                ("tech", "📱 3C 產品"), ("snack", "🍘 零嘴"), ("noodle", "🍜 泡麵"), ("bucket", "✨ 此生必做的願望"),
-               ("shopping", "🛒 購物網站"), ("dating", "💞 交友軟體"), ("stock", "📈 熱門股（關注度）"), ("etf", "📊 熱門 ETF（關注度）")]
+               ("job", "💼 熱門職業（關注度）"), ("shopping", "🛒 購物網站"), ("dating", "💞 交友軟體"), ("stock", "📈 熱門股（關注度）"), ("etf", "📊 熱門 ETF（關注度）")]
 RANK_LINKS = {"car": "car", "anisong": "song", "mustsee": "map", "hidden": "map", "foodstreet": "map", "trail": "map", "nightmarket": "map", "oldies": "song", "hokkien": "song",
-              "game": "game", "tech": "shop", "snack": "shop", "noodle": "shop", "shopping": "", "dating": "", "stock": "", "etf": "", "health": ""}
+              "game": "game", "tech": "shop", "snack": "shop", "noodle": "shop", "shopping": "", "dating": "", "stock": "", "etf": "", "health": "", "job": "job"}
 
 
 def _yt_q(q):
@@ -1157,6 +1242,8 @@ def _rank_links(ctx, kind, x):
         links += [("🎬 試駕影片", _yt_q(q + " 試駕"), ""), ("💰 車價與規格", _sq(q + " 車價 規格"), "")]
     elif kind == "game":
         links.append(("🎬 預告與實況", _yt_q(q + " 遊戲"), ""))
+    elif kind == "job":
+        links.append(("🔎 Google 搜尋職缺", _sq(q), ""))
     elif kind == "shop" and ctx.shop("x"):
         links.append(("🛒 看價格", ctx.shop(q), "sponsored nofollow "))
     links.append(("📖 維基百科", x["wiki"], ""))
@@ -1556,7 +1643,7 @@ def home_page(ctx, d, brief, posts):
         _tile("✍️ 最新專欄", "blog/index.html", post_li),
         aff_tile_at(3),
     ]
-    tabs = [("index.html", "探索"), ("trends.html", "熱門話題"), ("stocks.html", "財經"), ("etf.html", "ETF"), ("music.html", "音樂"), ("movies.html", "影音"), ("top10.html", "10大熱門"), ("popular.html", "美食運動旅遊"), ("rankings.html", "人氣排行"), ("deals.html", "優惠"),
+    tabs = [("index.html", "探索"), ("trends.html", "熱門話題"), ("stocks.html", "財經"), ("etf.html", "ETF"), ("music.html", "音樂"), ("movies.html", "影音"), ("top10.html", "10大熱門"), ("popular.html", "美食運動旅遊"), ("rankings.html", "人氣排行"), ("jobs.html", "熱門工作"), ("deals.html", "優惠"),
             ("books.html", "閱讀"), ("health.html", "健康"), ("blog/index.html", "專欄")]
     # 影音輪播放在整個網站最上方（標題列選單之前），手機一打開就看到
     top = '<style>%s</style><div class="hero">%s</div>' % (HOME_CSS + SEARCH_CSS, carousel)

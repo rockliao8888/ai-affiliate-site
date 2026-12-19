@@ -1,0 +1,141 @@
+{
+ "_說明": "國外熱門工作：美國勞工統計局（U.S. Bureau of Labor Statistics）就業推估，美國聯邦政府著作屬公共領域，可自由使用。每年 9 月左右 BLS 發布新一期推估時更新本檔。name 為顯示名稱，en 為 BLS 原文職業名稱，pct 為 10 年就業成長率（%），add 為新增工作數（千人），wage 為年薪中位數（美元）。",
+ "period": "2025–2035",
+ "wage_year": "2025",
+ "src_fast": "https://www.bls.gov/emp/tables/fastest-growing-occupations.htm",
+ "src_most": "https://www.bls.gov/emp/tables/occupations-most-job-growth.htm",
+ "fastest": [
+  {
+   "name": "專科護理師",
+   "en": "Nurse practitioners",
+   "pct": 41.0,
+   "wage": 132300
+  },
+  {
+   "name": "太陽能板安裝技師",
+   "en": "Solar photovoltaic installers",
+   "pct": 36.5,
+   "wage": 53140
+  },
+  {
+   "name": "資料科學家",
+   "en": "Data scientists",
+   "pct": 34.6,
+   "wage": 120230
+  },
+  {
+   "name": "風力發電機維修技師",
+   "en": "Wind turbine service technicians",
+   "pct": 29.5,
+   "wage": 64120
+  },
+  {
+   "name": "醫療機構管理師",
+   "en": "Medical and health services managers",
+   "pct": 24.2,
+   "wage": 123860
+  },
+  {
+   "name": "物理治療助理",
+   "en": "Physical therapist assistants",
+   "pct": 23.0,
+   "wage": 68380
+  },
+  {
+   "name": "精神科技術員",
+   "en": "Psychiatric technicians",
+   "pct": 22.3,
+   "wage": 45130
+  },
+  {
+   "name": "電腦與資訊研究科學家",
+   "en": "Computer and information research scientists",
+   "pct": 21.8,
+   "wage": 140300
+  },
+  {
+   "name": "職能治療助理",
+   "en": "Occupational therapy assistants",
+   "pct": 21.5,
+   "wage": 72300
+  },
+  {
+   "name": "眼科醫療技術員",
+   "en": "Ophthalmic medical technicians",
+   "pct": 21.4,
+   "wage": 45570
+  }
+ ],
+ "most": [
+  {
+   "name": "居家照護與個人照顧員",
+   "en": "Home health and personal care aides",
+   "add": 847.3,
+   "pct": 18.1,
+   "wage": 35800
+  },
+  {
+   "name": "理貨與揀貨員",
+   "en": "Stockers and order fillers",
+   "add": 250.7,
+   "pct": 8.9,
+   "wage": 37330
+  },
+  {
+   "name": "速食與櫃檯服務員",
+   "en": "Fast food and counter workers",
+   "add": 223.3,
+   "pct": 5.8,
+   "wage": 31200
+  },
+  {
+   "name": "註冊護理師",
+   "en": "Registered nurses",
+   "add": 194.7,
+   "pct": 5.6,
+   "wage": 97550
+  },
+  {
+   "name": "總經理與營運主管",
+   "en": "General and operations managers",
+   "add": 181.3,
+   "pct": 5.0,
+   "wage": 105770
+  },
+  {
+   "name": "軟體開發人員",
+   "en": "Software developers",
+   "add": 174.7,
+   "pct": 10.2,
+   "wage": 135980
+  },
+  {
+   "name": "餐廳廚師",
+   "en": "Cooks, restaurant",
+   "add": 171.4,
+   "pct": 12.1,
+   "wage": 37390
+  },
+  {
+   "name": "醫療機構管理師",
+   "en": "Medical and health services managers",
+   "add": 155.1,
+   "pct": 24.2,
+   "wage": 123860
+  },
+  {
+   "name": "專科護理師",
+   "en": "Nurse practitioners",
+   "add": 137.8,
+   "pct": 41.0,
+   "wage": 132300
+  },
+  {
+   "name": "營建工人",
+   "en": "Construction laborers",
+   "add": 109.3,
+   "pct": 7.3,
+   "wage": 47120
+  }
+ ]
+}

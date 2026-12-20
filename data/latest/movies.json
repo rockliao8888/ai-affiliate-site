@@ -34,19 +34,19 @@
   },
   {
    "rank": 5,
-   "name": "007 空降危機",
-   "genre": "動作與歷險",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/85/56/54/855654d6-82e0-9645-2930-90300484e97f/2000x3000_Skyfall_MTR.lsr/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id598856950",
-   "summary": "丹尼爾克雷格再次回歸飾演詹姆士龐德，而M（茱蒂丹契飾）遭到過去陰影糾纏，他對她的忠誠也受到了考驗。007必須不計個人代價，追查並摧毀這份威脅。哈維爾巴登與雷夫范恩斯也為本片增添星光。"
-  },
-  {
-   "rank": 6,
    "name": "阿瑪迪斯",
    "genre": "特別專題",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/43/e6/fe/43e6fe2e-c017-d92b-790c-5403021a990d/Amadeus_TC_4K_V_DD_KA_TT_2000x3000_300dpi_TW.jpg/115x170bb.png",
    "url": "https://tv.apple.com/tw/movie/id1778694892",
    "summary": "年邁的作曲家薩列里在瘋人院回憶起往事，當時的年輕莫札特在宮廷中備受皇帝約瑟夫二世的青睞。薩列里內心充滿了嫉妒，他對自己的平庸感到懊悔，並怨恨上帝賜予庸俗的莫札特有如神助的才華。由於無法比肩莫札特的才華，薩列里破壞了莫札特的職業生涯，並暗中委"
+  },
+  {
+   "rank": 6,
+   "name": "007 空降危機",
+   "genre": "動作與歷險",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/85/56/54/855654d6-82e0-9645-2930-90300484e97f/2000x3000_Skyfall_MTR.lsr/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id598856950",
+   "summary": "丹尼爾克雷格再次回歸飾演詹姆士龐德，而M（茱蒂丹契飾）遭到過去陰影糾纏，他對她的忠誠也受到了考驗。007必須不計個人代價，追查並摧毀這份威脅。哈維爾巴登與雷夫范恩斯也為本片增添星光。"
   },
   {
    "rank": 7,
@@ -138,6 +138,14 @@
   },
   {
    "rank": 18,
+   "name": "Thelma & Louise",
+   "genre": "劇情片",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/4f/38/04/4f38041c-438f-fe54-6f02-0c957583aef6/pr_source.lsr/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id761968530",
+   "summary": "Somebody said get a life...so they did. In Ridley Scott's adventurous road picture, two friends --unhappy housewife Thel"
+  },
+  {
+   "rank": 19,
    "name": "Creed II",
    "genre": "劇情片",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/ad/99/5a/ad995a44-63d1-aef5-fad5-f9f898abaffd/pr_source.lsr/115x170bb.png",
@@ -145,20 +153,12 @@
    "summary": "Life has become a balancing act for Adonis Creed (Michael B. Jordan). Between personal obligations and training for his "
   },
   {
-   "rank": 19,
+   "rank": 20,
    "name": "馬里奧·普佐《教父大結局》：麥可·科里昂之死",
    "genre": "劇情片",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video124/v4/fb/a4/e1/fba4e15e-7232-4299-b6ba-0e0cf115f4d0/pr_source.jpg/115x170bb.png",
    "url": "https://tv.apple.com/tw/movie/id1535784478",
    "summary": "導演兼編劇弗朗西斯福特科波拉在他的史詩教父三部曲中帶來了他對最後一部電影的最終編輯和修復—馬里奧普佐《教父大結局》：麥可科里昂之死。現年60多歲的麥可柯里昂（艾爾帕西諾飾）試圖讓家人擺脫犯罪，並為他的帝國尋找合適的繼任者。那個繼任者可能是火"
-  },
-  {
-   "rank": 20,
-   "name": "Thelma & Louise",
-   "genre": "劇情片",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/4f/38/04/4f38041c-438f-fe54-6f02-0c957583aef6/pr_source.lsr/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id761968530",
-   "summary": "Somebody said get a life...so they did. In Ridley Scott's adventurous road picture, two friends --unhappy housewife Thel"
   },
   {
    "rank": 21,
@@ -178,19 +178,19 @@
   },
   {
    "rank": 23,
-   "name": "金牌拳手3",
-   "genre": "劇情片",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/e8/0b/31/e80b316d-fda6-8d11-eadc-def2e49d0c2e/pr_source.lsr/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id1671249235",
-   "summary": "稱霸拳壇後，阿丹尼斯奎德事業與家庭兩得意。但他現在要賭上自己的未來，迎戰另一個拳手。這個敵手曾是他的朋友，並且一無所有，打算透過這場決鬥翻身。"
-  },
-  {
-   "rank": 24,
    "name": "12 Angry Men (1957)",
    "genre": "劇情片",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/ac/a7/b6/aca7b657-5e3a-ae59-2877-fdc7a0f42555/pr_source.lsr/115x170bb.png",
    "url": "https://tv.apple.com/tw/movie/id299020164",
    "summary": "A hot, muggy New York City... Twelve white-male jurors try to reach a verdict in a murder trial--a case involving a Puer"
+  },
+  {
+   "rank": 24,
+   "name": "金牌拳手3",
+   "genre": "劇情片",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/e8/0b/31/e80b316d-fda6-8d11-eadc-def2e49d0c2e/pr_source.lsr/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id1671249235",
+   "summary": "稱霸拳壇後，阿丹尼斯奎德事業與家庭兩得意。但他現在要賭上自己的未來，迎戰另一個拳手。這個敵手曾是他的朋友，並且一無所有，打算透過這場決鬥翻身。"
   },
   {
    "rank": 25,
@@ -244,19 +244,19 @@
   },
   {
    "rank": 6,
-   "name": "Paper Tiger",
-   "genre": "Thriller",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/4d/be/d1/4dbed151-1dec-9d03-11bd-d08142b038b5/Paper_Tiger_Apple_2000x3000_Keyart.png/115x170bb.png",
-   "url": "https://tv.apple.com/us/movie/id6822472796",
-   "summary": "In 1986 New York, family man Irwin (Miles Teller) and his ex-cop brother, Gary, (Adam Driver) find themselves pulled int"
-  },
-  {
-   "rank": 7,
    "name": "Rudolph the Red-Nosed Reindeer",
    "genre": "Kids & Family",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/5f/11/45/5f114526-b88c-3f5a-cda9-94a3b3b9d864/15B58_MLNA.jpg/115x170bb.png",
    "url": "https://tv.apple.com/us/movie/id1592867461",
    "summary": "Have a holly jolly Christmas with the most famous reindeer of all in the original holiday special, Rudolph the Red-Nosed"
+  },
+  {
+   "rank": 7,
+   "name": "Paper Tiger",
+   "genre": "Thriller",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/4d/be/d1/4dbed151-1dec-9d03-11bd-d08142b038b5/Paper_Tiger_Apple_2000x3000_Keyart.png/115x170bb.png",
+   "url": "https://tv.apple.com/us/movie/id6822472796",
+   "summary": "In 1986 New York, family man Irwin (Miles Teller) and his ex-cop brother, Gary, (Adam Driver) find themselves pulled int"
   },
   {
    "rank": 8,
@@ -300,19 +300,19 @@
   },
   {
    "rank": 13,
-   "name": "Batman Knightfall : Part 2 Knightquest",
-   "genre": "Action & Adventure",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/ca/d8/72/cad8729d-103b-5294-e650-5bb9dda8f1ba/Batman_Knightfall_Pt2_Knightquest_TT_2000x3000_300dpi_EN.jpg/115x170bb.png",
-   "url": "https://tv.apple.com/us/movie/id6811235064",
-   "summary": "Batman lies broken at the hands of the villainous mastermind Bane. With Bruce Wayne paralyzed from the waist down and un"
-  },
-  {
-   "rank": 14,
    "name": "Illumination Presents: Dr. Seuss' The Grinch",
    "genre": "Kids & Family",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/3b/ff/bb/3bffbba0-0e10-ec77-26a3-6b8561739de5/Grinch_Holiday_LSR_2000x3000.png/115x170bb.png",
    "url": "https://tv.apple.com/us/movie/id1440401528",
    "summary": "Illumination and Universal Pictures present The Grinch, based on Dr. Seuss' beloved classic. The Grinch tells the story "
+  },
+  {
+   "rank": 14,
+   "name": "Batman Knightfall : Part 2 Knightquest",
+   "genre": "Action & Adventure",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/ca/d8/72/cad8729d-103b-5294-e650-5bb9dda8f1ba/Batman_Knightfall_Pt2_Knightquest_TT_2000x3000_300dpi_EN.jpg/115x170bb.png",
+   "url": "https://tv.apple.com/us/movie/id6811235064",
+   "summary": "Batman lies broken at the hands of the villainous mastermind Bane. With Bruce Wayne paralyzed from the waist down and un"
   },
   {
    "rank": 15,
@@ -324,19 +324,19 @@
   },
   {
    "rank": 16,
-   "name": "Wildwood",
-   "genre": "Action & Adventure",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/55/09/54/55095453-24d1-d810-aa82-9ab84cd058a7/Wildwood_iTunes_BoxArt_2000x3000.jpg/115x170bb.png",
-   "url": "https://tv.apple.com/us/movie/id6819998893",
-   "summary": "Wildwood is a handcrafted epic fantasy that transports audiences into a secret, dangerously alive world. A girl's desper"
-  },
-  {
-   "rank": 17,
    "name": "Home Alone",
    "genre": "Comedy",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video114/v4/8d/3c/95/8d3c9554-9e51-5d6b-3e22-62949d73aa68/FOX_HOME_ALONE_ENGLISH_POST_HOLIDAY_WW_ARTWORK_EN_2000x3000_2EBTV7000000NK.png/115x170bb.png",
    "url": "https://tv.apple.com/us/movie/id344796733",
    "summary": "Eight-year-old Kevin McCallister (Macaulay Culkin) has become the man of the house, overnight! Accidentally left behind "
+  },
+  {
+   "rank": 17,
+   "name": "Wildwood",
+   "genre": "Action & Adventure",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/55/09/54/55095453-24d1-d810-aa82-9ab84cd058a7/Wildwood_iTunes_BoxArt_2000x3000.jpg/115x170bb.png",
+   "url": "https://tv.apple.com/us/movie/id6819998893",
+   "summary": "Wildwood is a handcrafted epic fantasy that transports audiences into a secret, dangerously alive world. A girl's desper"
   },
   {
    "rank": 18,

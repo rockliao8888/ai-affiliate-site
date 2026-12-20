@@ -179,11 +179,11 @@
   },
   {
    "rank": 23,
-   "name": "山海经",
-   "artist": "無名氏",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication3/v4/bd/d6/89/bdd6898c-2f7e-5d63-465e-ab5b238a2770/50061.jpg/100x154bb.png",
-   "url": "https://books.apple.com/tw/book/%E5%B1%B1%E6%B5%B7%E7%BB%8F/id894594034",
-   "genre": "亞洲旅遊"
+   "name": "金剛般若波羅蜜經",
+   "artist": "黃崑山",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/c1/8e/ba/c18eba65-145b-4316-9767-9f26b8ddf0a3/coverArt.73b48e.jpg/100x148bb.png",
+   "url": "https://books.apple.com/tw/book/%E9%87%91%E5%89%9B%E8%88%AC%E8%8B%A5%E6%B3%A2%E7%BE%85%E8%9C%9C%E7%B6%93/id878640645",
+   "genre": "佛教"
   }
  ],
  "world": [
@@ -261,14 +261,6 @@
   },
   {
    "rank": 10,
-   "name": "The Missing",
-   "artist": "C. J. Box",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/6e/e6/e4/6ee6e4a2-db5f-6982-576c-40219b5ab673/9780593851142.d.jpg/100x151bb.png",
-   "url": "https://books.apple.com/us/book/the-missing/id6772649981",
-   "genre": "Mysteries & Thrillers"
-  },
-  {
-   "rank": 11,
    "name": "Dune",
    "artist": "Frank Herbert",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/85/70/2f/85702f34-2982-e2ee-d883-b5ffc3ae0897/9781101658055.d.jpg/100x179bb.png",
@@ -276,31 +268,15 @@
    "genre": "Science Fiction"
   },
   {
-   "rank": 12,
-   "name": "Maybe You Should Talk to Someone",
-   "artist": "Lori Gottlieb",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/bb/01/7e/bb017e18-3c6c-c76e-f5a5-7fa67d2e060a/9781328663047.jpg/100x151bb.png",
-   "url": "https://books.apple.com/us/book/maybe-you-should-talk-to-someone/id1602671221",
-   "genre": "Biographies & Memoirs"
-  },
-  {
-   "rank": 13,
-   "name": "Sunrise on the Reaping (The Hunger Games)",
-   "artist": "Suzanne Collins",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/b2/44/87/b244876f-b6e1-fc67-a11e-d36fb41d3948/9781546171478.jpg/100x152bb.png",
-   "url": "https://books.apple.com/us/book/sunrise-on-the-reaping-the-hunger-games/id6504027655",
-   "genre": "Dystopian Fiction for Young Adults"
-  },
-  {
-   "rank": 14,
-   "name": "The French Illusion",
-   "artist": "John Grisham",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/98/75/fe/9875fece-5c92-f168-a676-a891ffe1492b/9780385550550.d.jpg/100x152bb.png",
-   "url": "https://books.apple.com/us/book/the-french-illusion/id6759477110",
+   "rank": 11,
+   "name": "The Missing",
+   "artist": "C. J. Box",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/6e/e6/e4/6ee6e4a2-db5f-6982-576c-40219b5ab673/9780593851142.d.jpg/100x151bb.png",
+   "url": "https://books.apple.com/us/book/the-missing/id6772649981",
    "genre": "Mysteries & Thrillers"
   },
   {
-   "rank": 15,
+   "rank": 12,
    "name": "Choke Point",
    "artist": "Brad Thor",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/25/2d/e6/252de6b6-a031-1e18-caed-049078aab004/9781668065945.jpg/100x153bb.png",
@@ -308,7 +284,7 @@
    "genre": "Mysteries & Thrillers"
   },
   {
-   "rank": 16,
+   "rank": 13,
    "name": "All In",
    "artist": "David Baldacci",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/21/e4/2a/21e42a29-cff4-ff45-e0e9-e5e8194e05e3/9781538758090.jpg/100x151bb.png",
@@ -316,12 +292,36 @@
    "genre": "Mysteries & Thrillers"
   },
   {
+   "rank": 14,
+   "name": "Maybe You Should Talk to Someone",
+   "artist": "Lori Gottlieb",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/bb/01/7e/bb017e18-3c6c-c76e-f5a5-7fa67d2e060a/9781328663047.jpg/100x151bb.png",
+   "url": "https://books.apple.com/us/book/maybe-you-should-talk-to-someone/id1602671221",
+   "genre": "Biographies & Memoirs"
+  },
+  {
+   "rank": 15,
+   "name": "The French Illusion",
+   "artist": "John Grisham",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/98/75/fe/9875fece-5c92-f168-a676-a891ffe1492b/9780385550550.d.jpg/100x152bb.png",
+   "url": "https://books.apple.com/us/book/the-french-illusion/id6759477110",
+   "genre": "Mysteries & Thrillers"
+  },
+  {
+   "rank": 16,
+   "name": "Sunrise on the Reaping (The Hunger Games)",
+   "artist": "Suzanne Collins",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/b2/44/87/b244876f-b6e1-fc67-a11e-d36fb41d3948/9781546171478.jpg/100x152bb.png",
+   "url": "https://books.apple.com/us/book/sunrise-on-the-reaping-the-hunger-games/id6504027655",
+   "genre": "Dystopian Fiction for Young Adults"
+  },
+  {
    "rank": 17,
-   "name": "Waiting for Nick",
-   "artist": "Nora Roberts",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication113/v4/95/4b/d4/954bd48c-0902-fe2d-74bb-b5d76131da51/9781488057724.jpg/100x158bb.png",
-   "url": "https://books.apple.com/us/book/waiting-for-nick/id1460377335",
-   "genre": "Contemporary Romance"
+   "name": "Whistler",
+   "artist": "Ann Patchett",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/e1/f4/a5/e1f4a502-9136-f220-0c92-facdfaa78e58/9780063511651.jpg/100x152bb.png",
+   "url": "https://books.apple.com/us/book/whistler/id6753892862",
+   "genre": "Literary Fiction"
   },
   {
    "rank": 18,
@@ -333,14 +333,6 @@
   },
   {
    "rank": 19,
-   "name": "Whistler",
-   "artist": "Ann Patchett",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/e1/f4/a5/e1f4a502-9136-f220-0c92-facdfaa78e58/9780063511651.jpg/100x152bb.png",
-   "url": "https://books.apple.com/us/book/whistler/id6753892862",
-   "genre": "Literary Fiction"
-  },
-  {
-   "rank": 20,
    "name": "The Fourth Option",
    "artist": "Jack Carr",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/d7/98/3b/d7983bac-96f1-c42b-59bb-2684c06e305b/9781668072042.jpg/100x152bb.png",
@@ -348,7 +340,23 @@
    "genre": "Mysteries & Thrillers"
   },
   {
+   "rank": 20,
+   "name": "The Hollow",
+   "artist": "Michael Connelly",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/81/0e/a6/810ea6fe-9596-285f-b404-6e658c6bb19d/9780316563888.jpg/100x160bb.png",
+   "url": "https://books.apple.com/us/book/the-hollow/id6759150786",
+   "genre": "Mysteries & Thrillers"
+  },
+  {
    "rank": 21,
+   "name": "Waiting for Nick",
+   "artist": "Nora Roberts",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication113/v4/95/4b/d4/954bd48c-0902-fe2d-74bb-b5d76131da51/9781488057724.jpg/100x158bb.png",
+   "url": "https://books.apple.com/us/book/waiting-for-nick/id1460377335",
+   "genre": "Contemporary Romance"
+  },
+  {
+   "rank": 22,
    "name": "House of Earth and Blood",
    "artist": "Sarah J. Maas",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/41/f0/a5/41f0a54e-c9dd-01ae-53c3-a0d6a26fd617/1030325789.jpg/100x150bb.png",
@@ -356,19 +364,11 @@
    "genre": "Fantasy"
   },
   {
-   "rank": 22,
+   "rank": 23,
    "name": "The Whole Truth",
    "artist": "David Baldacci",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication123/v4/92/4d/7a/924d7abe-a02a-4881-5310-91d11541fbe6/9780446536141.jpg/100x152bb.png",
    "url": "https://books.apple.com/us/book/the-whole-truth/id357664937",
-   "genre": "Mysteries & Thrillers"
-  },
-  {
-   "rank": 23,
-   "name": "The Hollow",
-   "artist": "Michael Connelly",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/81/0e/a6/810ea6fe-9596-285f-b404-6e658c6bb19d/9780316563888.jpg/100x160bb.png",
-   "url": "https://books.apple.com/us/book/the-hollow/id6759150786",
    "genre": "Mysteries & Thrillers"
   },
   {
@@ -381,11 +381,11 @@
   },
   {
    "rank": 25,
-   "name": "Adam and Eve",
-   "artist": "Jeffrey Archer",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/31/dc/96/31dc9699-c34e-2422-75d8-ca0e03abc3ea/9780008640392.jpg/100x154bb.png",
-   "url": "https://books.apple.com/us/book/adam-and-eve/id6758039683",
-   "genre": "Historical Fiction"
+   "name": "Cloud Cuckoo Land",
+   "artist": "Anthony Doerr",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/84/86/2b/84862bec-550e-eef0-fce5-aaa8de2a2fb1/9781982168452.jpg/100x151bb.png",
+   "url": "https://books.apple.com/us/book/cloud-cuckoo-land/id1550308575",
+   "genre": "Literary Fiction"
   }
  ]
 }

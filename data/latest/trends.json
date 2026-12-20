@@ -45,7 +45,7 @@
    "rank": 6,
    "q": "第十四世达赖喇嘛",
    "views": 10535,
-   "desc": "藏传佛教最具影响力的人物，藏人行政中央创立者",
+   "desc": "西藏政見不同者，西藏精神領袖",
    "url": "https://zh.wikipedia.org/zh-tw/%E7%AC%AC%E5%8D%81%E5%9B%9B%E4%B8%96%E8%BE%BE%E8%B5%96%E5%96%87%E5%98%9B",
    "rising": true
   },
@@ -69,7 +69,7 @@
    "rank": 9,
    "q": "兰香如故",
    "views": 9281,
-   "desc": "2026年中国戏剧",
+   "desc": "2026年中国电视剧",
    "url": "https://zh.wikipedia.org/zh-tw/%E5%85%B0%E9%A6%99%E5%A6%82%E6%95%85",
    "rising": false
   },
@@ -109,7 +109,7 @@
    "rank": 14,
    "q": "六四事件",
    "views": 7903,
-   "desc": "1989年4月开始的中华人民共和国抗议示威活动，当年6月4日始遭到中国人民解放军武力镇压",
+   "desc": "1989年4月開始的中華人民共和國抗議示威活動，當年6月4日始遭到中國人民解放軍武力鎮壓",
    "url": "https://zh.wikipedia.org/zh-tw/%E5%85%AD%E5%9B%9B%E4%BA%8B%E4%BB%B6",
    "rising": false
   },
@@ -141,7 +141,7 @@
    "rank": 18,
    "q": "末日博士",
    "views": 6059,
-   "desc": "",
+   "desc": "漫威漫畫虛構角色",
    "url": "https://zh.wikipedia.org/zh-tw/%E6%9C%AB%E6%97%A5%E5%8D%9A%E5%A3%AB",
    "rising": false
   },
@@ -149,7 +149,7 @@
    "rank": 19,
    "q": "习近平",
    "views": 5909,
-   "desc": "中国共产党中央委员会总书记（2012年至今）",
+   "desc": "中國共產黨中央委員會總書記（2012年至今）",
    "url": "https://zh.wikipedia.org/zh-tw/%E4%B9%A0%E8%BF%91%E5%B9%B3",
    "rising": false
   },
@@ -287,170 +287,170 @@
  "onthisday": [
   {
    "year": 1998,
-   "text": "美国众议院以涉嫌于莱温斯基丑闻中妨碍司法公正及伪证为由，通过弹劾总统比尔·柯林顿。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E7%BE%8E%E5%9B%BD%E4%BC%97%E8%AE%AE%E9%99%A2"
+   "text": "美國眾議院以涉嫌於萊溫斯基醜聞中妨礙司法公正及偽證為由，通過彈劾總統比爾·克林頓。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%A6%A8%E7%A4%99%E5%8F%B8%E6%B3%95%E5%85%AC%E6%AD%A3"
   },
   {
    "year": 1997,
-   "text": "加拿大导演詹姆斯·卡梅隆执导的《泰坦尼克号》首映，最终全球总票房收入达18亿美元。",
+   "text": "加拿大導演占士·金馬倫執導的《鐵達尼號》首映，最終全球總票房收入達18億美元。",
    "url": "https://zh.wikipedia.org/zh-tw/%E8%A9%B9%E5%A7%86%E6%96%AF%C2%B7%E5%8D%A1%E6%A2%85%E9%9A%86"
   },
   {
    "year": 1972,
-   "text": "美国国家航空暨太空总署的阿波罗17号（图）指挥舱成功返回地球，阿波罗计划宣告结束。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E9%98%BF%E6%B3%A2%E7%BD%9717%E5%8F%B7"
+   "text": "美國太空總署的阿波羅17號指揮艙成功返回地球，阿波羅計劃宣告結束。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E7%BE%8E%E5%9B%BD%E5%9B%BD%E5%AE%B6%E8%88%AA%E7%A9%BA%E8%88%AA%E5%A4%A9%E5%B1%80"
   },
   {
    "year": 1793,
-   "text": "法国陆军在经过两个多月的围城，成功攻陷土伦港，拿破仑·波拿巴在此战后升为准将。",
+   "text": "法國陸軍在經過兩個多月的圍城，成功攻陷土倫港，拿破崙·波拿巴在此戰後升為準將。",
    "url": "https://zh.wikipedia.org/zh-tw/%E5%9C%9F%E5%80%AB%E5%9C%8D%E5%9F%8E%E6%88%B0_%281793%E5%B9%B4%29"
   },
   {
    "year": 1154,
-   "text": "亨利二世在伦敦威斯敏斯特教堂加冕成为英格兰国王，开创中世纪英格兰实力最强大的金雀花王朝。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E4%BC%A6%E6%95%A6"
+   "text": "亨利二世在倫敦西敏寺加冕成為英格蘭國王，開創中世紀英格蘭實力最強大的金雀花王朝。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E8%A5%BF%E6%95%8F%E5%AF%BA"
   }
  ],
  "hot_world": [
   {
    "rank": 1,
    "q": "Avengers: Doomsday",
-   "views": 1372452,
+   "views": 1142950,
    "desc": "2026 Marvel Studios film",
    "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday"
   },
   {
    "rank": 2,
    "q": "Dune: Part Three",
-   "views": 294002,
+   "views": 329988,
    "desc": "2026 film by Denis Villeneuve",
    "url": "https://en.wikipedia.org/wiki/Dune%3A_Part_Three"
   },
   {
    "rank": 3,
+   "q": "Going postal",
+   "views": 249437,
+   "desc": "Slang for outbursts of anger or violence",
+   "url": "https://en.wikipedia.org/wiki/Going_postal"
+  },
+  {
+   "rank": 4,
    "q": "Avengers: Secret Wars",
-   "views": 262411,
+   "views": 215420,
    "desc": "Upcoming Marvel Studios film",
    "url": "https://en.wikipedia.org/wiki/Avengers%3A_Secret_Wars"
   },
   {
-   "rank": 4,
+   "rank": 5,
    "q": "Killing of JonBenét Ramsey",
-   "views": 182134,
+   "views": 172326,
    "desc": "1996 unsolved murder in Boulder, Colorado, US",
    "url": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey"
   },
   {
-   "rank": 5,
-   "q": "Deaths in 2026",
-   "views": 137205,
-   "desc": "",
-   "url": "https://en.wikipedia.org/wiki/Deaths_in_2026"
-  },
-  {
    "rank": 6,
-   "q": "Harvest now, decrypt later",
-   "views": 126206,
-   "desc": "Surveillance strategy",
-   "url": "https://en.wikipedia.org/wiki/Harvest_now%2C_decrypt_later"
-  },
-  {
-   "rank": 7,
-   "q": "Jeff Bezos",
-   "views": 118402,
-   "desc": "American businessman (born 1964)",
-   "url": "https://en.wikipedia.org/wiki/Jeff_Bezos"
-  },
-  {
-   "rank": 8,
    "q": "Luigi Mangione",
-   "views": 115920,
+   "views": 146952,
    "desc": "American killer (born 1998)",
    "url": "https://en.wikipedia.org/wiki/Luigi_Mangione"
   },
   {
+   "rank": 7,
+   "q": "Deaths in 2026",
+   "views": 131531,
+   "desc": "",
+   "url": "https://en.wikipedia.org/wiki/Deaths_in_2026"
+  },
+  {
+   "rank": 8,
+   "q": "Tabby Stoecker",
+   "views": 114911,
+   "desc": "British skeleton racer (born 2000)",
+   "url": "https://en.wikipedia.org/wiki/Tabby_Stoecker"
+  },
+  {
    "rank": 9,
-   "q": "List of Marvel Cinematic Universe films",
-   "views": 108447,
-   "desc": "American superhero media franchise films",
-   "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_films"
+   "q": "Delta Goodrem",
+   "views": 108393,
+   "desc": "Australian singer-songwriter (born 1984)",
+   "url": "https://en.wikipedia.org/wiki/Delta_Goodrem"
   },
   {
    "rank": 10,
-   "q": "Anna's Archive",
-   "views": 106505,
-   "desc": "Shadow library search engine",
-   "url": "https://en.wikipedia.org/wiki/Anna%27s_Archive"
-  },
-  {
-   "rank": 11,
-   "q": "TamilRockers",
-   "views": 98131,
-   "desc": "BitTorrent website",
-   "url": "https://en.wikipedia.org/wiki/TamilRockers"
-  },
-  {
-   "rank": 12,
-   "q": "Ah Meng",
-   "views": 97362,
-   "desc": "Female Sumatran orangutan (1960–2008)",
-   "url": "https://en.wikipedia.org/wiki/Ah_Meng"
-  },
-  {
-   "rank": 13,
-   "q": "Howard Lutnick",
-   "views": 86841,
-   "desc": "American businessman and government official (born 1961)",
-   "url": "https://en.wikipedia.org/wiki/Howard_Lutnick"
-  },
-  {
-   "rank": 14,
-   "q": "Ramayana (2026 film)",
-   "views": 82770,
-   "desc": "Indian film by Nitesh Tiwari",
-   "url": "https://en.wikipedia.org/wiki/Ramayana_%282026_film%29"
-  },
-  {
-   "rank": 15,
-   "q": "2027 PDC World Darts Championship",
-   "views": 82442,
-   "desc": "Darts tournament",
-   "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
-  },
-  {
-   "rank": 16,
    "q": "Ansel Adams",
-   "views": 79359,
+   "views": 106699,
    "desc": "American photographer and environmentalist (1902–1984)",
    "url": "https://en.wikipedia.org/wiki/Ansel_Adams"
   },
   {
-   "rank": 17,
-   "q": "Anya Taylor-Joy",
-   "views": 78060,
-   "desc": "Actress (born 1996)",
-   "url": "https://en.wikipedia.org/wiki/Anya_Taylor-Joy"
+   "rank": 11,
+   "q": "List of Marvel Cinematic Universe films",
+   "views": 99711,
+   "desc": "American superhero media franchise films",
+   "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_films"
   },
   {
-   "rank": 18,
+   "rank": 12,
+   "q": "Bear Bachmeier",
+   "views": 96619,
+   "desc": "American football player",
+   "url": "https://en.wikipedia.org/wiki/Bear_Bachmeier"
+  },
+  {
+   "rank": 13,
+   "q": "Nick Cannon",
+   "views": 93551,
+   "desc": "American comedian (born 1980)",
+   "url": "https://en.wikipedia.org/wiki/Nick_Cannon"
+  },
+  {
+   "rank": 14,
+   "q": "Geneviève Bujold",
+   "views": 92395,
+   "desc": "Canadian actress (1942–2026)",
+   "url": "https://en.wikipedia.org/wiki/Genevi%C3%A8ve_Bujold"
+  },
+  {
+   "rank": 15,
+   "q": "Bigg Boss (Tamil TV series) season 10",
+   "views": 91555,
+   "desc": "Season of television series",
+   "url": "https://en.wikipedia.org/wiki/Bigg_Boss_%28Tamil_TV_series%29_season_10"
+  },
+  {
+   "rank": 16,
+   "q": "Ray Gunn",
+   "views": 91332,
+   "desc": "2026 film by Brad Bird",
+   "url": "https://en.wikipedia.org/wiki/Ray_Gunn"
+  },
+  {
+   "rank": 17,
    "q": "Dune (2021 film)",
-   "views": 76574,
+   "views": 87598,
    "desc": "Film by Denis Villeneuve",
    "url": "https://en.wikipedia.org/wiki/Dune_%282021_film%29"
   },
   {
+   "rank": 18,
+   "q": "Ramayana (2026 film)",
+   "views": 83540,
+   "desc": "Indian film by Nitesh Tiwari",
+   "url": "https://en.wikipedia.org/wiki/Ramayana_%282026_film%29"
+  },
+  {
    "rank": 19,
-   "q": "XXX (Kendrick Lamar song)",
-   "views": 70773,
-   "desc": "2017 song by Kendrick Lamar featuring U2",
-   "url": "https://en.wikipedia.org/wiki/XXX_%28Kendrick_Lamar_song%29"
+   "q": "Virat Kohli",
+   "views": 80654,
+   "desc": "Indian cricketer (born 1988)",
+   "url": "https://en.wikipedia.org/wiki/Virat_Kohli"
   },
   {
    "rank": 20,
-   "q": "Secret Wars",
-   "views": 70652,
-   "desc": "1984–1985 Marvel Comics limited series",
-   "url": "https://en.wikipedia.org/wiki/Secret_Wars"
+   "q": "Kirk Ferentz",
+   "views": 80254,
+   "desc": "American football coach (born 1955)",
+   "url": "https://en.wikipedia.org/wiki/Kirk_Ferentz"
   }
  ]
 }

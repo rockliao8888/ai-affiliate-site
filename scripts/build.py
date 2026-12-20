@@ -269,7 +269,7 @@ def main():
         "about.html": R.about_page(ctx),
         "privacy.html": R.privacy_page(ctx),
         "search.html": R.search_page(ctx, d),
-        "trends.html": R.trends_page(ctx, d),
+        "trends.html": R.trends_page(ctx, d, posts),
     }
     for p in posts:
         pages["blog/%s.html" % p["slug"]] = R.article_page(ctx, p)

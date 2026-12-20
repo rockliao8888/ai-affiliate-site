@@ -31,7 +31,7 @@ main{padding:20px 0 40px}h1{font-size:26px;margin:4px 0 6px}h2{font-size:20px;ma
 .grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
 .card h3{margin:0 0 8px;font-size:17px}
-.layout{display:grid;grid-template-columns:1fr 300px;gap:20px}@media(max-width:900px){.layout{grid-template-columns:1fr}}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:20px}@media(max-width:900px){.layout{grid-template-columns:minmax(0,1fr)}}
 table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:8px 6px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
 th:first-child,td:first-child,th:nth-child(2),td:nth-child(2){text-align:left}th{color:var(--mute);font-weight:600}
 .tbl{overflow-x:auto}.up{color:var(--up)}.down{color:var(--down)}
@@ -1373,30 +1373,60 @@ def faq_list(faq, k=6):
         '<a href="%s" target="_blank" rel="noopener"><span>🔍</span><span>%s</span></a>' % (e(x["url"]), e(x["q"])) for x in faq[:k])
 
 
-def trends_page(ctx, d):
+_TOPIC_TAIL = re.compile(r"\s*[（(]([^（()）]+)[)）]\s*$")
+
+
+def topic_desc(h):
+    """話題的一句說明；維基百科沒有短描述時，改用條目名稱括號裡的字（例如「臺灣電視劇」）。"""
+    m = _TOPIC_TAIL.search(h.get("q") or "")
+    return h.get("desc") or (m.group(1) if m else "")
+
+
+def topic_clues(h, d, posts=()):
+    """上榜線索：只列本站資料查得到的事（站內文章、YouTube 發燒榜、電影榜）與新聞搜尋，不猜測原因。"""
+    base = _TOPIC_TAIL.sub("", h.get("q") or "").strip()
+    out = []
+    if len(base) >= 4:  # 太短的名稱容易誤配到不相關的內容
+        p = next((x for x in posts if base in x["title"] + x.get("excerpt", "")), None)
+        if p:
+            out.append('📝 <a href="blog/%s.html">站內文章：%s</a>' % (e(p["slug"]), e(p["title"])))
+        parts = [x.strip() for x in re.split("[：:]", base) if x.strip()]
+        v = next((x for x in (d.get("youtube") or {}).get("videos", []) if all(k in x["name"] for k in parts)), None)
+        if v:
+            out.append('▶️ <a href="top10.html">YouTube 台灣發燒影片第 %d 名也在談</a>' % v["rank"])
+    m = next((x for x in (d.get("movies") or {}).get("items", []) if x["name"] == base), None)
+    if m:
+        out.append('🎬 <a href="movies.html">Apple TV 台灣電影榜第 %d 名</a>' % m["rank"])
+    out.append('📰 <a href="%s" target="_blank" rel="noopener">搜尋相關新聞</a>　📖 <a href="%s" target="_blank" rel="noopener">維基百科</a>'
+               % (e(_sq(base + " 新聞")), e(h["url"])))
+    return '<div class="mini" style="white-space:normal">%s</div>' % "<br>".join(out)
+
+
+def trends_page(ctx, d, posts=()):
     tr = d.get("trends") or {}
     hot = tr.get("hot", [])
     rows = "".join(
-        '<tr><td>%d</td><td><a href="%s" target="_blank" rel="noopener">%s</a>%s<div class="mini" style="white-space:normal">%s</div></td>'
-        '<td>%s</td><td><a href="%s" target="_blank" rel="noopener">維基百科</a></td></tr>'
-        % (h["rank"], e(_sq(h["q"])), e(h["q"]), ' <span class="rise">↗ 新上榜</span>' if h.get("rising") else "", e(h.get("desc") or ""),
-           "{:,}".format(h.get("views") or 0), e(h["url"])) for h in hot)
+        '<tr><td>%d</td><td><a href="%s" target="_blank" rel="noopener">%s</a>%s<div class="mini" style="white-space:normal">%s</div>%s</td>'
+        '<td>%s</td></tr>'
+        % (h["rank"], e(_sq(h["q"])), e(h["q"]), ' <span class="rise">↗ 新上榜</span>' if h.get("rising") else "", e(topic_desc(h)), topic_clues(h, d, posts),
+           "{:,}".format(h.get("views") or 0)) for h in hot)
     otd = "".join('<li><b style="color:var(--brand)">%s 年</b>　<a href="%s" target="_blank" rel="noopener">%s</a></li>'
                   % (e(str(x.get("year") or "")), e(x["url"]), e(x["text"])) for x in tr.get("onthisday", []))
-    body = ('<h1>台灣今日熱門話題排行榜</h1><p class="sub">大家今天在查什麼？中文維基百科 %s 單日閱讀次數排行，每天自動更新</p>%s'
+    body = ('<h1>台灣今日熱門話題排行榜</h1><p class="sub">最近大家在查什麼？依中文維基百科 %s 的單日閱讀次數排行，每天自動更新（統計約晚 1～2 天）。'
+            '想看 Google 的熱搜，請到 <a href="https://trends.google.com/trending?geo=TW&amp;hl=zh-TW" target="_blank" rel="noopener">Google 搜尋趨勢（台灣）</a></p>%s'
             '<div class="card" style="margin-bottom:16px">%s</div>'
-            '<div class="card tbl"><table><tr><th>#</th><th>話題</th><th>單日閱讀</th><th></th></tr>%s</table></div>'
+            '<div class="card tbl"><table><tr><th>#</th><th>話題</th><th>單日閱讀</th></tr>%s</table></div>'
             '%s'
             '<h2>💡 你知道嗎？冷知識</h2><p class="sub">點問題看維基百科上的答案</p>%s'
             '%s%s'
-            % (e(tr.get("date") or ""), note_stale(d, "trends"), hot_list(hot, 20, cols=2), rows or '<tr><td colspan="4">資料更新中</td></tr>',
+            % (e(tr.get("date") or ""), note_stale(d, "trends"), hot_list(hot, 20, cols=2), rows or '<tr><td colspan="3">資料更新中</td></tr>',
                ('<h2>🌍 國外熱門話題</h2><p class="sub">英文維基百科單日閱讀次數排行（CC BY-SA 4.0）</p><div class="card tbl"><table><tr><th>#</th><th>Topic</th><th>單日閱讀</th></tr>%s</table></div>'
                 % "".join('<tr><td>%d</td><td><a href="%s" target="_blank" rel="noopener">%s</a><div class="mini" style="white-space:normal">%s</div></td><td>%s</td></tr>'
                           % (h["rank"], e(h["url"]), e(h["q"]), e(h.get("desc") or ""), "{:,}".format(h.get("views") or 0)) for h in tr.get("hot_world", [])))
                if tr.get("hot_world") else "",
                faq_list(tr.get("faq", []), 30),
                ('<h2>📅 歷史上的今天</h2><div class="card"><ul class="lst">%s</ul></div>' % otd) if otd else "", WIKI_CC))
-    return page(ctx, "trends.html", "台灣今日熱門話題排行榜｜即時熱搜・熱門關鍵字", body, "台灣今日熱門話題排行榜：大家今天在查什麼？每天自動更新的熱門關鍵字與話題排行，附你知道嗎冷知識與歷史上的今天", aff_box(ctx, "trends", 2))
+    return page(ctx, "trends.html", "台灣今日熱門話題排行榜｜維基百科每日熱門關鍵字", body, "最近大家在查什麼？依中文維基百科單日閱讀次數整理前 20 大熱門話題，每天更新，附一句話說明、相關新聞與站內文章，另有國外熱門話題與冷知識", aff_box(ctx, "trends", 2))
 
 
 HOME_CSS = """

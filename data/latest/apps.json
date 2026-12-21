@@ -108,7 +108,7 @@
    "rank": 14,
    "name": "Threads",
    "artist": "Instagram, Inc.",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/42/39/5f/42395f1e-b9ea-7d8f-6795-35f45885f59c/Prod-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/200x200bb.png",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1f/1a/48/1f1a484a-80ae-2fc4-d834-035e704f0164/Prod-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/200x200bb.png",
    "url": "https://apps.apple.com/tw/app/threads/id6446901002",
    "genre": "社交"
   },
@@ -236,22 +236,6 @@
   },
   {
    "rank": 5,
-   "name": "游庭皓的財經皓角",
-   "artist": "游庭皓的財經皓角",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts114/v4/7b/2e/cb/7b2ecb25-3220-c23b-0697-019030c70e22/mza_14488366477964175379.jpg/200x200bb.png",
-   "url": "https://podcasts.apple.com/tw/podcast/%E6%B8%B8%E5%BA%AD%E7%9A%93%E7%9A%84%E8%B2%A1%E7%B6%93%E7%9A%93%E8%A7%92/id1488295306",
-   "genre": "商業"
-  },
-  {
-   "rank": 6,
-   "name": "百靈果 News",
-   "artist": "Bailingguo News",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/42/e6/9b/42e69b29-8267-28a0-89d1-6a8a27d2c42e/mza_17512456390832780230.jpg/200x200bb.png",
-   "url": "https://podcasts.apple.com/tw/podcast/%E7%99%BE%E9%9D%88%E6%9E%9C-news/id1106847606",
-   "genre": "喜劇"
-  },
-  {
-   "rank": 7,
    "name": "從前從前",
    "artist": "童話阿姨",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts114/v4/c6/d9/61/c6d9616f-99eb-4bd8-5443-f7b9cd81ec6b/mza_14493183628631760195.png/200x200bb.png",
@@ -259,12 +243,28 @@
    "genre": "兒童與家庭"
   },
   {
-   "rank": 8,
+   "rank": 6,
    "name": "兆華與股惑仔",
    "artist": "李兆華",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/e6/bf/26/e6bf2637-71f1-afff-e109-c3673c3c6eca/mza_7783278422903404291.jpeg/200x200bb.png",
    "url": "https://podcasts.apple.com/tw/podcast/%E5%85%86%E8%8F%AF%E8%88%87%E8%82%A1%E6%83%91%E4%BB%94/id1590806478",
    "genre": "商業"
+  },
+  {
+   "rank": 7,
+   "name": "游庭皓的財經皓角",
+   "artist": "游庭皓的財經皓角",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts114/v4/7b/2e/cb/7b2ecb25-3220-c23b-0697-019030c70e22/mza_14488366477964175379.jpg/200x200bb.png",
+   "url": "https://podcasts.apple.com/tw/podcast/%E6%B8%B8%E5%BA%AD%E7%9A%93%E7%9A%84%E8%B2%A1%E7%B6%93%E7%9A%93%E8%A7%92/id1488295306",
+   "genre": "商業"
+  },
+  {
+   "rank": 8,
+   "name": "百靈果 News",
+   "artist": "Bailingguo News",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/42/e6/9b/42e69b29-8267-28a0-89d1-6a8a27d2c42e/mza_17512456390832780230.jpg/200x200bb.png",
+   "url": "https://podcasts.apple.com/tw/podcast/%E7%99%BE%E9%9D%88%E6%9E%9C-news/id1106847606",
+   "genre": "喜劇"
   },
   {
    "rank": 9,
@@ -332,19 +332,19 @@
   },
   {
    "rank": 17,
-   "name": "時間的女兒：八卦歷史",
-   "artist": "Hazel",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/0f/d9/20/0fd920ea-091a-42ae-26e7-3a6ed3d9ddce/mza_8592376328360292724.jpeg/200x200bb.png",
-   "url": "https://podcasts.apple.com/tw/podcast/%E6%99%82%E9%96%93%E7%9A%84%E5%A5%B3%E5%85%92-%E5%85%AB%E5%8D%A6%E6%AD%B7%E5%8F%B2/id1549521834",
-   "genre": "歷史"
-  },
-  {
-   "rank": 18,
    "name": "一起說故事",
    "artist": "一起說故事",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c9/85/f8/c985f800-a8de-3b21-7cd7-eb003fb246ed/mza_4970855239979059402.jpg/200x200bb.png",
    "url": "https://podcasts.apple.com/tw/podcast/%E4%B8%80%E8%B5%B7%E8%AA%AA%E6%95%85%E4%BA%8B/id1530827619",
    "genre": "兒童與家庭"
+  },
+  {
+   "rank": 18,
+   "name": "時間的女兒：八卦歷史",
+   "artist": "Hazel",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/0f/d9/20/0fd920ea-091a-42ae-26e7-3a6ed3d9ddce/mza_8592376328360292724.jpeg/200x200bb.png",
+   "url": "https://podcasts.apple.com/tw/podcast/%E6%99%82%E9%96%93%E7%9A%84%E5%A5%B3%E5%85%92-%E5%85%AB%E5%8D%A6%E6%AD%B7%E5%8F%B2/id1549521834",
+   "genre": "歷史"
   },
   {
    "rank": 19,
@@ -356,6 +356,22 @@
   },
   {
    "rank": 20,
+   "name": "財經一路發",
+   "artist": "News98",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/81/68/d4/8168d4ec-2e4d-28d6-ddad-46cf504b0205/mza_13598036567493261393.jpg/200x200bb.png",
+   "url": "https://podcasts.apple.com/tw/podcast/%E8%B2%A1%E7%B6%93%E4%B8%80%E8%B7%AF%E7%99%BC/id1531106786",
+   "genre": "商業"
+  },
+  {
+   "rank": 21,
+   "name": "水獺媽媽巧巧話｜聽巧慧說故事學台語！",
+   "artist": "蘇巧慧",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/cd/fa/39/cdfa39fc-d8aa-ce4e-3775-017eff265c12/mza_6463128021884643891.jpg/200x200bb.png",
+   "url": "https://podcasts.apple.com/tw/podcast/%E6%B0%B4%E7%8D%BA%E5%AA%BD%E5%AA%BD%E5%B7%A7%E5%B7%A7%E8%A9%B1-%E8%81%BD%E5%B7%A7%E6%85%A7%E8%AA%AA%E6%95%85%E4%BA%8B%E5%AD%B8%E5%8F%B0%E8%AA%9E/id1525687063",
+   "genre": "兒童與家庭"
+  },
+  {
+   "rank": 22,
    "name": "禎甄要chat內",
    "artist": "胡小禎 & 李佩甄",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ba/c9/a1/bac9a19a-3912-d24f-cc46-99baaa5f019c/mza_7034104805922289403.jpeg/200x200bb.png",
@@ -363,7 +379,7 @@
    "genre": "社會與文化"
   },
   {
-   "rank": 21,
+   "rank": 23,
    "name": "敏迪選讀",
    "artist": "敏迪",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts114/v4/2a/59/46/2a5946cc-7521-0dc4-5b03-9f0c46b81eef/mza_4964299199116822710.jpg/200x200bb.png",
@@ -371,7 +387,7 @@
    "genre": "新聞"
   },
   {
-   "rank": 22,
+   "rank": 24,
    "name": "偷聽史多利 Talking Story",
    "artist": "康納、卡菈",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts122/v4/55/ef/38/55ef38cc-3b3f-10c5-b0ea-3a15f4ca8b6e/mza_7351148033382453897.jpg/200x200bb.png",
@@ -379,27 +395,11 @@
    "genre": "休閒"
   },
   {
-   "rank": 23,
+   "rank": 25,
    "name": "關韶文關關x丘曄【負能量週記】",
    "artist": "關韶文、丘曄",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/bc/cc/0f/bccc0f62-adc1-675b-8620-1b83a98daf1c/mza_6271310943317542960.jpeg/200x200bb.png",
    "url": "https://podcasts.apple.com/tw/podcast/%E9%97%9C%E9%9F%B6%E6%96%87%E9%97%9C%E9%97%9Cx%E4%B8%98%E6%9B%84-%E8%B2%A0%E8%83%BD%E9%87%8F%E9%80%B1%E8%A8%98/id1553505373",
-   "genre": "喜劇"
-  },
-  {
-   "rank": 24,
-   "name": "大人的Small Talk",
-   "artist": "大人學",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/e6/95/d3/e695d318-cf53-c958-00db-469e24db5320/mza_12371573070380247547.jpeg/200x200bb.png",
-   "url": "https://podcasts.apple.com/tw/podcast/%E5%A4%A7%E4%BA%BA%E7%9A%84small-talk/id1452688611",
-   "genre": "教育"
-  },
-  {
-   "rank": 25,
-   "name": "婊姐必請",
-   "artist": "丹妮婊姐",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/53/6f/e0/536fe0ea-8356-2c37-6a81-3384e0c90165/mza_12528611416560239316.jpeg/200x200bb.png",
-   "url": "https://podcasts.apple.com/tw/podcast/%E5%A9%8A%E5%A7%90%E5%BF%85%E8%AB%8B/id1482088693",
    "genre": "喜劇"
   }
  ],
@@ -472,7 +472,7 @@
    "rank": 9,
    "name": "Shop: Track, Pay, Discover",
    "artist": "Shopify Inc.",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/46/9a/95/469a9502-aafe-56b9-0ef5-b16cb44c1aad/AppIconProduction-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/200x200bb.png",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/66/8d/82/668d8208-4547-f94d-de07-6f62199c36a3/AppIconProduction-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/200x200bb.png",
    "url": "https://apps.apple.com/us/app/shop-track-pay-discover/id1223471316",
    "genre": ""
   },
@@ -544,7 +544,7 @@
    "rank": 18,
    "name": "Threads",
    "artist": "Instagram, Inc.",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/42/39/5f/42395f1e-b9ea-7d8f-6795-35f45885f59c/Prod-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/200x200bb.png",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1f/1a/48/1f1a484a-80ae-2fc4-d834-035e704f0164/Prod-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/200x200bb.png",
    "url": "https://apps.apple.com/us/app/threads/id6446901002",
    "genre": "Social Networking"
   },
@@ -632,10 +632,10 @@
   },
   {
    "rank": 4,
-   "name": "Pod Save America",
-   "artist": "Pod Save America",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/44/dc/61/44dc6141-25e9-5bb3-e19e-a2337233d19e/mza_5506771870755587769.jpg/200x200bb.png",
-   "url": "https://podcasts.apple.com/us/podcast/pod-save-america/id1192761536",
+   "name": "Up First from NPR",
+   "artist": "NPR",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/0e/35/25/0e352569-e694-81d9-ea55-5f935981c15a/mza_1788275989855583986.png/200x200bb.png",
+   "url": "https://podcasts.apple.com/us/podcast/up-first-from-npr/id1222114325",
    "genre": "News"
   },
   {
@@ -648,22 +648,14 @@
   },
   {
    "rank": 6,
-   "name": "This American Life",
-   "artist": "This American Life",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/b7/73/47/b773474c-0534-4e80-480c-b00aa32f25d4/mza_3756570108403768713.png/200x200bb.png",
-   "url": "https://podcasts.apple.com/us/podcast/this-american-life/id201671138",
-   "genre": "Society & Culture"
+   "name": "Pod Save America",
+   "artist": "Pod Save America",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/44/dc/61/44dc6141-25e9-5bb3-e19e-a2337233d19e/mza_5506771870755587769.jpg/200x200bb.png",
+   "url": "https://podcasts.apple.com/us/podcast/pod-save-america/id1192761536",
+   "genre": "News"
   },
   {
    "rank": 7,
-   "name": "The Rest Is History",
-   "artist": "Goalhanger",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/12/e4/4e/12e44e6e-f250-0621-75c4-668fda6c48a3/mza_9347628783012573828.jpg/200x200bb.png",
-   "url": "https://podcasts.apple.com/us/podcast/the-rest-is-history/id1537788786",
-   "genre": "History"
-  },
-  {
-   "rank": 8,
    "name": "Morbid",
    "artist": "Ash Kelley & Alaina Urquhart",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/78/e9/0e/78e90ee0-567d-1ad8-17a0-17d7c988c4bd/mza_8425901783365617933.jpg/200x200bb.png",
@@ -671,95 +663,7 @@
    "genre": "True Crime"
   },
   {
-   "rank": 9,
-   "name": "20/20",
-   "artist": "ABC News",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/81/6c/5d/816c5d57-7c3f-3df9-1557-08e17469dfe4/mza_1433648970787567135.jpg/200x200bb.png",
-   "url": "https://podcasts.apple.com/us/podcast/20-20/id987967575",
-   "genre": "True Crime"
-  },
-  {
-   "rank": 10,
-   "name": "Up First from NPR",
-   "artist": "NPR",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/0e/35/25/0e352569-e694-81d9-ea55-5f935981c15a/mza_1788275989855583986.png/200x200bb.png",
-   "url": "https://podcasts.apple.com/us/podcast/up-first-from-npr/id1222114325",
-   "genre": "News"
-  },
-  {
-   "rank": 11,
-   "name": "Stuff You Should Know",
-   "artist": "iHeartPodcasts",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/aa/82/91/aa82912f-23ee-6f6a-583c-a4e993164d0e/mza_12111158076643383507.jpg/200x200bb.png",
-   "url": "https://podcasts.apple.com/us/podcast/stuff-you-should-know/id278981407",
-   "genre": "Society & Culture"
-  },
-  {
-   "rank": 12,
-   "name": "48 Hours",
-   "artist": "48 Hours",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c8/4f/8f/c84f8fa2-074d-6023-7f31-9c781b80dedc/mza_7616553513239265555.jpeg/200x200bb.png",
-   "url": "https://podcasts.apple.com/us/podcast/48-hours/id965818306",
-   "genre": "True Crime"
-  },
-  {
-   "rank": 13,
-   "name": "Snapped: Women Who Murder",
-   "artist": "Oxygen",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/d4/ef/ff/d4efff91-8a69-ba8a-b5a8-634c029af6ff/mza_14265882527940743554.jpeg/200x200bb.png",
-   "url": "https://podcasts.apple.com/us/podcast/snapped-women-who-murder/id1145089790",
-   "genre": "True Crime"
-  },
-  {
-   "rank": 14,
-   "name": "The Bulwark Daily",
-   "artist": "The Bulwark",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/93/4f/85/934f8542-7a14-cf77-7d0e-63604579de3c/mza_4576536635025194283.jpg/200x200bb.png",
-   "url": "https://podcasts.apple.com/us/podcast/the-bulwark-daily/id1447684472",
-   "genre": "News"
-  },
-  {
-   "rank": 15,
-   "name": "The MeidasTouch Podcast",
-   "artist": "MeidasTouch Network",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts122/v4/73/32/80/733280d2-330a-2f24-c600-bc1088f9f899/mza_17833502176263457882.jpeg/200x200bb.png",
-   "url": "https://podcasts.apple.com/us/podcast/the-meidastouch-podcast/id1510240831",
-   "genre": "News"
-  },
-  {
-   "rank": 16,
-   "name": "Wait Wait... Don't Tell Me!",
-   "artist": "NPR",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e9/94/fe/e994fed6-50a1-6519-9b84-b0beaa205242/mza_2290751556169099993.jpg/200x200bb.png",
-   "url": "https://podcasts.apple.com/us/podcast/wait-wait-dont-tell-me/id121493804",
-   "genre": "Comedy"
-  },
-  {
-   "rank": 17,
-   "name": "The Mel Robbins Podcast",
-   "artist": "Mel Robbins",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ab/66/a5/ab66a5f5-b52b-c70a-227b-0721bd9dc660/mza_13546984924981879479.jpg/200x200bb.png",
-   "url": "https://podcasts.apple.com/us/podcast/the-mel-robbins-podcast/id1646101002",
-   "genre": "Education"
-  },
-  {
-   "rank": 18,
-   "name": "The Bill Simmons Podcast",
-   "artist": "The Ringer",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cc/80/7a/cc807ada-eefc-d962-fb19-514a729249ce/mza_4622982796810028676.jpg/200x200bb.png",
-   "url": "https://podcasts.apple.com/us/podcast/the-bill-simmons-podcast/id1043699613",
-   "genre": "Sports"
-  },
-  {
-   "rank": 19,
-   "name": "SmartLess",
-   "artist": "Jason Bateman, Sean Hayes, Will Arnett",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/b1/93/5f/b1935f9f-35be-9144-e813-626bd8dabfb4/mza_4132654708551836825.jpg/200x200bb.png",
-   "url": "https://podcasts.apple.com/us/podcast/smartless/id1521578868",
-   "genre": "Comedy"
-  },
-  {
-   "rank": 20,
+   "rank": 8,
    "name": "Pardon My Take",
    "artist": "Barstool Sports",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/35/74/6a/35746a0c-7687-7dde-ff04-338d93e78303/mza_10377078556009223546.jpg/200x200bb.png",
@@ -767,15 +671,103 @@
    "genre": "Sports"
   },
   {
-   "rank": 21,
-   "name": "This Past Weekend w/ Theo Von",
-   "artist": "Theo Von",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/9c/f6/5a/9cf65abb-f8db-fb7b-984f-b4276a1e8c85/mza_2107148709996282347.jpg/200x200bb.png",
-   "url": "https://podcasts.apple.com/us/podcast/this-past-weekend-w-theo-von/id1190981360",
+   "rank": 9,
+   "name": "This American Life",
+   "artist": "This American Life",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/b7/73/47/b773474c-0534-4e80-480c-b00aa32f25d4/mza_3756570108403768713.png/200x200bb.png",
+   "url": "https://podcasts.apple.com/us/podcast/this-american-life/id201671138",
+   "genre": "Society & Culture"
+  },
+  {
+   "rank": 10,
+   "name": "The Rest Is History",
+   "artist": "Goalhanger",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/12/e4/4e/12e44e6e-f250-0621-75c4-668fda6c48a3/mza_9347628783012573828.jpg/200x200bb.png",
+   "url": "https://podcasts.apple.com/us/podcast/the-rest-is-history/id1537788786",
+   "genre": "History"
+  },
+  {
+   "rank": 11,
+   "name": "20/20",
+   "artist": "ABC News",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/81/6c/5d/816c5d57-7c3f-3df9-1557-08e17469dfe4/mza_1433648970787567135.jpg/200x200bb.png",
+   "url": "https://podcasts.apple.com/us/podcast/20-20/id987967575",
+   "genre": "True Crime"
+  },
+  {
+   "rank": 12,
+   "name": "The Bill Simmons Podcast",
+   "artist": "The Ringer",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cc/80/7a/cc807ada-eefc-d962-fb19-514a729249ce/mza_4622982796810028676.jpg/200x200bb.png",
+   "url": "https://podcasts.apple.com/us/podcast/the-bill-simmons-podcast/id1043699613",
+   "genre": "Sports"
+  },
+  {
+   "rank": 13,
+   "name": "Stuff You Should Know",
+   "artist": "iHeartPodcasts",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/aa/82/91/aa82912f-23ee-6f6a-583c-a4e993164d0e/mza_12111158076643383507.jpg/200x200bb.png",
+   "url": "https://podcasts.apple.com/us/podcast/stuff-you-should-know/id278981407",
+   "genre": "Society & Culture"
+  },
+  {
+   "rank": 14,
+   "name": "48 Hours",
+   "artist": "48 Hours",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c8/4f/8f/c84f8fa2-074d-6023-7f31-9c781b80dedc/mza_7616553513239265555.jpeg/200x200bb.png",
+   "url": "https://podcasts.apple.com/us/podcast/48-hours/id965818306",
+   "genre": "True Crime"
+  },
+  {
+   "rank": 15,
+   "name": "The Bible in a Year (with Fr. Mike Schmitz)",
+   "artist": "Ascension",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/ca/87/e0/ca87e07d-9d97-a433-1dc9-55dcfbd54f17/mza_9875864189557480350.jpg/200x200bb.png",
+   "url": "https://podcasts.apple.com/us/podcast/the-bible-in-a-year-with-fr-mike-schmitz/id1539568321",
+   "genre": "Religion & Spirituality"
+  },
+  {
+   "rank": 16,
+   "name": "SmartLess",
+   "artist": "Jason Bateman, Sean Hayes, Will Arnett",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/b1/93/5f/b1935f9f-35be-9144-e813-626bd8dabfb4/mza_4132654708551836825.jpg/200x200bb.png",
+   "url": "https://podcasts.apple.com/us/podcast/smartless/id1521578868",
    "genre": "Comedy"
   },
   {
-   "rank": 22,
+   "rank": 17,
+   "name": "Snapped: Women Who Murder",
+   "artist": "Oxygen",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/d4/ef/ff/d4efff91-8a69-ba8a-b5a8-634c029af6ff/mza_14265882527940743554.jpeg/200x200bb.png",
+   "url": "https://podcasts.apple.com/us/podcast/snapped-women-who-murder/id1145089790",
+   "genre": "True Crime"
+  },
+  {
+   "rank": 18,
+   "name": "The MeidasTouch Podcast",
+   "artist": "MeidasTouch Network",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts122/v4/73/32/80/733280d2-330a-2f24-c600-bc1088f9f899/mza_17833502176263457882.jpeg/200x200bb.png",
+   "url": "https://podcasts.apple.com/us/podcast/the-meidastouch-podcast/id1510240831",
+   "genre": "News"
+  },
+  {
+   "rank": 19,
+   "name": "The Mel Robbins Podcast",
+   "artist": "Mel Robbins",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ab/66/a5/ab66a5f5-b52b-c70a-227b-0721bd9dc660/mza_13546984924981879479.jpg/200x200bb.png",
+   "url": "https://podcasts.apple.com/us/podcast/the-mel-robbins-podcast/id1646101002",
+   "genre": "Education"
+  },
+  {
+   "rank": 20,
+   "name": "The Bulwark Daily",
+   "artist": "The Bulwark",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/93/4f/85/934f8542-7a14-cf77-7d0e-63604579de3c/mza_4576536635025194283.jpg/200x200bb.png",
+   "url": "https://podcasts.apple.com/us/podcast/the-bulwark-daily/id1447684472",
+   "genre": "News"
+  },
+  {
+   "rank": 21,
    "name": "MrBallen Podcast: Strange, Dark & Mysterious Stories",
    "artist": "Ballen Studios",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a5/9c/8a/a59c8a0a-0cb2-9862-e0d6-7b5ee4e9e157/mza_12554888833857337425.jpg/200x200bb.png",
@@ -783,15 +775,7 @@
    "genre": "True Crime"
   },
   {
-   "rank": 23,
-   "name": "Good Hang with Amy Poehler",
-   "artist": "The Ringer",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/2b/94/bb/2b94bb6e-44f1-9d57-7748-b7456072806d/mza_1064202164981856225.jpg/200x200bb.png",
-   "url": "https://podcasts.apple.com/us/podcast/good-hang-with-amy-poehler/id1795483480",
-   "genre": "Comedy"
-  },
-  {
-   "rank": 24,
+   "rank": 22,
    "name": "My Favorite Murder with Karen Kilgariff and Georgia Hardstark",
    "artist": "Exactly Right and iHeartPodcasts",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/1b/80/b1/1b80b146-8608-f76f-97e7-7a2317549c35/mza_14115126871478479568.jpg/200x200bb.png",
@@ -799,12 +783,28 @@
    "genre": "True Crime"
   },
   {
+   "rank": 23,
+   "name": "This Past Weekend w/ Theo Von",
+   "artist": "Theo Von",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/9c/f6/5a/9cf65abb-f8db-fb7b-984f-b4276a1e8c85/mza_2107148709996282347.jpg/200x200bb.png",
+   "url": "https://podcasts.apple.com/us/podcast/this-past-weekend-w-theo-von/id1190981360",
+   "genre": "Comedy"
+  },
+  {
+   "rank": 24,
+   "name": "Wait Wait... Don't Tell Me!",
+   "artist": "NPR",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e9/94/fe/e994fed6-50a1-6519-9b84-b0beaa205242/mza_2290751556169099993.jpg/200x200bb.png",
+   "url": "https://podcasts.apple.com/us/podcast/wait-wait-dont-tell-me/id121493804",
+   "genre": "Comedy"
+  },
+  {
    "rank": 25,
-   "name": "The Bible in a Year (with Fr. Mike Schmitz)",
-   "artist": "Ascension",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/ca/87/e0/ca87e07d-9d97-a433-1dc9-55dcfbd54f17/mza_9875864189557480350.jpg/200x200bb.png",
-   "url": "https://podcasts.apple.com/us/podcast/the-bible-in-a-year-with-fr-mike-schmitz/id1539568321",
-   "genre": "Religion & Spirituality"
+   "name": "NPR News Now",
+   "artist": "NPR",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/27/a0/ab/27a0abb7-817f-d80c-4fed-6fd04d424333/mza_16804553558295235422.jpg/200x200bb.png",
+   "url": "https://podcasts.apple.com/us/podcast/npr-news-now/id121493675",
+   "genre": "News"
   }
  ]
 }

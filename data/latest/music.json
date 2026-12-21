@@ -90,19 +90,19 @@
   },
   {
    "rank": 12,
-   "name": "SWIM",
-   "artist": "防彈少年團",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/83/cb/bc/83cbbc49-cfad-aeaf-3292-0dd428290d81/198704942365_Cover.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/swim/1868862375?i=1868862384",
-   "genre": "流行樂"
-  },
-  {
-   "rank": 13,
    "name": "聽見下雨的聲音",
    "artist": "周杰倫",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/16/db/ff/16dbff09-0750-29b0-07b7-3fa44f8a556e/dj.nzqvfsza.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/tw/album/%E8%81%BD%E8%A6%8B%E4%B8%8B%E9%9B%A8%E7%9A%84%E8%81%B2%E9%9F%B3/944321428?i=944321451",
    "genre": "華語流行樂"
+  },
+  {
+   "rank": 13,
+   "name": "SWIM",
+   "artist": "防彈少年團",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/83/cb/bc/83cbbc49-cfad-aeaf-3292-0dd428290d81/198704942365_Cover.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/swim/1868862375?i=1868862384",
+   "genre": "流行樂"
   },
   {
    "rank": 14,
@@ -114,19 +114,19 @@
   },
   {
    "rank": 15,
-   "name": "你就不要想起我",
-   "artist": "田馥甄",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/12/31/75/123175fd-d416-da11-ea2f-39a5b113c3f8/dj.zyncqluo.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/%E4%BD%A0%E5%B0%B1%E4%B8%8D%E8%A6%81%E6%83%B3%E8%B5%B7%E6%88%91/744962939?i=744963040",
-   "genre": "華語流行樂"
-  },
-  {
-   "rank": 16,
    "name": "You’re Under Arrest",
    "artist": "ILLIT",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b9/40/bf/b940bf84-9f10-15e6-423f-3cdca2bbdd21/823375411949_Cover.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/tw/album/youre-under-arrest/6818511623?i=6818511627",
    "genre": "韓國流行樂"
+  },
+  {
+   "rank": 16,
+   "name": "你就不要想起我",
+   "artist": "田馥甄",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/12/31/75/123175fd-d416-da11-ea2f-39a5b113c3f8/dj.zyncqluo.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/%E4%BD%A0%E5%B0%B1%E4%B8%8D%E8%A6%81%E6%83%B3%E8%B5%B7%E6%88%91/744962939?i=744963040",
+   "genre": "華語流行樂"
   },
   {
    "rank": 17,
@@ -194,10 +194,10 @@
   },
   {
    "rank": 25,
-   "name": "要去什麼地方",
-   "artist": "田馥甄",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/64/49/4c/64494cca-8338-c4d2-7225-951b8d183cd3/cover.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/%E8%A6%81%E5%8E%BB%E4%BB%80%E9%BA%BC%E5%9C%B0%E6%96%B9/6812635395?i=6812635397",
+   "name": "不為誰而作的歌",
+   "artist": "林俊傑",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3d/d8/71/3dd8711e-41ec-29ee-72b6-0a2a480031d0/4711720281483.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/%E4%B8%8D%E7%82%BA%E8%AA%B0%E8%80%8C%E4%BD%9C%E7%9A%84%E6%AD%8C/1871400633?i=1871400637",
    "genre": "華語流行樂"
   }
  ],
@@ -348,19 +348,19 @@
   },
   {
    "rank": 19,
-   "name": "Last Christmas",
-   "artist": "Wham!",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/47/55/0c/47550cd6-7ef5-bf86-c194-c7695d63c759/dj.xuditatj.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/last-christmas/282658449?i=282658482",
-   "genre": "Pop"
-  },
-  {
-   "rank": 20,
    "name": "Choosin' Texas",
    "artist": "Ella Langley",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/91/4d/e2914d0a-7f1d-f04c-fbf4-c50b38548838/196873638690.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/us/album/choosin-texas/1844932149?i=1844932150",
    "genre": "Country"
+  },
+  {
+   "rank": 20,
+   "name": "Last Christmas",
+   "artist": "Wham!",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/47/55/0c/47550cd6-7ef5-bf86-c194-c7695d63c759/dj.xuditatj.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/last-christmas/282658449?i=282658482",
+   "genre": "Pop"
   },
   {
    "rank": 21,
@@ -388,18 +388,18 @@
   },
   {
    "rank": 24,
-   "name": "What Christmas Means To Me",
-   "artist": "Stevie Wonder",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/48/38/75/4838752f-752a-524a-7621-5011c99c202d/24UMGIM56142.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/what-christmas-means-to-me/1749926249?i=1749926433",
-   "genre": "Holiday"
-  },
-  {
-   "rank": 25,
    "name": "Feliz Navidad",
    "artist": "José Feliciano",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/cf/a7/f8/cfa7f807-e9a6-758d-97e0-f1cd843b5a20/mzi.vcbwvmqu.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/us/album/feliz-navidad/255615877?i=255615879",
+   "genre": "Holiday"
+  },
+  {
+   "rank": 25,
+   "name": "What Christmas Means To Me",
+   "artist": "Stevie Wonder",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/48/38/75/4838752f-752a-524a-7621-5011c99c202d/24UMGIM56142.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/what-christmas-means-to-me/1749926249?i=1749926433",
    "genre": "Holiday"
   }
  ]

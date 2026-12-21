@@ -2,6 +2,72 @@
  "date": "2026-12-21",
  "items": [
   {
+   "name": "流動的空間—2026水彩的可能桃園水彩藝術展",
+   "place": "桃園市",
+   "start": "2026-12-04",
+   "end": "2026-12-27",
+   "intl": false,
+   "desc": "￭活動相關細節可電洽本府文化局 (03-3322592#8305)",
+   "url": "https://www.google.com/search?q=%E6%B5%81%E5%8B%95%E7%9A%84%E7%A9%BA%E9%96%93%E2%80%942026%E6%B0%B4%E5%BD%A9%E7%9A%84%E5%8F%AF%E8%83%BD%E6%A1%83%E5%9C%92%E6%B0%B4%E5%BD%A9%E8%97%9D%E8%A1%93%E5%B1%95%20%E6%A1%83%E5%9C%92%E5%B8%82",
+   "official": false,
+   "rank": 1
+  },
+  {
+   "name": "中原文創聖誕節活動《逃跑薑餅人》",
+   "place": "桃園市",
+   "start": "2026-12-19",
+   "end": "2026-12-27",
+   "intl": false,
+   "desc": "￭相關細節可電洽中原文創園區(03-4333833#220)",
+   "url": "https://www.google.com/search?q=%E4%B8%AD%E5%8E%9F%E6%96%87%E5%89%B5%E8%81%96%E8%AA%95%E7%AF%80%E6%B4%BB%E5%8B%95%E3%80%8A%E9%80%83%E8%B7%91%E8%96%91%E9%A4%85%E4%BA%BA%E3%80%8B%20%E6%A1%83%E5%9C%92%E5%B8%82",
+   "official": false,
+   "rank": 2
+  },
+  {
+   "name": "年末花流聖誕節",
+   "place": "花蓮縣",
+   "start": "2026-12-19",
+   "end": "2026-12-27",
+   "intl": false,
+   "desc": "今年還有什麼心願尚未實現嗎？「年末花流聖誕節」將於12月19日至27日在花蓮文創園區第19棟溫馨登場！今年花流基地邀請大家一起走進聖誕氛圍，",
+   "url": "https://www.google.com/search?q=%E5%B9%B4%E6%9C%AB%E8%8A%B1%E6%B5%81%E8%81%96%E8%AA%95%E7%AF%80%20%E8%8A%B1%E8%93%AE%E7%B8%A3",
+   "official": false,
+   "rank": 3
+  },
+  {
+   "name": "2026新北歡樂耶誕城",
+   "place": "新北市",
+   "start": "2026-11-12",
+   "end": "2026-12-27",
+   "intl": false,
+   "desc": "2026新北歡樂耶誕城於11/13(五)盛大開城囉！萌幻「卡娜赫拉的小動物」，P助、粉紅兔兔，以及殭屍貓等人氣角色，一連45天化身最佳旅伴，",
+   "url": "https://www.google.com/search?q=2026%E6%96%B0%E5%8C%97%E6%AD%A1%E6%A8%82%E8%80%B6%E8%AA%95%E5%9F%8E%20%E6%96%B0%E5%8C%97%E5%B8%82",
+   "official": false,
+   "rank": 4
+  },
+  {
+   "name": "2026新北城市展",
+   "place": "新北市",
+   "start": "2026-10-29",
+   "end": "2026-12-27",
+   "intl": false,
+   "desc": "2026 新北城市展以「New Taipei Band：共奏未來」為主題，從新北多元的城市樣貌與日常生活出發，透過數位科技展演、城市願景、親",
+   "url": "https://www.google.com/search?q=2026%E6%96%B0%E5%8C%97%E5%9F%8E%E5%B8%82%E5%B1%95%20%E6%96%B0%E5%8C%97%E5%B8%82",
+   "official": false,
+   "rank": 5
+  },
+  {
+   "name": "壽山動物園｜萌虎慶生派對",
+   "place": "高雄市",
+   "start": "2026-12-19",
+   "end": "2026-12-27",
+   "intl": false,
+   "desc": "──── ✦ 裝扮老虎 免費入園 ✦ ────12/19㊅－12/20㊐12/25㊄－12/27㊐穿老虎造型服裝或戴老虎配件↳ 虎紋衣服、老",
+   "url": "https://www.google.com/search?q=%E5%A3%BD%E5%B1%B1%E5%8B%95%E7%89%A9%E5%9C%92%EF%BD%9C%E8%90%8C%E8%99%8E%E6%85%B6%E7%94%9F%E6%B4%BE%E5%B0%8D%20%E9%AB%98%E9%9B%84%E5%B8%82",
+   "official": false,
+   "rank": 6
+  },
+  {
    "name": "德國紐倫堡聖誕市集 Christkindlesmarkt",
    "place": "德國・紐倫堡",
    "start": "2026-11-27",
@@ -10,7 +76,7 @@
    "desc": "德國最知名的聖誕市集之一，每天 10:00～21:00（12/24 到 14:00）",
    "intl": true,
    "official": true,
-   "rank": 1
+   "rank": 7
   },
   {
    "name": "紐約時代廣場跨年倒數",
@@ -21,7 +87,7 @@
    "desc": "全球最知名的跨年水晶球倒數",
    "intl": true,
    "official": true,
-   "rank": 2
+   "rank": 8
   },
   {
    "name": "雪梨跨年煙火",
@@ -32,7 +98,7 @@
    "desc": "雪梨港灣大橋與歌劇院跨年煙火，全球最早迎接新年的大城之一",
    "intl": true,
    "official": true,
-   "rank": 3
+   "rank": 9
   },
   {
    "name": "第 77 屆札幌雪祭",
@@ -43,7 +109,7 @@
    "desc": "大通、薄野、TSUDOME 三會場，大型雪雕與冬季活動",
    "intl": true,
    "official": true,
-   "rank": 4
+   "rank": 10
   }
  ]
 }

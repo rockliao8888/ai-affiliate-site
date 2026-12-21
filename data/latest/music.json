@@ -66,14 +66,6 @@
   },
   {
    "rank": 9,
-   "name": "Heavy Serenade",
-   "artist": "NMIXX",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d4/4b/ad/d44bad0b-9d7b-f68c-f6d7-3eca7036036d/8809928958262_Cover.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/heavy-serenade/1892154305?i=1892154309",
-   "genre": "韓國流行樂"
-  },
-  {
-   "rank": 10,
    "name": "太陽與地球",
    "artist": "盧廣仲",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ee/85/8f/ee858f39-7c88-5390-4061-6f2de8c43279/4711508138732.jpg/200x200bb.jpg",
@@ -81,12 +73,20 @@
    "genre": "華語流行樂"
   },
   {
-   "rank": 11,
+   "rank": 10,
    "name": "我不難過",
    "artist": "孫燕姿",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/24/fc/1d/24fc1d3e-b37f-968f-3d21-880edc8f8d79/mzi.ybwydvjn.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/tw/album/%E6%88%91%E4%B8%8D%E9%9B%A3%E9%81%8E/255920420?i=255921025",
    "genre": "華語流行樂"
+  },
+  {
+   "rank": 11,
+   "name": "Heavy Serenade",
+   "artist": "NMIXX",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d4/4b/ad/d44bad0b-9d7b-f68c-f6d7-3eca7036036d/8809928958262_Cover.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/heavy-serenade/1892154305?i=1892154309",
+   "genre": "韓國流行樂"
   },
   {
    "rank": 12,
@@ -98,18 +98,18 @@
   },
   {
    "rank": 13,
-   "name": "SWIM",
-   "artist": "防彈少年團",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/83/cb/bc/83cbbc49-cfad-aeaf-3292-0dd428290d81/198704942365_Cover.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/swim/1868862375?i=1868862384",
-   "genre": "流行樂"
-  },
-  {
-   "rank": 14,
    "name": "稻香",
    "artist": "周杰倫",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/1b/63/9e/1b639e5b-f8ca-a6e1-8612-6396bc9ff0eb/4711448407424.jpg/100x134bb.jpg",
    "url": "https://music.apple.com/tw/album/%E7%A8%BB%E9%A6%99/1624000713?i=1624001324",
+   "genre": "華語流行樂"
+  },
+  {
+   "rank": 14,
+   "name": "你就不要想起我",
+   "artist": "田馥甄",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/12/31/75/123175fd-d416-da11-ea2f-39a5b113c3f8/dj.zyncqluo.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/%E4%BD%A0%E5%B0%B1%E4%B8%8D%E8%A6%81%E6%83%B3%E8%B5%B7%E6%88%91/744962939?i=744963040",
    "genre": "華語流行樂"
   },
   {
@@ -122,6 +122,14 @@
   },
   {
    "rank": 16,
+   "name": "SWIM",
+   "artist": "防彈少年團",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/83/cb/bc/83cbbc49-cfad-aeaf-3292-0dd428290d81/198704942365_Cover.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/swim/1868862375?i=1868862384",
+   "genre": "流行樂"
+  },
+  {
+   "rank": 17,
    "name": "海嶼你",
    "artist": "馬也_Crabbit & Cole先生",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/45/7d/82/457d82fa-8193-6c46-f01f-28d7adf4cd48/150006421.jpg/200x200bb.jpg",
@@ -129,28 +137,20 @@
    "genre": "華語流行樂"
   },
   {
-   "rank": 17,
-   "name": "你就不要想起我",
-   "artist": "田馥甄",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/12/31/75/123175fd-d416-da11-ea2f-39a5b113c3f8/dj.zyncqluo.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/%E4%BD%A0%E5%B0%B1%E4%B8%8D%E8%A6%81%E6%83%B3%E8%B5%B7%E6%88%91/744962939?i=744963040",
-   "genre": "華語流行樂"
-  },
-  {
    "rank": 18,
-   "name": "Good Goodbye",
-   "artist": "HWASA",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7c/bd/f4/7cbdf4a9-50e6-ec52-7e54-644c80e6b86d/cover_KM0023526_1.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/good-goodbye/1843518967?i=1843518968",
-   "genre": "韓國流行樂"
-  },
-  {
-   "rank": 19,
    "name": "給我一首歌的時間",
    "artist": "周杰倫",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/1b/63/9e/1b639e5b-f8ca-a6e1-8612-6396bc9ff0eb/4711448407424.jpg/100x134bb.jpg",
    "url": "https://music.apple.com/tw/album/%E7%B5%A6%E6%88%91%E4%B8%80%E9%A6%96%E6%AD%8C%E7%9A%84%E6%99%82%E9%96%93/1624000713?i=1624000715",
    "genre": "華語流行樂"
+  },
+  {
+   "rank": 19,
+   "name": "Good Goodbye",
+   "artist": "HWASA",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7c/bd/f4/7cbdf4a9-50e6-ec52-7e54-644c80e6b86d/cover_KM0023526_1.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/good-goodbye/1843518967?i=1843518968",
+   "genre": "韓國流行樂"
   },
   {
    "rank": 20,
@@ -178,6 +178,14 @@
   },
   {
    "rank": 23,
+   "name": "我懷念的",
+   "artist": "孫燕姿",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/39/8e/7d/398e7d64-1877-03ab-17cb-460943429bc0/825646246939.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/%E6%88%91%E6%87%B7%E5%BF%B5%E7%9A%84/905226289?i=905226305",
+   "genre": "華語流行樂"
+  },
+  {
+   "rank": 24,
    "name": "Love is Blind",
    "artist": "CODE KUNST & Jung Kook",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5b/7d/f8/5b7df8d8-091e-748c-f992-5994f9650738/FrontCoverImage_1.jpg/200x200bb.jpg",
@@ -185,19 +193,11 @@
    "genre": "韓國流行樂"
   },
   {
-   "rank": 24,
-   "name": "Golden",
-   "artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI & KPop Demon Hunters Cast",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e1/15/42/e1154273-8ecd-5702-e6e6-597f28001681/25UMGIM82363.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/golden/1820264137?i=1820264150",
-   "genre": "韓國流行樂"
-  },
-  {
    "rank": 25,
-   "name": "我懷念的",
-   "artist": "孫燕姿",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/39/8e/7d/398e7d64-1877-03ab-17cb-460943429bc0/825646246939.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/%E6%88%91%E6%87%B7%E5%BF%B5%E7%9A%84/905226289?i=905226305",
+   "name": "不為誰而作的歌",
+   "artist": "林俊傑",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3d/d8/71/3dd8711e-41ec-29ee-72b6-0a2a480031d0/4711720281483.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/%E4%B8%8D%E7%82%BA%E8%AA%B0%E8%80%8C%E4%BD%9C%E7%9A%84%E6%AD%8C/1871400633?i=1871400637",
    "genre": "華語流行樂"
   }
  ],
@@ -308,19 +308,19 @@
   },
   {
    "rank": 14,
-   "name": "It's Beginning to Look a Lot like Christmas",
+   "name": "It's Beginning To Look a Lot Like Christmas",
    "artist": "Michael Bublé",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b5/64/30/b56430c1-aafb-4af5-0f29-f278c02d2093/093624826903.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/its-beginning-to-look-a-lot-like-christmas/1831874210?i=1831874211",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/37/2d/6e/372d6e16-7a32-91f0-1a03-0f2d9dbe389e/093624942788.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/its-beginning-to-look-a-lot-like-christmas/669854820?i=669854831",
    "genre": "Holiday"
   },
   {
    "rank": 15,
-   "name": "Choosin' Texas",
-   "artist": "Ella Langley",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/91/4d/e2914d0a-7f1d-f04c-fbf4-c50b38548838/196873638690.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/choosin-texas/1844932149?i=1844932150",
-   "genre": "Country"
+   "name": "Please Come Home for Christmas",
+   "artist": "Eagles",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/b7/b1/5a/b7b15a8e-bf61-11be-4a64-cde4904c5daa/603497214266.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/please-come-home-for-christmas/635815754?i=635815759",
+   "genre": "Holiday"
   },
   {
    "rank": 16,
@@ -340,14 +340,6 @@
   },
   {
    "rank": 18,
-   "name": "Please Come Home for Christmas",
-   "artist": "Eagles",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/b7/b1/5a/b7b15a8e-bf61-11be-4a64-cde4904c5daa/603497214266.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/please-come-home-for-christmas/635815754?i=635815759",
-   "genre": "Holiday"
-  },
-  {
-   "rank": 19,
    "name": "A Holly Jolly Christmas (Single Version)",
    "artist": "Burl Ives",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/56/af/6a/56af6a9b-6c5c-5ce2-ca5e-76ea29bb5feb/06UMGIM17860.rgb.jpg/200x200bb.jpg",
@@ -355,12 +347,20 @@
    "genre": "Music"
   },
   {
+   "rank": 19,
+   "name": "Choosin' Texas",
+   "artist": "Ella Langley",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/91/4d/e2914d0a-7f1d-f04c-fbf4-c50b38548838/196873638690.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/choosin-texas/1844932149?i=1844932150",
+   "genre": "Country"
+  },
+  {
    "rank": 20,
-   "name": "VOGUE (feat. Tame Impala & FKA twigs)",
-   "artist": "Don Toliver",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/vogue-feat-tame-impala-fka-twigs/6842594048?i=6842594052",
-   "genre": "Hip-Hop/Rap"
+   "name": "Last Christmas",
+   "artist": "Wham!",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/47/55/0c/47550cd6-7ef5-bf86-c194-c7695d63c759/dj.xuditatj.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/last-christmas/282658449?i=282658482",
+   "genre": "Pop"
   },
   {
    "rank": 21,
@@ -380,19 +380,19 @@
   },
   {
    "rank": 23,
-   "name": "Last Christmas",
-   "artist": "Wham!",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/47/55/0c/47550cd6-7ef5-bf86-c194-c7695d63c759/dj.xuditatj.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/last-christmas/282658449?i=282658482",
-   "genre": "Pop"
-  },
-  {
-   "rank": 24,
    "name": "What Christmas Means To Me",
    "artist": "Stevie Wonder",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/48/38/75/4838752f-752a-524a-7621-5011c99c202d/24UMGIM56142.rgb.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/us/album/what-christmas-means-to-me/1749926249?i=1749926433",
    "genre": "Holiday"
+  },
+  {
+   "rank": 24,
+   "name": "Santa Baby",
+   "artist": "Eartha Kitt",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a4/4c/02/a44c02d8-1b39-2b9e-525b-b9febd4685dc/196872062465.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/santa-baby/1742830130?i=1742830149",
+   "genre": "Music"
   },
   {
    "rank": 25,

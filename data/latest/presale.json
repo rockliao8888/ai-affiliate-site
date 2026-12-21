@@ -1,98 +1,98 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "period": [
   {
    "rank": 1,
-   "case": "南港之星",
-   "city": "臺北市",
-   "district": "南港區",
-   "n": 50,
-   "ping": 164.5,
-   "total": 4630
+   "case": "富宇天湖",
+   "city": "新竹縣",
+   "district": "寶山鄉",
+   "n": 29,
+   "ping": 44.5,
+   "total": 1783
   },
   {
    "rank": 2,
-   "case": "遠雄夏綠蒂",
+   "case": "富宇富美圖",
    "city": "臺中市",
    "district": "西屯區",
-   "n": 26,
-   "ping": 77.4,
-   "total": 2483
+   "n": 23,
+   "ping": 57.0,
+   "total": 1670
   },
   {
    "rank": 3,
-   "case": "達麗吾同",
-   "city": "新竹市",
-   "district": "新竹市",
-   "n": 26,
-   "ping": 76.5,
-   "total": 3032
+   "case": "南港之星",
+   "city": "臺北市",
+   "district": "南港區",
+   "n": 22,
+   "ping": 165.3,
+   "total": 4920
   },
   {
    "rank": 4,
-   "case": "忠泰築明",
-   "city": "新竹縣",
-   "district": "竹東鎮",
-   "n": 23,
-   "ping": 45.3,
-   "total": 1690
+   "case": "鼎藏天空樹",
+   "city": "桃園市",
+   "district": "中壢區",
+   "n": 17,
+   "ping": 62.3,
+   "total": 1920
   },
   {
    "rank": 5,
-   "case": "昭揚.青埔",
-   "city": "桃園市",
-   "district": "中壢區",
-   "n": 19,
-   "ping": 63.7,
-   "total": 1758
+   "case": "忠泰築明",
+   "city": "新竹縣",
+   "district": "竹東鎮",
+   "n": 17,
+   "ping": 47.0,
+   "total": 1745
   },
   {
    "rank": 6,
-   "case": "亞灣205",
+   "case": "京城AIG",
    "city": "高雄市",
-   "district": "前鎮區",
-   "n": 11,
-   "ping": 40.8,
-   "total": 1528
+   "district": "三民區",
+   "n": 15,
+   "ping": 38.0,
+   "total": 1666
   },
   {
    "rank": 7,
-   "case": "敦南之森",
-   "city": "新北市",
-   "district": "新店區",
-   "n": 11,
-   "ping": 70.1,
-   "total": 1800
+   "case": "達麗吾同",
+   "city": "新竹市",
+   "district": "新竹市",
+   "n": 15,
+   "ping": 76.7,
+   "total": 2351
   },
   {
    "rank": 8,
-   "case": "元利四季莊園",
-   "city": "臺北市",
-   "district": "文山區",
-   "n": 10,
-   "ping": 113.9,
-   "total": 5752
+   "case": "天御",
+   "city": "宜蘭縣",
+   "district": "宜蘭市",
+   "n": 13,
+   "ping": 40.3,
+   "total": 1001
   },
   {
    "rank": 9,
-   "case": "和宜世界園",
-   "city": "臺南市",
-   "district": "永康區",
-   "n": 10,
-   "ping": 41.6,
-   "total": 1697
+   "case": "嵐庭苑",
+   "city": "新北市",
+   "district": "汐止區",
+   "n": 11,
+   "ping": 73.0,
+   "total": 1990
   },
   {
    "rank": 10,
-   "case": "元生琢苑",
-   "city": "桃園市",
-   "district": "中壢區",
+   "case": "亞灣205",
+   "city": "高雄市",
+   "district": "前鎮區",
    "n": 10,
-   "ping": 48.1,
-   "total": 2018
+   "ping": 42.1,
+   "total": 1550
   }
  ],
- "period_span": "115/10/21～115/10/31",
+ "period_span": "115/11/01～115/11/10",
  "season": "115S3",
  "season_span": "115/05/11～115/08/10",
  "season_top": [

@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
- "updated": "2026-12-20 11:28",
- "universe": 130,
+ "updated": "2026-12-21 09:40",
+ "universe": 132,
  "top_premium": [
   {
    "code": "00686R",
@@ -265,6 +265,23 @@
  ],
  "top_discount": [
   {
+   "code": "00402A",
+   "name": "主動安聯美國科技",
+   "issuer": "安聯投信",
+   "market": "上市",
+   "close": 8.8,
+   "chg_pct": 2.44,
+   "nav": 9.04,
+   "premium": -2.65,
+   "value_m": 13,
+   "div_last": null,
+   "div_date": null,
+   "div_n": 0,
+   "yield_12m": null,
+   "div_dates": [],
+   "accounts": null
+  },
+  {
    "code": "00655L",
    "name": "國泰中國A50正2",
    "issuer": "國泰投信",
@@ -403,6 +420,23 @@
    "accounts": null
   },
   {
+   "code": "00412A",
+   "name": "主動安聯亞半導體",
+   "issuer": "安聯投信",
+   "market": "上市",
+   "close": 7.09,
+   "chg_pct": -0.14,
+   "nav": 7.14,
+   "premium": -0.7,
+   "value_m": 55,
+   "div_last": null,
+   "div_date": null,
+   "div_n": 0,
+   "yield_12m": null,
+   "div_dates": [],
+   "accounts": null
+  },
+  {
    "code": "00904",
    "name": "台新臺灣半導體30",
    "issuer": "台新投信",
@@ -490,40 +524,6 @@
     "2026-12-16"
    ],
    "accounts": 124098
-  },
-  {
-   "code": "00407A",
-   "name": "主動凱基台灣",
-   "issuer": "凱基投信",
-   "market": "上市",
-   "close": 7.04,
-   "chg_pct": -2.36,
-   "nav": 7.08,
-   "premium": -0.56,
-   "value_m": 154,
-   "div_last": null,
-   "div_date": null,
-   "div_n": 0,
-   "yield_12m": null,
-   "div_dates": [],
-   "accounts": null
-  },
-  {
-   "code": "0057",
-   "name": "富邦摩台",
-   "issuer": "富邦投信",
-   "market": "上市",
-   "close": 266.8,
-   "chg_pct": -0.15,
-   "nav": 268.25,
-   "premium": -0.54,
-   "value_m": 10,
-   "div_last": null,
-   "div_date": null,
-   "div_n": 0,
-   "yield_12m": null,
-   "div_dates": [],
-   "accounts": null
   }
  ],
  "top_value": [

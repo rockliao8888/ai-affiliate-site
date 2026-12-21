@@ -276,19 +276,19 @@
   },
   {
    "rank": 10,
-   "name": "Dune",
-   "genre": "Sci-Fi & Fantasy",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/15/53/b9/1553b93b-25b7-cbed-eff5-34d8efe8e09a/pr_source.lsr/115x170bb.png",
-   "url": "https://tv.apple.com/us/movie/id1585877256",
-   "summary": "A mythic and emotionally charged hero’s journey, “Dune” tells the story of Paul Atreides, a brilliant and gifted young m"
-  },
-  {
-   "rank": 11,
    "name": "Rudolph the Red-Nosed Reindeer",
    "genre": "Kids & Family",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/5f/11/45/5f114526-b88c-3f5a-cda9-94a3b3b9d864/15B58_MLNA.jpg/115x170bb.png",
    "url": "https://tv.apple.com/us/movie/id1592867461",
    "summary": "Have a holly jolly Christmas with the most famous reindeer of all in the original holiday special, Rudolph the Red-Nosed"
+  },
+  {
+   "rank": 11,
+   "name": "Dune",
+   "genre": "Sci-Fi & Fantasy",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/15/53/b9/1553b93b-25b7-cbed-eff5-34d8efe8e09a/pr_source.lsr/115x170bb.png",
+   "url": "https://tv.apple.com/us/movie/id1585877256",
+   "summary": "A mythic and emotionally charged hero’s journey, “Dune” tells the story of Paul Atreides, a brilliant and gifted young m"
   },
   {
    "rank": 12,
@@ -340,19 +340,19 @@
   },
   {
    "rank": 18,
-   "name": "The Hunger Games: The Ballad of Songbirds and Snakes",
-   "genre": "Action & Adventure",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/5e/05/a9/5e05a98f-1a69-cb03-38d7-30560cb5d566/THG_BSS_iTunes_Transactional-Movies-Cover.png/115x170bb.png",
-   "url": "https://tv.apple.com/us/movie/id1715087295",
-   "summary": "In this prequel to The Hunger Games, a young Coriolanus (Tom Blyth) is the last hope for the once-proud Snow family that"
-  },
-  {
-   "rank": 19,
    "name": "Batman Knightfall : Part 2 Knightquest",
    "genre": "Action & Adventure",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/ca/d8/72/cad8729d-103b-5294-e650-5bb9dda8f1ba/Batman_Knightfall_Pt2_Knightquest_TT_2000x3000_300dpi_EN.jpg/115x170bb.png",
    "url": "https://tv.apple.com/us/movie/id6811235064",
    "summary": "Batman lies broken at the hands of the villainous mastermind Bane. With Bruce Wayne paralyzed from the waist down and un"
+  },
+  {
+   "rank": 19,
+   "name": "The Hunger Games: The Ballad of Songbirds and Snakes",
+   "genre": "Action & Adventure",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/5e/05/a9/5e05a98f-1a69-cb03-38d7-30560cb5d566/THG_BSS_iTunes_Transactional-Movies-Cover.png/115x170bb.png",
+   "url": "https://tv.apple.com/us/movie/id1715087295",
+   "summary": "In this prequel to The Hunger Games, a young Coriolanus (Tom Blyth) is the last hope for the once-proud Snow family that"
   },
   {
    "rank": 20,

@@ -197,14 +197,6 @@
  "world": [
   {
    "rank": 1,
-   "name": "Private Monaco",
-   "artist": "James Patterson & Adam Hamdy",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/8c/ac/ed/8cacedd3-9370-231b-cf2e-4130b1124870/9780316600224.jpg/100x151bb.png",
-   "url": "https://books.apple.com/us/book/private-monaco/id6761702738",
-   "genre": "Mysteries & Thrillers"
-  },
-  {
-   "rank": 2,
    "name": "Mad Mabel",
    "artist": "Sally Hepworth",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/20/be/b6/20beb6c3-8be8-779f-b6d8-74ec78bd3ce9/9781250284556.jpg/100x152bb.png",
@@ -212,12 +204,20 @@
    "genre": "Fiction & Literature"
   },
   {
-   "rank": 3,
+   "rank": 2,
    "name": "The Calamity Club",
    "artist": "Kathryn Stockett",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/93/82/b8/9382b86f-3263-9087-0b63-6f1aaf51935a/9781954118829.jpg/100x152bb.png",
    "url": "https://books.apple.com/us/book/the-calamity-club/id6742906151",
    "genre": "Fiction & Literature"
+  },
+  {
+   "rank": 3,
+   "name": "Private Monaco",
+   "artist": "James Patterson & Adam Hamdy",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/8c/ac/ed/8cacedd3-9370-231b-cf2e-4130b1124870/9780316600224.jpg/100x151bb.png",
+   "url": "https://books.apple.com/us/book/private-monaco/id6761702738",
+   "genre": "Mysteries & Thrillers"
   },
   {
    "rank": 4,
@@ -229,19 +229,19 @@
   },
   {
    "rank": 5,
-   "name": "Secret Wars",
-   "artist": "Jonathan Hickman",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication118/v4/3d/f9/75/3df975f6-8875-84c8-e9d1-6b2db6abbf33/9781302482732_frontcover.jpg/100x154bb.png",
-   "url": "https://books.apple.com/us/book/secret-wars/id1091354425",
-   "genre": "Graphic Novels"
-  },
-  {
-   "rank": 6,
    "name": "Dune",
    "artist": "Frank Herbert",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/85/70/2f/85702f34-2982-e2ee-d883-b5ffc3ae0897/9781101658055.d.jpg/100x179bb.png",
    "url": "https://books.apple.com/us/book/dune/id597944491",
    "genre": "Science Fiction"
+  },
+  {
+   "rank": 6,
+   "name": "Secret Wars",
+   "artist": "Jonathan Hickman",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication118/v4/3d/f9/75/3df975f6-8875-84c8-e9d1-6b2db6abbf33/9781302482732_frontcover.jpg/100x154bb.png",
+   "url": "https://books.apple.com/us/book/secret-wars/id1091354425",
+   "genre": "Graphic Novels"
   },
   {
    "rank": 7,
@@ -261,19 +261,19 @@
   },
   {
    "rank": 9,
-   "name": "The French Illusion",
-   "artist": "John Grisham",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/98/75/fe/9875fece-5c92-f168-a676-a891ffe1492b/9780385550550.d.jpg/100x152bb.png",
-   "url": "https://books.apple.com/us/book/the-french-illusion/id6759477110",
-   "genre": "Mysteries & Thrillers"
-  },
-  {
-   "rank": 10,
    "name": "Red Rising",
    "artist": "Pierce Brown",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/10/1f/b7/101fb78b-a06b-3427-8876-773ed9bc8351/9780345539793.jpg/100x151bb.png",
    "url": "https://books.apple.com/us/book/red-rising/id650564636",
    "genre": "Adventure Sci-Fi"
+  },
+  {
+   "rank": 10,
+   "name": "The French Illusion",
+   "artist": "John Grisham",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/98/75/fe/9875fece-5c92-f168-a676-a891ffe1492b/9780385550550.d.jpg/100x152bb.png",
+   "url": "https://books.apple.com/us/book/the-french-illusion/id6759477110",
+   "genre": "Mysteries & Thrillers"
   },
   {
    "rank": 11,
@@ -317,22 +317,6 @@
   },
   {
    "rank": 16,
-   "name": "CHAOS",
-   "artist": "Kat Mizera",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/d1/a1/71/d1a171fa-474c-f7c3-5bcf-22984bbd75e4/chaos-e-reader.jpg/100x150bb.png",
-   "url": "https://books.apple.com/us/book/chaos/id6804013620",
-   "genre": "Romantic Suspense"
-  },
-  {
-   "rank": 17,
-   "name": "The AGI Chronicles",
-   "artist": "Kevin Roose",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/44/2f/cf/442fcf28-dd8d-5d96-8603-2a89674d5faf/9780374618766.jpg/100x153bb.png",
-   "url": "https://books.apple.com/us/book/the-agi-chronicles/id6758016545",
-   "genre": "Computers & Internet"
-  },
-  {
-   "rank": 18,
    "name": "A Court of Splintered Harmony",
    "artist": "Sarah J. Maas",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/0e/9a/7d/0e9a7d29-a120-33c8-38ed-7304b21b9a10/1064696121.jpg/100x153bb.png",
@@ -340,15 +324,7 @@
    "genre": "Paranormal Romance"
   },
   {
-   "rank": 19,
-   "name": "In Every Future, It's Us: Reese's Book Club",
-   "artist": "Katie Naymon",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/03/51/c0/0351c009-7beb-f0cd-4ee8-2efd767fcb52/9798217189953.d.jpg/100x154bb.png",
-   "url": "https://books.apple.com/us/book/in-every-future-its-us-reeses-book-club/id6759895892",
-   "genre": "Romance"
-  },
-  {
-   "rank": 20,
+   "rank": 17,
    "name": "State of Mind, A First Family Novel",
    "artist": "Marie Force",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/7f/4e/96/7f4e96e5-264c-c86f-17e7-8ade07871a4c/42ed068e-cea0-4b97-9c03-856b99353d7f_cover_image.jpg/100x150bb.png",
@@ -356,20 +332,44 @@
    "genre": "Contemporary Romance"
   },
   {
-   "rank": 21,
-   "name": "Hodge's Sacrifice",
-   "artist": "Winter Travers",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/37/98/40/379840df-3c2f-8e13-816f-f7b504f4ad49/0004077000.jpg/100x151bb.png",
-   "url": "https://books.apple.com/us/book/hodges-sacrifice/id6757730782",
-   "genre": "Romance"
+   "rank": 18,
+   "name": "CHAOS",
+   "artist": "Kat Mizera",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/d1/a1/71/d1a171fa-474c-f7c3-5bcf-22984bbd75e4/chaos-e-reader.jpg/100x150bb.png",
+   "url": "https://books.apple.com/us/book/chaos/id6804013620",
+   "genre": "Romantic Suspense"
   },
   {
-   "rank": 22,
+   "rank": 19,
+   "name": "The AGI Chronicles",
+   "artist": "Kevin Roose",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/44/2f/cf/442fcf28-dd8d-5d96-8603-2a89674d5faf/9780374618766.jpg/100x153bb.png",
+   "url": "https://books.apple.com/us/book/the-agi-chronicles/id6758016545",
+   "genre": "Computers & Internet"
+  },
+  {
+   "rank": 20,
    "name": "Whale Harbor",
    "artist": "Mary Beth Keane",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/00/ed/04/00ed0463-3c4e-a293-488d-28499cbf06f5/9781668224656.jpg/100x152bb.png",
    "url": "https://books.apple.com/us/book/whale-harbor/id6759389034",
    "genre": "Family Fiction & Literature"
+  },
+  {
+   "rank": 21,
+   "name": "In Every Future, It's Us: Reese's Book Club",
+   "artist": "Katie Naymon",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/03/51/c0/0351c009-7beb-f0cd-4ee8-2efd767fcb52/9798217189953.d.jpg/100x154bb.png",
+   "url": "https://books.apple.com/us/book/in-every-future-its-us-reeses-book-club/id6759895892",
+   "genre": "Romance"
+  },
+  {
+   "rank": 22,
+   "name": "Adam and Eve",
+   "artist": "Jeffrey Archer",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/31/dc/96/31dc9699-c34e-2422-75d8-ca0e03abc3ea/9780008640392.jpg/100x154bb.png",
+   "url": "https://books.apple.com/us/book/adam-and-eve/id6758039683",
+   "genre": "Historical Fiction"
   },
   {
    "rank": 23,
@@ -381,19 +381,19 @@
   },
   {
    "rank": 24,
-   "name": "The Pirate Queen",
-   "artist": "Ariel Lawhon",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/21/89/79/21897962-7a92-c27e-9003-1abc83ec6a60/9780385550352.d.jpg/100x152bb.png",
-   "url": "https://books.apple.com/us/book/the-pirate-queen/id6740551819",
-   "genre": "Historical Fiction"
+   "name": "Run",
+   "artist": "Ann Patchett",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication/14/12/75/mzi.pmhmyhpd.jpg/100x151bb.png",
+   "url": "https://books.apple.com/us/book/run/id360606973",
+   "genre": "Fiction & Literature"
   },
   {
    "rank": 25,
-   "name": "Adam and Eve",
-   "artist": "Jeffrey Archer",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/31/dc/96/31dc9699-c34e-2422-75d8-ca0e03abc3ea/9780008640392.jpg/100x154bb.png",
-   "url": "https://books.apple.com/us/book/adam-and-eve/id6758039683",
-   "genre": "Historical Fiction"
+   "name": "Chapterhouse: Dune",
+   "artist": "Frank Herbert",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication113/v4/39/53/92/395392d6-a757-06d3-8098-8d20b33c4ae7/9781440619236.jpg/100x179bb.png",
+   "url": "https://books.apple.com/us/book/chapterhouse-dune/id396269736",
+   "genre": "Science Fiction"
   }
  ]
 }

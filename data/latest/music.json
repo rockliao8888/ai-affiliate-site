@@ -82,14 +82,6 @@
   },
   {
    "rank": 11,
-   "name": "聽見下雨的聲音",
-   "artist": "周杰倫",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/16/db/ff/16dbff09-0750-29b0-07b7-3fa44f8a556e/dj.nzqvfsza.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/%E8%81%BD%E8%A6%8B%E4%B8%8B%E9%9B%A8%E7%9A%84%E8%81%B2%E9%9F%B3/944321428?i=944321451",
-   "genre": "華語流行樂"
-  },
-  {
-   "rank": 12,
    "name": "太陽與地球",
    "artist": "盧廣仲",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ee/85/8f/ee858f39-7c88-5390-4061-6f2de8c43279/4711508138732.jpg/200x200bb.jpg",
@@ -97,12 +89,20 @@
    "genre": "華語流行樂"
   },
   {
+   "rank": 12,
+   "name": "聽見下雨的聲音",
+   "artist": "周杰倫",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/16/db/ff/16dbff09-0750-29b0-07b7-3fa44f8a556e/dj.nzqvfsza.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/%E8%81%BD%E8%A6%8B%E4%B8%8B%E9%9B%A8%E7%9A%84%E8%81%B2%E9%9F%B3/944321428?i=944321451",
+   "genre": "華語流行樂"
+  },
+  {
    "rank": 13,
-   "name": "SWIM",
-   "artist": "防彈少年團",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/83/cb/bc/83cbbc49-cfad-aeaf-3292-0dd428290d81/198704942365_Cover.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/swim/1868862375?i=1868862384",
-   "genre": "流行樂"
+   "name": "You’re Under Arrest",
+   "artist": "ILLIT",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b9/40/bf/b940bf84-9f10-15e6-423f-3cdca2bbdd21/823375411949_Cover.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/youre-under-arrest/6818511623?i=6818511627",
+   "genre": "韓國流行樂"
   },
   {
    "rank": 14,
@@ -114,11 +114,11 @@
   },
   {
    "rank": 15,
-   "name": "You’re Under Arrest",
-   "artist": "ILLIT",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b9/40/bf/b940bf84-9f10-15e6-423f-3cdca2bbdd21/823375411949_Cover.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/youre-under-arrest/6818511623?i=6818511627",
-   "genre": "韓國流行樂"
+   "name": "SWIM",
+   "artist": "防彈少年團",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/83/cb/bc/83cbbc49-cfad-aeaf-3292-0dd428290d81/198704942365_Cover.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/swim/1868862375?i=1868862384",
+   "genre": "流行樂"
   },
   {
    "rank": 16,
@@ -276,18 +276,18 @@
   },
   {
    "rank": 10,
-   "name": "Last Christmas (Single Version)",
-   "artist": "Wham!",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/last-christmas-single-version/202117886?i=202117984",
-   "genre": "Holiday"
-  },
-  {
-   "rank": 11,
    "name": "Like It's Christmas",
    "artist": "Jonas Brothers",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/27/9d/df/279ddfe1-74db-1929-b48e-8faade18e3a1/19UMGIM98457.rgb.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/us/album/like-its-christmas/1485796557?i=1485796558",
+   "genre": "Holiday"
+  },
+  {
+   "rank": 11,
+   "name": "Last Christmas (Single Version)",
+   "artist": "Wham!",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/last-christmas-single-version/202117886?i=202117984",
    "genre": "Holiday"
   },
   {
@@ -316,18 +316,18 @@
   },
   {
    "rank": 15,
-   "name": "Mistletoe",
-   "artist": "Justin Bieber",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/71/b9/49/71b9493c-57d3-c2dc-0ef0-d38417d7e937/11UMGIM34123.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/mistletoe/1440640693?i=1440640717",
-   "genre": "Holiday"
-  },
-  {
-   "rank": 16,
    "name": "Please Come Home for Christmas",
    "artist": "Eagles",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/b7/b1/5a/b7b15a8e-bf61-11be-4a64-cde4904c5daa/603497214266.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/us/album/please-come-home-for-christmas/635815754?i=635815759",
+   "genre": "Holiday"
+  },
+  {
+   "rank": 16,
+   "name": "Mistletoe",
+   "artist": "Justin Bieber",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/71/b9/49/71b9493c-57d3-c2dc-0ef0-d38417d7e937/11UMGIM34123.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/mistletoe/1440640693?i=1440640717",
    "genre": "Holiday"
   },
   {
@@ -364,14 +364,6 @@
   },
   {
    "rank": 21,
-   "name": "Run Rudolph Run",
-   "artist": "Chuck Berry",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3a/7a/1b/3a7a1ba9-cbbb-8c92-11c9-a29934045529/06UMGIM18712.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/run-rudolph-run/1443831031?i=1443832242",
-   "genre": "Rock"
-  },
-  {
-   "rank": 22,
    "name": "Officially Christmas",
    "artist": "Dan + Shay",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/3a/bd/73/3abd7307-f07d-4ac9-0100-d35bf05f061c/054391911902.jpg/200x200bb.jpg",
@@ -379,20 +371,28 @@
    "genre": "Holiday"
   },
   {
-   "rank": 23,
-   "name": "Santa Baby",
-   "artist": "Eartha Kitt",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a4/4c/02/a44c02d8-1b39-2b9e-525b-b9febd4685dc/196872062465.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/santa-baby/1742830130?i=1742830149",
-   "genre": "Music"
+   "rank": 22,
+   "name": "Run Rudolph Run",
+   "artist": "Chuck Berry",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3a/7a/1b/3a7a1ba9-cbbb-8c92-11c9-a29934045529/06UMGIM18712.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/run-rudolph-run/1443831031?i=1443832242",
+   "genre": "Rock"
   },
   {
-   "rank": 24,
+   "rank": 23,
    "name": "What Christmas Means To Me",
    "artist": "Stevie Wonder",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/48/38/75/4838752f-752a-524a-7621-5011c99c202d/24UMGIM56142.rgb.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/us/album/what-christmas-means-to-me/1749926249?i=1749926433",
    "genre": "Holiday"
+  },
+  {
+   "rank": 24,
+   "name": "Santa Baby",
+   "artist": "Eartha Kitt",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a4/4c/02/a44c02d8-1b39-2b9e-525b-b9febd4685dc/196872062465.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/santa-baby/1742830130?i=1742830149",
+   "genre": "Music"
   },
   {
    "rank": 25,

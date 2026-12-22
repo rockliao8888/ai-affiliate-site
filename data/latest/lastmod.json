@@ -1,10 +1,10 @@
 {
  "index.html": {
-  "hash": "8c7012cca3049c75",
+  "hash": "bc7ea264ad34ea1d",
   "date": "2026-12-23"
  },
  "trends.html": {
-  "hash": "3bf5a74b75982254",
+  "hash": "828a7283370a0005",
   "date": "2026-12-23"
  },
  "stocks.html": {
@@ -20,8 +20,8 @@
   "date": "2026-12-22"
  },
  "music.html": {
-  "hash": "df1bea505db2cf0b",
-  "date": "2026-12-22"
+  "hash": "e14e70368ed71915",
+  "date": "2026-12-23"
  },
  "books.html": {
   "hash": "a4bd5abe083f0ff7",
@@ -32,15 +32,15 @@
   "date": "2026-12-23"
  },
  "top10.html": {
-  "hash": "4ef0e96b51351067",
+  "hash": "079e528a4dce1588",
   "date": "2026-12-23"
  },
  "popular.html": {
-  "hash": "cb437a44c0f125f1",
+  "hash": "a8685bcb3e258045",
   "date": "2026-12-23"
  },
  "rankings.html": {
-  "hash": "bd123acfac5212e4",
+  "hash": "8c976d16cfcd9348",
   "date": "2026-12-23"
  },
  "deals.html": {
@@ -48,7 +48,7 @@
   "date": "2026-12-23"
  },
  "apps.html": {
-  "hash": "5e10194cdad33a36",
+  "hash": "6581123ad09d215e",
   "date": "2026-12-23"
  },
  "health.html": {

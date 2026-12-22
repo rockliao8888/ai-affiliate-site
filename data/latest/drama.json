@@ -81,5 +81,108 @@
    "img": "",
    "url": "https://www.google.com/search?q=Sunshine%20Through%20the%20Rain%20Netflix"
   }
+ ],
+ "global_week": "2026-12-13",
+ "global_items": [
+  {
+   "rank": 1,
+   "name": "Trinity",
+   "season": "Trinity: Season 1",
+   "weeks": 2,
+   "img": "",
+   "lang": "英語",
+   "views": 8500000,
+   "url": "https://www.google.com/search?q=Trinity%20Netflix"
+  },
+  {
+   "rank": 2,
+   "name": "Pride and Prejudice",
+   "season": "Pride and Prejudice: Limited Series",
+   "weeks": 2,
+   "img": "",
+   "lang": "英語",
+   "views": 8100000,
+   "url": "https://www.google.com/search?q=Pride%20and%20Prejudice%20Netflix"
+  },
+  {
+   "rank": 3,
+   "name": "The Murder of JonBenét Ramsey",
+   "season": "The Murder of JonBenét Ramsey: Limited Series",
+   "weeks": 1,
+   "img": "",
+   "lang": "英語",
+   "views": 7900000,
+   "url": "https://www.google.com/search?q=The%20Murder%20of%20JonBen%C3%A9t%20Ramsey%20Netflix"
+  },
+  {
+   "rank": 4,
+   "name": "Grifters",
+   "season": "Grifters: Season 1",
+   "weeks": 1,
+   "img": "",
+   "lang": "非英語",
+   "views": 6000000,
+   "url": "https://www.google.com/search?q=Grifters%20Netflix"
+  },
+  {
+   "rank": 5,
+   "name": "The Hunting Wives",
+   "season": "The Hunting Wives: Season 2",
+   "weeks": 3,
+   "img": "",
+   "lang": "英語",
+   "views": 3900000,
+   "url": "https://www.google.com/search?q=The%20Hunting%20Wives%20Netflix"
+  },
+  {
+   "rank": 6,
+   "name": "Selling Sunset",
+   "season": "Selling Sunset: Season 10",
+   "weeks": 1,
+   "img": "",
+   "lang": "英語",
+   "views": 3500000,
+   "url": "https://www.google.com/search?q=Selling%20Sunset%20Netflix"
+  },
+  {
+   "rank": 7,
+   "name": "Gabby’s Dollhouse: Makers and Bakers Holiday",
+   "season": "Gabby’s Dollhouse: Makers and Bakers Holiday: Season 1",
+   "weeks": 1,
+   "img": "",
+   "lang": "英語",
+   "views": 3100000,
+   "url": "https://www.google.com/search?q=Gabby%E2%80%99s%20Dollhouse%3A%20Makers%20and%20Bakers%20Holiday%20Netflix"
+  },
+  {
+   "rank": 8,
+   "name": "The Hunting Wives",
+   "season": "The Hunting Wives: Season 1",
+   "weeks": 7,
+   "img": "",
+   "lang": "英語",
+   "views": 3100000,
+   "url": "https://www.google.com/search?q=The%20Hunting%20Wives%20Netflix"
+  },
+  {
+   "rank": 9,
+   "name": "The December Breeze",
+   "season": "The December Breeze: Season 1",
+   "weeks": 1,
+   "img": "",
+   "lang": "非英語",
+   "views": 3000000,
+   "url": "https://www.google.com/search?q=The%20December%20Breeze%20Netflix"
+  },
+  {
+   "rank": 10,
+   "name": "The Body",
+   "season": "The Body: Season 1",
+   "weeks": 5,
+   "img": "",
+   "lang": "英語",
+   "views": 2900000,
+   "url": "https://www.google.com/search?q=The%20Body%20Netflix"
+  }
  ]
 }

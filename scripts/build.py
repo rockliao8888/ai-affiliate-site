@@ -21,6 +21,7 @@ import ai  # noqa: E402
 import deals as deals_mod  # noqa: E402
 import calendar_auto  # noqa: E402
 import fetchers  # noqa: E402
+import lastmod  # noqa: E402
 import render as R  # noqa: E402
 import social  # noqa: E402
 import social_posts  # noqa: E402
@@ -193,12 +194,33 @@ def write_articles(site, d, products, posts, n):
     return created
 
 
-def write_feeds(ctx, posts):
+def page_dates(ctx, urls, pages, posts):
+    """各頁的最後更新日：內容和上次建置相同就沿用舊日期（紀錄在 data/latest/lastmod.json）。"""
+    path = os.path.join(LATEST, "lastmod.json")
+    src, first = {}, {}
+    by_url = {"blog/%s.html" % p["slug"]: p for p in posts}
+    for u in urls:
+        if u in by_url:  # 文章看原稿，不受版面調整影響；第一次出現時用發布日期
+            p = by_url[u]
+            src[u] = json.dumps([p["title"], p["excerpt"], p["sections"]], ensure_ascii=False, sort_keys=True)
+            first[u] = p["date"]
+        elif u in pages:
+            src[u] = pages[u]
+        else:  # 小遊戲
+            with open(os.path.join(PUBLIC_DIR, u), encoding="utf-8") as f:
+                src[u] = f.read()
+    rec = lastmod.update(load_json(path), src, ctx.now.strftime("%Y-%m-%d"), first)
+    save_json(path, rec)
+    return {u: r["date"] for u, r in rec.items()}
+
+
+def write_feeds(ctx, posts, pages):
     base = ctx.site["base_url"].rstrip("/")
     urls = [h for h, _ in R.NAV] + ["about.html", "privacy.html"] + [g[0] for g in R.GAMES] + ["blog/%s.html" % p["slug"] for p in posts]
+    dates = page_dates(ctx, urls, pages, posts)
     write_text(os.path.join(PUBLIC_DIR, "sitemap.xml"),
                '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">%s</urlset>'
-               % "".join("<url><loc>%s</loc><lastmod>%s</lastmod></url>" % (e(R.page_url(ctx.site, u)), ctx.now.strftime("%Y-%m-%d")) for u in urls))
+               % "".join("<url><loc>%s</loc><lastmod>%s</lastmod></url>" % (e(R.page_url(ctx.site, u)), dates[u]) for u in urls))
     write_text(os.path.join(PUBLIC_DIR, "robots.txt"), "User-agent: *\nAllow: /\nSitemap: %s/sitemap.xml\n" % base)
     items = "".join("<item><title>%s</title><link>%s/blog/%s.html</link><guid>%s/blog/%s.html</guid><description>%s</description><pubDate>%s</pubDate></item>"
                     % (e(p["title"]), base, p["slug"], base, p["slug"], e(p["excerpt"]), e(p["date"])) for p in posts[:30])
@@ -291,7 +313,7 @@ def main():
     if pub:  # AdSense 要求網站根目錄有 ads.txt，聲明本站授權的廣告賣方
         pub = pub[3:] if pub.startswith("ca-") else pub
         write_text(os.path.join(PUBLIC_DIR, "ads.txt"), "google.com, %s, DIRECT, f08c47fec0942fa0\n" % pub)
-    write_feeds(ctx, posts)
+    write_feeds(ctx, posts, pages)
     print("[build] %d pages -> %s" % (len(pages), PUBLIC_DIR))
 
     base = site["base_url"].rstrip("/")

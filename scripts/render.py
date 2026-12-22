@@ -402,13 +402,11 @@ def page(ctx, path, title, body, desc="", side="", top=""):
     brand = site_brand(site)  # 例如「熱門資訊排行榜 Your News」，讓搜尋網站英文名稱也找得到
     full_title = "%s｜%s" % (title, brand) if title != site["name"] else "%s｜%s" % (brand, site.get("seo_title") or site["tagline"])
     canonical = page_url(site, path)
-    if path == "index.html":  # 首頁：告訴 Google 網站名稱與站內搜尋
+    if path == "index.html":  # 首頁：告訴 Google 網站名稱
         head_extra += '<script type="application/ld+json">%s</script>' % json.dumps({
             "@context": "https://schema.org", "@type": "WebSite", "name": brand,
             "alternateName": [x for x in (site["name"], site.get("brand_en"), site.get("brand_alt"), site.get("custom_domain")) if x],
-            "description": site.get("seo_description") or site["tagline"], "url": canonical, "inLanguage": site.get("lang", "zh-Hant-TW"),
-            "potentialAction": {"@type": "SearchAction", "target": canonical + "search.html?q={search_term_string}",
-                                "query-input": "required name=search_term_string"}}, ensure_ascii=False).replace("</", "<\\/")
+            "description": site.get("seo_description") or site["tagline"], "url": canonical, "inLanguage": site.get("lang", "zh-Hant-TW")}, ensure_ascii=False).replace("</", "<\\/")
     content = ('<div class="layout"><div>%s</div><aside>%s</aside></div>' % (body, side)) if side else body
     html = """<!doctype html><html lang="%(lang)s"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>%(t)s</title>
@@ -470,10 +468,17 @@ def pv_pair(ctx, d, group):
                 "中文維基百科近 30 天瀏覽次數（關注度，不是交易量，非投資建議）", "英文維基百科近 30 天瀏覽次數（關注度，不是交易量，非投資建議）")
 
 
-def _rank_list(items, link_fn, sub_fn, limit=25):
+def img_alt(x, kind="封面"):
+    """榜單圖片的替代文字，例如「某某歌 封面」。純裝飾圖（捷徑圖示、跑馬燈小圖）維持空白 alt，避免螢幕報讀器重複唸。"""
+    if "ytimg.com" in (x.get("img") or ""):
+        kind = "影片縮圖"
+    return e("%s %s" % (x.get("name") or "", kind)).strip()
+
+
+def _rank_list(items, link_fn, sub_fn, limit=25, kind="封面"):
     lis = []
     for x in items[:limit]:
-        img = '<img loading="lazy" src="%s" alt="">' % e(x["img"]) if x.get("img") else ""
+        img = '<img loading="lazy" src="%s" alt="%s">' % (e(x["img"]), img_alt(x, kind)) if x.get("img") else ""
         lis.append('<li><b>%d</b>%s<div class="t"><div><a href="%s" target="_blank" rel="sponsored nofollow noopener">%s</a></div>'
                    '<small>%s</small></div></li>' % (x["rank"], img, e(link_fn(x) or "#"), e(x["name"] or ""), e(sub_fn(x))))
     return '<ol class="rank">%s</ol>' % "".join(lis)
@@ -733,7 +738,7 @@ def movies_page(ctx, d):
     def mlist(items):
         lis = []
         for x in items[:25]:
-            img = '<img loading="lazy" src="%s" alt="">' % e(x["img"]) if x.get("img") else ""
+            img = '<img loading="lazy" src="%s" alt="%s">' % (e(x["img"]), img_alt(x, "電影海報")) if x.get("img") else ""
             yt = "https://www.youtube.com/results?search_query=" + quote("%s trailer" % (x["name"] or ""))
             lis.append('<li><b>%d</b>%s<div class="t"><div>%s</div><small>%s</small>'
                        '<div class="mlinks"><a href="%s" target="_blank" rel="noopener">▶ 看預告片</a>'
@@ -742,7 +747,7 @@ def movies_page(ctx, d):
         return '<ol class="rank">%s</ol>' % "".join(lis)
     lis = []
     for x in m.get("items", [])[:25]:
-        img = '<img loading="lazy" src="%s" alt="">' % e(x["img"]) if x.get("img") else ""
+        img = '<img loading="lazy" src="%s" alt="%s">' % (e(x["img"]), img_alt(x, "電影海報")) if x.get("img") else ""
         yt = "https://www.youtube.com/results?search_query=" + quote("%s 預告" % (x["name"] or ""))
         lis.append('<li><b>%d</b>%s<div class="t"><div>%s</div><small>%s</small>'
                    '<div class="mlinks"><a href="%s" target="_blank" rel="noopener">▶ 看預告片</a>'
@@ -762,10 +767,10 @@ def apps_page(ctx, d):
     body = ('<h1>熱門 App 與 Podcast 排行榜</h1><p class="sub">App Store 台灣免費榜、Apple Podcasts 台灣熱門榜</p>%s'
             '<h2>📱 免費 App</h2>%s<h2>🎙️ Podcast</h2>%s'
             % (note_stale(d, "apps"),
-               dual("App Store 台灣", _rank_list(a.get("apps", []), lambda x: ctx.apple(x["url"]), lambda x: x.get("genre") or "", 20),
-                    "App Store 美國", _rank_list(a.get("apps_world", []), lambda x: ctx.apple(x["url"]), lambda x: x.get("genre") or "", 20) if a.get("apps_world") else ""),
-               dual("Apple Podcasts 台灣", _rank_list(a.get("podcasts", []), lambda x: ctx.apple(x["url"]), lambda x: x.get("artist") or "", 20),
-                    "Apple Podcasts 美國", _rank_list(a.get("podcasts_world", []), lambda x: ctx.apple(x["url"]), lambda x: x.get("artist") or "", 20) if a.get("podcasts_world") else "")))
+               dual("App Store 台灣", _rank_list(a.get("apps", []), lambda x: ctx.apple(x["url"]), lambda x: x.get("genre") or "", 20, "App 圖示"),
+                    "App Store 美國", _rank_list(a.get("apps_world", []), lambda x: ctx.apple(x["url"]), lambda x: x.get("genre") or "", 20, "App 圖示") if a.get("apps_world") else ""),
+               dual("Apple Podcasts 台灣", _rank_list(a.get("podcasts", []), lambda x: ctx.apple(x["url"]), lambda x: x.get("artist") or "", 20, "Podcast 封面"),
+                    "Apple Podcasts 美國", _rank_list(a.get("podcasts_world", []), lambda x: ctx.apple(x["url"]), lambda x: x.get("artist") or "", 20, "Podcast 封面") if a.get("podcasts_world") else "")))
     return page(ctx, "apps.html", "熱門 App 排行榜｜iPhone 免費 App・Podcast 排行", body, "熱門 App 排行榜：App Store 台灣免費 App 與 Apple Podcasts 熱門節目排行，每日更新", aff_box(ctx, "apps", 2))
 
 
@@ -927,7 +932,7 @@ def top10_sets(d):
 def _top_list(items, sub, k=10, extra=None):
     lis = []
     for x in items[:k]:
-        img = '<img loading="lazy" alt="" src="%s">' % e(x["img"]) if x.get("img") else ""
+        img = '<img loading="lazy" alt="%s" src="%s">' % (img_alt(x), e(x["img"])) if x.get("img") else ""
         more = extra(x) if extra else ""
         lis.append('<li><b>%d</b>%s<div class="t"><div><a href="%s" target="_blank" rel="noopener">%s</a></div><small>%s</small>%s</div></li>'
                    % (x["rank"], img, e(x["url"]), e(x["name"] or ""), e(sub(x)), more))
@@ -1600,12 +1605,12 @@ def home_page(ctx, d, brief, posts):
         im = ytimg(x["img"])
         fba = ' data-fb="%s" onload="%s" onerror="%s"' % (e(ytfb(x["img"])), IMG_FB, IMG_FB)
         slides.append(
-            '<div class="slide %s" data-g="%d"><img class="bgimg" alt="" %s="%s"%s>'
+            '<div class="slide %s" data-g="%d"><img class="bgimg" alt="%s" %s="%s"%s>'
             '<a class="hit" href="%s" target="_blank" rel="noopener" aria-label="%s"></a>'
             '<div class="ov"><a class="tag" href="%s" style="color:#fff;border-color:rgba(255,255,255,.5)">%s 第 %d 名 ›</a>'
             '<h2>%s</h2><small>%s</small><div class="cbtn"><a class="cta" href="%s" target="_blank" rel="noopener">在 YouTube 觀看 →</a>'
             '<a class="cta alt" href="%s">看完整榜單 →</a></div></div></div>'
-            % (grads[n % len(grads)], gmap[gi], "data-src" if n else "src", e(im), fba, e(x["url"]), e(x["name"]),
+            % (grads[n % len(grads)], gmap[gi], img_alt(x), "data-src" if n else "src", e(im), fba, e(x["url"]), e(x["name"]),
                e(href), e(label), x["rank"], e(x["name"]), e(" · ".join(y for y in (x.get("artist"), views(x)) if y)),
                e(x["url"]), e(href)))
     if not slides:  # 影音資料都抓不到時，退回網站內容
@@ -1616,12 +1621,12 @@ def home_page(ctx, d, brief, posts):
                 % (len(slides), "".join(slides), "".join('<a href="%s">%s</a>' % (e(h), e(n)) for n, h in gnames)))
     carousel = carousel.replace('class="slide ', 'class="slide on ', 1)
 
-    def thumbs(items, link, sub, k=5):
+    def thumbs(items, link, sub, k=5, kind="封面"):
         def a(u):
             return ' target="_blank" rel="sponsored nofollow noopener"' if u.startswith("http") else ""
         return '<ul class="lst thumbs">%s</ul>' % "".join(
             '<li>%s<div><a href="%s"%s>%d. %s</a><small>%s</small></div></li>'
-            % ('<img loading="lazy" alt="" src="%s">' % e(x["img"]) if x.get("img") else "", e(link(x) or "#"), a(link(x) or "#"), x["rank"], e(x["name"]), e(sub(x))) for x in items[:k])
+            % ('<img loading="lazy" alt="%s" src="%s">' % (img_alt(x, kind), e(x["img"])) if x.get("img") else "", e(link(x) or "#"), a(link(x) or "#"), x["rank"], e(x["name"]), e(sub(x))) for x in items[:k])
 
     def onsite(url, page_):
         """首頁放蝦皮推廣商品，依蝦皮聯盟條款 5.2(d) 不能同時連到其他電商；這類連結改連站內對應頁面。"""
@@ -1656,11 +1661,11 @@ def home_page(ctx, d, brief, posts):
         aff_tile_at(0),
         _tile("🎤 華語熱歌", "music.html", thumbs(m.get("zh", []), lambda x: ctx.apple(x["url"]), lambda x: x.get("artist") or "")),
         _tile("🎧 英文熱歌", "music.html", thumbs(m.get("en", []), lambda x: ctx.apple(x["url"]), lambda x: x.get("artist") or "")),
-        _tile("🎬 熱門電影", "movies.html", thumbs(mv.get("items", []), lambda x: ctx.apple(tv_movie_url(x["url"])), lambda x: (x.get("genre") or "") + " · Apple TV 租借／購買")),
+        _tile("🎬 熱門電影", "movies.html", thumbs(mv.get("items", []), lambda x: ctx.apple(tv_movie_url(x["url"])), lambda x: (x.get("genre") or "") + " · Apple TV 租借／購買", kind="電影海報")),
     ] + [
         _tile("%s %s" % (ic, t), "top10.html#" + k, '<ul class="lst thumbs">%s</ul>' % "".join(
             '<li>%s<div><a href="%s" target="_blank" rel="noopener">%d. %s</a><small>%s</small></div></li>'
-            % ('<img loading="lazy" alt="" src="%s">' % e(x["img"]) if x.get("img") else "", e(x["url"]), x["rank"], e(x["name"] or ""), e(sub(x)))
+            % ('<img loading="lazy" alt="%s" src="%s">' % (img_alt(x), e(x["img"])) if x.get("img") else "", e(x["url"]), x["rank"], e(x["name"] or ""), e(sub(x)))
             for x in items[:5]))
         for k, t, ic, desc, items, sub in top10_sets(d)
     ] + [
@@ -1684,8 +1689,8 @@ def home_page(ctx, d, brief, posts):
             for x in (d.get("spots") or {}).get("items", [])[:6])) if (d.get("spots") or {}).get("items") else "",
         _tile("💱 今日匯率", "fx.html", fx_li),
         aff_tile_at(2),
-        _tile("🎙️ 熱門 Podcast", "apps.html", thumbs(ap.get("podcasts", []), lambda x: ctx.apple(x["url"]), lambda x: x.get("artist") or "")),
-        _tile("📱 熱門 App", "apps.html", thumbs(ap.get("apps", []), lambda x: ctx.apple(x["url"]), lambda x: x.get("genre") or "")),
+        _tile("🎙️ 熱門 Podcast", "apps.html", thumbs(ap.get("podcasts", []), lambda x: ctx.apple(x["url"]), lambda x: x.get("artist") or "", kind="Podcast 封面")),
+        _tile("📱 熱門 App", "apps.html", thumbs(ap.get("apps", []), lambda x: ctx.apple(x["url"]), lambda x: x.get("genre") or "", kind="App 圖示")),
         _tile("✍️ 最新專欄", "blog/index.html", post_li),
         aff_tile_at(3),
     ]

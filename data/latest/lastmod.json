@@ -1,0 +1,174 @@
+{
+ "index.html": {
+  "hash": "dcbe7a98b7fbbcab",
+  "date": "2026-12-22"
+ },
+ "trends.html": {
+  "hash": "ad40cc577363eeb4",
+  "date": "2026-12-22"
+ },
+ "stocks.html": {
+  "hash": "a402effbf578fdcb",
+  "date": "2026-12-22"
+ },
+ "etf.html": {
+  "hash": "1126ac7e68285cf4",
+  "date": "2026-12-22"
+ },
+ "fx.html": {
+  "hash": "a00996ccbee7abf7",
+  "date": "2026-12-22"
+ },
+ "music.html": {
+  "hash": "d2dca600716b0340",
+  "date": "2026-12-22"
+ },
+ "books.html": {
+  "hash": "a45360df5adbaca8",
+  "date": "2026-12-22"
+ },
+ "movies.html": {
+  "hash": "275257a031eb50fb",
+  "date": "2026-12-22"
+ },
+ "top10.html": {
+  "hash": "578be19c642e4477",
+  "date": "2026-12-22"
+ },
+ "popular.html": {
+  "hash": "d0b3f91cfcf71262",
+  "date": "2026-12-22"
+ },
+ "rankings.html": {
+  "hash": "c619314d5a1bd278",
+  "date": "2026-12-22"
+ },
+ "deals.html": {
+  "hash": "0a8b7645d226b60c",
+  "date": "2026-12-22"
+ },
+ "apps.html": {
+  "hash": "0ac2adbf00a379a3",
+  "date": "2026-12-22"
+ },
+ "health.html": {
+  "hash": "01f60243f2285f98",
+  "date": "2026-12-22"
+ },
+ "games.html": {
+  "hash": "860a07886c4b44fc",
+  "date": "2026-12-19"
+ },
+ "blog/index.html": {
+  "hash": "8591dc46b73e3d8e",
+  "date": "2026-12-22"
+ },
+ "support.html": {
+  "hash": "436ec33ae4a3e225",
+  "date": "2026-12-18"
+ },
+ "about.html": {
+  "hash": "18b3c1ba0f267b16",
+  "date": "2026-12-12"
+ },
+ "privacy.html": {
+  "hash": "384fc1adb8a1fd47",
+  "date": "2026-12-03"
+ },
+ "games/moto-rally.html": {
+  "hash": "8f34c8c6852c50c4",
+  "date": "2026-12-19"
+ },
+ "games/neon-maze.html": {
+  "hash": "0d6adc82af46b3b1",
+  "date": "2026-12-17"
+ },
+ "games/sky-falcon.html": {
+  "hash": "e959c47074dd87f9",
+  "date": "2026-12-17"
+ },
+ "games/mahjong.html": {
+  "hash": "cf9b6328e003d534",
+  "date": "2026-12-16"
+ },
+ "games/go.html": {
+  "hash": "e8ca1872e5e32814",
+  "date": "2026-12-17"
+ },
+ "games/xiangqi.html": {
+  "hash": "e3748222944b0ee6",
+  "date": "2026-12-17"
+ },
+ "games/chess.html": {
+  "hash": "ace2e9157029c6cf",
+  "date": "2026-12-17"
+ },
+ "blog/2026-12-22-tantara-netflix-guide.html": {
+  "hash": "f94326a8ecd1b018",
+  "date": "2026-12-22"
+ },
+ "blog/2026-12-18-doomsday-vs-dune-three.html": {
+  "hash": "6fc89ce5b9dec90b",
+  "date": "2026-12-18"
+ },
+ "blog/2026-12-02-passive-income-guide.html": {
+  "hash": "c990281069d2b549",
+  "date": "2026-12-16"
+ },
+ "blog/2026-12-15-harry-potter-hbo-series-taiwan-guide.html": {
+  "hash": "1265def0321e8031",
+  "date": "2026-12-15"
+ },
+ "blog/2026-12-13-better-sleep-habits.html": {
+  "hash": "eec22858dd12749a",
+  "date": "2026-12-13"
+ },
+ "blog/2026-12-13-currency-exchange-tips.html": {
+  "hash": "a3ee73fc069c53f5",
+  "date": "2026-12-13"
+ },
+ "blog/2026-12-13-dca-beginner-guide.html": {
+  "hash": "f4fb62f54dfcb97d",
+  "date": "2026-12-20"
+ },
+ "blog/2026-12-13-department-store-anniversary-tips.html": {
+  "hash": "d9101ca5948f4205",
+  "date": "2026-12-13"
+ },
+ "blog/2026-12-13-dividend-yield-pe-ratio-guide.html": {
+  "hash": "6b58d86b8e940bf3",
+  "date": "2026-12-13"
+ },
+ "blog/2026-12-13-etf-dividend-frequency-guide.html": {
+  "hash": "10c4c1b713980efe",
+  "date": "2026-12-13"
+ },
+ "blog/2026-12-13-etf-premium-discount-guide.html": {
+  "hash": "4d76d1c0ff032900",
+  "date": "2026-12-13"
+ },
+ "blog/2026-12-13-find-travel-ideas-with-rankings.html": {
+  "hash": "18e352f3f62b056e",
+  "date": "2026-12-13"
+ },
+ "blog/2026-12-13-healthy-eating-daily-guide.html": {
+  "hash": "4d76ecbe25754f43",
+  "date": "2026-12-13"
+ },
+ "blog/2026-12-13-how-to-read-youtube-netflix-charts.html": {
+  "hash": "08fe7e6805f4b3ab",
+  "date": "2026-12-13"
+ },
+ "blog/2026-12-11-our-blues-taiwan-remake.html": {
+  "hash": "afe08b1bf838663e",
+  "date": "2026-12-12"
+ },
+ "blog/2026-12-10-how-to-read-taiwan-trending-topics.html": {
+  "hash": "ac0f674d974d5a77",
+  "date": "2026-12-10"
+ },
+ "blog/2026-12-05-iron-man-is-back.html": {
+  "hash": "c378c460ef6ce75d",
+  "date": "2026-12-05"
+ }
+}

@@ -1,168 +1,172 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "hot": [
   {
    "rank": 1,
    "q": "復仇者聯盟：末日崛起",
-   "views": 21925,
+   "views": 17946,
    "desc": "2026年美國超級英雄電影",
    "url": "https://zh.wikipedia.org/zh-tw/%E5%BE%A9%E4%BB%87%E8%80%85%E8%81%AF%E7%9B%9F%EF%BC%9A%E6%9C%AB%E6%97%A5%E5%B4%9B%E8%B5%B7",
    "rising": false
   },
   {
    "rank": 2,
-   "q": "夢響年代",
-   "views": 14068,
-   "desc": "2026年Netflix原創韓國劇集",
-   "url": "https://zh.wikipedia.org/zh-tw/%E5%A4%A2%E9%9F%BF%E5%B9%B4%E4%BB%A3",
+   "q": "台南雙警遇襲命案",
+   "views": 16421,
+   "desc": "2022年8月22日發生在台灣台南市的殺警案",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%8F%B0%E5%8D%97%E9%9B%99%E8%AD%A6%E9%81%87%E8%A5%B2%E5%91%BD%E6%A1%88",
    "rising": false
   },
   {
    "rank": 3,
+   "q": "郭珮文",
+   "views": 10395,
+   "desc": "香港女演員、節目主持人",
+   "url": "https://zh.wikipedia.org/zh-tw/%E9%83%AD%E7%8F%AE%E6%96%87",
+   "rising": false
+  },
+  {
+   "rank": 4,
+   "q": "夢響年代",
+   "views": 10108,
+   "desc": "2026年Netflix原創南韓劇集",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%A4%A2%E9%9F%BF%E5%B9%B4%E4%BB%A3",
+   "rising": false
+  },
+  {
+   "rank": 5,
+   "q": "佘詩曼",
+   "views": 9592,
+   "desc": "香港女演員",
+   "url": "https://zh.wikipedia.org/zh-tw/%E4%BD%98%E8%A9%A9%E6%9B%BC",
+   "rising": false
+  },
+  {
+   "rank": 6,
+   "q": "易炼红",
+   "views": 8642,
+   "desc": "中华人民共和国政治人物",
+   "url": "https://zh.wikipedia.org/zh-tw/%E6%98%93%E7%82%BC%E7%BA%A2",
+   "rising": true
+  },
+  {
+   "rank": 7,
    "q": "我們的藍調時光 (臺灣電視劇)",
-   "views": 12881,
+   "views": 7774,
    "desc": "",
    "url": "https://zh.wikipedia.org/zh-tw/%E6%88%91%E5%80%91%E7%9A%84%E8%97%8D%E8%AA%BF%E6%99%82%E5%85%89_%28%E8%87%BA%E7%81%A3%E9%9B%BB%E8%A6%96%E5%8A%87%29",
    "rising": false
   },
   {
-   "rank": 4,
-   "q": "台南雙警遇襲命案",
-   "views": 10738,
-   "desc": "2022年8月22日發生在台灣台南市的刑事案件",
-   "url": "https://zh.wikipedia.org/zh-tw/%E5%8F%B0%E5%8D%97%E9%9B%99%E8%AD%A6%E9%81%87%E8%A5%B2%E5%91%BD%E6%A1%88",
-   "rising": false
-  },
-  {
-   "rank": 5,
-   "q": "功夫 (2026年電影)",
-   "views": 10679,
-   "desc": "",
-   "url": "https://zh.wikipedia.org/zh-tw/%E5%8A%9F%E5%A4%AB_%282026%E5%B9%B4%E9%9B%BB%E5%BD%B1%29",
-   "rising": false
-  },
-  {
-   "rank": 6,
-   "q": "BESTie",
-   "views": 10113,
-   "desc": "",
-   "url": "https://zh.wikipedia.org/zh-tw/BESTie",
-   "rising": false
-  },
-  {
-   "rank": 7,
-   "q": "復仇者聯盟：秘密戰爭",
-   "views": 8401,
-   "desc": "2027年电影",
-   "url": "https://zh.wikipedia.org/zh-tw/%E5%BE%A9%E4%BB%87%E8%80%85%E8%81%AF%E7%9B%9F%EF%BC%9A%E7%A7%98%E5%AF%86%E6%88%B0%E7%88%AD",
-   "rising": false
-  },
-  {
    "rank": 8,
    "q": "兰香如故",
-   "views": 7844,
-   "desc": "2026年中国电视剧",
+   "views": 7657,
+   "desc": "2026年中國戲劇",
    "url": "https://zh.wikipedia.org/zh-tw/%E5%85%B0%E9%A6%99%E5%A6%82%E6%95%85",
    "rising": false
   },
   {
    "rank": 9,
-   "q": "郭珮文",
-   "views": 7310,
-   "desc": "香港女演員、節目主持人",
-   "url": "https://zh.wikipedia.org/zh-tw/%E9%83%AD%E7%8F%AE%E6%96%87",
+   "q": "冬至",
+   "views": 7615,
+   "desc": "二十四節氣之一",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%86%AC%E8%87%B3",
    "rising": true
   },
   {
    "rank": 10,
-   "q": "女神配對計劃2",
-   "views": 7274,
-   "desc": "2026年香港無綫電視戀愛真人騷綜藝節目",
-   "url": "https://zh.wikipedia.org/zh-tw/%E5%A5%B3%E7%A5%9E%E9%85%8D%E5%B0%8D%E8%A8%88%E5%8A%832",
+   "q": "胡锦涛",
+   "views": 7164,
+   "desc": "前中國共產黨中央委員會總書記",
+   "url": "https://zh.wikipedia.org/zh-tw/%E8%83%A1%E9%94%A6%E6%B6%9B",
    "rising": true
   },
   {
    "rank": 11,
-   "q": "第十四世达赖喇嘛",
-   "views": 7195,
-   "desc": "西藏政見不同者，西藏精神領袖",
-   "url": "https://zh.wikipedia.org/zh-tw/%E7%AC%AC%E5%8D%81%E5%9B%9B%E4%B8%96%E8%BE%BE%E8%B5%96%E5%96%87%E5%98%9B",
-   "rising": false
-  },
-  {
-   "rank": 12,
-   "q": "沙丘：第三部",
-   "views": 6820,
-   "desc": "",
-   "url": "https://zh.wikipedia.org/zh-tw/%E6%B2%99%E4%B8%98%EF%BC%9A%E7%AC%AC%E4%B8%89%E9%83%A8",
-   "rising": false
-  },
-  {
-   "rank": 13,
-   "q": "新聊斋",
-   "views": 6811,
-   "desc": "",
-   "url": "https://zh.wikipedia.org/zh-tw/%E6%96%B0%E8%81%8A%E6%96%8B",
-   "rising": false
-  },
-  {
-   "rank": 14,
-   "q": "吳克群",
-   "views": 6440,
-   "desc": "台湾歌手",
-   "url": "https://zh.wikipedia.org/zh-tw/%E5%90%B3%E5%85%8B%E7%BE%A4",
-   "rising": true
-  },
-  {
-   "rank": 15,
-   "q": "百日謊言",
-   "views": 6100,
-   "desc": "2026年南韓電視劇",
-   "url": "https://zh.wikipedia.org/zh-tw/%E7%99%BE%E6%97%A5%E8%AC%8A%E8%A8%80",
-   "rising": false
-  },
-  {
-   "rank": 16,
-   "q": "六四事件",
-   "views": 5973,
-   "desc": "1989年4月開始的中華人民共和國抗議示威活動，當年6月4日始遭到中國人民解放軍武力鎮壓",
-   "url": "https://zh.wikipedia.org/zh-tw/%E5%85%AD%E5%9B%9B%E4%BA%8B%E4%BB%B6",
-   "rising": false
-  },
-  {
-   "rank": 17,
-   "q": "周榆修",
-   "views": 5674,
-   "desc": "台灣民眾黨秘書長",
-   "url": "https://zh.wikipedia.org/zh-tw/%E5%91%A8%E6%A6%86%E4%BF%AE",
-   "rising": false
-  },
-  {
-   "rank": 18,
-   "q": "沙丘 (2021年電影)",
-   "views": 5659,
-   "desc": "2021年電影",
-   "url": "https://zh.wikipedia.org/zh-tw/%E6%B2%99%E4%B8%98_%282021%E5%B9%B4%E9%9B%BB%E5%BD%B1%29",
-   "rising": false
-  },
-  {
-   "rank": 19,
    "q": "习近平",
-   "views": 5507,
+   "views": 6735,
    "desc": "中國共產黨中央委員會總書記（2012年至今）",
    "url": "https://zh.wikipedia.org/zh-tw/%E4%B9%A0%E8%BF%91%E5%B9%B3",
    "rising": false
   },
   {
+   "rank": 12,
+   "q": "六四事件",
+   "views": 6618,
+   "desc": "1989年4月開始的中華人民共和國抗議示威活動，當年6月4日始遭到中國人民解放軍武力鎮壓",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%85%AD%E5%9B%9B%E4%BA%8B%E4%BB%B6",
+   "rising": false
+  },
+  {
+   "rank": 13,
+   "q": "復仇者聯盟：秘密戰爭",
+   "views": 6522,
+   "desc": "2027年電影",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%BE%A9%E4%BB%87%E8%80%85%E8%81%AF%E7%9B%9F%EF%BC%9A%E7%A7%98%E5%AF%86%E6%88%B0%E7%88%AD",
+   "rising": false
+  },
+  {
+   "rank": 14,
+   "q": "第十四世达赖喇嘛",
+   "views": 6414,
+   "desc": "西藏政見不同者，西藏精神領袖",
+   "url": "https://zh.wikipedia.org/zh-tw/%E7%AC%AC%E5%8D%81%E5%9B%9B%E4%B8%96%E8%BE%BE%E8%B5%96%E5%96%87%E5%98%9B",
+   "rising": false
+  },
+  {
+   "rank": 15,
+   "q": "陳狄克",
+   "views": 6239,
+   "desc": "",
+   "url": "https://zh.wikipedia.org/zh-tw/%E9%99%B3%E7%8B%84%E5%85%8B",
+   "rising": true
+  },
+  {
+   "rank": 16,
+   "q": "吳克群",
+   "views": 6037,
+   "desc": "台湾歌手",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%90%B3%E5%85%8B%E7%BE%A4",
+   "rising": false
+  },
+  {
+   "rank": 17,
+   "q": "BESTie",
+   "views": 5835,
+   "desc": "",
+   "url": "https://zh.wikipedia.org/zh-tw/BESTie",
+   "rising": false
+  },
+  {
+   "rank": 18,
+   "q": "沙丘：第三部",
+   "views": 5748,
+   "desc": "",
+   "url": "https://zh.wikipedia.org/zh-tw/%E6%B2%99%E4%B8%98%EF%BC%9A%E7%AC%AC%E4%B8%89%E9%83%A8",
+   "rising": false
+  },
+  {
+   "rank": 19,
+   "q": "張麗善",
+   "views": 5577,
+   "desc": "中華民國政治人物",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%BC%B5%E9%BA%97%E5%96%84",
+   "rising": true
+  },
+  {
    "rank": 20,
-   "q": "末日博士",
-   "views": 5293,
-   "desc": "漫威漫畫虛構角色",
-   "url": "https://zh.wikipedia.org/zh-tw/%E6%9C%AB%E6%97%A5%E5%8D%9A%E5%A3%AB",
+   "q": "功夫 (2026年電影)",
+   "views": 5426,
+   "desc": "",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%8A%9F%E5%A4%AB_%282026%E5%B9%B4%E9%9B%BB%E5%BD%B1%29",
    "rising": false
   }
  ],
  "faq": [
+  {
+   "q": "美國12家地區性聯邦準備銀行中，哪一家聯準銀行的總裁為聯邦公開市場委員會（FOMC）常任委員，且歷任總裁中曾有人出任聯邦準備理事會主席及美國財政部長？",
+   "url": "https://zh.wikipedia.org/zh-tw/%E7%B4%90%E7%B4%84%E8%81%AF%E9%82%A6%E6%BA%96%E5%82%99%E9%8A%80%E8%A1%8C%E7%B8%BD%E8%A3%81%E5%88%97%E8%A1%A8"
+  },
   {
    "q": "在英國陸軍服役的尼泊爾廓爾喀人部隊被統稱為什麼？",
    "url": "https://zh.wikipedia.org/zh-tw/%E5%BB%93%E5%B0%94%E5%96%80%E6%97%85"
@@ -278,179 +282,175 @@
   {
    "q": "中歐國家斯洛伐克的哪一個城鎮，其歷史城區及周邊工程建築古蹟於1993年成為世界遺產？",
    "url": "https://zh.wikipedia.org/zh-tw/%E7%8F%AD%E6%96%AF%E5%8D%A1-%E4%BB%80%E4%BD%B3%E5%A4%AB%E5%B0%BC%E5%AF%9F"
-  },
-  {
-   "q": "中國東北的哪所中學是朝鮮國家主席金日成的中學母校？",
-   "url": "https://zh.wikipedia.org/zh-tw/%E5%90%89%E6%9E%97%E6%AF%93%E6%96%87%E4%B8%AD%E5%AD%A6"
   }
  ],
  "onthisday": [
   {
-   "year": 1995,
-   "text": "以色列軍隊從約旦河西岸地區城市伯利恆撤軍，並改由巴勒斯坦自治政府全面管理。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E8%A5%BF%E5%B2%B8%E5%9C%B0%E5%8D%80"
+   "year": 1978,
+   "text": "中共十一屆三中全會在鄧小平等主要領導人主導下，決定推行改革開放政策。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A%E7%AC%AC%E5%8D%81%E4%B8%80%E5%B1%8A%E4%B8%AD%E5%A4%AE%E5%A7%94%E5%91%98%E4%BC%9A%E7%AC%AC%E4%B8%89%E6%AC%A1%E5%85%A8%E4%BD%93%E4%BC%9A%E8%AE%AE"
   },
   {
-   "year": 1968,
-   "text": "美國太陽神8號在佛羅里達州甘迺迪航天中心發射升空，執行首次繞月球航行的任務。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E6%9C%88%E7%90%83"
+   "year": 1974,
+   "text": "大葛摩島、昂儒昂島與莫愛利島在經過公民投票後，決定共同組成獨立國家葛摩。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E8%91%9B%E6%91%A9"
   },
   {
-   "year": 1937,
-   "text": "美國華特迪士尼公司改編格林兄弟童話的首部動畫長片《雪姑七友》在洛杉磯首映。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E6%A0%BC%E6%9E%97%E5%85%84%E5%BC%9F"
+   "year": 1885,
+   "text": "日本正式建立內閣制度，由伊藤博文出任首任內閣總理大臣，組成第一次伊藤內閣。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E4%BC%8A%E8%97%A4%E5%8D%9A%E6%96%87"
   },
   {
-   "year": 1620,
-   "text": "英國五月花號成員抵達今日美國麻省普利茅夫地區，並在此建立普利茅夫殖民地。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E4%BA%94%E6%9C%88%E8%8A%B1%E5%8F%B7"
+   "year": 1808,
+   "text": "德國作曲家路德維希·范·貝多芬創作的《第五號交響曲》在維也納河畔劇院首次演出。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E7%B6%AD%E4%B9%9F%E7%B4%8D"
   },
   {
-   "year": 69,
-   "text": "羅馬元老院推舉維斯帕先為羅馬皇帝，終結尼祿自殺後的內亂。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E7%BE%85%E9%A6%AC%E5%85%83%E8%80%81%E9%99%A2"
+   "year": 1769,
+   "text": "清朝軍隊和緬甸貢榜王朝軍隊因為戰況拖延而同意簽署臨時和約，結束清緬戰爭。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E6%B8%85%E6%9C%9D"
   }
  ],
  "hot_world": [
   {
    "rank": 1,
    "q": "Avengers: Doomsday",
-   "views": 1010747,
+   "views": 879746,
    "desc": "2026 Marvel Studios film",
    "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday"
   },
   {
    "rank": 2,
-   "q": "Bigg Boss (Hindi TV series) season 20",
-   "views": 622701,
-   "desc": "Season of television series",
-   "url": "https://en.wikipedia.org/wiki/Bigg_Boss_%28Hindi_TV_series%29_season_20"
+   "q": "Frankie Valli",
+   "views": 633832,
+   "desc": "Lead singer of The Four Seasons (1934–2026)",
+   "url": "https://en.wikipedia.org/wiki/Frankie_Valli"
   },
   {
    "rank": 3,
+   "q": "Lance Henriksen",
+   "views": 323468,
+   "desc": "American actor (1940–2026)",
+   "url": "https://en.wikipedia.org/wiki/Lance_Henriksen"
+  },
+  {
+   "rank": 4,
    "q": "Dune: Part Three",
-   "views": 327588,
+   "views": 299921,
    "desc": "2026 film by Denis Villeneuve",
    "url": "https://en.wikipedia.org/wiki/Dune%3A_Part_Three"
   },
   {
-   "rank": 4,
-   "q": "Avengers: Secret Wars",
-   "views": 174732,
-   "desc": "Upcoming Marvel Studios film",
-   "url": "https://en.wikipedia.org/wiki/Avengers%3A_Secret_Wars"
-  },
-  {
    "rank": 5,
-   "q": "Killing of JonBenét Ramsey",
-   "views": 164309,
-   "desc": "1996 unsolved murder in Boulder, Colorado, US",
-   "url": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey"
-  },
-  {
-   "rank": 6,
-   "q": "Antti Niemi (ice hockey)",
-   "views": 159268,
-   "desc": "Finnish ice hockey player (1983–2026)",
-   "url": "https://en.wikipedia.org/wiki/Antti_Niemi_%28ice_hockey%29"
-  },
-  {
-   "rank": 7,
-   "q": "Bigg Boss (Tamil TV series) season 10",
-   "views": 136584,
-   "desc": "Season of television series",
-   "url": "https://en.wikipedia.org/wiki/Bigg_Boss_%28Tamil_TV_series%29_season_10"
-  },
-  {
-   "rank": 8,
-   "q": "Worlds End (2026)",
-   "views": 133383,
-   "desc": "2026 All Elite Wrestling pay-per-view event",
-   "url": "https://en.wikipedia.org/wiki/Worlds_End_%282026%29"
-  },
-  {
-   "rank": 9,
    "q": "Deaths in 2026",
-   "views": 131993,
+   "views": 161807,
    "desc": "",
    "url": "https://en.wikipedia.org/wiki/Deaths_in_2026"
   },
   {
-   "rank": 10,
+   "rank": 6,
+   "q": "Avengers: Secret Wars",
+   "views": 146937,
+   "desc": "Upcoming Marvel Studios film",
+   "url": "https://en.wikipedia.org/wiki/Avengers%3A_Secret_Wars"
+  },
+  {
+   "rank": 7,
+   "q": "Killing of JonBenét Ramsey",
+   "views": 132081,
+   "desc": "1996 unsolved murder in Boulder, Colorado, US",
+   "url": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey"
+  },
+  {
+   "rank": 8,
    "q": "Nick Cannon",
-   "views": 109456,
+   "views": 109476,
    "desc": "American comedian (born 1980)",
    "url": "https://en.wikipedia.org/wiki/Nick_Cannon"
   },
   {
-   "rank": 11,
-   "q": "John Tuggle",
-   "views": 106385,
-   "desc": "American football player (1961–1986)",
-   "url": "https://en.wikipedia.org/wiki/John_Tuggle"
+   "rank": 9,
+   "q": "The Four Seasons (band)",
+   "views": 97393,
+   "desc": "American band",
+   "url": "https://en.wikipedia.org/wiki/The_Four_Seasons_%28band%29"
   },
   {
-   "rank": 12,
-   "q": "Ansel Adams",
-   "views": 98645,
-   "desc": "American photographer and environmentalist (1902–1984)",
-   "url": "https://en.wikipedia.org/wiki/Ansel_Adams"
-  },
-  {
-   "rank": 13,
+   "rank": 10,
    "q": "2027 PDC World Darts Championship",
-   "views": 96574,
+   "views": 97065,
    "desc": "Darts tournament",
    "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
   },
   {
-   "rank": 14,
-   "q": "Ray Gunn",
-   "views": 96341,
-   "desc": "2026 film by Brad Bird",
-   "url": "https://en.wikipedia.org/wiki/Ray_Gunn"
-  },
-  {
-   "rank": 15,
+   "rank": 11,
    "q": "List of Marvel Cinematic Universe films",
-   "views": 94420,
+   "views": 85995,
    "desc": "American superhero films",
    "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_films"
   },
   {
+   "rank": 12,
+   "q": "Bob Gaudio",
+   "views": 84558,
+   "desc": "American songwriter and musician (born 1942)",
+   "url": "https://en.wikipedia.org/wiki/Bob_Gaudio"
+  },
+  {
+   "rank": 13,
+   "q": "Ray Gunn",
+   "views": 82501,
+   "desc": "2026 film by Brad Bird",
+   "url": "https://en.wikipedia.org/wiki/Ray_Gunn"
+  },
+  {
+   "rank": 14,
+   "q": "Carlos Tevez",
+   "views": 80721,
+   "desc": "Argentine footballer (born 1984)",
+   "url": "https://en.wikipedia.org/wiki/Carlos_Tevez"
+  },
+  {
+   "rank": 15,
+   "q": "Carol Kirkwood",
+   "views": 80269,
+   "desc": "Scottish weather presenter (born 1962)",
+   "url": "https://en.wikipedia.org/wiki/Carol_Kirkwood"
+  },
+  {
    "rank": 16,
-   "q": "Timothée Chalamet",
-   "views": 91047,
-   "desc": "American and French actor (born 1995)",
-   "url": "https://en.wikipedia.org/wiki/Timoth%C3%A9e_Chalamet"
+   "q": "Ansel Adams",
+   "views": 80250,
+   "desc": "American photographer and environmentalist (1902–1984)",
+   "url": "https://en.wikipedia.org/wiki/Ansel_Adams"
   },
   {
    "rank": 17,
-   "q": "Beau Greaves",
-   "views": 89076,
-   "desc": "English darts player (born 2004)",
-   "url": "https://en.wikipedia.org/wiki/Beau_Greaves"
-  },
-  {
-   "rank": 18,
    "q": "Dune (2021 film)",
-   "views": 87627,
+   "views": 78469,
    "desc": "Film by Denis Villeneuve",
    "url": "https://en.wikipedia.org/wiki/Dune_%282021_film%29"
   },
   {
+   "rank": 18,
+   "q": "Mariah Carey",
+   "views": 78038,
+   "desc": "American singer-songwriter (born 1969)",
+   "url": "https://en.wikipedia.org/wiki/Mariah_Carey"
+  },
+  {
    "rank": 19,
-   "q": "Ramayana (2026 film)",
-   "views": 82309,
-   "desc": "Indian film by Nitesh Tiwari",
-   "url": "https://en.wikipedia.org/wiki/Ramayana_%282026_film%29"
+   "q": "Timothée Chalamet",
+   "views": 76022,
+   "desc": "American and French actor (born 1995)",
+   "url": "https://en.wikipedia.org/wiki/Timoth%C3%A9e_Chalamet"
   },
   {
    "rank": 20,
-   "q": "Mariah Carey",
-   "views": 78406,
-   "desc": "American singer-songwriter (born 1969)",
-   "url": "https://en.wikipedia.org/wiki/Mariah_Carey"
+   "q": "Florence Pugh",
+   "views": 69664,
+   "desc": "English actress (born 1996)",
+   "url": "https://en.wikipedia.org/wiki/Florence_Pugh"
   }
  ]
 }

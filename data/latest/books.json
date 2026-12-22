@@ -293,6 +293,14 @@
   },
   {
    "rank": 13,
+   "name": "Chapterhouse: Dune",
+   "artist": "Frank Herbert",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication113/v4/39/53/92/395392d6-a757-06d3-8098-8d20b33c4ae7/9781440619236.jpg/100x179bb.png",
+   "url": "https://books.apple.com/us/book/chapterhouse-dune/id396269736",
+   "genre": "Science Fiction"
+  },
+  {
+   "rank": 14,
    "name": "Whistler",
    "artist": "Ann Patchett",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/e1/f4/a5/e1f4a502-9136-f220-0c92-facdfaa78e58/9780063511651.jpg/100x152bb.png",
@@ -300,20 +308,12 @@
    "genre": "Literary Fiction"
   },
   {
-   "rank": 14,
+   "rank": 15,
    "name": "The Hollow",
    "artist": "Michael Connelly",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/81/0e/a6/810ea6fe-9596-285f-b404-6e658c6bb19d/9780316563888.jpg/100x160bb.png",
    "url": "https://books.apple.com/us/book/the-hollow/id6759150786",
    "genre": "Mysteries & Thrillers"
-  },
-  {
-   "rank": 15,
-   "name": "Chapterhouse: Dune",
-   "artist": "Frank Herbert",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication113/v4/39/53/92/395392d6-a757-06d3-8098-8d20b33c4ae7/9781440619236.jpg/100x179bb.png",
-   "url": "https://books.apple.com/us/book/chapterhouse-dune/id396269736",
-   "genre": "Science Fiction"
   },
   {
    "rank": 16,
@@ -357,19 +357,19 @@
   },
   {
    "rank": 21,
-   "name": "Whale Harbor",
-   "artist": "Mary Beth Keane",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/00/ed/04/00ed0463-3c4e-a293-488d-28499cbf06f5/9781668224656.jpg/100x152bb.png",
-   "url": "https://books.apple.com/us/book/whale-harbor/id6759389034",
-   "genre": "Family Fiction & Literature"
-  },
-  {
-   "rank": 22,
    "name": "In Every Future, It's Us: Reese's Book Club",
    "artist": "Katie Naymon",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/03/51/c0/0351c009-7beb-f0cd-4ee8-2efd767fcb52/9798217189953.d.jpg/100x154bb.png",
    "url": "https://books.apple.com/us/book/in-every-future-its-us-reeses-book-club/id6759895892",
    "genre": "Romance"
+  },
+  {
+   "rank": 22,
+   "name": "Whale Harbor",
+   "artist": "Mary Beth Keane",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/00/ed/04/00ed0463-3c4e-a293-488d-28499cbf06f5/9781668224656.jpg/100x152bb.png",
+   "url": "https://books.apple.com/us/book/whale-harbor/id6759389034",
+   "genre": "Family Fiction & Literature"
   },
   {
    "rank": 23,
@@ -389,11 +389,11 @@
   },
   {
    "rank": 25,
-   "name": "Hollow Bones",
-   "artist": "Jodi Picoult",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f6/a3/34/f6a33418-a7d9-6ba7-e2a4-c6881b883ed6/9780593726266.d.jpg/100x151bb.png",
-   "url": "https://books.apple.com/us/book/hollow-bones/id6756904796",
-   "genre": "Fiction & Literature"
+   "name": "Adam and Eve",
+   "artist": "Jeffrey Archer",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/31/dc/96/31dc9699-c34e-2422-75d8-ca0e03abc3ea/9780008640392.jpg/100x154bb.png",
+   "url": "https://books.apple.com/us/book/adam-and-eve/id6758039683",
+   "genre": "Historical Fiction"
   }
  ]
 }

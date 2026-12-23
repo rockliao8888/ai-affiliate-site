@@ -43,38 +43,6 @@
   },
   {
    "rank": 6,
-   "name": "人間詞話",
-   "artist": "王國維",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/af/c7/46/afc746f6-d041-e47f-72d8-414a68cfaa3b/coverArt.a45887.jpg/100x148bb.png",
-   "url": "https://books.apple.com/tw/book/%E4%BA%BA%E9%96%93%E8%A9%9E%E8%A9%B1/id881460250",
-   "genre": "文學批評"
-  },
-  {
-   "rank": 7,
-   "name": "三国演义",
-   "artist": "羅貫中",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication42/v4/36/65/41/3665419e-2811-4ab4-61da-db05cbd642c4/mzm.xttpmapb.jpg/100x154bb.png",
-   "url": "https://books.apple.com/tw/book/%E4%B8%89%E5%9B%BD%E6%BC%94%E4%B9%89/id893482961",
-   "genre": "歷史創作"
-  },
-  {
-   "rank": 8,
-   "name": "阿Q正傳",
-   "artist": "魯迅",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/57/0a/77/570a7728-5b12-23be-53f3-f777f13181c2/coverArt.0d4fbd.jpg/100x148bb.png",
-   "url": "https://books.apple.com/tw/book/%E9%98%BFq%E6%AD%A3%E5%82%B3/id887371775",
-   "genre": "小說與文學"
-  },
-  {
-   "rank": 9,
-   "name": "Emma",
-   "artist": "Jane Austen",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/d2/fb/ee/d2fbee5c-b4d6-4710-fb1a-51ee7ca27d52/BKS-WW-ABC-Emma-Jane_Austen.png/100x156bb.png",
-   "url": "https://books.apple.com/tw/book/emma/id395536171",
-   "genre": "愛情"
-  },
-  {
-   "rank": 10,
    "name": "狂人日記",
    "artist": "魯迅",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/c7/2d/fe/c72dfe73-f378-921b-23dd-372fdf65c0d2/coverArt.458c76.jpg/100x148bb.png",
@@ -82,15 +50,15 @@
    "genre": "文學小說"
   },
   {
-   "rank": 11,
-   "name": "阿Q正传",
-   "artist": "魯迅",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication6/v4/0c/e1/47/0ce147f5-3b7b-e418-7ba3-50c254a84d11/50279.jpg/100x154bb.png",
-   "url": "https://books.apple.com/tw/book/%E9%98%BFq%E6%AD%A3%E4%BC%A0/id896240356",
-   "genre": "小說與文學"
+   "rank": 7,
+   "name": "人間詞話",
+   "artist": "王國維",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/af/c7/46/afc746f6-d041-e47f-72d8-414a68cfaa3b/coverArt.a45887.jpg/100x148bb.png",
+   "url": "https://books.apple.com/tw/book/%E4%BA%BA%E9%96%93%E8%A9%9E%E8%A9%B1/id881460250",
+   "genre": "文學批評"
   },
   {
-   "rank": 12,
+   "rank": 8,
    "name": "世說新語",
    "artist": "劉義慶",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/70/2a/47/702a47c7-6946-489a-4821-9950d2d99c53/coverArt.459199.jpg/100x148bb.png",
@@ -98,39 +66,39 @@
    "genre": "小說與文學"
   },
   {
+   "rank": 9,
+   "name": "三国演义",
+   "artist": "羅貫中",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication42/v4/36/65/41/3665419e-2811-4ab4-61da-db05cbd642c4/mzm.xttpmapb.jpg/100x154bb.png",
+   "url": "https://books.apple.com/tw/book/%E4%B8%89%E5%9B%BD%E6%BC%94%E4%B9%89/id893482961",
+   "genre": "歷史創作"
+  },
+  {
+   "rank": 10,
+   "name": "阿Q正傳",
+   "artist": "魯迅",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/57/0a/77/570a7728-5b12-23be-53f3-f777f13181c2/coverArt.0d4fbd.jpg/100x148bb.png",
+   "url": "https://books.apple.com/tw/book/%E9%98%BFq%E6%AD%A3%E5%82%B3/id887371775",
+   "genre": "小說與文學"
+  },
+  {
+   "rank": 11,
+   "name": "Emma",
+   "artist": "Jane Austen",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/d2/fb/ee/d2fbee5c-b4d6-4710-fb1a-51ee7ca27d52/BKS-WW-ABC-Emma-Jane_Austen.png/100x156bb.png",
+   "url": "https://books.apple.com/tw/book/emma/id395536171",
+   "genre": "愛情"
+  },
+  {
+   "rank": 12,
+   "name": "阿Q正传",
+   "artist": "魯迅",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication6/v4/0c/e1/47/0ce147f5-3b7b-e418-7ba3-50c254a84d11/50279.jpg/100x154bb.png",
+   "url": "https://books.apple.com/tw/book/%E9%98%BFq%E6%AD%A3%E4%BC%A0/id896240356",
+   "genre": "小說與文學"
+  },
+  {
    "rank": 13,
-   "name": "The Tale of Peter Rabbit",
-   "artist": "Beatrix Potter",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication3/v4/cf/eb/91/cfeb91b0-8e39-6f13-482d-beee426d1a7c/cover.png/100x150bb.png",
-   "url": "https://books.apple.com/tw/book/the-tale-of-peter-rabbit/id395687517",
-   "genre": "小說與文學"
-  },
-  {
-   "rank": 14,
-   "name": "A Tale of Two Cities",
-   "artist": "查爾斯·狄更斯",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/ae/cc/4f/aecc4ffc-dc34-6267-a87f-bdde12966509/cover.png/100x150bb.png",
-   "url": "https://books.apple.com/tw/book/a-tale-of-two-cities/id395547695",
-   "genre": "小說與文學"
-  },
-  {
-   "rank": 15,
-   "name": "六祖壇經",
-   "artist": "慧能",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/1a/5a/73/1a5a738a-3398-6a3e-53ab-097eca862400/coverArt.4cc34a.jpg/100x148bb.png",
-   "url": "https://books.apple.com/tw/book/%E5%85%AD%E7%A5%96%E5%A3%87%E7%B6%93/id878187928",
-   "genre": "佛教"
-  },
-  {
-   "rank": 16,
-   "name": "浮生六記",
-   "artist": "沈複",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/3c/30/33/3c30337b-a526-2720-9af8-ecf5abd1b324/coverArt.b2cff3.jpg/100x148bb.png",
-   "url": "https://books.apple.com/tw/book/%E6%B5%AE%E7%94%9F%E5%85%AD%E8%A8%98/id893541388",
-   "genre": "小說與文學"
-  },
-  {
-   "rank": 17,
    "name": "茶經",
    "artist": "陸羽",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/28/e2/a8/28e2a8a5-4298-7e74-2858-cd912ad10d16/coverArt.bbc1b9.jpg/100x148bb.png",
@@ -138,23 +106,7 @@
    "genre": "亞洲史"
   },
   {
-   "rank": 18,
-   "name": "水滸傳",
-   "artist": "施耐庵",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/b4/a7/a5/b4a7a5a0-d338-105d-c508-e8d90d8ab35f/coverArt.884904.jpg/100x148bb.png",
-   "url": "https://books.apple.com/tw/book/%E6%B0%B4%E6%BB%B8%E5%82%B3/id881906817",
-   "genre": "文學小說"
-  },
-  {
-   "rank": 19,
-   "name": "The Happy Prince and Other Tales",
-   "artist": "奥斯卡·王爾德",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/8a/c1/1d/8ac11d16-5fb5-5a9b-1013-d24d0c0350b2/cover.png/100x150bb.png",
-   "url": "https://books.apple.com/tw/book/the-happy-prince-and-other-tales/id492292612",
-   "genre": "童話、神話與寓言（青少年）"
-  },
-  {
-   "rank": 20,
+   "rank": 14,
    "name": "論語",
    "artist": "孔子",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/dc/b2/db/dcb2dbee-ad4b-0e16-5bcc-26e1d3ec7ca3/coverArt.0c0b73.jpg/100x148bb.png",
@@ -162,7 +114,15 @@
    "genre": "哲學"
   },
   {
-   "rank": 21,
+   "rank": 15,
+   "name": "The Tale of Peter Rabbit",
+   "artist": "Beatrix Potter",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication3/v4/cf/eb/91/cfeb91b0-8e39-6f13-482d-beee426d1a7c/cover.png/100x150bb.png",
+   "url": "https://books.apple.com/tw/book/the-tale-of-peter-rabbit/id395687517",
+   "genre": "小說與文學"
+  },
+  {
+   "rank": 16,
    "name": "唐诗三百首",
    "artist": "蘅塘退士",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/e4/f2/36/e4f23662-a9a1-41fd-e7cc-d3a71f9164b2/coverArt.25e98f.jpg/100x148bb.png",
@@ -170,28 +130,68 @@
    "genre": "詩歌"
   },
   {
-   "rank": 22,
-   "name": "老殘遊記",
-   "artist": "劉鶚",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/a9/38/5b/a9385bd2-391a-3418-9441-e923d28c8e58/coverArt.5ba095.jpg/100x148bb.png",
-   "url": "https://books.apple.com/tw/book/%E8%80%81%E6%AE%98%E9%81%8A%E8%A8%98/id880959145",
-   "genre": "歷史創作"
-  },
-  {
-   "rank": 23,
-   "name": "辛棄疾詞選",
-   "artist": "辛棄疾",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/45/d5/28/45d52872-57ac-cc69-ba2c-f24c98f84f79/coverArt.d8a94e.jpg/100x148bb.png",
-   "url": "https://books.apple.com/tw/book/%E8%BE%9B%E6%A3%84%E7%96%BE%E8%A9%9E%E9%81%B8/id881459198",
+   "rank": 17,
+   "name": "A Tale of Two Cities",
+   "artist": "查爾斯·狄更斯",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/ae/cc/4f/aecc4ffc-dc34-6267-a87f-bdde12966509/cover.png/100x150bb.png",
+   "url": "https://books.apple.com/tw/book/a-tale-of-two-cities/id395547695",
    "genre": "小說與文學"
   },
   {
-   "rank": 24,
+   "rank": 18,
+   "name": "六祖壇經",
+   "artist": "慧能",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/1a/5a/73/1a5a738a-3398-6a3e-53ab-097eca862400/coverArt.4cc34a.jpg/100x148bb.png",
+   "url": "https://books.apple.com/tw/book/%E5%85%AD%E7%A5%96%E5%A3%87%E7%B6%93/id878187928",
+   "genre": "佛教"
+  },
+  {
+   "rank": 19,
    "name": "西游记",
    "artist": "吳承恩",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication6/v4/66/cf/26/66cf2672-83b0-fa17-eaa5-ebdfbb36f757/50171.jpg/100x154bb.png",
    "url": "https://books.apple.com/tw/book/%E8%A5%BF%E6%B8%B8%E8%AE%B0/id895412916",
    "genre": "童話、神話與寓言"
+  },
+  {
+   "rank": 20,
+   "name": "浮生六記",
+   "artist": "沈複",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/3c/30/33/3c30337b-a526-2720-9af8-ecf5abd1b324/coverArt.b2cff3.jpg/100x148bb.png",
+   "url": "https://books.apple.com/tw/book/%E6%B5%AE%E7%94%9F%E5%85%AD%E8%A8%98/id893541388",
+   "genre": "小說與文學"
+  },
+  {
+   "rank": 21,
+   "name": "水滸傳",
+   "artist": "施耐庵",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/b4/a7/a5/b4a7a5a0-d338-105d-c508-e8d90d8ab35f/coverArt.884904.jpg/100x148bb.png",
+   "url": "https://books.apple.com/tw/book/%E6%B0%B4%E6%BB%B8%E5%82%B3/id881906817",
+   "genre": "文學小說"
+  },
+  {
+   "rank": 22,
+   "name": "The Happy Prince and Other Tales",
+   "artist": "奥斯卡·王爾德",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/8a/c1/1d/8ac11d16-5fb5-5a9b-1013-d24d0c0350b2/cover.png/100x150bb.png",
+   "url": "https://books.apple.com/tw/book/the-happy-prince-and-other-tales/id492292612",
+   "genre": "童話、神話與寓言（青少年）"
+  },
+  {
+   "rank": 23,
+   "name": "鬼谷子",
+   "artist": "王诩",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/2c/71/df/2c71df58-9d0c-7f28-d22c-1eeffb257a48/coverArt.1c95fb.jpg/100x148bb.png",
+   "url": "https://books.apple.com/tw/book/%E9%AC%BC%E8%B0%B7%E5%AD%90/id879388834",
+   "genre": "哲學"
+  },
+  {
+   "rank": 24,
+   "name": "老殘遊記",
+   "artist": "劉鶚",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/a9/38/5b/a9385bd2-391a-3418-9441-e923d28c8e58/coverArt.5ba095.jpg/100x148bb.png",
+   "url": "https://books.apple.com/tw/book/%E8%80%81%E6%AE%98%E9%81%8A%E8%A8%98/id880959145",
+   "genre": "歷史創作"
   }
  ],
  "world": [
@@ -221,14 +221,6 @@
   },
   {
    "rank": 4,
-   "name": "The Hard Line",
-   "artist": "Mark Greaney",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/b0/c4/67/b0c467b5-e39b-525b-7178-91c449b0a829/9780593954829.d.jpg/100x151bb.png",
-   "url": "https://books.apple.com/us/book/the-hard-line/id6746371538",
-   "genre": "Mysteries & Thrillers"
-  },
-  {
-   "rank": 5,
    "name": "All In",
    "artist": "David Baldacci",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/21/e4/2a/21e42a29-cff4-ff45-e0e9-e5e8194e05e3/9781538758090.jpg/100x151bb.png",
@@ -236,20 +228,28 @@
    "genre": "Mysteries & Thrillers"
   },
   {
-   "rank": 6,
-   "name": "Theo of Golden",
-   "artist": "Allen Levi",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/fe/24/06/fe2406e0-733e-0813-d035-2ebcade8bea3/9781668236536.jpg/100x155bb.png",
-   "url": "https://books.apple.com/us/book/theo-of-golden/id6753592922",
-   "genre": "Fiction & Literature"
-  },
-  {
-   "rank": 7,
+   "rank": 5,
    "name": "Dune",
    "artist": "Frank Herbert",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/85/70/2f/85702f34-2982-e2ee-d883-b5ffc3ae0897/9781101658055.d.jpg/100x179bb.png",
    "url": "https://books.apple.com/us/book/dune/id597944491",
    "genre": "Science Fiction"
+  },
+  {
+   "rank": 6,
+   "name": "The Hard Line",
+   "artist": "Mark Greaney",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/b0/c4/67/b0c467b5-e39b-525b-7178-91c449b0a829/9780593954829.d.jpg/100x151bb.png",
+   "url": "https://books.apple.com/us/book/the-hard-line/id6746371538",
+   "genre": "Mysteries & Thrillers"
+  },
+  {
+   "rank": 7,
+   "name": "Theo of Golden",
+   "artist": "Allen Levi",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/fe/24/06/fe2406e0-733e-0813-d035-2ebcade8bea3/9781668236536.jpg/100x155bb.png",
+   "url": "https://books.apple.com/us/book/theo-of-golden/id6753592922",
+   "genre": "Fiction & Literature"
   },
   {
    "rank": 8,
@@ -269,18 +269,18 @@
   },
   {
    "rank": 10,
-   "name": "The Big Empty",
-   "artist": "Robert Crais",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/ea/97/bc/ea97bc77-8bd8-4f0c-12e8-b896baeafa16/9780525535799.d.jpg/100x151bb.png",
-   "url": "https://books.apple.com/us/book/the-big-empty/id6471461135",
-   "genre": "Mysteries & Thrillers"
-  },
-  {
-   "rank": 11,
    "name": "The French Illusion",
    "artist": "John Grisham",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/98/75/fe/9875fece-5c92-f168-a676-a891ffe1492b/9780385550550.d.jpg/100x152bb.png",
    "url": "https://books.apple.com/us/book/the-french-illusion/id6759477110",
+   "genre": "Mysteries & Thrillers"
+  },
+  {
+   "rank": 11,
+   "name": "The Big Empty",
+   "artist": "Robert Crais",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/ea/97/bc/ea97bc77-8bd8-4f0c-12e8-b896baeafa16/9780525535799.d.jpg/100x151bb.png",
+   "url": "https://books.apple.com/us/book/the-big-empty/id6471461135",
    "genre": "Mysteries & Thrillers"
   },
   {
@@ -333,19 +333,19 @@
   },
   {
    "rank": 18,
-   "name": "John & Paul",
-   "artist": "Ian Leslie",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/78/8d/49/788d4982-caa4-0b4b-b5e3-fe09529d8dfb/9781250869531.jpg/100x153bb.png",
-   "url": "https://books.apple.com/us/book/john-paul/id6736619080",
-   "genre": "Biographies & Memoirs"
-  },
-  {
-   "rank": 19,
    "name": "Hollow Bones",
    "artist": "Jodi Picoult",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f6/a3/34/f6a33418-a7d9-6ba7-e2a4-c6881b883ed6/9780593726266.d.jpg/100x151bb.png",
    "url": "https://books.apple.com/us/book/hollow-bones/id6756904796",
    "genre": "Fiction & Literature"
+  },
+  {
+   "rank": 19,
+   "name": "John & Paul",
+   "artist": "Ian Leslie",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/78/8d/49/788d4982-caa4-0b4b-b5e3-fe09529d8dfb/9781250869531.jpg/100x153bb.png",
+   "url": "https://books.apple.com/us/book/john-paul/id6736619080",
+   "genre": "Biographies & Memoirs"
   },
   {
    "rank": 20,
@@ -365,14 +365,6 @@
   },
   {
    "rank": 22,
-   "name": "Avengers Secret Wars [Marvel Premier Collection]",
-   "artist": "Jonathan Hickman",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f8/d0/2f/f8d02fb8-1960-80bf-1608-10a3f80c10bc/SCWARS2015MPC_9781302536497.jpg/100x154bb.png",
-   "url": "https://books.apple.com/us/book/avengers-secret-wars-marvel-premier-collection/id6799159248",
-   "genre": "Comics & Graphic Novels"
-  },
-  {
-   "rank": 23,
    "name": "In Every Future, It's Us: Reese's Book Club",
    "artist": "Katie Naymon",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/03/51/c0/0351c009-7beb-f0cd-4ee8-2efd767fcb52/9798217189953.d.jpg/100x154bb.png",
@@ -380,20 +372,28 @@
    "genre": "Romance"
   },
   {
-   "rank": 24,
-   "name": "House of Earth and Blood",
-   "artist": "Sarah J. Maas",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/41/f0/a5/41f0a54e-c9dd-01ae-53c3-a0d6a26fd617/1030325789.jpg/100x150bb.png",
-   "url": "https://books.apple.com/us/book/house-of-earth-and-blood/id1487786913",
-   "genre": "Fantasy"
+   "rank": 23,
+   "name": "Avengers Secret Wars [Marvel Premier Collection]",
+   "artist": "Jonathan Hickman",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f8/d0/2f/f8d02fb8-1960-80bf-1608-10a3f80c10bc/SCWARS2015MPC_9781302536497.jpg/100x154bb.png",
+   "url": "https://books.apple.com/us/book/avengers-secret-wars-marvel-premier-collection/id6799159248",
+   "genre": "Comics & Graphic Novels"
   },
   {
-   "rank": 25,
+   "rank": 24,
    "name": "Adam and Eve",
    "artist": "Jeffrey Archer",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/31/dc/96/31dc9699-c34e-2422-75d8-ca0e03abc3ea/9780008640392.jpg/100x154bb.png",
    "url": "https://books.apple.com/us/book/adam-and-eve/id6758039683",
    "genre": "Historical Fiction"
+  },
+  {
+   "rank": 25,
+   "name": "House of Earth and Blood",
+   "artist": "Sarah J. Maas",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/41/f0/a5/41f0a54e-c9dd-01ae-53c3-a0d6a26fd617/1030325789.jpg/100x150bb.png",
+   "url": "https://books.apple.com/us/book/house-of-earth-and-blood/id1487786913",
+   "genre": "Fantasy"
   }
  ]
 }

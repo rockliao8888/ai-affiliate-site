@@ -1,168 +1,176 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "hot": [
   {
    "rank": 1,
-   "q": "復仇者聯盟：末日崛起",
-   "views": 14889,
-   "desc": "2026年美國超級英雄電影",
-   "url": "https://zh.wikipedia.org/zh-tw/%E5%BE%A9%E4%BB%87%E8%80%85%E8%81%AF%E7%9B%9F%EF%BC%9A%E6%9C%AB%E6%97%A5%E5%B4%9B%E8%B5%B7",
-   "rising": false
-  },
-  {
-   "rank": 2,
-   "q": "冬至",
-   "views": 14430,
-   "desc": "二十四节气之一",
-   "url": "https://zh.wikipedia.org/zh-tw/%E5%86%AC%E8%87%B3",
-   "rising": false
-  },
-  {
-   "rank": 3,
-   "q": "羅皓誼",
-   "views": 13423,
+   "q": "克林·伊斯威特",
+   "views": 42441,
    "desc": "",
-   "url": "https://zh.wikipedia.org/zh-tw/%E7%BE%85%E7%9A%93%E8%AA%BC",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%85%8B%E6%9E%97%C2%B7%E4%BC%8A%E6%96%AF%E5%A8%81%E7%89%B9",
    "rising": true
   },
   {
-   "rank": 4,
+   "rank": 2,
    "q": "台南雙警遇襲命案",
-   "views": 11183,
+   "views": 13898,
    "desc": "2022年8月22日發生在台灣台南市的刑事案件",
    "url": "https://zh.wikipedia.org/zh-tw/%E5%8F%B0%E5%8D%97%E9%9B%99%E8%AD%A6%E9%81%87%E8%A5%B2%E5%91%BD%E6%A1%88",
    "rising": false
   },
   {
-   "rank": 5,
-   "q": "夢響年代",
-   "views": 9334,
-   "desc": "2026年Netflix原創韓國劇集",
-   "url": "https://zh.wikipedia.org/zh-tw/%E5%A4%A2%E9%9F%BF%E5%B9%B4%E4%BB%A3",
+   "rank": 3,
+   "q": "復仇者聯盟：末日崛起",
+   "views": 13244,
+   "desc": "2026年美國超級英雄電影",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%BE%A9%E4%BB%87%E8%80%85%E8%81%AF%E7%9B%9F%EF%BC%9A%E6%9C%AB%E6%97%A5%E5%B4%9B%E8%B5%B7",
    "rising": false
   },
   {
-   "rank": 6,
+   "rank": 4,
+   "q": "圣诞节",
+   "views": 11473,
+   "desc": "基督教為紀念耶穌降生而定的節日",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%9C%A3%E8%AF%9E%E8%8A%82",
+   "rising": true
+  },
+  {
+   "rank": 5,
    "q": "兰香如故",
-   "views": 8137,
+   "views": 9032,
    "desc": "2026年中国戏剧",
    "url": "https://zh.wikipedia.org/zh-tw/%E5%85%B0%E9%A6%99%E5%A6%82%E6%95%85",
    "rising": false
   },
   {
+   "rank": 6,
+   "q": "羅皓誼",
+   "views": 8686,
+   "desc": "",
+   "url": "https://zh.wikipedia.org/zh-tw/%E7%BE%85%E7%9A%93%E8%AA%BC",
+   "rising": false
+  },
+  {
    "rank": 7,
+   "q": "夢響年代",
+   "views": 8606,
+   "desc": "2026年Netflix原創韓國劇集",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%A4%A2%E9%9F%BF%E5%B9%B4%E4%BB%A3",
+   "rising": false
+  },
+  {
+   "rank": 8,
    "q": "我們的藍調時光 (臺灣電視劇)",
-   "views": 7818,
+   "views": 7668,
    "desc": "",
    "url": "https://zh.wikipedia.org/zh-tw/%E6%88%91%E5%80%91%E7%9A%84%E8%97%8D%E8%AA%BF%E6%99%82%E5%85%89_%28%E8%87%BA%E7%81%A3%E9%9B%BB%E8%A6%96%E5%8A%87%29",
    "rising": false
   },
   {
-   "rank": 8,
+   "rank": 9,
    "q": "警是個大佬",
-   "views": 7268,
+   "views": 7315,
    "desc": "2026年香港電視劇集",
    "url": "https://zh.wikipedia.org/zh-tw/%E8%AD%A6%E6%98%AF%E5%80%8B%E5%A4%A7%E4%BD%AC",
    "rising": false
   },
   {
-   "rank": 9,
+   "rank": 10,
    "q": "六四事件",
-   "views": 6438,
+   "views": 7223,
    "desc": "1989年4月开始的中华人民共和国抗议示威活动，当年6月4日始遭到中国人民解放军武力镇压",
    "url": "https://zh.wikipedia.org/zh-tw/%E5%85%AD%E5%9B%9B%E4%BA%8B%E4%BB%B6",
    "rising": false
   },
   {
-   "rank": 10,
+   "rank": 11,
    "q": "习近平",
-   "views": 5803,
+   "views": 6094,
    "desc": "中国共产党中央委员会总书记（2012年至今）",
    "url": "https://zh.wikipedia.org/zh-tw/%E4%B9%A0%E8%BF%91%E5%B9%B3",
    "rising": false
   },
   {
-   "rank": 11,
-   "q": "易炼红",
-   "views": 5639,
-   "desc": "中华人民共和国政治人物",
-   "url": "https://zh.wikipedia.org/zh-tw/%E6%98%93%E7%82%BC%E7%BA%A2",
-   "rising": false
+   "rank": 12,
+   "q": "章家瑄",
+   "views": 5820,
+   "desc": "",
+   "url": "https://zh.wikipedia.org/zh-tw/%E7%AB%A0%E5%AE%B6%E7%91%84",
+   "rising": true
   },
   {
-   "rank": 12,
+   "rank": 13,
    "q": "信號2",
-   "views": 5449,
+   "views": 5683,
    "desc": "",
    "url": "https://zh.wikipedia.org/zh-tw/%E4%BF%A1%E8%99%9F2",
    "rising": false
   },
   {
-   "rank": 13,
+   "rank": 14,
    "q": "新聊斋",
-   "views": 5173,
+   "views": 5594,
    "desc": "",
    "url": "https://zh.wikipedia.org/zh-tw/%E6%96%B0%E8%81%8A%E6%96%8B",
    "rising": false
   },
   {
-   "rank": 14,
+   "rank": 15,
+   "q": "張麗善",
+   "views": 5278,
+   "desc": "台湾政治人物",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%BC%B5%E9%BA%97%E5%96%84",
+   "rising": true
+  },
+  {
+   "rank": 16,
    "q": "BESTie",
-   "views": 5065,
+   "views": 5182,
    "desc": "",
    "url": "https://zh.wikipedia.org/zh-tw/BESTie",
    "rising": false
   },
   {
-   "rank": 15,
-   "q": "復仇者聯盟：秘密戰爭",
-   "views": 5001,
-   "desc": "2027年电影",
-   "url": "https://zh.wikipedia.org/zh-tw/%E5%BE%A9%E4%BB%87%E8%80%85%E8%81%AF%E7%9B%9F%EF%BC%9A%E7%A7%98%E5%AF%86%E6%88%B0%E7%88%AD",
+   "rank": 17,
+   "q": "陈良宇",
+   "views": 4828,
+   "desc": "中共第十六届中央政治局原委员、上海市委书记",
+   "url": "https://zh.wikipedia.org/zh-tw/%E9%99%88%E8%89%AF%E5%AE%87",
    "rising": false
   },
   {
-   "rank": 16,
+   "rank": 18,
    "q": "悠長假期 (香港電視劇)",
-   "views": 4992,
+   "views": 4481,
    "desc": "",
    "url": "https://zh.wikipedia.org/zh-tw/%E6%82%A0%E9%95%B7%E5%81%87%E6%9C%9F_%28%E9%A6%99%E6%B8%AF%E9%9B%BB%E8%A6%96%E5%8A%87%29",
    "rising": false
   },
   {
-   "rank": 17,
-   "q": "功夫 (2026年電影)",
-   "views": 4513,
-   "desc": "",
-   "url": "https://zh.wikipedia.org/zh-tw/%E5%8A%9F%E5%A4%AB_%282026%E5%B9%B4%E9%9B%BB%E5%BD%B1%29",
-   "rising": false
-  },
-  {
-   "rank": 18,
-   "q": "沙丘：第三部",
-   "views": 4350,
-   "desc": "",
-   "url": "https://zh.wikipedia.org/zh-tw/%E6%B2%99%E4%B8%98%EF%BC%9A%E7%AC%AC%E4%B8%89%E9%83%A8",
-   "rising": false
-  },
-  {
    "rank": 19,
-   "q": "張景淳",
-   "views": 4032,
-   "desc": "香港男藝人",
-   "url": "https://zh.wikipedia.org/zh-tw/%E5%BC%B5%E6%99%AF%E6%B7%B3",
-   "rising": true
+   "q": "中華民國",
+   "views": 4430,
+   "desc": "东亚国家",
+   "url": "https://zh.wikipedia.org/zh-tw/%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B",
+   "rising": false
   },
   {
    "rank": 20,
-   "q": "佘詩曼",
-   "views": 3910,
-   "desc": "香港女演員",
-   "url": "https://zh.wikipedia.org/zh-tw/%E4%BD%98%E8%A9%A9%E6%9B%BC",
+   "q": "劉思慕 (演員)",
+   "views": 4376,
+   "desc": "加拿大籍華裔男演員、製片人、特技演員、編劇和導演",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%8A%89%E6%80%9D%E6%85%95_%28%E6%BC%94%E5%93%A1%29",
    "rising": false
   }
  ],
  "faq": [
+  {
+   "q": "法國加龍之心市鎮公共社區的行政辦公駐地位於哪個市鎮？",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%8A%A0%E9%BE%99%E4%B9%8B%E5%BF%83%E5%B8%82%E9%95%87%E5%85%AC%E5%85%B1%E7%A4%BE%E5%8C%BA"
+  },
+  {
+   "q": "哪位動物學家發現了世界上第一塊內部包裹了蝦的琥珀？",
+   "url": "https://zh.wikipedia.org/zh-tw/%E9%99%88%E7%9D%BF_(1987%E5%B9%B4)"
+  },
   {
    "q": "馬來西亞哪座城市擁有東南亞首座可開合式吊橋，並於2026年12月隨東海岸銜接鐵道通車成為東鐵第一階段四大主站服務城市之一？",
    "url": "https://zh.wikipedia.org/zh-tw/%E7%93%9C%E6%8B%89%E7%99%BB%E5%98%89%E6%A5%BC"
@@ -274,183 +282,175 @@
   {
    "q": "2026年11月，紐約市一名華裔按摩店員工遇害，涉案男子曾因類似罪行被判刑並於2024年獲假釋，這宗案件稱為甚麼？",
    "url": "https://zh.wikipedia.org/zh-tw/%E9%BB%83%E5%B0%91%E7%8E%B2%E9%81%87%E5%AE%B3%E6%A1%88"
-  },
-  {
-   "q": "哪一座北魏石窟因地處小浪底水庫淹沒區在1997年被整體搬運至千唐志齋博物館？",
-   "url": "https://zh.wikipedia.org/zh-tw/%E8%A5%BF%E6%B2%83%E7%9F%B3%E7%AA%9F"
-  },
-  {
-   "q": "哪座位於布拉提斯拉瓦的體育場於2019年完工啟用，取代了原建於1939年的舊球場，成為布拉提斯拉瓦斯拉夫人足球俱樂部及斯洛伐克國家足球隊的主場？",
-   "url": "https://zh.wikipedia.org/zh-tw/%E6%96%AF%E6%B4%9B%E4%BC%90%E5%85%8B%E5%9C%8B%E5%AE%B6%E8%B6%B3%E7%90%83%E5%A0%B4"
   }
  ],
  "onthisday": [
   {
-   "year": 1958,
-   "text": "位于日本东京都港区的东京铁塔正式对外开放，为世界上最高的自承式钢铁结构。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E4%B8%9C%E4%BA%AC%E9%93%81%E5%A1%94"
+   "year": 1968,
+   "text": "美国阿波罗8号的登月舱驾驶员威廉·安德斯在环绕月球航行时拍下著名的照片《地出》（图）。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E9%98%BF%E6%B3%A2%E7%BD%978%E5%8F%B7"
   },
   {
-   "year": 1947,
-   "text": "美国物理学家约翰·巴丁、沃尔特·布拉顿和威廉·肖克利在贝尔实验室首次发表电晶体。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E5%A8%81%E5%BB%89%C2%B7%E8%82%96%E5%85%8B%E5%88%A9"
+   "year": 1914,
+   "text": "英国和德国士兵共同在比利时伊珀尔等地展开短暂且非官方的圣诞节休战。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E8%81%96%E8%AA%95%E7%AF%80%E4%BC%91%E6%88%B0"
   },
   {
-   "year": 1938,
-   "text": "南非东伦敦渔民捕获天然的矛尾鱼，后来确定是长期认定已经全面灭绝的腔棘鱼。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E6%9D%B1%E5%80%AB%E6%95%A6_%28%E5%8D%97%E9%9D%9E%29"
+   "year": 1865,
+   "text": "曾参与美国内战的美利坚联盟国退伍老兵成立三K党，后来发展成白人优越主义团体。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E4%B8%89K%E5%85%9A"
   },
   {
-   "year": 1913,
-   "text": "美国总统伍德罗·威尔逊签署《联邦储备法》，正式建立联邦储备系统。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E4%BC%8D%E5%BE%B7%E7%BD%97%C2%B7%E5%A8%81%E5%B0%94%E9%80%8A"
+   "year": 1818,
+   "text": "由约瑟夫·莫尔及弗朗茨·格鲁伯（英语：Franz Xaver Gruber）共同谱写的圣诞颂歌《平安夜》于奥地利奥本多夫的一座教堂中首次演唱。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%B9%B3%E5%AE%89%E5%A4%9C_%28%E6%AD%8C%E6%9B%B2%29"
   },
   {
-   "year": 1888,
-   "text": "荷兰画家文森特·梵高（图）在与法国画家保罗·高更发生争执后，因为精神病而用剃刀割掉左耳。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E6%96%87%E6%A3%AE%E7%89%B9%C2%B7%E6%A2%B5%E9%AB%98"
+   "year": 759,
+   "text": "唐朝著名诗人杜甫因为安史之乱而流亡成都，之后在好友严武帮助下定居当地。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%94%90%E6%9C%9D"
   }
  ],
  "hot_world": [
   {
    "rank": 1,
+   "q": "Clint Eastwood",
+   "views": 4144898,
+   "desc": "American actor and filmmaker (1930–2026)",
+   "url": "https://en.wikipedia.org/wiki/Clint_Eastwood"
+  },
+  {
+   "rank": 2,
+   "q": "Clint Eastwood filmography",
+   "views": 643320,
+   "desc": "",
+   "url": "https://en.wikipedia.org/wiki/Clint_Eastwood_filmography"
+  },
+  {
+   "rank": 3,
    "q": "Avengers: Doomsday",
-   "views": 723906,
+   "views": 597796,
    "desc": "2026 Marvel Studios film",
    "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday"
   },
   {
-   "rank": 2,
-   "q": "Tommy DeVito (American football)",
-   "views": 241253,
-   "desc": "NFL quarterback (born 1998)",
-   "url": "https://en.wikipedia.org/wiki/Tommy_DeVito_%28American_football%29"
+   "rank": 4,
+   "q": "Scott Eastwood",
+   "views": 350912,
+   "desc": "American actor and producer (born 1986)",
+   "url": "https://en.wikipedia.org/wiki/Scott_Eastwood"
   },
   {
-   "rank": 3,
+   "rank": 5,
+   "q": "Sondra Locke",
+   "views": 349810,
+   "desc": "American actress (1944–2018)",
+   "url": "https://en.wikipedia.org/wiki/Sondra_Locke"
+  },
+  {
+   "rank": 6,
+   "q": "Personal life of Clint Eastwood",
+   "views": 286401,
+   "desc": "Personal life of Clint Eastwood",
+   "url": "https://en.wikipedia.org/wiki/Personal_life_of_Clint_Eastwood"
+  },
+  {
+   "rank": 7,
+   "q": "Francesca Eastwood",
+   "views": 228492,
+   "desc": "American television personality",
+   "url": "https://en.wikipedia.org/wiki/Francesca_Eastwood"
+  },
+  {
+   "rank": 8,
+   "q": "Frances Fisher",
+   "views": 225857,
+   "desc": "American actress (born 1952)",
+   "url": "https://en.wikipedia.org/wiki/Frances_Fisher"
+  },
+  {
+   "rank": 9,
+   "q": "Kyle Eastwood",
+   "views": 203809,
+   "desc": "American jazz bassist and composer (born 1968)",
+   "url": "https://en.wikipedia.org/wiki/Kyle_Eastwood"
+  },
+  {
+   "rank": 10,
    "q": "Dune: Part Three",
-   "views": 230553,
+   "views": 201305,
    "desc": "2026 film by Denis Villeneuve",
    "url": "https://en.wikipedia.org/wiki/Dune%3A_Part_Three"
   },
   {
-   "rank": 4,
-   "q": "Frankie Valli",
-   "views": 186284,
-   "desc": "American singer (1934–2026)",
-   "url": "https://en.wikipedia.org/wiki/Frankie_Valli"
-  },
-  {
-   "rank": 5,
-   "q": "The Legend of Zelda (film)",
-   "views": 183252,
-   "desc": "Upcoming film by Wes Ball",
-   "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_%28film%29"
-  },
-  {
-   "rank": 6,
-   "q": "Richard Portnow",
-   "views": 158334,
-   "desc": "American actor (1947–2026)",
-   "url": "https://en.wikipedia.org/wiki/Richard_Portnow"
-  },
-  {
-   "rank": 7,
+   "rank": 11,
    "q": "Deaths in 2026",
-   "views": 146975,
+   "views": 199252,
    "desc": "",
    "url": "https://en.wikipedia.org/wiki/Deaths_in_2026"
   },
   {
-   "rank": 8,
-   "q": "Rav Wilding",
-   "views": 121790,
-   "desc": "British television personality and former police officer (born 1977)",
-   "url": "https://en.wikipedia.org/wiki/Rav_Wilding"
-  },
-  {
-   "rank": 9,
-   "q": "Avengers: Secret Wars",
-   "views": 121020,
-   "desc": "Upcoming Marvel Studios film",
-   "url": "https://en.wikipedia.org/wiki/Avengers%3A_Secret_Wars"
-  },
-  {
-   "rank": 10,
-   "q": "Killing of JonBenét Ramsey",
-   "views": 108367,
-   "desc": "1996 unsolved murder in Boulder, Colorado, US",
-   "url": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey"
-  },
-  {
-   "rank": 11,
-   "q": "Nick Cannon",
-   "views": 99390,
-   "desc": "American comedian (born 1980)",
-   "url": "https://en.wikipedia.org/wiki/Nick_Cannon"
-  },
-  {
    "rank": 12,
-   "q": "PMSF",
-   "views": 98887,
-   "desc": "Chemical compound",
-   "url": "https://en.wikipedia.org/wiki/PMSF"
+   "q": "Alison Eastwood",
+   "views": 188980,
+   "desc": "American film director and actress",
+   "url": "https://en.wikipedia.org/wiki/Alison_Eastwood"
   },
   {
    "rank": 13,
-   "q": "2027 PDC World Darts Championship",
-   "views": 96379,
-   "desc": "Darts tournament",
-   "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+   "q": "Dina Eastwood",
+   "views": 284991,
+   "desc": "American news anchor",
+   "url": "https://en.wikipedia.org/wiki/Dina_Eastwood"
   },
   {
    "rank": 14,
-   "q": "Bo Bragason",
-   "views": 94089,
-   "desc": "British actress (born 2004)",
-   "url": "https://en.wikipedia.org/wiki/Bo_Bragason"
+   "q": "Carmel-by-the-Sea, California",
+   "views": 152361,
+   "desc": "City in California, United States",
+   "url": "https://en.wikipedia.org/wiki/Carmel-by-the-Sea%2C_California"
   },
   {
    "rank": 15,
-   "q": "Sam Neill",
-   "views": 84979,
-   "desc": "New Zealand actor (1947–2026)",
-   "url": "https://en.wikipedia.org/wiki/Sam_Neill"
+   "q": "HTTP",
+   "views": 119830,
+   "desc": "Application layer protocol",
+   "url": "https://en.wikipedia.org/wiki/HTTP"
   },
   {
    "rank": 16,
-   "q": "Ansel Adams",
-   "views": 83289,
-   "desc": "American photographer and environmentalist (1902–1984)",
-   "url": "https://en.wikipedia.org/wiki/Ansel_Adams"
+   "q": "The Further Mis-Adventures of Cliff Booth",
+   "views": 117022,
+   "desc": "2026 film by David Fincher",
+   "url": "https://en.wikipedia.org/wiki/The_Further_Mis-Adventures_of_Cliff_Booth"
   },
   {
    "rank": 17,
-   "q": "Benjamin Evan Ainsworth",
-   "views": 82425,
-   "desc": "English actor (born 2008)",
-   "url": "https://en.wikipedia.org/wiki/Benjamin_Evan_Ainsworth"
+   "q": "The Legend of Zelda (film)",
+   "views": 115088,
+   "desc": "Upcoming film by Wes Ball",
+   "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_%28film%29"
   },
   {
    "rank": 18,
-   "q": "Lance Henriksen",
-   "views": 81652,
-   "desc": "American actor (1940–2026)",
-   "url": "https://en.wikipedia.org/wiki/Lance_Henriksen"
+   "q": "Juror No. 2",
+   "views": 114437,
+   "desc": "2024 film by Clint Eastwood",
+   "url": "https://en.wikipedia.org/wiki/Juror_No._2"
   },
   {
    "rank": 19,
-   "q": "Lauren Boebert",
-   "views": 81547,
-   "desc": "American politician (born 1986)",
-   "url": "https://en.wikipedia.org/wiki/Lauren_Boebert"
+   "q": "Unforgiven",
+   "views": 108838,
+   "desc": "1992 film by Clint Eastwood",
+   "url": "https://en.wikipedia.org/wiki/Unforgiven"
   },
   {
    "rank": 20,
-   "q": "List of Marvel Cinematic Universe films",
-   "views": 78080,
-   "desc": "American superhero films",
-   "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_films"
+   "q": "Werwulf",
+   "views": 108208,
+   "desc": "2026 film by Robert Eggers",
+   "url": "https://en.wikipedia.org/wiki/Werwulf"
   }
  ]
 }

@@ -13,7 +13,7 @@
    "rank": 2,
    "q": "冬至",
    "views": 14430,
-   "desc": "二十四節氣之一",
+   "desc": "二十四节气之一",
    "url": "https://zh.wikipedia.org/zh-tw/%E5%86%AC%E8%87%B3",
    "rising": false
   },
@@ -45,7 +45,7 @@
    "rank": 6,
    "q": "兰香如故",
    "views": 8137,
-   "desc": "2026年中国电视剧",
+   "desc": "2026年中国戏剧",
    "url": "https://zh.wikipedia.org/zh-tw/%E5%85%B0%E9%A6%99%E5%A6%82%E6%95%85",
    "rising": false
   },
@@ -53,7 +53,7 @@
    "rank": 7,
    "q": "我們的藍調時光 (臺灣電視劇)",
    "views": 7818,
-   "desc": "2026年臺灣戲劇",
+   "desc": "",
    "url": "https://zh.wikipedia.org/zh-tw/%E6%88%91%E5%80%91%E7%9A%84%E8%97%8D%E8%AA%BF%E6%99%82%E5%85%89_%28%E8%87%BA%E7%81%A3%E9%9B%BB%E8%A6%96%E5%8A%87%29",
    "rising": false
   },
@@ -69,7 +69,7 @@
    "rank": 9,
    "q": "六四事件",
    "views": 6438,
-   "desc": "1989年4月開始的中華人民共和國抗議示威活動，當年6月4日始遭到中國人民解放軍武力鎮壓",
+   "desc": "1989年4月开始的中华人民共和国抗议示威活动，当年6月4日始遭到中国人民解放军武力镇压",
    "url": "https://zh.wikipedia.org/zh-tw/%E5%85%AD%E5%9B%9B%E4%BA%8B%E4%BB%B6",
    "rising": false
   },
@@ -77,7 +77,7 @@
    "rank": 10,
    "q": "习近平",
    "views": 5803,
-   "desc": "中國共產黨中央委員會總書記（2012年至今）",
+   "desc": "中国共产党中央委员会总书记（2012年至今）",
    "url": "https://zh.wikipedia.org/zh-tw/%E4%B9%A0%E8%BF%91%E5%B9%B3",
    "rising": false
   },
@@ -163,6 +163,10 @@
   }
  ],
  "faq": [
+  {
+   "q": "馬來西亞哪座城市擁有東南亞首座可開合式吊橋，並於2026年12月隨東海岸銜接鐵道通車成為東鐵第一階段四大主站服務城市之一？",
+   "url": "https://zh.wikipedia.org/zh-tw/%E7%93%9C%E6%8B%89%E7%99%BB%E5%98%89%E6%A5%BC"
+  },
   {
    "q": "奧匈帝國被劃分為內萊塔尼亞和外萊塔尼亞兩部分，它們得名於哪條河流？",
    "url": "https://zh.wikipedia.org/zh-tw/%E8%90%8A%E5%A1%94%E6%B2%B3"
@@ -278,37 +282,33 @@
   {
    "q": "哪座位於布拉提斯拉瓦的體育場於2019年完工啟用，取代了原建於1939年的舊球場，成為布拉提斯拉瓦斯拉夫人足球俱樂部及斯洛伐克國家足球隊的主場？",
    "url": "https://zh.wikipedia.org/zh-tw/%E6%96%AF%E6%B4%9B%E4%BC%90%E5%85%8B%E5%9C%8B%E5%AE%B6%E8%B6%B3%E7%90%83%E5%A0%B4"
-  },
-  {
-   "q": "哪場遊行是布拉提斯拉瓦自1968年後的首場獨立遊行？",
-   "url": "https://zh.wikipedia.org/zh-tw/%E5%B8%83%E6%8B%89%E6%8F%90%E6%96%AF%E6%8B%89%E7%93%A6%E7%87%AD%E5%85%89%E7%A4%BA%E5%A8%81"
   }
  ],
  "onthisday": [
   {
    "year": 1958,
-   "text": "位於日本東京都港區的東京鐵塔正式對外開放，為世界上最高的自承式鋼鐵結構。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E6%9D%B1%E4%BA%AC%E9%83%BD"
+   "text": "位于日本东京都港区的东京铁塔正式对外开放，为世界上最高的自承式钢铁结构。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E4%B8%9C%E4%BA%AC%E9%93%81%E5%A1%94"
   },
   {
    "year": 1947,
-   "text": "美國物理學家約翰·巴丁、華特·布拉頓和威廉·肖克利在貝爾實驗室首次發表電晶體。",
+   "text": "美国物理学家约翰·巴丁、沃尔特·布拉顿和威廉·肖克利在贝尔实验室首次发表电晶体。",
    "url": "https://zh.wikipedia.org/zh-tw/%E5%A8%81%E5%BB%89%C2%B7%E8%82%96%E5%85%8B%E5%88%A9"
   },
   {
    "year": 1938,
-   "text": "南非東倫敦漁民捕獲天然的矛尾魚，後來確定是長期認定已經全面滅絕的腔棘魚。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E7%9F%9B%E5%B0%BE%E9%AD%9A"
+   "text": "南非东伦敦渔民捕获天然的矛尾鱼，后来确定是长期认定已经全面灭绝的腔棘鱼。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E6%9D%B1%E5%80%AB%E6%95%A6_%28%E5%8D%97%E9%9D%9E%29"
   },
   {
    "year": 1913,
-   "text": "美國總統伍德羅·威爾遜簽署《聯邦儲備法》，正式建立聯邦儲備局。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E8%81%AF%E9%82%A6%E5%84%B2%E5%82%99%E6%B3%95"
+   "text": "美国总统伍德罗·威尔逊签署《联邦储备法》，正式建立联邦储备系统。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E4%BC%8D%E5%BE%B7%E7%BD%97%C2%B7%E5%A8%81%E5%B0%94%E9%80%8A"
   },
   {
    "year": 1888,
-   "text": "荷蘭畫家梵谷在與法國畫家保羅·高更發生爭執後，因為精神病而用剃刀割掉左耳。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E4%BF%9D%E7%BE%85%C2%B7%E9%AB%98%E6%9B%B4"
+   "text": "荷兰画家文森特·梵高（图）在与法国画家保罗·高更发生争执后，因为精神病而用剃刀割掉左耳。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E6%96%87%E6%A3%AE%E7%89%B9%C2%B7%E6%A2%B5%E9%AB%98"
   }
  ],
  "hot_world": [
@@ -323,14 +323,14 @@
    "rank": 2,
    "q": "Tommy DeVito (American football)",
    "views": 241253,
-   "desc": "American football player (born 1998)",
+   "desc": "NFL quarterback (born 1998)",
    "url": "https://en.wikipedia.org/wiki/Tommy_DeVito_%28American_football%29"
   },
   {
    "rank": 3,
    "q": "Dune: Part Three",
    "views": 230553,
-   "desc": "American epic science fiction film",
+   "desc": "2026 film by Denis Villeneuve",
    "url": "https://en.wikipedia.org/wiki/Dune%3A_Part_Three"
   },
   {

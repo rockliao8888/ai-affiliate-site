@@ -5,7 +5,7 @@
    "rank": 1,
    "q": "克林·伊斯威特",
    "views": 42441,
-   "desc": "",
+   "desc": "美國男演員、電影導演（1930-2026）",
    "url": "https://zh.wikipedia.org/zh-tw/%E5%85%8B%E6%9E%97%C2%B7%E4%BC%8A%E6%96%AF%E5%A8%81%E7%89%B9",
    "rising": true
   },
@@ -37,7 +37,7 @@
    "rank": 5,
    "q": "兰香如故",
    "views": 9032,
-   "desc": "2026年中国戏剧",
+   "desc": "2026年中国电视剧",
    "url": "https://zh.wikipedia.org/zh-tw/%E5%85%B0%E9%A6%99%E5%A6%82%E6%95%85",
    "rising": false
   },
@@ -61,7 +61,7 @@
    "rank": 8,
    "q": "我們的藍調時光 (臺灣電視劇)",
    "views": 7668,
-   "desc": "",
+   "desc": "2026年臺灣戲劇",
    "url": "https://zh.wikipedia.org/zh-tw/%E6%88%91%E5%80%91%E7%9A%84%E8%97%8D%E8%AA%BF%E6%99%82%E5%85%89_%28%E8%87%BA%E7%81%A3%E9%9B%BB%E8%A6%96%E5%8A%87%29",
    "rising": false
   },
@@ -77,7 +77,7 @@
    "rank": 10,
    "q": "六四事件",
    "views": 7223,
-   "desc": "1989年4月开始的中华人民共和国抗议示威活动，当年6月4日始遭到中国人民解放军武力镇压",
+   "desc": "1989年4月開始的中華人民共和國抗議示威活動，當年6月4日始遭到中國人民解放軍武力鎮壓",
    "url": "https://zh.wikipedia.org/zh-tw/%E5%85%AD%E5%9B%9B%E4%BA%8B%E4%BB%B6",
    "rising": false
   },
@@ -85,7 +85,7 @@
    "rank": 11,
    "q": "习近平",
    "views": 6094,
-   "desc": "中国共产党中央委员会总书记（2012年至今）",
+   "desc": "中國共產黨中央委員會總書記（2012年至今）",
    "url": "https://zh.wikipedia.org/zh-tw/%E4%B9%A0%E8%BF%91%E5%B9%B3",
    "rising": false
   },
@@ -117,7 +117,7 @@
    "rank": 15,
    "q": "張麗善",
    "views": 5278,
-   "desc": "台湾政治人物",
+   "desc": "雲林縣縣長",
    "url": "https://zh.wikipedia.org/zh-tw/%E5%BC%B5%E9%BA%97%E5%96%84",
    "rising": true
   },
@@ -149,7 +149,7 @@
    "rank": 19,
    "q": "中華民國",
    "views": 4430,
-   "desc": "东亚国家",
+   "desc": "東亞國家",
    "url": "https://zh.wikipedia.org/zh-tw/%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B",
    "rising": false
   },
@@ -164,8 +164,8 @@
  ],
  "faq": [
   {
-   "q": "哪種文體結合文言、官白與粵白，曾在二十世紀中期風靡香港報壇，至今仍時不時見於香港報章文刊之中？",
-   "url": "https://zh.wikipedia.org/zh-tw/%E4%B8%89%E5%8F%8A%E7%AC%AC"
+   "q": "黃仁勳因為哪個醜聞，使輝達股價一度出現暴跌情況？",
+   "url": "https://zh.wikipedia.org/zh-tw/%E9%BB%83%E4%BB%81%E5%8B%B3%E9%86%9C%E8%81%9E%E6%A1%88"
   },
   {
    "q": "哪個車站是馬德里地鐵交會路線最多之車站？",
@@ -174,6 +174,10 @@
   {
    "q": "法國加龍之心市鎮公共社區的行政辦公駐地位於哪個市鎮？",
    "url": "https://zh.wikipedia.org/zh-tw/%E5%8A%A0%E9%BE%99%E4%B9%8B%E5%BF%83%E5%B8%82%E9%95%87%E5%85%AC%E5%85%B1%E7%A4%BE%E5%8C%BA"
+  },
+  {
+   "q": "哪種文體結合文言、官白與粵白，曾在二十世紀中期風靡香港報壇，至今仍時不時見於香港報章文刊之中？",
+   "url": "https://zh.wikipedia.org/zh-tw/%E4%B8%89%E5%8F%8A%E7%AC%AC"
   },
   {
    "q": "哪位動物學家發現了世界上第一塊內部包裹了蝦的琥珀？",
@@ -278,36 +282,32 @@
   {
    "q": "哪座唐代石窟位於新疆庫車的峽谷崖壁上，其壁畫卻呈現敦煌風格？",
    "url": "https://zh.wikipedia.org/zh-tw/%E9%98%BF%E8%89%BE%E7%9F%B3%E7%AA%9F"
-  },
-  {
-   "q": "哪種鼬魚得名於其鬍鬚數量多於同屬其他物種，且能擠壓魚鰾發聲？",
-   "url": "https://zh.wikipedia.org/zh-tw/%E5%A4%9A%E9%A1%BB%E9%A1%BB%E9%BC%AC%E9%B3%9A"
   }
  ],
  "onthisday": [
   {
    "year": 1968,
-   "text": "美国阿波罗8号的登月舱驾驶员威廉·安德斯在环绕月球航行时拍下著名的照片《地出》（图）。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E9%98%BF%E6%B3%A2%E7%BD%978%E5%8F%B7"
+   "text": "美國太陽神8號的登月艙駕駛員威廉·安德斯在環繞月球航行時拍下著名的照片《地出》。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%A8%81%E5%BB%89%C2%B7%E5%AE%89%E5%BE%B7%E6%96%AF"
   },
   {
    "year": 1914,
-   "text": "英国和德国士兵共同在比利时伊珀尔等地展开短暂且非官方的圣诞节休战。",
+   "text": "英國和德國士兵共同在比利時伊珀爾等地展開短暫且非官方的聖誕節休戰。",
    "url": "https://zh.wikipedia.org/zh-tw/%E8%81%96%E8%AA%95%E7%AF%80%E4%BC%91%E6%88%B0"
   },
   {
    "year": 1865,
-   "text": "曾参与美国内战的美利坚联盟国退伍老兵成立三K党，后来发展成白人优越主义团体。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E4%B8%89K%E5%85%9A"
+   "text": "曾參與美國內戰的美利堅聯盟國退伍老兵成立三K黨，後來發展成白人優越主義團體。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E7%BE%8E%E5%88%A9%E5%A0%85%E8%81%AF%E7%9B%9F%E5%9C%8B"
   },
   {
    "year": 1818,
-   "text": "由约瑟夫·莫尔及弗朗茨·格鲁伯（英语：Franz Xaver Gruber）共同谱写的圣诞颂歌《平安夜》于奥地利奥本多夫的一座教堂中首次演唱。",
+   "text": "由約瑟夫·莫爾及弗朗茨·格魯伯（英語：Franz Xaver Gruber）共同譜寫的聖誕頌歌《平安夜》於奧地利奧本多夫的一座教堂中首次演唱。",
    "url": "https://zh.wikipedia.org/zh-tw/%E5%B9%B3%E5%AE%89%E5%A4%9C_%28%E6%AD%8C%E6%9B%B2%29"
   },
   {
    "year": 759,
-   "text": "唐朝著名诗人杜甫因为安史之乱而流亡成都，之后在好友严武帮助下定居当地。",
+   "text": "唐朝著名詩人杜甫因為安史之亂而流亡成都，之後在好友嚴武幫助下定居當地。",
    "url": "https://zh.wikipedia.org/zh-tw/%E5%94%90%E6%9C%9D"
   }
  ],

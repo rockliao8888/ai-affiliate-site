@@ -294,6 +294,7 @@ def main():
         "index.html": R.home_page(ctx, d, brief, posts),
         "stocks.html": R.stocks_page(ctx, d, brief),
         "etf.html": R.etf_page(ctx, d, brief),
+        "capex.html": R.capex_page(ctx),
         "fx.html": R.fx_page(ctx, d),
         "music.html": R.music_page(ctx, d),
         "books.html": R.books_page(ctx, d),

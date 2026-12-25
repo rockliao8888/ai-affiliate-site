@@ -67,6 +67,14 @@
   },
   {
    "rank": 9,
+   "name": "西游记",
+   "artist": "吳承恩",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication6/v4/66/cf/26/66cf2672-83b0-fa17-eaa5-ebdfbb36f757/50171.jpg/100x154bb.png",
+   "url": "https://books.apple.com/tw/book/%E8%A5%BF%E6%B8%B8%E8%AE%B0/id895412916",
+   "genre": "童話、神話與寓言"
+  },
+  {
+   "rank": 10,
    "name": "狂人日記",
    "artist": "魯迅",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/c7/2d/fe/c72dfe73-f378-921b-23dd-372fdf65c0d2/coverArt.458c76.jpg/100x148bb.png",
@@ -74,20 +82,12 @@
    "genre": "文學小說"
   },
   {
-   "rank": 10,
+   "rank": 11,
    "name": "浮生六記",
    "artist": "沈複",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/3c/30/33/3c30337b-a526-2720-9af8-ecf5abd1b324/coverArt.b2cff3.jpg/100x148bb.png",
    "url": "https://books.apple.com/tw/book/%E6%B5%AE%E7%94%9F%E5%85%AD%E8%A8%98/id893541388",
    "genre": "小說與文學"
-  },
-  {
-   "rank": 11,
-   "name": "西游记",
-   "artist": "吳承恩",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication6/v4/66/cf/26/66cf2672-83b0-fa17-eaa5-ebdfbb36f757/50171.jpg/100x154bb.png",
-   "url": "https://books.apple.com/tw/book/%E8%A5%BF%E6%B8%B8%E8%AE%B0/id895412916",
-   "genre": "童話、神話與寓言"
   },
   {
    "rank": 12,
@@ -277,19 +277,19 @@
   },
   {
    "rank": 12,
-   "name": "Whistler",
-   "artist": "Ann Patchett",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/e1/f4/a5/e1f4a502-9136-f220-0c92-facdfaa78e58/9780063511651.jpg/100x152bb.png",
-   "url": "https://books.apple.com/us/book/whistler/id6753892862",
-   "genre": "Literary Fiction"
-  },
-  {
-   "rank": 13,
    "name": "Secret Wars",
    "artist": "Jonathan Hickman",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication118/v4/3d/f9/75/3df975f6-8875-84c8-e9d1-6b2db6abbf33/9781302482732_frontcover.jpg/100x154bb.png",
    "url": "https://books.apple.com/us/book/secret-wars/id1091354425",
    "genre": "Graphic Novels"
+  },
+  {
+   "rank": 13,
+   "name": "Whistler",
+   "artist": "Ann Patchett",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/e1/f4/a5/e1f4a502-9136-f220-0c92-facdfaa78e58/9780063511651.jpg/100x152bb.png",
+   "url": "https://books.apple.com/us/book/whistler/id6753892862",
+   "genre": "Literary Fiction"
   },
   {
    "rank": 14,
@@ -309,14 +309,6 @@
   },
   {
    "rank": 16,
-   "name": "A Court of Splintered Harmony",
-   "artist": "Sarah J. Maas",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/0e/9a/7d/0e9a7d29-a120-33c8-38ed-7304b21b9a10/1064696121.jpg/100x153bb.png",
-   "url": "https://books.apple.com/us/book/a-court-of-splintered-harmony/id6760126452",
-   "genre": "Paranormal Romance"
-  },
-  {
-   "rank": 17,
    "name": "This Cursed Beautiful Land",
    "artist": "Evan Gershkovich",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/a4/1d/b4/a41db420-1942-3826-a9db-c2ceae457599/9798217087273.d.jpg/100x152bb.png",
@@ -324,23 +316,7 @@
    "genre": "Biographies & Memoirs"
   },
   {
-   "rank": 18,
-   "name": "Hollow Bones",
-   "artist": "Jodi Picoult",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f6/a3/34/f6a33418-a7d9-6ba7-e2a4-c6881b883ed6/9780593726266.d.jpg/100x151bb.png",
-   "url": "https://books.apple.com/us/book/hollow-bones/id6756904796",
-   "genre": "Fiction & Literature"
-  },
-  {
-   "rank": 19,
-   "name": "The Shampoo Effect: A Read with Jenna Pick",
-   "artist": "Jenny Jackson",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/b9/68/03/b96803d6-b97f-10f2-3bd0-e8f801e4f4a0/9798217059966.d.jpg/100x151bb.png",
-   "url": "https://books.apple.com/us/book/the-shampoo-effect-a-read-with-jenna-pick/id6753266375",
-   "genre": "Fiction & Literature"
-  },
-  {
-   "rank": 20,
+   "rank": 17,
    "name": "London Falling",
    "artist": "Patrick Radden Keefe",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/1c/0d/79/1c0d79ae-1230-6969-fb01-de3e83944ae2/9780385548540.d.jpg/100x145bb.png",
@@ -348,15 +324,15 @@
    "genre": "True Crime"
   },
   {
-   "rank": 21,
-   "name": "Toxic Prey",
-   "artist": "John Sandford",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/5f/88/f7/5f88f799-542c-35f4-d10e-78f1510e4c45/9780593714508.d.jpg/100x179bb.png",
-   "url": "https://books.apple.com/us/book/toxic-prey/id6458541210",
-   "genre": "Mysteries & Thrillers"
+   "rank": 18,
+   "name": "A Court of Splintered Harmony",
+   "artist": "Sarah J. Maas",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/0e/9a/7d/0e9a7d29-a120-33c8-38ed-7304b21b9a10/1064696121.jpg/100x153bb.png",
+   "url": "https://books.apple.com/us/book/a-court-of-splintered-harmony/id6760126452",
+   "genre": "Paranormal Romance"
   },
   {
-   "rank": 22,
+   "rank": 19,
    "name": "Yesteryear: A GMA Book Club Pick",
    "artist": "Caro Claire Burke",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/83/35/a9/8335a977-61f3-2f2c-22e2-a0551cf8707f/9780593804223.d.jpg/100x148bb.png",
@@ -364,15 +340,15 @@
    "genre": "Fiction & Literature"
   },
   {
-   "rank": 23,
-   "name": "In Every Future, It's Us: Reese's Book Club",
-   "artist": "Katie Naymon",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/03/51/c0/0351c009-7beb-f0cd-4ee8-2efd767fcb52/9798217189953.d.jpg/100x154bb.png",
-   "url": "https://books.apple.com/us/book/in-every-future-its-us-reeses-book-club/id6759895892",
-   "genre": "Romance"
+   "rank": 20,
+   "name": "Hollow Bones",
+   "artist": "Jodi Picoult",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f6/a3/34/f6a33418-a7d9-6ba7-e2a4-c6881b883ed6/9780593726266.d.jpg/100x151bb.png",
+   "url": "https://books.apple.com/us/book/hollow-bones/id6756904796",
+   "genre": "Fiction & Literature"
   },
   {
-   "rank": 24,
+   "rank": 21,
    "name": "The Paris Architect",
    "artist": "Charles Belfoure",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/ff/bd/22/ffbd22ec-7d2c-d4fa-727a-e5ef7d378ba6/9781402284328_cover.jpg/100x151bb.png",
@@ -380,12 +356,36 @@
    "genre": "Historical Fiction"
   },
   {
-   "rank": 25,
+   "rank": 22,
    "name": "Sunrise on the Reaping (The Hunger Games)",
    "artist": "Suzanne Collins",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/b2/44/87/b244876f-b6e1-fc67-a11e-d36fb41d3948/9781546171478.jpg/100x152bb.png",
    "url": "https://books.apple.com/us/book/sunrise-on-the-reaping-the-hunger-games/id6504027655",
    "genre": "Dystopian Fiction for Young Adults"
+  },
+  {
+   "rank": 23,
+   "name": "Toxic Prey",
+   "artist": "John Sandford",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/5f/88/f7/5f88f799-542c-35f4-d10e-78f1510e4c45/9780593714508.d.jpg/100x179bb.png",
+   "url": "https://books.apple.com/us/book/toxic-prey/id6458541210",
+   "genre": "Mysteries & Thrillers"
+  },
+  {
+   "rank": 24,
+   "name": "The Shampoo Effect: A Read with Jenna Pick",
+   "artist": "Jenny Jackson",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/b9/68/03/b96803d6-b97f-10f2-3bd0-e8f801e4f4a0/9798217059966.d.jpg/100x151bb.png",
+   "url": "https://books.apple.com/us/book/the-shampoo-effect-a-read-with-jenna-pick/id6753266375",
+   "genre": "Fiction & Literature"
+  },
+  {
+   "rank": 25,
+   "name": "Bones",
+   "artist": "Jonathan Kellerman",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication/66/2e/6b/mzi.hyyzuovx.jpg/100x179bb.png",
+   "url": "https://books.apple.com/us/book/bones/id419950128",
+   "genre": "Mysteries & Thrillers"
   }
  ]
 }

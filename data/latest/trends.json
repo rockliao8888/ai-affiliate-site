@@ -53,7 +53,7 @@
    "rank": 7,
    "q": "兰香如故",
    "views": 9397,
-   "desc": "2026年中国电视剧",
+   "desc": "2026年中国戏剧",
    "url": "https://zh.wikipedia.org/zh-tw/%E5%85%B0%E9%A6%99%E5%A6%82%E6%95%85",
    "rising": false
   },
@@ -101,7 +101,7 @@
    "rank": 13,
    "q": "我們的藍調時光 (臺灣電視劇)",
    "views": 6808,
-   "desc": "2026年臺灣戲劇",
+   "desc": "",
    "url": "https://zh.wikipedia.org/zh-tw/%E6%88%91%E5%80%91%E7%9A%84%E8%97%8D%E8%AA%BF%E6%99%82%E5%85%89_%28%E8%87%BA%E7%81%A3%E9%9B%BB%E8%A6%96%E5%8A%87%29",
    "rising": false
   },
@@ -109,7 +109,7 @@
    "rank": 14,
    "q": "平安夜",
    "views": 6215,
-   "desc": "聖誕節的前夕（12月24日）",
+   "desc": "西方传统的一个节日",
    "url": "https://zh.wikipedia.org/zh-tw/%E5%B9%B3%E5%AE%89%E5%A4%9C",
    "rising": true
   },
@@ -125,7 +125,7 @@
    "rank": 16,
    "q": "陳其邁",
    "views": 5356,
-   "desc": "政治家 和前任中華民國行政院副院長",
+   "desc": "台湾(中华民国)政治人物、高雄第3、4任市长、前民主进步党主席（代理）",
    "url": "https://zh.wikipedia.org/zh-tw/%E9%99%B3%E5%85%B6%E9%82%81",
    "rising": true
   },
@@ -141,7 +141,7 @@
    "rank": 18,
    "q": "中華民國",
    "views": 4779,
-   "desc": "東亞國家",
+   "desc": "东亚国家",
    "url": "https://zh.wikipedia.org/zh-tw/%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B",
    "rising": false
   },
@@ -163,6 +163,10 @@
   }
  ],
  "faq": [
+  {
+   "q": "哪個車站是馬德里地鐵3號線北端終點站，亦為該線與6號線的轉乘站？",
+   "url": "https://zh.wikipedia.org/zh-tw/%E8%92%99%E5%85%8B%E6%B4%9B%E4%BA%9E%E7%AB%99"
+  },
   {
    "q": "法國尚托奈地區市鎮公共社區的行政辦公駐地位於哪個市鎮？",
    "url": "https://zh.wikipedia.org/zh-tw/%E5%B0%9A%E6%89%98%E5%A5%88%E5%9C%B0%E5%8C%BA%E5%B8%82%E9%95%87%E5%85%AC%E5%85%B1%E7%A4%BE%E5%8C%BA"
@@ -278,36 +282,32 @@
   {
    "q": "漢族曾用台灣墾丁地區的哪塊石符來詛咒排灣族？",
    "url": "https://zh.wikipedia.org/zh-tw/%E5%A2%BE%E4%B8%81%E7%89%A7%E5%A0%B4%E7%9F%B3%E7%AC%A6%E5%85%AC"
-  },
-  {
-   "q": "哪一個河南文物保護單位與千唐志齋僅一路相隔？",
-   "url": "https://zh.wikipedia.org/zh-tw/%E5%BC%A0%E9%92%AB%E5%AE%85%E9%99%A2"
   }
  ],
  "onthisday": [
   {
    "year": 2000,
-   "text": "俄羅斯總統簽署法案，同意將蘇聯國歌改編版定為《俄羅斯聯邦國歌》。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E8%98%87%E8%81%AF%E5%9C%8B%E6%AD%8C"
+   "text": "俄罗斯总统弗拉基米尔·普京签署法案，同意将苏联国歌改编版定为《俄罗斯联邦国歌》。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E4%BF%84%E7%BD%97%E6%96%AF%E6%80%BB%E7%BB%9F"
   },
   {
    "year": 1989,
-   "text": "羅馬尼亞共產黨總書記及其妻子遭支持救國陣線的士兵槍決。",
+   "text": "罗马尼亚共产党总书记尼古拉·齐奥塞斯库及其妻子埃列娜·齐奥塞斯库遭支持救国阵线的士兵枪决。",
    "url": "https://zh.wikipedia.org/zh-tw/%E7%BD%97%E9%A9%AC%E5%B0%BC%E4%BA%9A%E5%85%B1%E4%BA%A7%E5%85%9A"
   },
   {
    "year": 1941,
-   "text": "香港總督楊慕琦率領英國軍隊在半島酒店向日本軍無條件投降，香港日佔時期開始。",
+   "text": "香港总督杨慕琦率领英国军队在半岛酒店向日本军无条件投降，香港日占时期开始。",
    "url": "https://zh.wikipedia.org/zh-tw/%E9%A6%99%E6%B8%AF%E7%B8%BD%E7%9D%A3"
   },
   {
    "year": 1758,
-   "text": "根據愛德蒙·哈雷的預測，約翰·帕里茨奇（英语：）觀測到了一顆後來被命名為哈雷彗星的彗星。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E6%84%9B%E5%BE%B7%E8%92%99%C2%B7%E5%93%88%E9%9B%B7"
+   "text": "根据爱德蒙·哈雷的预测，约翰·帕里茨奇（英语：Johann Georg Palitzsch）观测到了一颗后来被命名为哈雷彗星的彗星。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%93%88%E9%9B%B7%E5%BD%97%E6%98%9F"
   },
   {
    "year": 800,
-   "text": "教宗良三世在羅馬聖伯多祿大殿加冕法蘭克國王查理曼為神聖羅馬皇帝。",
+   "text": "教宗良三世在罗马圣伯多禄大殿加冕法兰克国王查理曼（图）为神圣罗马皇帝。",
    "url": "https://zh.wikipedia.org/zh-tw/%E8%89%AF%E4%B8%89%E4%B8%96"
   }
  ],
@@ -449,7 +449,7 @@
    "rank": 20,
    "q": "Francesca Eastwood",
    "views": 80032,
-   "desc": "American television personality",
+   "desc": "American television personality (born 1993)",
    "url": "https://en.wikipedia.org/wiki/Francesca_Eastwood"
   }
  ]

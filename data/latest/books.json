@@ -35,14 +35,6 @@
   },
   {
    "rank": 5,
-   "name": "唐诗三百首",
-   "artist": "蘅塘退士",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/e4/f2/36/e4f23662-a9a1-41fd-e7cc-d3a71f9164b2/coverArt.25e98f.jpg/100x148bb.png",
-   "url": "https://books.apple.com/tw/book/%E5%94%90%E8%AF%97%E4%B8%89%E7%99%BE%E9%A6%96/id891299235",
-   "genre": "詩歌"
-  },
-  {
-   "rank": 6,
    "name": "論語",
    "artist": "孔子",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/dc/b2/db/dcb2dbee-ad4b-0e16-5bcc-26e1d3ec7ca3/coverArt.0c0b73.jpg/100x148bb.png",
@@ -50,7 +42,23 @@
    "genre": "哲學"
   },
   {
+   "rank": 6,
+   "name": "唐诗三百首",
+   "artist": "蘅塘退士",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/e4/f2/36/e4f23662-a9a1-41fd-e7cc-d3a71f9164b2/coverArt.25e98f.jpg/100x148bb.png",
+   "url": "https://books.apple.com/tw/book/%E5%94%90%E8%AF%97%E4%B8%89%E7%99%BE%E9%A6%96/id891299235",
+   "genre": "詩歌"
+  },
+  {
    "rank": 7,
+   "name": "西游记",
+   "artist": "吳承恩",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication6/v4/66/cf/26/66cf2672-83b0-fa17-eaa5-ebdfbb36f757/50171.jpg/100x154bb.png",
+   "url": "https://books.apple.com/tw/book/%E8%A5%BF%E6%B8%B8%E8%AE%B0/id895412916",
+   "genre": "童話、神話與寓言"
+  },
+  {
+   "rank": 8,
    "name": "道德經",
    "artist": "老子",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/e2/a1/98/e2a1986f-e6b3-80d6-d032-1565e6a57849/coverArt.aa427f.jpg/100x148bb.png",
@@ -58,7 +66,7 @@
    "genre": "哲學"
   },
   {
-   "rank": 8,
+   "rank": 9,
    "name": "易經",
    "artist": "無名氏",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/d7/6c/69/d76c69bb-0cd1-da61-b60f-72b584c1e272/coverArt.bcbc69.jpg/100x148bb.png",
@@ -66,7 +74,7 @@
    "genre": "宗教與靈修"
   },
   {
-   "rank": 9,
+   "rank": 10,
    "name": "三国演义",
    "artist": "羅貫中",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication42/v4/36/65/41/3665419e-2811-4ab4-61da-db05cbd642c4/mzm.xttpmapb.jpg/100x154bb.png",
@@ -74,7 +82,7 @@
    "genre": "歷史創作"
   },
   {
-   "rank": 10,
+   "rank": 11,
    "name": "阿Q正傳",
    "artist": "魯迅",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/57/0a/77/570a7728-5b12-23be-53f3-f777f13181c2/coverArt.0d4fbd.jpg/100x148bb.png",
@@ -82,7 +90,7 @@
    "genre": "小說與文學"
   },
   {
-   "rank": 11,
+   "rank": 12,
    "name": "人間詞話",
    "artist": "王國維",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/af/c7/46/afc746f6-d041-e47f-72d8-414a68cfaa3b/coverArt.a45887.jpg/100x148bb.png",
@@ -90,20 +98,12 @@
    "genre": "文學批評"
   },
   {
-   "rank": 12,
+   "rank": 13,
    "name": "鬼谷子",
    "artist": "王诩",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/2c/71/df/2c71df58-9d0c-7f28-d22c-1eeffb257a48/coverArt.1c95fb.jpg/100x148bb.png",
    "url": "https://books.apple.com/tw/book/%E9%AC%BC%E8%B0%B7%E5%AD%90/id879388834",
    "genre": "哲學"
-  },
-  {
-   "rank": 13,
-   "name": "西游记",
-   "artist": "吳承恩",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication6/v4/66/cf/26/66cf2672-83b0-fa17-eaa5-ebdfbb36f757/50171.jpg/100x154bb.png",
-   "url": "https://books.apple.com/tw/book/%E8%A5%BF%E6%B8%B8%E8%AE%B0/id895412916",
-   "genre": "童話、神話與寓言"
   },
   {
    "rank": 14,
@@ -147,6 +147,22 @@
   },
   {
    "rank": 19,
+   "name": "浮生六記",
+   "artist": "沈複",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/3c/30/33/3c30337b-a526-2720-9af8-ecf5abd1b324/coverArt.b2cff3.jpg/100x148bb.png",
+   "url": "https://books.apple.com/tw/book/%E6%B5%AE%E7%94%9F%E5%85%AD%E8%A8%98/id893541388",
+   "genre": "小說與文學"
+  },
+  {
+   "rank": 20,
+   "name": "東坡志林",
+   "artist": "蘇軾",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/56/eb/b8/56ebb8c9-ba5e-229c-6097-8cc14386afed/coverArt.8f66d1.jpg/100x148bb.png",
+   "url": "https://books.apple.com/tw/book/%E6%9D%B1%E5%9D%A1%E5%BF%97%E6%9E%97/id881068551",
+   "genre": "亞洲史"
+  },
+  {
+   "rank": 21,
    "name": "世說新語",
    "artist": "劉義慶",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/70/2a/47/702a47c7-6946-489a-4821-9950d2d99c53/coverArt.459199.jpg/100x148bb.png",
@@ -154,45 +170,29 @@
    "genre": "小說與文學"
   },
   {
-   "rank": 20,
-   "name": "彷徨",
-   "artist": "魯迅",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication6/v4/2d/4c/14/2d4c146f-f4e5-efc7-8870-b454b1344ea0/50207.jpg/100x154bb.png",
-   "url": "https://books.apple.com/tw/book/%E5%BD%B7%E5%BE%A8/id895767179",
-   "genre": "小說與文學"
-  },
-  {
-   "rank": 21,
-   "name": "野草",
-   "artist": "魯迅",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/32/b3/3f/32b33f04-dcff-e844-dc09-6bddd50284ef/coverArt.e504f9.jpg/100x148bb.png",
-   "url": "https://books.apple.com/tw/book/%E9%87%8E%E8%8D%89/id881458340",
-   "genre": "小說與文學"
-  },
-  {
    "rank": 22,
-   "name": "菜根譚",
-   "artist": "洪自誠",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/8d/fa/83/8dfa8307-18ed-a0dc-4c1d-6ae95ed32656/coverArt.f66eb9.jpg/100x148bb.png",
-   "url": "https://books.apple.com/tw/book/%E8%8F%9C%E6%A0%B9%E8%AD%9A/id881462721",
-   "genre": "哲學"
+   "name": "Love, Life & Work",
+   "artist": "Elbert Hubbard",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/0f/07/11/0f0711d2-a1ab-4508-0af5-771ac56e7bca/coverArt.ba277a.jpg/100x148bb.png",
+   "url": "https://books.apple.com/tw/book/love-life-work/id505912520",
+   "genre": "短篇故事"
   },
   {
    "rank": 23,
-   "name": "The Picture of Dorian Gray",
-   "artist": "奥斯卡·王爾德",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication4/v4/67/10/62/671062c8-dc7c-5a19-2df5-771c35f4bfec/cover.png/100x150bb.png",
-   "url": "https://books.apple.com/tw/book/the-picture-of-dorian-gray/id395687963",
-   "genre": "小說與文學"
+   "name": "Emma",
+   "artist": "Jane Austen",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/d2/fb/ee/d2fbee5c-b4d6-4710-fb1a-51ee7ca27d52/BKS-WW-ABC-Emma-Jane_Austen.png/100x156bb.png",
+   "url": "https://books.apple.com/tw/book/emma/id395536171",
+   "genre": "愛情"
   }
  ],
  "world": [
   {
    "rank": 1,
-   "name": "All In",
+   "name": "The Whole Truth",
    "artist": "David Baldacci",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/21/e4/2a/21e42a29-cff4-ff45-e0e9-e5e8194e05e3/9781538758090.jpg/100x151bb.png",
-   "url": "https://books.apple.com/us/book/all-in/id6759938865",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication123/v4/92/4d/7a/924d7abe-a02a-4881-5310-91d11541fbe6/9780446536141.jpg/100x152bb.png",
+   "url": "https://books.apple.com/us/book/the-whole-truth/id357664937",
    "genre": "Mysteries & Thrillers"
   },
   {
@@ -205,38 +205,14 @@
   },
   {
    "rank": 3,
-   "name": "Mad Mabel",
-   "artist": "Sally Hepworth",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/20/be/b6/20beb6c3-8be8-779f-b6d8-74ec78bd3ce9/9781250284556.jpg/100x152bb.png",
-   "url": "https://books.apple.com/us/book/mad-mabel/id6744894807",
-   "genre": "Fiction & Literature"
+   "name": "All In",
+   "artist": "David Baldacci",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/21/e4/2a/21e42a29-cff4-ff45-e0e9-e5e8194e05e3/9781538758090.jpg/100x151bb.png",
+   "url": "https://books.apple.com/us/book/all-in/id6759938865",
+   "genre": "Mysteries & Thrillers"
   },
   {
    "rank": 4,
-   "name": "Twas The Night Before Christmas",
-   "artist": "Clement C. Moore",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication/v4/8a/a0/65/8aa06525-e13c-6879-0504-1fe28a85a56d/9780987902306_FC.jpg/100x99bb.png",
-   "url": "https://books.apple.com/us/book/twas-the-night-before-christmas/id559830492",
-   "genre": "Christmas for Young Adults"
-  },
-  {
-   "rank": 5,
-   "name": "Dune",
-   "artist": "Frank Herbert",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/85/70/2f/85702f34-2982-e2ee-d883-b5ffc3ae0897/9781101658055.d.jpg/100x179bb.png",
-   "url": "https://books.apple.com/us/book/dune/id597944491",
-   "genre": "Science Fiction"
-  },
-  {
-   "rank": 6,
-   "name": "Big Little Truths: Reese's Book Club",
-   "artist": "Liane Moriarty",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/30/2d/66/302d66a0-0108-f05e-0fd0-616ef4b57737/9780593798645.d.jpg/100x152bb.png",
-   "url": "https://books.apple.com/us/book/big-little-truths-reeses-book-club/id6759817623",
-   "genre": "Fiction & Literature"
-  },
-  {
-   "rank": 7,
    "name": "Unsheltered",
    "artist": "Barbara Kingsolver",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication118/v4/a1/3b/17/a13b1799-021a-4a84-6f4e-ad78aa3a71b3/9780062684745.jpg/100x151bb.png",
@@ -244,7 +220,39 @@
    "genre": "Literary Fiction"
   },
   {
+   "rank": 5,
+   "name": "Big Little Truths: Reese's Book Club",
+   "artist": "Liane Moriarty",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/30/2d/66/302d66a0-0108-f05e-0fd0-616ef4b57737/9780593798645.d.jpg/100x152bb.png",
+   "url": "https://books.apple.com/us/book/big-little-truths-reeses-book-club/id6759817623",
+   "genre": "Fiction & Literature"
+  },
+  {
+   "rank": 6,
+   "name": "Mad Mabel",
+   "artist": "Sally Hepworth",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/20/be/b6/20beb6c3-8be8-779f-b6d8-74ec78bd3ce9/9781250284556.jpg/100x152bb.png",
+   "url": "https://books.apple.com/us/book/mad-mabel/id6744894807",
+   "genre": "Fiction & Literature"
+  },
+  {
+   "rank": 7,
+   "name": "Dune",
+   "artist": "Frank Herbert",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/85/70/2f/85702f34-2982-e2ee-d883-b5ffc3ae0897/9781101658055.d.jpg/100x179bb.png",
+   "url": "https://books.apple.com/us/book/dune/id597944491",
+   "genre": "Science Fiction"
+  },
+  {
    "rank": 8,
+   "name": "Twas The Night Before Christmas",
+   "artist": "Clement C. Moore",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication/v4/8a/a0/65/8aa06525-e13c-6879-0504-1fe28a85a56d/9780987902306_FC.jpg/100x99bb.png",
+   "url": "https://books.apple.com/us/book/twas-the-night-before-christmas/id559830492",
+   "genre": "Christmas for Young Adults"
+  },
+  {
+   "rank": 9,
    "name": "Theo of Golden",
    "artist": "Allen Levi",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/fe/24/06/fe2406e0-733e-0813-d035-2ebcade8bea3/9781668236536.jpg/100x155bb.png",
@@ -252,7 +260,7 @@
    "genre": "Fiction & Literature"
   },
   {
-   "rank": 9,
+   "rank": 10,
    "name": "Red Rising",
    "artist": "Pierce Brown",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/10/1f/b7/101fb78b-a06b-3427-8876-773ed9bc8351/9780345539793.jpg/100x151bb.png",
@@ -260,31 +268,7 @@
    "genre": "Adventure Sci-Fi"
   },
   {
-   "rank": 10,
-   "name": "Congo",
-   "artist": "Ty Patterson",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/92/28/c4/9228c494-f2e4-25c9-08e6-73a4191a4f11/60425c0a-6c98-4461-89a2-0605bf60ce1b_cover_image.jpg/100x150bb.png",
-   "url": "https://books.apple.com/us/book/congo/id6779256288",
-   "genre": "Mysteries & Thrillers"
-  },
-  {
    "rank": 11,
-   "name": "Twelfth Night",
-   "artist": "Jodi Taylor",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/89/56/f3/8956f320-7686-c29b-7ca8-94a2c71f595a/9781035446605.jpg/100x157bb.png",
-   "url": "https://books.apple.com/us/book/twelfth-night/id6772966370",
-   "genre": "Sci-Fi & Fantasy"
-  },
-  {
-   "rank": 12,
-   "name": "Secret Wars",
-   "artist": "Jonathan Hickman",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication118/v4/3d/f9/75/3df975f6-8875-84c8-e9d1-6b2db6abbf33/9781302482732_frontcover.jpg/100x154bb.png",
-   "url": "https://books.apple.com/us/book/secret-wars/id1091354425",
-   "genre": "Graphic Novels"
-  },
-  {
-   "rank": 13,
    "name": "Private Monaco",
    "artist": "James Patterson & Adam Hamdy",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/8c/ac/ed/8cacedd3-9370-231b-cf2e-4130b1124870/9780316600224.jpg/100x151bb.png",
@@ -292,31 +276,23 @@
    "genre": "Mysteries & Thrillers"
   },
   {
-   "rank": 14,
-   "name": "Whistler",
-   "artist": "Ann Patchett",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/e1/f4/a5/e1f4a502-9136-f220-0c92-facdfaa78e58/9780063511651.jpg/100x152bb.png",
-   "url": "https://books.apple.com/us/book/whistler/id6753892862",
-   "genre": "Literary Fiction"
-  },
-  {
-   "rank": 15,
-   "name": "Chain Reaction",
-   "artist": "Lee Child & Andrew Child",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/e7/66/72/e76672df-1d1c-efb2-a2ad-71b5772770f0/9798217375165.d.jpg/100x150bb.png",
-   "url": "https://books.apple.com/us/book/chain-reaction/id6758229442",
+   "rank": 12,
+   "name": "Congo",
+   "artist": "Ty Patterson",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/92/28/c4/9228c494-f2e4-25c9-08e6-73a4191a4f11/60425c0a-6c98-4461-89a2-0605bf60ce1b_cover_image.jpg/100x150bb.png",
+   "url": "https://books.apple.com/us/book/congo/id6779256288",
    "genre": "Mysteries & Thrillers"
   },
   {
-   "rank": 16,
-   "name": "The Sheikh's Challenge",
-   "artist": "Elizabeth Lennox",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/da/77/16/da77160c-7c0f-b350-beb1-d7f8db0a9431/0fc4c527-5aa2-436a-ac8f-c7efa6565725_cover_image.jpg/100x160bb.png",
-   "url": "https://books.apple.com/us/book/the-sheikhs-challenge/id6811097847",
-   "genre": "Romance"
+   "rank": 13,
+   "name": "Secret Wars",
+   "artist": "Jonathan Hickman",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication118/v4/3d/f9/75/3df975f6-8875-84c8-e9d1-6b2db6abbf33/9781302482732_frontcover.jpg/100x154bb.png",
+   "url": "https://books.apple.com/us/book/secret-wars/id1091354425",
+   "genre": "Graphic Novels"
   },
   {
-   "rank": 17,
+   "rank": 14,
    "name": "The French Illusion",
    "artist": "John Grisham",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/98/75/fe/9875fece-5c92-f168-a676-a891ffe1492b/9780385550550.d.jpg/100x152bb.png",
@@ -324,19 +300,43 @@
    "genre": "Mysteries & Thrillers"
   },
   {
+   "rank": 15,
+   "name": "Twelfth Night",
+   "artist": "Jodi Taylor",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/89/56/f3/8956f320-7686-c29b-7ca8-94a2c71f595a/9781035446605.jpg/100x157bb.png",
+   "url": "https://books.apple.com/us/book/twelfth-night/id6772966370",
+   "genre": "Sci-Fi & Fantasy"
+  },
+  {
+   "rank": 16,
+   "name": "Whistler",
+   "artist": "Ann Patchett",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/e1/f4/a5/e1f4a502-9136-f220-0c92-facdfaa78e58/9780063511651.jpg/100x152bb.png",
+   "url": "https://books.apple.com/us/book/whistler/id6753892862",
+   "genre": "Literary Fiction"
+  },
+  {
+   "rank": 17,
+   "name": "Piranesi",
+   "artist": "Susanna Clarke",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/2c/2e/b4/2c2eb4b8-6a28-c926-b0ed-03fbd7ed2ce0/1031214040.jpg/100x150bb.png",
+   "url": "https://books.apple.com/us/book/piranesi/id1504159680",
+   "genre": "Literary Fiction"
+  },
+  {
    "rank": 18,
-   "name": "The Hollow",
-   "artist": "Michael Connelly",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/81/0e/a6/810ea6fe-9596-285f-b404-6e658c6bb19d/9780316563888.jpg/100x160bb.png",
-   "url": "https://books.apple.com/us/book/the-hollow/id6759150786",
+   "name": "Chain Reaction",
+   "artist": "Lee Child & Andrew Child",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/e7/66/72/e76672df-1d1c-efb2-a2ad-71b5772770f0/9798217375165.d.jpg/100x150bb.png",
+   "url": "https://books.apple.com/us/book/chain-reaction/id6758229442",
    "genre": "Mysteries & Thrillers"
   },
   {
    "rank": 19,
-   "name": "The Hard Line",
-   "artist": "Mark Greaney",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/b0/c4/67/b0c467b5-e39b-525b-7178-91c449b0a829/9780593954829.d.jpg/100x151bb.png",
-   "url": "https://books.apple.com/us/book/the-hard-line/id6746371538",
+   "name": "The Hollow",
+   "artist": "Michael Connelly",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/81/0e/a6/810ea6fe-9596-285f-b404-6e658c6bb19d/9780316563888.jpg/100x160bb.png",
+   "url": "https://books.apple.com/us/book/the-hollow/id6759150786",
    "genre": "Mysteries & Thrillers"
   },
   {
@@ -349,27 +349,27 @@
   },
   {
    "rank": 21,
+   "name": "The Sheikh's Challenge",
+   "artist": "Elizabeth Lennox",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/da/77/16/da77160c-7c0f-b350-beb1-d7f8db0a9431/0fc4c527-5aa2-436a-ac8f-c7efa6565725_cover_image.jpg/100x160bb.png",
+   "url": "https://books.apple.com/us/book/the-sheikhs-challenge/id6811097847",
+   "genre": "Romance"
+  },
+  {
+   "rank": 22,
+   "name": "The Hard Line",
+   "artist": "Mark Greaney",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/b0/c4/67/b0c467b5-e39b-525b-7178-91c449b0a829/9780593954829.d.jpg/100x151bb.png",
+   "url": "https://books.apple.com/us/book/the-hard-line/id6746371538",
+   "genre": "Mysteries & Thrillers"
+  },
+  {
+   "rank": 23,
    "name": "Sunrise on the Reaping (The Hunger Games)",
    "artist": "Suzanne Collins",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/b2/44/87/b244876f-b6e1-fc67-a11e-d36fb41d3948/9781546171478.jpg/100x152bb.png",
    "url": "https://books.apple.com/us/book/sunrise-on-the-reaping-the-hunger-games/id6504027655",
    "genre": "Dystopian Fiction for Young Adults"
-  },
-  {
-   "rank": 22,
-   "name": "A Court of Splintered Harmony",
-   "artist": "Sarah J. Maas",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/0e/9a/7d/0e9a7d29-a120-33c8-38ed-7304b21b9a10/1064696121.jpg/100x153bb.png",
-   "url": "https://books.apple.com/us/book/a-court-of-splintered-harmony/id6760126452",
-   "genre": "Paranormal Romance"
-  },
-  {
-   "rank": 23,
-   "name": "The Big Empty",
-   "artist": "Robert Crais",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/ea/97/bc/ea97bc77-8bd8-4f0c-12e8-b896baeafa16/9780525535799.d.jpg/100x151bb.png",
-   "url": "https://books.apple.com/us/book/the-big-empty/id6471461135",
-   "genre": "Mysteries & Thrillers"
   },
   {
    "rank": 24,
@@ -381,11 +381,11 @@
   },
   {
    "rank": 25,
-   "name": "Landfall",
-   "artist": "Maia Ross",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/dd/54/18/dd54182c-00da-f164-c08a-e3801ff3364c/0004301813.jpg/100x155bb.png",
-   "url": "https://books.apple.com/us/book/landfall/id6779404474",
-   "genre": "Cozy Mysteries"
+   "name": "A Court of Splintered Harmony",
+   "artist": "Sarah J. Maas",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/0e/9a/7d/0e9a7d29-a120-33c8-38ed-7304b21b9a10/1064696121.jpg/100x153bb.png",
+   "url": "https://books.apple.com/us/book/a-court-of-splintered-harmony/id6760126452",
+   "genre": "Paranormal Romance"
   }
  ]
 }

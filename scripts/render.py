@@ -5,10 +5,10 @@ import re
 from html import escape as e
 from urllib.parse import quote
 
-from util import tv_movie_url
+from util import config, tv_movie_url
 
 NAV = [("index.html", "首頁"), ("trends.html", "熱門話題"), ("stocks.html", "潛力觀察股"), ("etf.html", "ETF 折溢價"),
-       ("fx.html", "匯率"), ("music.html", "音樂榜"), ("books.html", "暢銷書"),
+       ("capex.html", "資本支出排行"), ("fx.html", "匯率"), ("music.html", "音樂榜"), ("books.html", "暢銷書"),
        ("movies.html", "電影榜"), ("top10.html", "10大熱門"), ("popular.html", "美食運動旅遊"), ("rankings.html", "人氣排行"), ("deals.html", "優惠活動"), ("apps.html", "App/Podcast"),
        ("health.html", "健康小百科"), ("games.html", "小遊戲"), ("blog/index.html", "專欄"), ("support.html", "支持本站")]
 
@@ -586,10 +586,117 @@ def stocks_page(ctx, d, brief):
                    e(brief["risk_note"]))) + body
     body += ('<h2>🌍 國內外熱門股關注度</h2><p class="sub">國外股市沒有可免費商用的成交資料，因此國內外都以維基百科近 30 天瀏覽次數呈現「大家在關注哪些公司」</p>'
              + pv_pair(ctx, d, "stock")) if pv_pair(ctx, d, "stock") else ""
+    body += '<p class="card">🏭 <a href="capex.html">【季節限定】2027 年企業資本支出排行：誰花最多錢擴產、誰增加最快 →</a></p>'
     return page(ctx, "stocks.html", "量化潛力觀察股｜台股殖利率・本益比・三大法人籌碼", body, "每日台股高殖利率、低本益比量化篩選觀察名單", aff_box(ctx, "stocks", 3))
 
 
 ETF_MIS = "https://mis.twse.com.tw/stock/various-areas/etf-price/indicator-disclosure-etf?lang=zhHant"
+
+
+def _capex_num(v):
+    return "{:,.2f}".format(v).rstrip("0").rstrip(".") if v < 100 else "{:,.0f}".format(v)
+
+
+def _capex_rng(r):
+    return _capex_num(r[0]) if r[0] == r[1] else "%s～%s" % (_capex_num(r[0]), _capex_num(r[1]))
+
+
+def capex_lists(cfg, key):
+    """回傳 (金額排行, 增幅排行)。排名與增幅都用區間中間值計算；中間值相同就並列。"""
+    fx = cfg.get("usd_twd", 1)
+    mid = lambda r: (r[0] + r[1]) / 2  # noqa: E731
+    amt, gr = [], []
+    for x in cfg.get(key, []):
+        k = fx if x.get("cur") == "USD" else 1
+        x = dict(x, amt=round(mid(x["n"]) * k, 1))
+        unit = "億美元" if key == "world" or x.get("cur") == "USD" else "億元"
+        # 「700 以上」加單位後寫成「700 億元以上」
+        put = lambda t: "%s %s以上" % (t[:-3], unit) if t.endswith(" 以上") else "%s %s" % (t, unit)  # noqa: E731
+        x["now_txt"] = put(x.get("ntxt") or _capex_rng(x["n"]))
+        x["prev_txt"] = put(x.get("ptxt") or _capex_rng(x["p"])) if x.get("p") else ""
+        x["show"] = ("約 %s 億元" % _capex_rng([round(v * k) for v in x["n"]])) if k != 1 else x["now_txt"]
+        if x.get("p"):
+            x["g"] = round((mid(x["n"]) / mid(x["p"]) - 1) * 100, 6)
+        if not x.get("noamount"):
+            amt.append(x)
+        if x.get("p") and not x.get("nogrowth"):
+            gr.append(x)
+
+    def rank(xs, f):
+        xs = sorted(xs, key=lambda x: -x[f])
+        for i, x in enumerate(xs):
+            xs[i] = dict(x, rank=xs[i - 1]["rank"] if i and xs[i - 1][f] == x[f] else i + 1)
+        return xs
+    return rank(amt, "amt"), rank(gr, "g")
+
+
+def _capex_growth(x):
+    if x.get("gtxt"):
+        return e(x["gtxt"])
+    g = "%+.0f%%" % x["g"]
+    if x.get("gtxt_plus"):
+        g += " 以上"
+    return '<span class="%s">%s</span>' % ("up" if x["g"] > 0 else "down", g)
+
+
+def _capex_html(items, growth):
+    li = []
+    for x in items:
+        change = "2026 年 %s → 2027 年 %s" % (x["prev_txt"], x["now_txt"]) if x["prev_txt"] else "2027 年 %s" % x["now_txt"]
+        src = "、".join('<a href="%s" target="_blank" rel="noopener">%s</a>' % (e(u), e(t)) for t, u in x.get("src", []))
+        li.append('<li><b>%d</b><div class="t"><div class="cxh"><span>%s%s</span><strong>%s</strong></div>'
+                  '<small>%s<br><span class="tag">%s</span> %s<br>來源：%s</small></div></li>'
+                  % (x["rank"], e(x["name"]), (' <small>%s</small>' % e(x["code"])) if x.get("code") else "",
+                     _capex_growth(x) if growth else e(x["show"]), e(change), e(x["basis"]), e(x.get("note", "")), src))
+    return '<ol class="rank cx">%s</ol>' % "".join(li)
+
+
+def capex_in_season(cfg, now):
+    s = cfg.get("season") or {}
+    return s.get("start", "") <= now.strftime("%Y-%m-%d") <= s.get("end", "9999")
+
+
+def _capex_season(cfg, now):
+    """季節限定說明：像櫻花只在花季開放，這份排行只在企業公布年度預算的季節更新。"""
+    s = cfg.get("season") or {}
+    if not s:
+        return ""
+    md = lambda x: "%s 年 %d 月 %d 日" % (x[:4], int(x[5:7]), int(x[8:10]))  # noqa: E731
+    if capex_in_season(cfg, now):
+        head, txt = "🌸 季節限定排行榜｜本季開放中", "本季到 %s 為止。" % md(s["end"])
+    else:
+        head, txt = "🍃 季節限定排行榜｜本季已結束", "本季已在 %s 結束，以下是最後一次整理的內容，不再更新。" % md(s["end"])
+    return ('<div class="card cxs"><h3>%s</h3><p>就像櫻花只在花季盛開，這份排行也有季節：企業多半在每年 12 月到隔年 3 月公布新年度的資本支出預算，'
+            '所以只在這段期間整理更新，不是全年都有的每日排行。%s</p></div>' % (head, txt))
+
+
+def capex_page(ctx):
+    c = config("capex.json") or {}
+    ta, tg = capex_lists(c, "tw")
+    wa, wg = capex_lists(c, "world")
+    watch = lambda k: '<ul>%s</ul>' % "".join("<li>%s</li>" % e(x) for x in c.get(k, []))  # noqa: E731
+    body = ('<style>.cxs{border-color:#f5a3c0;margin:0 0 16px}.cxs p{margin:0;font-size:14px}.cxb{display:inline-block;margin-left:8px;padding:2px 10px;border-radius:999px;background:#fde7ef;color:#9d174d;font-size:14px;font-weight:700;vertical-align:middle;white-space:nowrap}.cx .t div{white-space:normal}.cx li{align-items:flex-start}.cxh{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}'
+            '.cxh strong{margin-left:auto;text-align:right}.cx small{line-height:1.7}.cxw ul{margin:0;padding-left:18px;font-size:14px}'
+            '.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px}.chip{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:14px;color:var(--ink)}'
+            '@media(min-width:760px){.cxg .grid{grid-template-columns:1fr 1fr}}</style><div class="cxg">'
+            '<h1>2027 年企業資本支出排行<span class="cxb">🌸 季節限定</span></h1>'
+            '<p class="sub">誰花最多錢擴產、誰增加最快？國內外企業一起看｜資料整理至 %s</p>%s'
+            '<p class="note">只排得出已有 2027 年數字的公司，<b>不是全體上市櫃公司的完整排名</b>。多數公司要到 2027 年 1～3 月才公布預算，名次可能大幅變動。'
+            '金額包含董事會預算、公司展望與法人預估，每家都標示了依據。本頁不是買賣建議。</p>'
+            '<div class="chips"><a class="chip" href="#amount">💰 金額排行</a><a class="chip" href="#growth">🚀 增幅排行</a><a class="chip" href="#watch">⏳ 暫時無法排名</a></div>'
+            '<h2 id="amount">💰 2027 年資本支出金額排行</h2>%s%s'
+            '<h2 id="growth">🚀 比 2026 年增加最多的公司</h2>%s'
+            '<h2 id="watch">⏳ 暫時無法排名的公司</h2>%s'
+            '<p class="mini">計算方式：有區間的數字用中間值排名，增幅＝2027 年中間值 ÷ 2026 年中間值 − 1，由本站計算。以美元公布的台灣公司，用 1 美元兌 %s 元新台幣換算。'
+            '各公司對資本支出的定義和會計年度不同，不能完全直接比較。</p></div>'
+            % (e(c.get("updated", "")), _capex_season(c, ctx.now),
+               dual("資本支出金額", _capex_html(ta, False), "資本支出金額", _capex_html(wa, False), "單位：新台幣", "單位：美元；台積電列在國內榜"),
+               ad_slot(ctx),
+               dual("資本支出增幅", _capex_html(tg, True), "資本支出增幅", _capex_html(wg, True), "只列兩年都有金額的公司", "只列兩年都有金額的公司"),
+               '<div class="cxw">%s</div>' % dual("還沒有 2027 年數字", watch("tw_watch"), "還沒有 2027 年數字", watch("world_watch")),
+               e(str(c.get("usd_twd", "")))))
+    return page(ctx, "capex.html", "2027 資本支出排行榜｜台積電・南亞科・日月光與國外科技巨頭", body,
+                "季節限定排行榜：2027 年國內外企業資本支出金額與增幅排行，台積電、日月光、南亞科、欣興，以及 Amazon、Google、Meta、微軟，逐家標示依據與來源", aff_box(ctx, "stocks", 2))
 
 
 def etf_reason(x):
@@ -1665,6 +1772,9 @@ def home_page(ctx, d, brief, posts):
         _tile("📈 潛力觀察股", "stocks.html", stock_li + CLOSE_BADGE_JS),
         _tile("⚖️ ETF 折溢價", "etf.html", '<p class="mini">買 ETF 前，先確認市價有沒有偏離淨值太多。</p>'
               '<p><a class="btn" href="%s" target="_blank" rel="noopener">證交所即時折溢價 →</a></p>' % e(ETF_MIS)),
+        _tile("🏭 2027 資本支出增幅排行", "capex.html", '<p class="mini">🌸 季節限定，本季開放中</p><ul class="lst">%s</ul>' % "".join(
+            '<li><a href="capex.html#growth">%d. %s</a><span class="mini">比 2026 年 %s</span></li>' % (x["rank"], e(x["name"]), _capex_growth(x))
+            for x in capex_lists(config("capex.json") or {}, "tw")[1][:5])) if capex_in_season(config("capex.json") or {}, ctx.now) else "",
         aff_tile_at(0),
         _tile("🎤 華語熱歌", "music.html", thumbs(m.get("zh", []), lambda x: ctx.apple(x["url"]), lambda x: x.get("artist") or "")),
         _tile("🎧 英文熱歌", "music.html", thumbs(m.get("en", []), lambda x: ctx.apple(x["url"]), lambda x: x.get("artist") or "")),

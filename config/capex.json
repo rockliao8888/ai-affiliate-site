@@ -1,0 +1,47 @@
+{
+ "_說明": "2027 年企業資本支出排行（capex.html）。p＝2026 年金額 [低, 高]、n＝2027 年金額 [低, 高]，單位：國內為新台幣億元（cur=USD 則為億美元，用 usd_twd 換算）、國外為億美元。排名與增幅由程式用中間值計算。ptxt／ntxt／gtxt＝改用文字顯示；nogrowth＝只知方向、不排增幅；noamount＝只排增幅、不排金額。公司公布新數字時改這個檔案並更新 updated 即可。",
+ "_season說明": "季節限定期間。期間內頁面顯示「開放中」並出現在首頁；過了 end 自動改成「本季已結束」並從首頁撤下，頁面保留供查閱。下一季改這兩個日期。",
+ "season": {"start": "2026-12-25", "end": "2027-03-31"},
+ "updated": "2026-12-25",
+ "usd_twd": 33,
+ "tw": [
+  {"name": "台積電", "code": "2330", "p": [600, 640], "n": [750, 900], "cur": "USD", "basis": "法人預估", "note": "公司尚未公布 2027 年數字，1 月中旬法說會才會說明", "src": [["壹蘋新聞網", "https://news.nextapple.com/finance/20261014/16E2C16009F67827FEFAE7C64DC3FA01"]]},
+  {"name": "日月光投控", "code": "3711", "p": [115, 115], "n": [122, 122], "cur": "USD", "basis": "法人預估", "note": "公司說 2027 年會高於 2026 年；122 億美元是美銀 7 月的預估，當時公司還沒把 2026 年上修到 115 億，所以可能偏低", "src": [["自由財經", "https://ec.ltn.com.tw/article/breakingnews/5623013"], ["經濟日報", "https://money.udn.com/money/story/5739/9623468"]]},
+  {"name": "南亞科", "code": "2408", "p": [697, 697], "n": [3028, 3028], "basis": "董事會通過", "note": "兩年都是預算上限，實際支出可能較低", "src": [["自由財經", "https://ec.ltn.com.tw/article/breakingnews/5676878"]]},
+  {"name": "欣興", "code": "3037", "p": [537, 537], "n": [891, 891], "basis": "董事會通過", "note": "另有 455 億元長交期設備預購，不含在內", "src": [["TVBS", "https://tech.tvbs.com.tw/tech/4068491"], ["自由財經", "https://stock.ltn.com.tw/article/hgvf6xqumerx"]]},
+  {"name": "臻鼎-KY", "code": "4958", "p": [800, 800], "n": [800, 800], "ptxt": "800 以上", "ntxt": "約 800", "gtxt": "大致持平", "basis": "公司展望", "note": "公司說 2027 至 2028 年維持高檔，沒有給確切金額", "src": [["自由財經", "https://stock.ltn.com.tw/article/hgvf6xqumerx"]]},
+  {"name": "台達電", "code": "2308", "p": [700, 700], "n": [700, 700], "ptxt": "近 700", "ntxt": "700 以上", "gtxt": "持平或增加", "basis": "公司展望", "note": "前提是 2027 年需求持續成長", "src": [["工商時報", "https://www.ctee.com.tw/news/20260731700083-439901"]]},
+  {"name": "萬海", "code": "2615", "n": [18.61, 18.61], "cur": "USD", "basis": "媒體引述預估", "note": "新船集中在 2027 年交付；沒有找到可比較的 2026 年金額", "src": [["今周刊", "https://www.businesstoday.com.tw/article/category/183008/post/202608240005/"]]},
+  {"name": "緯創", "code": "3231", "p": [600, 600], "n": [600, 600], "ptxt": "約 600", "ntxt": "高於 600", "nogrowth": 1, "basis": "公司展望", "note": "董事長 7 月說法，尚未公布金額；11 月有報導寫 400～450 億元，與此不一致", "src": [["鉅亨網", "https://news.cnyes.com/news/id/6544833"]]},
+  {"name": "廣達", "code": "2382", "n": [400, 450], "basis": "公司展望", "note": "財務長說會略高於 2026 年；2026 全年金額未公布", "src": [["非凡新聞", "https://news.ustv.com.tw/newsdetail/20261112A001007"]]},
+  {"name": "緯穎", "code": "6669", "p": [417, 417], "n": [417, 417], "ptxt": "約 417", "ntxt": "高於 417", "nogrowth": 1, "basis": "公司展望", "note": "緯創的子公司，兩家的金額可能重複計算", "src": [["鉅亨網／Yahoo 財經", "https://hk.finance.yahoo.com/news/%E7%B7%AF%E7%A9%8E%E7%AC%AC%E5%9B%9B%E5%AD%A3%E5%B1%95%E6%9C%9B%E6%A8%82%E8%A7%80-%E4%B8%8B%E5%8D%8A%E5%B9%B4%E8%B3%87%E6%9C%AC%E6%94%AF%E5%87%BA%E8%BF%91300%E5%84%84%E5%85%83-%E6%98%8E%E5%B9%B4%E5%B0%87%E5%86%8D%E4%B8%8A%E8%AA%BF-034051453.html"]]},
+  {"name": "京元電子", "code": "2449", "p": [500, 500], "n": [392, 392], "basis": "董事會通過", "note": "廠房與無塵室陸續完工，設備支出與 2026 年相當", "src": [["自由財經", "https://ec.ltn.com.tw/article/breakingnews/5681672"]]},
+  {"name": "華通", "code": "2313", "p": [200, 200], "n": [200, 200], "ptxt": "200 以上", "ntxt": "200 以上", "gtxt": "大致持平", "basis": "法人預估", "note": "高盛拜訪公司後的推估", "src": [["科技新報", "https://finance.technews.tw/2026/09/08/leo-ccl/"]]},
+  {"name": "奇鋐", "code": "3017", "p": [150, 150], "n": [150, 200], "basis": "公司展望", "note": "主要用於越南擴廠與水冷產能", "src": [["MoneyDJ／Yahoo 股市", "https://tw.stock.yahoo.com/news/%E6%93%B4%E7%94%A2%E6%94%AF%E5%87%BA%E7%BA%8C%E5%A2%9E-%E5%A5%87%E9%8B%90%E7%BA%8C%E6%8B%9A%E7%8D%B2%E5%88%A9%E6%88%90%E9%95%B7-033600786.html"]]},
+  {"name": "旺宏", "code": "2337", "p": [13, 14], "n": [20.07, 20.07], "noamount": 1, "basis": "董事會通過", "note": "基期小，且部分 2026 年款項遞延到 2027 年，增幅因此偏高", "src": [["MoneyDJ", "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=572f8fff-aaae-46df-95c9-521e5cf5f746"], ["BigGo 財經", "https://finance.biggo.com.tw/quote/2337.TW/earnings-call/TW_2337.TW_2026-12-04"]]}
+ ],
+ "world": [
+  {"name": "亞馬遜 Amazon", "p": [2200, 2200], "n": [2565, 3950], "basis": "法人預估", "note": "公司只說 2027 年會明顯增加", "src": [["Luminix", "https://www.useluminix.com/reports/industry-analysis/ai-capex-2027-what-is-committed"], ["I/O Fund", "https://io-fund.com/ai-stocks/ai-capex-1-trillion-estimates-too-low"]]},
+  {"name": "Alphabet（Google）", "p": [1950, 2050], "n": [2848, 3530], "basis": "法人預估", "note": "公司只說 2027 年會大幅增加", "src": [["Luminix", "https://www.useluminix.com/reports/industry-analysis/ai-capex-2027-what-is-committed"], ["I/O Fund", "https://io-fund.com/ai-stocks/ai-capex-1-trillion-estimates-too-low"], ["FourWeekMBA", "https://fourweekmba.com/ai-jpmorgan-sees-big-tech-capex-up-58-to-1-27t-in-2027/"]]},
+  {"name": "Meta", "p": [1350, 1450], "n": [1856, 2550], "basis": "法人預估", "note": "含融資租賃本金；2027 年預算仍在編列", "src": [["Luminix", "https://www.useluminix.com/reports/industry-analysis/ai-capex-2027-what-is-committed"], ["I/O Fund", "https://io-fund.com/ai-stocks/ai-capex-1-trillion-estimates-too-low"]]},
+  {"name": "微軟 Microsoft", "p": [1700, 1700], "n": [2076, 2330], "basis": "法人預估", "note": "含融資租賃；公司沒有給 2027 年全年數字", "src": [["Luminix", "https://www.useluminix.com/reports/industry-analysis/ai-capex-2027-what-is-committed"], ["I/O Fund", "https://io-fund.com/ai-stocks/ai-capex-1-trillion-estimates-too-low"], ["FourWeekMBA", "https://fourweekmba.com/ai-jpmorgan-sees-big-tech-capex-up-58-to-1-27t-in-2027/"]]},
+  {"name": "甲骨文 Oracle", "p": [557, 557], "n": [900, 950], "basis": "公司展望", "note": "會計年度，到 2027 年 5 月為止", "src": [["Luminix", "https://www.useluminix.com/reports/industry-analysis/ai-capex-2027-what-is-committed"]]},
+  {"name": "美光 Micron", "p": [273.7, 273.7], "n": [480, 480], "ntxt": "480 以上", "gtxt_plus": 1, "basis": "公司展望", "note": "會計年度，約到 2027 年 8 月底；公司預估上半年約 240 億美元、下半年更高，本站以兩倍計為下限", "src": [["美光財報", "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000018/a2026q4ex991-pressrelease.htm"], ["Yahoo Finance", "https://finance.yahoo.com/markets/stocks/articles/micron-trimmed-first-half-capex-005019537.html"]]},
+  {"name": "埃克森美孚 ExxonMobil", "p": [270, 290], "n": [280, 300], "basis": "公司展望", "note": "", "src": [["Motley Fool", "https://www.fool.com/investing/2026/12/05/2-oil-giants-2-different-bets-heading-into-2027-which-one-should-you-buy/"]]},
+  {"name": "雪佛龍 Chevron", "p": [180, 190], "n": [185, 195], "basis": "公司展望", "note": "不含關聯企業的 24～28 億美元", "src": [["雪佛龍新聞稿", "https://www.chevron.com/newsroom/2026/q4/chevron-announces-2027-capex-budget"], ["Wisevoter", "https://wisevoter.com/world/2026/12/07/exxon-chevron-2027-capital-spending-plans"]]}
+ ],
+ "tw_watch": [
+  "鴻海：2026 年預估比 2025 年的 1,738 億元增加 3 成以上，2027 年未公布",
+  "聯電：董事會已追加約 32 億美元預算，但沒說 2027 年會用掉多少",
+  "力成：各時間點說法不一致，暫不列入",
+  "世界先進：2026 年約 600～700 億元，公司預告 2027 年會下降",
+  "台光電：986 億元擴產案、華邦電：731 億元建廠案，都是跨年度支出",
+  "長榮：2027 年預計接收 23 艘新船，沒有查到年度金額"
+ ],
+ "world_watch": [
+  "三星電子：2026 年約 590 億美元，沒有查到 2027 年數字",
+  "英特爾：2026 年約 200 億美元，公司說 2027 年會大幅增加",
+  "特斯拉：2026 年約 200 億美元，2027 年沒有給確切金額",
+  "SK 海力士：沒有查到 2027 年數字"
+ ]
+}

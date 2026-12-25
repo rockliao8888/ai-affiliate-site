@@ -98,18 +98,18 @@
   },
   {
    "rank": 13,
-   "name": "稻香",
-   "artist": "周杰倫",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/1b/63/9e/1b639e5b-f8ca-a6e1-8612-6396bc9ff0eb/4711448407424.jpg/100x134bb.jpg",
-   "url": "https://music.apple.com/tw/album/%E7%A8%BB%E9%A6%99/1624000713?i=1624001324",
-   "genre": "華語流行樂"
-  },
-  {
-   "rank": 14,
    "name": "我不難過",
    "artist": "孫燕姿",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/24/fc/1d/24fc1d3e-b37f-968f-3d21-880edc8f8d79/mzi.ybwydvjn.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/tw/album/%E6%88%91%E4%B8%8D%E9%9B%A3%E9%81%8E/255920420?i=255921025",
+   "genre": "華語流行樂"
+  },
+  {
+   "rank": 14,
+   "name": "稻香",
+   "artist": "周杰倫",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/1b/63/9e/1b639e5b-f8ca-a6e1-8612-6396bc9ff0eb/4711448407424.jpg/100x134bb.jpg",
+   "url": "https://music.apple.com/tw/album/%E7%A8%BB%E9%A6%99/1624000713?i=1624001324",
    "genre": "華語流行樂"
   },
   {
@@ -186,19 +186,19 @@
   },
   {
    "rank": 24,
-   "name": "Love is Blind",
-   "artist": "CODE KUNST & Jung Kook",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5b/7d/f8/5b7df8d8-091e-748c-f992-5994f9650738/FrontCoverImage_1.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/love-is-blind/6841269747?i=6841269754",
-   "genre": "韓國流行樂"
-  },
-  {
-   "rank": 25,
    "name": "愛情轉移",
    "artist": "陳奕迅",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/27/cb/d6/27cbd6b4-c991-cd95-49e3-b6019462ff97/00602517338845.rgb.jpg/100x91bb.jpg",
    "url": "https://music.apple.com/tw/album/%E6%84%9B%E6%83%85%E8%BD%89%E7%A7%BB/1443352354?i=1443352465",
    "genre": "華語流行樂"
+  },
+  {
+   "rank": 25,
+   "name": "Love is Blind",
+   "artist": "CODE KUNST & Jung Kook",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5b/7d/f8/5b7df8d8-091e-748c-f992-5994f9650738/FrontCoverImage_1.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/love-is-blind/6841269747?i=6841269754",
+   "genre": "韓國流行樂"
   }
  ],
  "en": [
@@ -228,14 +228,6 @@
   },
   {
    "rank": 4,
-   "name": "Sleigh Ride",
-   "artist": "The Ronettes",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2e/92/5f/2e925fa4-6a4e-a15e-7cfc-bb3f13f053e1/mzi.ermvbetx.jpg/100x99bb.jpg",
-   "url": "https://music.apple.com/us/album/sleigh-ride/336036941?i=336037282",
-   "genre": "Music"
-  },
-  {
-   "rank": 5,
    "name": "Rockin' Around the Christmas Tree (Single)",
    "artist": "Brenda Lee",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d4/ea/6b/d4ea6b89-f9ac-f476-270d-66931315bc4c/06UMGIM02727.rgb.jpg/100x99bb.jpg",
@@ -243,15 +235,15 @@
    "genre": "Holiday"
   },
   {
-   "rank": 6,
-   "name": "The Christmas Song (Merry Christmas to You)",
-   "artist": "Nat \"King\" Cole",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0f/19/eb/0f19eb0e-1d72-9b00-6e3b-4a8a6fca817d/18UMGIM52342.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/the-christmas-song-merry-christmas-to-you/1435551048?i=1435551062",
-   "genre": "Holiday"
+   "rank": 5,
+   "name": "Sleigh Ride",
+   "artist": "The Ronettes",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2e/92/5f/2e925fa4-6a4e-a15e-7cfc-bb3f13f053e1/mzi.ermvbetx.jpg/100x99bb.jpg",
+   "url": "https://music.apple.com/us/album/sleigh-ride/336036941?i=336037282",
+   "genre": "Music"
   },
   {
-   "rank": 7,
+   "rank": 6,
    "name": "It's the Most Wonderful Time of the Year",
    "artist": "Andy Williams",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d9/84/16/d98416a4-d960-4602-8f2c-4f03165d434d/mzi.hohpjzfa.jpg/200x200bb.jpg",
@@ -259,19 +251,27 @@
    "genre": "Music"
   },
   {
-   "rank": 8,
-   "name": "Rudolph the Red-Nosed Reindeer",
-   "artist": "Gene Autry",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/9a/20/2a/9a202ab8-bbdd-7df5-dfd7-7157c489bfb7/mzi.jjfufjvk.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/rudolph-the-red-nosed-reindeer/200299213?i=200299291",
-   "genre": "Music"
+   "rank": 7,
+   "name": "The Christmas Song (Merry Christmas to You)",
+   "artist": "Nat \"King\" Cole",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0f/19/eb/0f19eb0e-1d72-9b00-6e3b-4a8a6fca817d/18UMGIM52342.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/the-christmas-song-merry-christmas-to-you/1435551048?i=1435551062",
+   "genre": "Holiday"
   },
   {
-   "rank": 9,
+   "rank": 8,
    "name": "Let It Snow! Let It Snow! Let It Snow!",
    "artist": "Dean Martin",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/87/ee/3a/87ee3ae8-dc96-e287-6f1e-2332d4ae4c1d/13UAEIM07388.rgb.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/us/album/let-it-snow-let-it-snow-let-it-snow/1440830105?i=1440830243",
+   "genre": "Music"
+  },
+  {
+   "rank": 9,
+   "name": "Rudolph the Red-Nosed Reindeer",
+   "artist": "Gene Autry",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/9a/20/2a/9a202ab8-bbdd-7df5-dfd7-7157c489bfb7/mzi.jjfufjvk.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/rudolph-the-red-nosed-reindeer/200299213?i=200299291",
    "genre": "Music"
   },
   {
@@ -284,14 +284,6 @@
   },
   {
    "rank": 11,
-   "name": "Last Christmas (Single Version)",
-   "artist": "Wham!",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/last-christmas-single-version/202117886?i=202117984",
-   "genre": "Holiday"
-  },
-  {
-   "rank": 12,
    "name": "Santa Tell Me",
    "artist": "Ariana Grande",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/60/c8/2b/60c82b22-cd58-cdcd-5b51-6fad7a8b7055/14UMGIM55455.rgb.jpg/200x200bb.jpg",
@@ -299,20 +291,28 @@
    "genre": "Holiday"
   },
   {
-   "rank": 13,
-   "name": "Step into Christmas",
-   "artist": "Elton John",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/dc/02/ee/dc02ee4a-ff56-75df-64d4-9afcf8c0885d/18UMGIM35649.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/step-into-christmas/1484997755?i=1484999360",
-   "genre": "Pop"
+   "rank": 12,
+   "name": "Last Christmas (Single Version)",
+   "artist": "Wham!",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/last-christmas-single-version/202117886?i=202117984",
+   "genre": "Holiday"
   },
   {
-   "rank": 14,
+   "rank": 13,
    "name": "Christmas (Baby Please Come Home)",
    "artist": "Darlene Love",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2e/92/5f/2e925fa4-6a4e-a15e-7cfc-bb3f13f053e1/mzi.ermvbetx.jpg/100x99bb.jpg",
    "url": "https://music.apple.com/us/album/christmas-baby-please-come-home/336036941?i=336037344",
    "genre": "Music"
+  },
+  {
+   "rank": 14,
+   "name": "Step into Christmas",
+   "artist": "Elton John",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/dc/02/ee/dc02ee4a-ff56-75df-64d4-9afcf8c0885d/18UMGIM35649.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/step-into-christmas/1484997755?i=1484999360",
+   "genre": "Pop"
   },
   {
    "rank": 15,
@@ -324,18 +324,18 @@
   },
   {
    "rank": 16,
-   "name": "Like It's Christmas",
-   "artist": "Jonas Brothers",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/27/9d/df/279ddfe1-74db-1929-b48e-8faade18e3a1/19UMGIM98457.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/like-its-christmas/1485796557?i=1485796558",
-   "genre": "Holiday"
-  },
-  {
-   "rank": 17,
    "name": "Please Come Home for Christmas",
    "artist": "Eagles",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/b7/b1/5a/b7b15a8e-bf61-11be-4a64-cde4904c5daa/603497214266.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/us/album/please-come-home-for-christmas/635815754?i=635815759",
+   "genre": "Holiday"
+  },
+  {
+   "rank": 17,
+   "name": "Like It's Christmas",
+   "artist": "Jonas Brothers",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/27/9d/df/279ddfe1-74db-1929-b48e-8faade18e3a1/19UMGIM98457.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/like-its-christmas/1485796557?i=1485796558",
    "genre": "Holiday"
   },
   {
@@ -372,19 +372,19 @@
   },
   {
    "rank": 22,
-   "name": "Here Comes Santa Claus (Down Santa Claus Lane)",
-   "artist": "Doris Day",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/80/fb/0a/mzi.xfsqwzrx.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/here-comes-santa-claus-down-santa-claus-lane/186748057?i=186748283",
-   "genre": "Music"
-  },
-  {
-   "rank": 23,
    "name": "Feliz Navidad",
    "artist": "José Feliciano",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/cf/a7/f8/cfa7f807-e9a6-758d-97e0-f1cd843b5a20/mzi.vcbwvmqu.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/us/album/feliz-navidad/255615877?i=255615879",
    "genre": "Holiday"
+  },
+  {
+   "rank": 23,
+   "name": "Here Comes Santa Claus (Down Santa Claus Lane)",
+   "artist": "Doris Day",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/80/fb/0a/mzi.xfsqwzrx.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/here-comes-santa-claus-down-santa-claus-lane/186748057?i=186748283",
+   "genre": "Music"
   },
   {
    "rank": 24,

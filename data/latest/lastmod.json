@@ -1,46 +1,46 @@
 {
  "index.html": {
-  "hash": "f830ee528cacb964",
+  "hash": "01fef86490afce06",
   "date": "2026-12-25"
  },
  "trends.html": {
-  "hash": "5152ca287db0b3ae",
+  "hash": "46e320805ffe8106",
   "date": "2026-12-25"
  },
  "stocks.html": {
-  "hash": "6769d39ca49c9cab",
+  "hash": "0e7d47b2bfea4f0a",
   "date": "2026-12-25"
  },
  "etf.html": {
-  "hash": "82bf8adfccb2df60",
-  "date": "2026-12-24"
+  "hash": "60076e1a842c50bc",
+  "date": "2026-12-25"
  },
  "fx.html": {
-  "hash": "df680fb7f6ed6b69",
-  "date": "2026-12-24"
+  "hash": "b8c8ad0b36859b8e",
+  "date": "2026-12-25"
  },
  "music.html": {
-  "hash": "4fe1679724ef80f4",
+  "hash": "877e4c3895dae310",
   "date": "2026-12-25"
  },
  "books.html": {
-  "hash": "5afb939efb7c3dd0",
+  "hash": "87718dc7878794f8",
   "date": "2026-12-25"
  },
  "movies.html": {
-  "hash": "6f1de5ab3ca03da6",
+  "hash": "d427b0f83de29b7f",
   "date": "2026-12-25"
  },
  "top10.html": {
-  "hash": "29ed2830b2b94d62",
+  "hash": "c9281d376fd2ae95",
   "date": "2026-12-25"
  },
  "popular.html": {
-  "hash": "d7ee8fe8e24bd9c4",
+  "hash": "a3d02479f4aaba6d",
   "date": "2026-12-25"
  },
  "rankings.html": {
-  "hash": "a067adcdc8ccac7b",
+  "hash": "c0d20272a232494d",
   "date": "2026-12-25"
  },
  "deals.html": {
@@ -48,7 +48,7 @@
   "date": "2026-12-25"
  },
  "apps.html": {
-  "hash": "9e7652386b51b6c1",
+  "hash": "d148b5a8033cb648",
   "date": "2026-12-25"
  },
  "health.html": {
@@ -60,8 +60,8 @@
   "date": "2026-12-19"
  },
  "blog/index.html": {
-  "hash": "bbe99232588ddc88",
-  "date": "2026-12-23"
+  "hash": "7b8c568c72ac5512",
+  "date": "2026-12-25"
  },
  "support.html": {
   "hash": "436ec33ae4a3e225",
@@ -102,6 +102,10 @@
  "games/chess.html": {
   "hash": "ace2e9157029c6cf",
   "date": "2026-12-17"
+ },
+ "blog/2026-12-25-zelda-live-action-movie-guide.html": {
+  "hash": "a8f06f4d6d1d9311",
+  "date": "2026-12-25"
  },
  "blog/2026-12-02-passive-income-guide.html": {
   "hash": "ec512c9624314c8f",

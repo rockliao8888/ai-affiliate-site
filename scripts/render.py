@@ -46,7 +46,7 @@ th:first-child,td:first-child,th:nth-child(2),td:nth-child(2){text-align:left}th
 .ad{margin:0}.ad:has(ins[data-ad-status="filled"]){margin:16px 0}ins.adsbygoogle[data-ad-status="unfilled"]{display:none!important}.mini{font-size:13px;color:var(--mute)}
 .visits{position:fixed;right:10px;bottom:10px;z-index:50;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:3px 10px;font-size:12px;color:var(--mute);box-shadow:0 1px 4px rgba(0,0,0,.08);pointer-events:auto}.visits b{color:var(--ink)}
 footer{border-top:1px solid var(--line);padding:24px 0 48px;color:var(--mute);font-size:13px;background:var(--card)}
-article p{margin:0 0 14px}article ul{padding-left:20px}.tabs a{margin-right:12px}
+article p{margin:0 0 14px}article ul,article ol{padding-left:20px}.tabs a{margin-right:12px}
 .hotchips{max-width:760px;margin:-10px auto 16px;font-size:13px;color:var(--mute);display:flex;flex-wrap:wrap;gap:6px;justify-content:center;align-items:center}
 .hotchips a{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:2px 10px;color:var(--ink)}
 .hot{list-style:none;padding:0;margin:0;display:grid;gap:2px 18px}
@@ -855,12 +855,15 @@ def blog_index(ctx, posts):
 _MD_IMG = re.compile(r"^!\[([^\]]*)\]\((https?://[^\s)]+)\)$")
 _MD_LINK = re.compile(r"\[([^\]]+)\]\((https?://[^\s)]+)\)")
 _MD_BOLD = re.compile(r"\*\*(.+?)\*\*")
+_MD_REL_LINK = re.compile(r"\[([^\]]+)\]\(((?:\.\./)?[a-z0-9][a-z0-9_/-]*\.html(?:#[a-z0-9_-]+)?)\)")
 
 
 def md_inline(text):
     t = e(text)
     t = _MD_LINK.sub(lambda m: ('<a href="%s">%s</a>' if "yours-news.com" in m.group(2).split("/")[2] else  # 站內連結：一般連結，利於 SEO
                                 '<a href="%s" target="_blank" rel="sponsored nofollow noopener">%s</a>') % (m.group(2), m.group(1)), t)
+    # 站內相對連結（例如 ../top10.html）：以前不會轉換，頁面上直接露出 Markdown 原文
+    t = _MD_REL_LINK.sub(lambda m: '<a href="%s">%s</a>' % (m.group(2), m.group(1)), t)
     return _MD_BOLD.sub(r"<b>\1</b>", t)
 
 
@@ -874,9 +877,13 @@ def md_para(text):
 def article_page(ctx, p):
     secs = []
     for s in p["sections"]:
+        head = "<h2>%s</h2>" % e(s["heading"]) if s.get("heading") else ""
+        if s.get("blocks"):  # 手寫文章：段落和條列照原稿順序顯示
+            secs.append(head + "".join(md_para(v) if k == "p" else "<%s>%s</%s>" % (k, "".join("<li>%s</li>" % md_inline(t) for t in v), k)
+                                       for k, v in s["blocks"]))
+            continue
         tips = ("<ul>%s</ul>" % "".join("<li>%s</li>" % md_inline(t) for t in s.get("tips", []))) if s.get("tips") else ""
-        secs.append("%s%s%s" % ("<h2>%s</h2>" % e(s["heading"]) if s.get("heading") else "",
-                                "".join(md_para(x) for x in s["paragraphs"]), tips))
+        secs.append("%s%s%s" % (head, "".join(md_para(x) for x in s["paragraphs"]), tips))
     mid = len(secs) // 2
     inline = aff_box(ctx, "blog", 3, p.get("product_ids") or None) if p.get("product_ids") else ""
     body = ('<article><span class="tag">%s</span> <span class="mini">%s</span><h1>%s</h1><p class="sub">%s</p>%s%s%s%s</article>'

@@ -9,8 +9,8 @@ from util import tv_movie_url
 
 NAV = [("index.html", "首頁"), ("trends.html", "熱門話題"), ("stocks.html", "潛力觀察股"), ("etf.html", "ETF 折溢價"),
        ("fx.html", "匯率"), ("music.html", "音樂榜"), ("books.html", "暢銷書"),
-       ("movies.html", "電影榜"), ("top10.html", "10大熱門"), ("popular.html", "美食運動旅遊"), ("seasons.html", "季節賞景"), ("rankings.html", "人氣排行"), ("deals.html", "優惠活動"), ("apps.html", "App/Podcast"),
-       ("health.html", "健康小百科"), ("games.html", "小遊戲"), ("blog/index.html", "專欄"), ("support.html", "支持本站")]
+       ("movies.html", "電影榜"), ("top10.html", "10大熱門"), ("popular.html", "美食運動旅遊"), ("rankings.html", "人氣排行"), ("deals.html", "優惠活動"), ("apps.html", "App/Podcast"),
+       ("seasons.html", "季節賞景"), ("health.html", "健康小百科"), ("games.html", "小遊戲"), ("blog/index.html", "專欄"), ("support.html", "支持本站")]
 
 CSS = """
 :root{--bg:#f6f7fb;--card:#fff;--ink:#1d2433;--mute:#667085;--line:#e6e8ef;--brand:#0f766e;--brand2:#e0f2f1;--up:#d92d20;--down:#039855;--warn:#fff7e6}

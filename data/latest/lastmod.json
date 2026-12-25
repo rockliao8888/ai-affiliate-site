@@ -1,18 +1,22 @@
 {
  "index.html": {
-  "hash": "099573c52e685c93",
+  "hash": "8f8682429b1d44f7",
   "date": "2026-12-25"
  },
  "trends.html": {
-  "hash": "e583efdd9ccd71b4",
+  "hash": "39f8a379d875ec56",
   "date": "2026-12-25"
  },
  "stocks.html": {
-  "hash": "0e7d47b2bfea4f0a",
+  "hash": "57ced905156bf7be",
   "date": "2026-12-25"
  },
  "etf.html": {
   "hash": "60076e1a842c50bc",
+  "date": "2026-12-25"
+ },
+ "capex.html": {
+  "hash": "f1d38cf7132ac95c",
   "date": "2026-12-25"
  },
  "fx.html": {
@@ -32,11 +36,11 @@
   "date": "2026-12-25"
  },
  "top10.html": {
-  "hash": "ee62cc3ffd672bbc",
+  "hash": "fb99e67fcac01dd8",
   "date": "2026-12-25"
  },
  "popular.html": {
-  "hash": "3f9468346b4c0eec",
+  "hash": "dff5d871c99bb4c2",
   "date": "2026-12-25"
  },
  "rankings.html": {
@@ -48,7 +52,11 @@
   "date": "2026-12-25"
  },
  "apps.html": {
-  "hash": "d148b5a8033cb648",
+  "hash": "c4612d3b51817bad",
+  "date": "2026-12-25"
+ },
+ "seasons.html": {
+  "hash": "91db0a2fcb7fea57",
   "date": "2026-12-25"
  },
  "health.html": {

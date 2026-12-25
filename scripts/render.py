@@ -10,7 +10,7 @@ from util import config, tv_movie_url
 NAV = [("index.html", "首頁"), ("trends.html", "熱門話題"), ("stocks.html", "潛力觀察股"), ("etf.html", "ETF 折溢價"),
        ("capex.html", "資本支出排行"), ("fx.html", "匯率"), ("music.html", "音樂榜"), ("books.html", "暢銷書"),
        ("movies.html", "電影榜"), ("top10.html", "10大熱門"), ("popular.html", "美食運動旅遊"), ("rankings.html", "人氣排行"), ("deals.html", "優惠活動"), ("apps.html", "App/Podcast"),
-       ("health.html", "健康小百科"), ("games.html", "小遊戲"), ("blog/index.html", "專欄"), ("support.html", "支持本站")]
+       ("seasons.html", "季節賞景"), ("health.html", "健康小百科"), ("games.html", "小遊戲"), ("blog/index.html", "專欄"), ("support.html", "支持本站")]
 
 CSS = """
 :root{--bg:#f6f7fb;--card:#fff;--ink:#1d2433;--mute:#667085;--line:#e6e8ef;--brand:#0f766e;--brand2:#e0f2f1;--up:#d92d20;--down:#039855;--warn:#fff7e6}
@@ -1250,6 +1250,107 @@ def popular_page(ctx, d):
                 "美食排行榜：台灣近 7 天最熱門美食影片，以及運動、旅遊熱門影片與景點遊客人次排行", aff_box(ctx, "home", 2))
 
 
+# ------------------------------------------------------------- 季節限定賞景 ----
+SEASON_SOON = 45  # 幾天內開始算「快到了」
+
+
+def season_state(x, today):
+    """回傳 (狀態, 天數)：now＝正當季（剩幾天）、soon＝快到了（幾天後開始）、off＝其他。支援跨年（12-20～01-31）。"""
+    from datetime import date as _d
+    best = None
+    for y in (today.year - 1, today.year, today.year + 1):
+        a = _d(y, *map(int, x["s"].split("-")))
+        b = _d(y + (x["e"] < x["s"]), *map(int, x["e"].split("-")))
+        if a <= today <= b:
+            return "now", (b - today).days
+        if a > today and best is None:
+            best = (a - today).days
+    return ("soon" if best <= SEASON_SOON else "off"), best
+
+
+def season_items(cfg, region, today, state=None):
+    """有季節的景點，依「正當季（快結束的先）→ 快到了 → 其他（近的先）」排序。"""
+    out = []
+    for g in cfg.get("groups", []):
+        for x in g.get(region, []):
+            if x.get("s"):
+                st, n = season_state(x, today)
+                out.append(dict(x, st=st, n=n, label=g["label"], key=g["key"]))
+    out.sort(key=lambda x: ({"now": 0, "soon": 1, "off": 2}[x["st"]], x["n"]))
+    return [x for x in out if state is None or x["st"] == state]
+
+
+def _season_li(x):
+    md = lambda t: "%d/%d" % tuple(map(int, t.split("-")))  # noqa: E731
+    badge = ""
+    if x.get("st"):
+        t = {"now": "🟢 正當季", "soon": "🟡 快到了", "off": "⚪ 還沒到"}[x["st"]]
+        badge = '<span class="sst %s">%s</span>' % (x["st"], t)
+    when = "約 %s～%s" % (md(x["s"]), md(x["e"])) if x.get("s") else ""
+    return ('<li><div class="t"><div class="ssh"><span>%s%s</span>%s</div><small>%s</small>%s'
+            '<div class="mlinks"><a href="https://www.google.com/maps/search/?api=1&amp;query=%s" target="_blank" rel="noopener">📍 Google 地圖</a></div></div></li>'
+            % (e(x["name"]), (' <span class="tag">%s</span>' % e(x["sub"])) if x.get("sub") else "", badge,
+               e("｜".join(t for t in (x.get("place"), when) if t)), ('<p class="ssn">%s</p>' % e(x["note"])) if x.get("note") else "",
+               quote(x.get("q") or x["name"])))
+
+
+def _season_list(items, empty=""):
+    return '<ul class="rank ss">%s</ul>' % "".join(_season_li(x) for x in items) if items else '<p class="mini">%s</p>' % empty
+
+
+def _season_dates(cfg, today):
+    """接下來的滿月（賞月）與新月、流星雨（觀星）。"""
+    from datetime import date as _d
+    t = today.isoformat()
+    wk = lambda x: "%s（%s）" % (x.replace("-", "/"), "一二三四五六日"[_d.fromisoformat(x).weekday()])  # noqa: E731
+    full = [x for x in cfg.get("full", []) if x >= t][:4]
+    new = [x for x in cfg.get("new", []) if x >= t][:4]
+    met = [m for m in cfg.get("meteor", []) if m[0] >= t]
+    ma = cfg.get("midautumn", "")
+    moon = '<p class="ssd"><b>接下來的滿月：</b>%s</p>' % "、".join(wk(x) for x in full) if full else ""
+    if ma >= t:
+        moon += '<p class="ssd"><b>中秋節：</b>%s</p>' % wk(ma)
+    star = '<p class="ssd"><b>最適合看星星的新月：</b>%s，前後一週都不錯</p>' % "、".join(wk(x) for x in new) if new else ""
+    if met:
+        star += '<div class="ssd"><b>流星雨高峰：</b><ul>%s</ul></div>' % "".join("<li>%s %s：%s</li>" % (wk(a), e(b), e(c)) for a, b, c in met)
+    return {"moon": moon, "star": star}
+
+
+def seasons_page(ctx):
+    from util import config
+    c = config("seasons.json") or {}
+    today = ctx.now.date()
+    pick = lambda r, st: season_items(c, r, today, st)  # noqa: E731
+    dates = _season_dates(c, today)
+    secs = ""
+    for g in c.get("groups", []):
+        def lst(r, g=g):
+            if g["key"] == "moon":
+                return _season_list(g.get(r, []))
+            return _season_list([x for x in season_items(c, r, today) if x["key"] == g["key"]])
+        secs += '<h2 id="%s">%s</h2>%s%s' % (e(g["key"]), e(g["title"]), dates.get(g["key"], ""),
+                                            dual(g["label"] + "景點", lst("tw"), g["label"] + "景點", lst("world")))
+    chips = "".join('<a class="chip" href="#%s">%s</a>' % (e(k), e(t)) for k, t in
+                    [("now", "🟢 現在正當季"), ("soon", "🟡 快到了")] + [(g["key"], g["title"]) for g in c.get("groups", [])])
+    src = "、".join('<a href="%s" target="_blank" rel="noopener">%s</a>' % (e(u), e(t)) for t, u in c.get("sources", []))
+    body = ('<style>.ss .t div{white-space:normal}.ss .tag{white-space:nowrap;display:inline-block}.ssh{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}.ssn{margin:2px 0;font-size:14px}'
+            '.sst{flex:none;font-size:12px;font-weight:700;border-radius:999px;padding:2px 9px;background:var(--line);color:var(--ink)}.sst.now{background:#dcfce7;color:#14532d}.sst.soon{background:#fef3c7;color:#78350f}'
+            '.ssd{font-size:15px;margin:0 0 10px}.ssd ul{margin:4px 0;padding-left:20px}.mlinks{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;margin-top:2px}'
+            '.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px}.chip{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:14px;color:var(--ink)}</style>'
+            '<h1>季節限定賞景：賞花、賞楓、賞月、看星空</h1>'
+            '<p class="sub">錯過要等明年！每天依日期自動排出現在正當季的國內外景點｜資料整理至 %s</p><div class="chips">%s</div>'
+            '<p class="note">日期是往年大約的時間，實際花況、楓況受天氣影響，每年可能差一到兩週。<b>出發前請先查景點官網公告</b>，山區另外注意交通管制與天氣。順序依季節遠近，不是人氣排名。</p>'
+            '<h2 id="now">🟢 現在正當季</h2>%s<h2 id="soon">🟡 %d 天內開始</h2>%s%s%s'
+            '<p class="mini">花期與楓期參考：%s，並比對多家旅遊網站整理。滿月、新月日期為台灣時間，由天文星曆計算。</p>'
+            % (e(c.get("updated", "")), chips,
+               dual("現在去看", _season_list(pick("tw", "now"), "目前沒有收錄正當季的景點。"), "現在去看", _season_list(pick("world", "now"), "目前沒有收錄正當季的景點，先看下面的「%d 天內開始」或各分類提早規劃。" % SEASON_SOON)),
+               SEASON_SOON,
+               dual("可以開始規劃", _season_list(pick("tw", "soon"), "近期沒有新的花季或楓季開始。"), "可以開始規劃", _season_list(pick("world", "soon"), "近期沒有新的花季或楓季開始。")),
+               ad_slot(ctx), secs, src))
+    return page(ctx, "seasons.html", "季節限定賞景｜賞花・賞楓・賞月・觀星景點與最佳時間", body,
+                "國內外賞花、賞楓、賞月、看星空景點與最佳時間，每天自動標示現在正當季和快開始的地點，附 2027 年滿月、新月與流星雨日期", aff_box(ctx, "home", 2))
+
+
 # ------------------------------------------------------------- 熱門工作排行榜 ----
 def _job_new(x, pt=False):
     n = (x.get("newpt") if pt else None) or x.get("new")
@@ -1658,6 +1759,8 @@ if(!m){location.href=h;return}m.querySelectorAll(".search,form.srch,.crumbs").fo
 
 
 def home_page(ctx, d, brief, posts):
+    from util import config
+    seasons = config("seasons.json") or {}
     s, t, m, b, mv, ap = (d.get(k) or {} for k in ("stocks", "etf", "music", "books", "movies", "apps"))
     fx = d.get("fx") or {}
     tr = d.get("trends") or {}
@@ -1787,6 +1890,9 @@ def home_page(ctx, d, brief, posts):
         for k, t, ic, desc, items, sub in top10_sets(d)
     ] + [
         aff_tile_at(1),
+        _tile("🌸 季節限定賞景", "seasons.html", '<p class="mini">現在正當季，錯過要等明年</p><ul class="lst">%s</ul>' % "".join(
+            '<li><a href="seasons.html#%s">%s</a><span class="mini">%s · %s</span></li>' % (e(x["key"]), e(x["name"]), e(x["sub"]), e(x["place"]))
+            for x in season_items(seasons, "tw", ctx.now.date(), "now")[:5])) if season_items(seasons, "tw", ctx.now.date(), "now") else "",
         _tile("🏆 人氣排行榜", "rankings.html", '<ul class="lst">%s</ul>' % "".join(
             '<li><a href="rankings.html#%s">%s %s</a><span class="mini">第 1 名：%s</span></li>' % (e(x["key"]), x.get("icon", ""), e(x["title"]), e(x["items"][0]["name"]))
             for x in (d.get("rankings") or {}).get("lists", [])[:6])) if (d.get("rankings") or {}).get("lists") else "",

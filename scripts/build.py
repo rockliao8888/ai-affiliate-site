@@ -92,32 +92,50 @@ def parse_markdown_post(path):
     name = os.path.splitext(os.path.basename(path))[0]
     if name.lower() == "readme" or meta.get("draft", "").lower() in ("true", "yes", "1"):
         return None
-    sections, cur, para = [], {"heading": "", "paragraphs": [], "tips": []}, []
+    # blocks 依原稿順序記錄段落與條列，網站照這個順序顯示（以前條列一律被移到該節最後，編號清單還會被併成一段）
+    sections, cur, para = [], {"heading": "", "paragraphs": [], "tips": [], "blocks": []}, []
+    ol_item = re.compile(r"^\d+[.)]\s+(.*)$")
 
     def flush():
         if para:
-            cur["paragraphs"].append(" ".join(para))
+            text = " ".join(para)
+            cur["paragraphs"].append(text)
+            cur["blocks"].append(["p", text])
             del para[:]
+
+    def add_item(kind, text):
+        flush()
+        if cur["blocks"] and cur["blocks"][-1][0] == kind:
+            cur["blocks"][-1][1].append(text)
+        else:
+            cur["blocks"].append([kind, [text]])
+
+    def close_section():
+        flush()
+        if cur["paragraphs"] or cur["tips"] or cur["heading"] or cur["blocks"]:
+            # 順序和舊版顯示方式相同（只有段落，或唯一一個條列在最後）就不存 blocks，避免沒變的文章更新日期被改掉
+            kinds = [b[0] for b in cur["blocks"]]
+            if "ol" not in kinds and (kinds.count("ul") == 0 or (kinds.count("ul") == 1 and kinds[-1] == "ul")):
+                del cur["blocks"]
+            sections.append(cur)
 
     for raw in body.split("\n"):
         line = raw.strip()
         if line.startswith("# ") and not meta.get("title"):
             meta["title"] = line[2:].strip()
         elif line.startswith("## "):
-            flush()
-            if cur["paragraphs"] or cur["tips"] or cur["heading"]:
-                sections.append(cur)
-            cur = {"heading": line[3:].strip(), "paragraphs": [], "tips": []}
+            close_section()
+            cur = {"heading": line[3:].strip(), "paragraphs": [], "tips": [], "blocks": []}
         elif line.startswith(("- ", "* ")):
-            flush()
             cur["tips"].append(line[2:].strip())
+            add_item("ul", line[2:].strip())
+        elif ol_item.match(line):
+            add_item("ol", ol_item.match(line).group(1).strip())
         elif not line:
             flush()
         elif not line.startswith("# "):
             para.append(line)
-    flush()
-    if cur["paragraphs"] or cur["tips"] or cur["heading"]:
-        sections.append(cur)
+    close_section()
     title = meta.get("title")
     if not title or not sections:
         print("[posts] skipped (missing title or content):", os.path.basename(path))

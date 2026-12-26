@@ -337,7 +337,9 @@ def support_page(ctx):
             '透過連結購買，本站可獲得少量分潤用於營運，<b>不會增加您的購買價格</b>。商品價格、庫存與售後服務以各購物平台頁面為準。</p>'
             '<div class="spg">%s</div><p class="note">商品圖片為聯盟平台提供的推廣素材或本站自行拍攝；本站不經手交易、不收集您的購買資料。</p>'
             % (SUPPORT_CSS, cards or '<p class="mini">商品整理中。</p>'))
-    return page(ctx, "support.html", "支持本站・營運商品｜好物推薦", body, "本站精選好物推薦，透過聯盟連結購買可支持網站營運，不增加您的購買價格")
+    html = page(ctx, "support.html", "支持本站・營運商品｜好物推薦", body, "本站精選好物推薦，透過聯盟連結購買可支持網站營運，不增加您的購買價格")
+    # 這頁只有聯盟商品、沒有原創內容，不讓搜尋引擎收錄（讀者照常可以從選單進來）
+    return html.replace("<head><meta charset=\"utf-8\">", "<head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex,follow\">", 1)
 
 
 # GA4 自訂事件：只記錄「點了哪個連結、在網站哪一區」，不記錄任何讀者個人資料
@@ -423,13 +425,14 @@ def page(ctx, path, title, body, desc="", side="", top=""):
 <p><b>投資免責聲明：</b>本站理財資訊由程式自公開資料彙整，僅供參考與教育用途，不構成任何投資建議或要約；
 投資有風險，請自行判斷並承擔損益。健康內容僅為一般衛教，不能取代專業醫療診斷。</p>
 <p>資料來源：臺灣證券交易所、Apple Marketing Tools RSS、<a href="https://zh.wikipedia.org/" target="_blank" rel="noopener">中文維基百科</a>（<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh_TW" target="_blank" rel="noopener">CC BY-SA 4.0</a>）、<a href="https://www.ey.gov.tw/" target="_blank" rel="noopener">行政院新聞</a>、<a href="https://plvr.land.moi.gov.tw/" target="_blank" rel="noopener">內政部實價登錄</a>、Netflix Top 10、YouTube、交通部觀光署（政府資料開放授權條款第 1 版）、<a href="https://www.exchangerate-api.com" target="_blank" rel="noopener">Rates By Exchange Rate API</a>。最後更新：%(now)s
-｜© %(brand)s｜<a href="%(pre)sabout.html">關於與揭露</a>｜<a href="%(pre)sprivacy.html">隱私權政策</a>｜<a href="%(pre)srss.xml">RSS</a></p></div></footer>%(visits)s%(tl)s%(hscroll)s
+｜© %(brand)s｜<a href="%(pre)sabout.html">關於與揭露</a>｜<a href="%(pre)sprivacy.html">隱私權政策</a>%(contact)s｜<a href="%(pre)srss.xml">RSS</a></p></div></footer>%(visits)s%(tl)s%(hscroll)s
 </body></html>""" % {
         "hscroll": HSCROLL,
         "lang": site.get("lang", "zh-Hant"), "t": e(full_title), "d": e(desc or site["tagline"]),
         "c": e(canonical), "pre": pre, "he": head_extra, "name": e(site["name"]), "tag": e(site["tagline"]), "brand": e(brand),
         "en_logo": (' <small style="font-weight:700;color:var(--mute)">%s</small>' % e(site["brand_en"])) if site.get("brand_en") else "",
         "nav": nav, "content": content, "top": top, "tick": promo_ticker(ctx), "tl": "<style>%s</style>%s" % (TRANSLATE_CSS, TRANSLATE_JS), "now": ctx.now.strftime("%Y-%m-%d %H:%M"), "visits": visits_badge(ctx.visits),
+        "contact": ('｜<a href="mailto:%s">聯絡我們</a>' % e(site["contact_email"])) if site.get("contact_email") else "",
     }
     return apply_shop_rule(html, path)
 
@@ -2169,7 +2172,7 @@ def privacy_page(ctx):
 <li>選擇圖片後，只有在您按下「用 Google 智慧鏡頭搜尋」時，圖片才會傳送給 Google；文字檔只在您的瀏覽器內讀取。</li></ul>
 <h2>第三方內容</h2><p>本站的排行榜使用 YouTube API 服務、Apple、Netflix 等平台的公開資料，點擊連結會前往這些平台，並適用其隱私權政策。使用 YouTube 相關內容即表示您同意 <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">YouTube 服務條款</a>，Google 對資料的處理請見 <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 隱私權政策</a>。</p>
 <h2>外語翻譯</h2><p>瀏覽器語言不是中文的訪客，畫面下方會出現翻譯提示。只有在您點選後，才會透過 Google 翻譯開啟本站的翻譯版本，此時頁面內容會經由 Google 翻譯處理，適用 <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 隱私權政策</a>；不點選則不會傳送任何資料。按 ✕ 關閉後，本站只會在您的瀏覽器記住「不再顯示」，不會收集任何個人資料。</p>
-<h2>聯絡我們</h2>%(contact)s</article></div>""" % {"d": ctx.now.strftime("%Y-%m-%d"), "name": e(site["name"]), "extra": "".join(extra), "contact": contact}
+<h2>聯絡我們</h2>%(contact)s</article></div>""" % {"d": e(site.get("privacy_updated") or ctx.now.strftime("%Y-%m-%d")), "name": e(site["name"]), "extra": "".join(extra), "contact": contact}
     return page(ctx, "privacy.html", "隱私權政策", body, "%s的隱私權政策" % site["name"])
 
 

@@ -1922,17 +1922,51 @@ def home_page(ctx, d, brief, posts):
     ]
     tabs = [("index.html", "探索"), ("trends.html", "熱門話題"), ("stocks.html", "財經"), ("etf.html", "ETF"), ("music.html", "音樂"), ("movies.html", "影音"), ("top10.html", "10大熱門"), ("popular.html", "美食運動旅遊"), ("rankings.html", "人氣排行"), ("deals.html", "優惠"),
             ("books.html", "閱讀"), ("health.html", "健康"), ("blog/index.html", "專欄")]
-    # 影音輪播放在整個網站最上方（標題列選單之前），手機一打開就看到
-    top = '<style>%s</style><div class="hero">%s</div>' % (HOME_CSS + SEARCH_CSS, carousel)
+    # 首頁第一眼放站長原創的專欄（最新一篇大卡＋近期 4 篇），讓讀者和審核者先看到本站自己的內容；
+    # 外部影音輪播移到捷徑下方，仍保留給想看熱門影片的讀者。
+    top = '<style>%s</style>' % (HOME_CSS + SEARCH_CSS + FEAT_CSS)
     body = ('<div class="portal">'
+            + featured_posts(posts) +
             '%s%s'
+            '<div class="hero vids">%s</div>'
             '<div class="panel"><div class="ptabs">%s</div><div class="pgrid">%s</div></div>%s</div><script>%s</script>'
             % (search_bar() + chips + '<style>%s</style>' % SUPPORT_CSS + news_block(ctx) + (
                 ('<section class="card sup"><h2>💚 支持本站・營運商品 <a class="mini" href="support.html">看全部 →</a></h2>'
                  '<p class="mini">透過以下聯盟連結購買，本站可獲得少量分潤，不會增加您的價格。</p><div class="spg">%s</div></section>'
-                 % support_cards(ctx, 4)) if getattr(ctx, "products", None) else ""), _shortcuts(ctx), "".join('<a href="%s"%s>%s</a>' % (h, ' class="on"' if h == "index.html" else "", x) for h, x in tabs),
+                 % support_cards(ctx, 4)) if getattr(ctx, "products", None) else ""), _shortcuts(ctx), carousel, "".join('<a href="%s"%s>%s</a>' % (h, ' class="on"' if h == "index.html" else "", x) for h, x in tabs),
                "".join(tiles), ad_slot(ctx), WX_JS + SEARCH_BAR_JS + TAB_JS))
     return page(ctx, "index.html", ctx.site["name"], body, ctx.site.get("seo_description") or ctx.site["tagline"], top=top).replace('<main class="wrap">', '<main class="wrap portal">', 1)
+
+
+FEAT_CSS = """
+.feat{max-width:1120px;margin:4px auto 20px}
+.feat .fhead{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px;margin:0 2px 10px;color:var(--mute);font-size:14px}
+.feat .fhead b{color:var(--ink);font-size:18px}.feat .fhead a{margin-left:auto}
+.fgrid{display:grid;grid-template-columns:3fr 2fr;gap:14px}@media(max-width:820px){.fgrid{grid-template-columns:1fr}}
+.fmain{display:flex;flex-direction:column;justify-content:flex-end;min-height:260px;padding:22px;border-radius:18px;color:#fff}
+.fmain:hover{text-decoration:none;filter:brightness(1.05)}.fmain .tag{align-self:flex-start;font-size:12px;padding:3px 10px;border-radius:999px;background:rgba(255,255,255,.18)}
+.fmain h2{color:#fff;font-size:24px;line-height:1.4;margin:10px 0 8px}.fmain p{margin:0 0 14px;opacity:.9;line-height:1.7;font-size:15px}
+.fmain .btn{align-self:flex-start}@media(max-width:620px){.fmain{min-height:0;padding:18px}.fmain h2{font-size:20px}}
+.fside{list-style:none;margin:0;padding:6px 16px;background:var(--card);border:1px solid var(--line);border-radius:18px}
+.fside li{padding:12px 0;border-bottom:1px solid var(--line);line-height:1.5}.fside li:last-child{border-bottom:0}
+.fside a{font-weight:600;color:var(--ink)}.fside small{display:block;color:var(--mute);margin-top:2px}
+.hero.vids{padding:0;margin:0 auto 22px}
+"""
+
+
+def featured_posts(posts, n=5):
+    """首頁最上方的站長專欄：最新一篇用大卡（標題＋摘要），其餘列在旁邊。沒有文章時不顯示。"""
+    if not posts:
+        return ""
+    first, rest = posts[0], posts[1:n]
+    side = "".join('<li><a href="blog/%s.html">%s</a><small>%s · %s</small></li>'
+                   % (e(p["slug"]), e(p["title"]), e(p.get("label", "")), e(p["date"])) for p in rest)
+    return ('<section class="feat" aria-label="站長每週精選"><div class="fhead"><b>✍️ 站長每週精選</b>'
+            '<span>每週二、五更新，帶你看懂本站排行背後的故事</span><a href="blog/index.html">全部專欄 →</a></div>'
+            '<div class="fgrid"><a class="fmain g1" href="blog/%s.html"><span class="tag">最新專欄 · %s · %s</span>'
+            '<h2>%s</h2><p>%s</p><span class="btn">閱讀全文 →</span></a>%s</div></section>'
+            % (e(first["slug"]), e(first.get("label", "")), e(first["date"]), e(first["title"]), e(first.get("excerpt", "")),
+               ('<ul class="fside">%s</ul>' % side) if side else ""))
 
 
 def about_page(ctx):

@@ -146,6 +146,14 @@
   },
   {
    "rank": 19,
+   "name": "你就不要想起我",
+   "artist": "田馥甄",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/12/31/75/123175fd-d416-da11-ea2f-39a5b113c3f8/dj.zyncqluo.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/%E4%BD%A0%E5%B0%B1%E4%B8%8D%E8%A6%81%E6%83%B3%E8%B5%B7%E6%88%91/744962939?i=744963040",
+   "genre": "華語流行樂"
+  },
+  {
+   "rank": 20,
    "name": "給我一首歌的時間",
    "artist": "周杰倫",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/1b/63/9e/1b639e5b-f8ca-a6e1-8612-6396bc9ff0eb/4711448407424.jpg/100x134bb.jpg",
@@ -153,20 +161,12 @@
    "genre": "華語流行樂"
   },
   {
-   "rank": 20,
+   "rank": 21,
    "name": "SWIM",
    "artist": "防彈少年團",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/83/cb/bc/83cbbc49-cfad-aeaf-3292-0dd428290d81/198704942365_Cover.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/tw/album/swim/1868862375?i=1868862384",
    "genre": "流行樂"
-  },
-  {
-   "rank": 21,
-   "name": "你就不要想起我",
-   "artist": "田馥甄",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/12/31/75/123175fd-d416-da11-ea2f-39a5b113c3f8/dj.zyncqluo.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/%E4%BD%A0%E5%B0%B1%E4%B8%8D%E8%A6%81%E6%83%B3%E8%B5%B7%E6%88%91/744962939?i=744963040",
-   "genre": "華語流行樂"
   },
   {
    "rank": 22,
@@ -194,11 +194,11 @@
   },
   {
    "rank": 25,
-   "name": "Let It Snow! Let It Snow! Let It Snow!",
-   "artist": "Dean Martin",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/87/ee/3a/87ee3ae8-dc96-e287-6f1e-2332d4ae4c1d/13UAEIM07388.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/let-it-snow-let-it-snow-let-it-snow/1440830105?i=1440830243",
-   "genre": "音樂"
+   "name": "Underneath the Tree",
+   "artist": "Kelly Clarkson",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d8/e3/a5/d8e3a5f3-9296-07cc-9714-26069c01fd44/886448741190.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/underneath-the-tree/1537216364?i=1537216368",
+   "genre": "節慶"
   }
  ],
  "en": [
@@ -308,18 +308,18 @@
   },
   {
    "rank": 14,
-   "name": "Last Christmas (Single Version)",
-   "artist": "Wham!",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/last-christmas-single-version/202117886?i=202117984",
-   "genre": "Holiday"
-  },
-  {
-   "rank": 15,
    "name": "Please Come Home for Christmas",
    "artist": "Eagles",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/b7/b1/5a/b7b15a8e-bf61-11be-4a64-cde4904c5daa/603497214266.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/us/album/please-come-home-for-christmas/635815754?i=635815759",
+   "genre": "Holiday"
+  },
+  {
+   "rank": 15,
+   "name": "Last Christmas (Single Version)",
+   "artist": "Wham!",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/last-christmas-single-version/202117886?i=202117984",
    "genre": "Holiday"
   },
   {
@@ -332,19 +332,19 @@
   },
   {
    "rank": 17,
+   "name": "What Christmas Means To Me",
+   "artist": "Stevie Wonder",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/48/38/75/4838752f-752a-524a-7621-5011c99c202d/24UMGIM56142.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/what-christmas-means-to-me/1749926249?i=1749926433",
+   "genre": "Holiday"
+  },
+  {
+   "rank": 18,
    "name": "Last Christmas",
    "artist": "Wham!",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/47/55/0c/47550cd6-7ef5-bf86-c194-c7695d63c759/dj.xuditatj.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/us/album/last-christmas/282658449?i=282658482",
    "genre": "Pop"
-  },
-  {
-   "rank": 18,
-   "name": "Feliz Navidad",
-   "artist": "José Feliciano",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/cf/a7/f8/cfa7f807-e9a6-758d-97e0-f1cd843b5a20/mzi.vcbwvmqu.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/feliz-navidad/255615877?i=255615879",
-   "genre": "Holiday"
   },
   {
    "rank": 19,
@@ -364,10 +364,10 @@
   },
   {
    "rank": 21,
-   "name": "What Christmas Means To Me",
-   "artist": "Stevie Wonder",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/48/38/75/4838752f-752a-524a-7621-5011c99c202d/24UMGIM56142.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/what-christmas-means-to-me/1749926249?i=1749926433",
+   "name": "Feliz Navidad",
+   "artist": "José Feliciano",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/cf/a7/f8/cfa7f807-e9a6-758d-97e0-f1cd843b5a20/mzi.vcbwvmqu.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/feliz-navidad/255615877?i=255615879",
    "genre": "Holiday"
   },
   {

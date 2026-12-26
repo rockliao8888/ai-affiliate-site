@@ -715,6 +715,7 @@ def etf_reason(x):
 
 
 _ETF_FREQ = None
+_ETF_NOPAGE = set()  # 證交所 e添富沒有配息紀錄頁的代號（連過去會出錯），只顯示「待確認」
 
 
 def etf_freq(x, today):
@@ -726,6 +727,7 @@ def etf_freq(x, today):
             import os
             cfg = json.load(open(os.path.join(os.path.dirname(__file__), "..", "config", "etf_dividend.json"), encoding="utf-8"))
             _ETF_FREQ = {c: k for k, v in cfg.items() if not k.startswith("_") for c in v}
+            _ETF_NOPAGE.update(cfg.get("_e添富無資料", []))
         except Exception:  # noqa: BLE001
             _ETF_FREQ = {}
     import datetime as _dt
@@ -753,7 +755,7 @@ def etf_freq_html(x, today):
     out = ('<span title="%s" style="display:inline-block;padding:1px 8px;border-radius:999px;color:#fff;font-size:12px;background:%s">%s</span>'
            % (e(src), FREQ_CLS[f], f)) if f else (
         '<a href="https://www.twse.com.tw/zh/ETFortune/dividendList?stkNo=%s" target="_blank" rel="noopener" title="到證交所 e添富查歷年配息紀錄"><small>待確認<br>查配息紀錄</small></a>'
-        % quote(x["code"]) if x.get("market") == "上市" else '<small>待確認</small>')
+        % quote(x["code"]) if x.get("market") == "上市" and x["code"] not in _ETF_NOPAGE else '<small>待確認</small>')
     if nxt:
         out += "<br><small>%s 除息</small>" % nxt[5:].replace("-", "/")
     return out

@@ -1,4 +1,5 @@
 """HTML 版型與各頁面產生（純字串模板，無外部相依）。"""
+import datetime
 import hashlib
 import json
 import re
@@ -8,7 +9,7 @@ from urllib.parse import quote
 from util import config, tv_movie_url
 
 NAV = [("index.html", "首頁"), ("trends.html", "熱門話題"), ("stocks.html", "潛力觀察股"), ("etf.html", "ETF 折溢價"),
-       ("capex.html", "資本支出排行"), ("fx.html", "匯率"), ("music.html", "音樂榜"), ("books.html", "暢銷書"),
+       ("capex.html", "資本支出排行"), ("fx.html", "匯率"), ("music.html", "音樂榜"), ("books.html", "電子書"),
        ("movies.html", "電影榜"), ("top10.html", "10大熱門"), ("popular.html", "美食運動旅遊"), ("rankings.html", "人氣排行"), ("deals.html", "優惠活動"), ("apps.html", "App/Podcast"),
        ("seasons.html", "季節賞景"), ("health.html", "健康小百科"), ("games.html", "小遊戲"), ("blog/index.html", "專欄"), ("support.html", "支持本站")]
 
@@ -381,7 +382,27 @@ def guide_html(g):
             % (e(g.get("title", "站長說明")), secs, ('<h3>常見問題</h3>' + faq) if faq else ""))
 
 
+def weekly_notes(w, today, days=14):
+    """站長本週觀察：回傳 {頁面: (日期, [段落])}；超過 days 天沒更新就不顯示，避免內容過期。"""
+    try:
+        d = datetime.date.fromisoformat((w or {}).get("date", ""))
+    except ValueError:
+        return {}
+    if not 0 <= (today - d).days <= days:
+        return {}
+    return {k: (d, v) for k, v in (w.get("pages") or {}).items() if v}
+
+
+def weekly_html(n):
+    d, paras = n
+    return ('<section class="card guide" id="weekly"><h2>🔎 站長本週觀察</h2><p class="sub">%d 年 %d 月 %d 日撰寫，排行每天更新，目前名次可能已有變動</p>%s</section>'
+            % (d.year, d.month, d.day, "".join("<p>%s</p>" % e(t) for t in paras)))
+
+
 def page(ctx, path, title, body, desc="", side="", top=""):
+    n = (getattr(ctx, "weekly", None) or {}).get(path)
+    if n:
+        body = body + weekly_html(n)
     g = (getattr(ctx, "guides", None) or {}).get(path)
     if g:
         body = body + guide_html(g)
@@ -833,13 +854,14 @@ def music_page(ctx, d):
 def books_page(ctx, d):
     b = d.get("books") or {}
     items = b.get("items", [])
+    kind = "免費榜" if "top-free" in (b.get("source") or "") else "付費榜"
     if ctx.book("x"):  # 連到博客來等非 Apple 商店時，不使用 Apple 提供的封面圖
         items = [dict(x, img="") for x in items]
-    body = ('<h1>暢銷書排行</h1><p class="sub">%s｜點書名可查詢購買</p>%s%s'
-            % (e(b.get("source", "")), note_stale(d, "books"),
-               dual("Apple Books 台灣榜", _rank_list(items, lambda x: ctx.book(x["name"]) or ctx.apple(x["url"]), lambda x: x.get("artist") or ""),
+    body = ('<h1>電子書排行</h1><p class="sub">%s｜點書名可查看介紹</p>%s%s'
+            % ("台灣%s＋美國付費榜，資料來源 Apple Books" % kind, note_stale(d, "books"),
+               dual("Apple Books 台灣" + kind, _rank_list(items, lambda x: ctx.book(x["name"]) or ctx.apple(x["url"]), lambda x: x.get("artist") or ""),
                     "Apple Books 美國付費榜", _rank_list(b.get("world", []), lambda x: ctx.apple(x["url"]), lambda x: x.get("artist") or "") if b.get("world") else "")))
-    return page(ctx, "books.html", "暢銷書排行榜｜熱門書籍推薦", body, "本週暢銷書排行榜", aff_box(ctx, "books", 2))
+    return page(ctx, "books.html", "電子書排行榜｜免費經典與國外暢銷書", body, "Apple Books 台灣與美國電子書排行榜，每天更新", aff_box(ctx, "books", 2))
 
 
 def movies_page(ctx, d):
@@ -1899,7 +1921,7 @@ def home_page(ctx, d, brief, posts):
         _tile("🏆 人氣排行榜", "rankings.html", '<ul class="lst">%s</ul>' % "".join(
             '<li><a href="rankings.html#%s">%s %s</a><span class="mini">第 1 名：%s</span></li>' % (e(x["key"]), x.get("icon", ""), e(x["title"]), e(x["items"][0]["name"]))
             for x in (d.get("rankings") or {}).get("lists", [])[:6])) if (d.get("rankings") or {}).get("lists") else "",
-        _tile("📚 暢銷書", "books.html", thumbs([dict(x, img="") for x in b.get("items", [])] if ctx.book("x") else b.get("items", []),
+        _tile("📚 電子書", "books.html", thumbs([dict(x, img="") for x in b.get("items", [])] if ctx.book("x") else b.get("items", []),
                                              lambda x: onsite(ctx.book(x["name"]) or ctx.apple(x["url"]), "books.html"), lambda x: x.get("artist") or "")),
         _tile("🎁 優惠活動", "deals.html", '<ul class="lst">%s</ul>' % "".join(
             '<li><a href="%s"%s>%s</a><small>%s · %s</small></li>'
@@ -2137,7 +2159,7 @@ def search_index(ctx, d, posts):
         for x in m.get(key, []):
             add(x["name"], ctx.apple(x.get("url")), "音樂", "%s第 %d 名 · %s" % (lab, x["rank"], x.get("artist") or ""))
     for x in (d.get("books") or {}).get("items", []):
-        add(x["name"], ctx.book(x["name"]) or ctx.apple(x.get("url")), "暢銷書", "第 %d 名 · %s" % (x["rank"], x.get("artist") or ""))
+        add(x["name"], ctx.book(x["name"]) or ctx.apple(x.get("url")), "電子書", "第 %d 名 · %s" % (x["rank"], x.get("artist") or ""))
     for x in (d.get("movies") or {}).get("items", []):
         add(x["name"], ctx.apple(tv_movie_url(x.get("url"))), "電影", "第 %d 名 · %s" % (x["rank"], x.get("genre") or ""))
     a = d.get("apps") or {}

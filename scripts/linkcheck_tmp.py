@@ -1,12 +1,24 @@
-import json, urllib.request, urllib.parse
-UA={"User-Agent":"yours-news-bot/1.0"}
-def q(lang, titles):
-    u="https://%s.wikipedia.org/w/api.php?action=query&format=json&redirects=1&titles=%s"%(lang,urllib.parse.quote("|".join(titles)))
-    j=json.loads(urllib.request.urlopen(urllib.request.Request(u,headers=UA),timeout=30).read())
-    pages=j["query"]["pages"]; red={r["from"]:r["to"] for r in j["query"].get("redirects",[])}; norm={n["from"]:n["to"] for n in j["query"].get("normalized",[])}
-    for t in titles:
-        tt=norm.get(t,t); tt=red.get(tt,tt)
-        ok=any(p.get("title")==tt and "missing" not in p for p in pages.values())
-        print("[link]",lang,ok,t,"->",tt)
-q("en",["SPDR S&P 500 Trust ETF","SPDR S&P 500 ETF Trust","Vanguard S&P 500 ETF","Invesco QQQ","Vanguard Total Stock Market Index Fund","Vanguard Total Stock Market ETF","IShares Core S&P 500 ETF","ARK Innovation ETF","SPDR Gold Shares","IShares Bitcoin Trust","Vanguard Total World Stock ETF","Schwab U.S. Dividend Equity ETF","IShares MSCI EAFE ETF","Financial Select Sector SPDR Fund","Technology Select Sector SPDR Fund","Invesco QQQ Trust","IShares Russell 2000 ETF","Grayscale Bitcoin Trust","Vanguard Total Bond Market Index Fund","SPDR Dow Jones Industrial Average ETF Trust"])
-q("zh",["元大台灣卓越50證券投資信託基金","元大台灣50","元大台灣高股息證券投資信託基金","元大高股息","國泰台灣ESG永續高股息ETF證券投資信託基金","國泰永續高股息","群益台灣精選高息ETF證券投資信託基金","復華台灣科技優息ETF證券投資信託基金","富邦台灣采吉50證券投資信託基金","富邦台50","元大台灣高息低波ETF證券投資信託基金","元大美國政府20年期(以上)債券證券投資信託基金","台灣50指數","元大寶來台灣卓越50證券投資信託基金","臺灣50指數","台灣高股息指數"])
+import urllib.request, urllib.error, os, collections, ssl
+from concurrent.futures import ThreadPoolExecutor
+from urllib.parse import urlparse
+urls = [u for u in open(os.path.join(os.path.dirname(__file__), "ext_urls.txt")).read().split("\n") if u]
+UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+def chk(u):
+    for m in ("HEAD", "GET"):
+        try:
+            r = urllib.request.urlopen(urllib.request.Request(u, method=m, headers={"User-Agent": UA, "Accept-Language": "zh-TW,zh;q=0.9"}), timeout=20)
+            return u, r.status, r.geturl()
+        except urllib.error.HTTPError as e:
+            if m == "GET": return u, e.code, ""
+        except Exception as e:
+            if m == "GET": return u, "ERR " + type(e).__name__ + " " + str(e)[:60], ""
+skip = ("google.com/search", "www.google.com/search", "social-plugins.line.me", "facebook.com/sharer")
+todo = [u for u in urls if not any(s in u for s in skip)]
+print("[link] total", len(urls), "checking", len(todo))
+bad = []
+with ThreadPoolExecutor(16) as p:
+    for u, st, fin in p.map(chk, todo):
+        if not (isinstance(st, int) and st < 400): bad.append((u, st))
+by = collections.Counter(urlparse(u).netloc for u, _ in bad)
+print("[link] bad", len(bad), by.most_common(30))
+for u, st in bad: print("[link] BAD", st, u)

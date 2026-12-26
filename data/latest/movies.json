@@ -58,22 +58,6 @@
   },
   {
    "rank": 8,
-   "name": "飢餓遊戲 The Hunger Games",
-   "genre": "動作與歷險",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/14/dd/b5/14ddb5cb-a98f-b35b-c032-342827bdefce/HungerGamesThe_iTunes_Transactional-Movies-Cover.jpg/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id521035514",
-   "summary": "《飢餓遊戲》系列的第一部電影。根據暢銷小說改編，十六歲的凱妮絲（珍妮佛勞倫斯飾）自願代替妹妹參加飢餓遊戲。"
-  },
-  {
-   "rank": 9,
-   "name": "愛你致死不渝",
-   "genre": "恐怖片",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/e2/4d/97/e24d9774-8cc1-d970-8778-7e9850571fd6/OBS_Digital_Keyart_APP_2000x3000_TW_ZH-T_XYi.jpg/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id1895899231",
-   "summary": "一名無可救藥的浪漫主義者，為了贏得暗戀對象的芳心而折斷神祕的「一願柳」。他確實得償所願，但他很快就發現，有些渴望會要人付出黑暗而邪惡的代價。"
-  },
-  {
-   "rank": 10,
    "name": "開麥拉驚魂  (Tropic Thunder)",
    "genre": "喜劇",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/ed/8b/9c/ed8b9cfb-b62e-d058-6c81-082b1143fc72/TropicThunder_EN_2000x3000.png/115x170bb.png",
@@ -81,12 +65,28 @@
    "summary": "班史提勒，傑克布萊克，小勞勃道尼主演這部自戀的一群演員們想要拍攝最昂貴的戰爭影片。在電影公司因為成本太高而取消拍攝之後，洩氣的導演拒絕停拍，帶領着他的演員們到東南亞的叢林裡，在那裡他們遇到了真正的邪惡份子。"
   },
   {
+   "rank": 9,
+   "name": "叛徒喬西·威爾斯",
+   "genre": "劇情片",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/8b/63/9c/8b639cd9-b2d8-766d-6dce-9c85ded4278d/OutlawJoseyWales_4K_V_DD_KA_TT_2000x3000_300dpi_TW.jpg/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id434807033",
+   "summary": "奧斯卡金像獎得主克林伊斯威特，主演並指導這部關於復仇的快節奏西部片，講述一位密蘇里州農民在美國內戰末期家人被殺後為復仇而戰的故事。"
+  },
+  {
+   "rank": 10,
+   "name": "飢餓遊戲 The Hunger Games",
+   "genre": "動作與歷險",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/14/dd/b5/14ddb5cb-a98f-b35b-c032-342827bdefce/HungerGamesThe_iTunes_Transactional-Movies-Cover.jpg/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id521035514",
+   "summary": "《飢餓遊戲》系列的第一部電影。根據暢銷小說改編，十六歲的凱妮絲（珍妮佛勞倫斯飾）自願代替妹妹參加飢餓遊戲。"
+  },
+  {
    "rank": 11,
-   "name": "惡靈古堡：爆發夜",
+   "name": "愛你致死不渝",
    "genre": "恐怖片",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/2b/4a/74/2b4a745e-32bb-6c7a-d2b9-593e5d119c3c/DP_10619149_ResidentEvil_2026_2000x3000_TW.png/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id6807575287",
-   "summary": "醫療快遞員布萊恩在毫無預警之下，被捲入一場充滿動作、毫不停歇的生存競賽。"
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/e2/4d/97/e24d9774-8cc1-d970-8778-7e9850571fd6/OBS_Digital_Keyart_APP_2000x3000_TW_ZH-T_XYi.jpg/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id1895899231",
+   "summary": "一名無可救藥的浪漫主義者，為了贏得暗戀對象的芳心而折斷神祕的「一願柳」。他確實得償所願，但他很快就發現，有些渴望會要人付出黑暗而邪惡的代價。"
   },
   {
    "rank": 12,
@@ -98,11 +98,11 @@
   },
   {
    "rank": 13,
-   "name": "叛徒喬西·威爾斯",
-   "genre": "劇情片",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/8b/63/9c/8b639cd9-b2d8-766d-6dce-9c85ded4278d/OutlawJoseyWales_4K_V_DD_KA_TT_2000x3000_300dpi_TW.jpg/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id434807033",
-   "summary": "奧斯卡金像獎得主克林伊斯威特，主演並指導這部關於復仇的快節奏西部片，講述一位密蘇里州農民在美國內戰末期家人被殺後為復仇而戰的故事。"
+   "name": "惡靈古堡：爆發夜",
+   "genre": "恐怖片",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/2b/4a/74/2b4a745e-32bb-6c7a-d2b9-593e5d119c3c/DP_10619149_ResidentEvil_2026_2000x3000_TW.png/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id6807575287",
+   "summary": "醫療快遞員布萊恩在毫無預警之下，被捲入一場充滿動作、毫不停歇的生存競賽。"
   },
   {
    "rank": 14,
@@ -122,6 +122,14 @@
   },
   {
    "rank": 16,
+   "name": "長安三萬里",
+   "genre": "劇情片",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/3b/a0/70/3ba0708e-405d-312f-d4c7-46cf6cbe26f1/chang_an_poster_p3.lsr/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id1856457445",
+   "summary": "安史之亂後數年，吐蕃大軍入侵西南，長安岌岌可危，困守孤城的高適向監軍太監回憶起自己與李白的一生往事。在高適的回憶中，他曾三回梁園，三上黃鶴樓，三入長安，兩下揚州，每一次的前往與離去都見證了李白、杜甫、李龜年、哥舒翰等唐代羣賢各自的人生轉折，"
+  },
+  {
+   "rank": 17,
    "name": "A Fistful of Dollars",
    "genre": "西部片",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/47/cc/61/47cc619c-6167-ecfe-4789-9b92a4b5cfc0/pr_source.lsr/115x170bb.png",
@@ -129,20 +137,12 @@
    "summary": "A pancho-clad, cigar-chewing, mysterious 'Man with No Name' rides into a small frontier town which is embroiled in a str"
   },
   {
-   "rank": 17,
+   "rank": 18,
    "name": "The Godfather",
    "genre": "劇情片",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/b1/6e/80/b16e8059-04d0-f486-94e2-71eb42565d8a/pr_source.jpg/115x170bb.png",
    "url": "https://tv.apple.com/tw/movie/id534906082",
    "summary": "Francis Ford Coppola's epic masterpiece features Marlon Brando in his Oscar©-winning role as the patriarch of the Corleo"
-  },
-  {
-   "rank": 18,
-   "name": "長安三萬里",
-   "genre": "劇情片",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/3b/a0/70/3ba0708e-405d-312f-d4c7-46cf6cbe26f1/chang_an_poster_p3.lsr/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id1856457445",
-   "summary": "安史之亂後數年，吐蕃大軍入侵西南，長安岌岌可危，困守孤城的高適向監軍太監回憶起自己與李白的一生往事。在高適的回憶中，他曾三回梁園，三上黃鶴樓，三入長安，兩下揚州，每一次的前往與離去都見證了李白、杜甫、李龜年、哥舒翰等唐代羣賢各自的人生轉折，"
   },
   {
    "rank": 19,
@@ -276,19 +276,19 @@
   },
   {
    "rank": 10,
-   "name": "Home Alone 2: Lost In New York",
-   "genre": "Comedy",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video124/v4/da/2d/95/da2d9531-f63a-50e8-7fcc-631c82980fa6/FOX_HOME_ALONE_2_ENGLISH_POST_HOLIDAY_WW_ARTWORK_EN_2000x3000_2K36LY000000LP.png/115x170bb.png",
-   "url": "https://tv.apple.com/us/movie/id581019360",
-   "summary": "Great news – Kevin McCallister (Macaulay Culkin) is spending the holidays in New York City! Bad news – his parents are s"
-  },
-  {
-   "rank": 11,
    "name": "Resident Evil (2026)",
    "genre": "Horror",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/55/73/ea/5573ea8f-0627-4e78-194f-9498c5fd75c8/DP_10615928_RESIDENTEVIL_2026_2000x3000_HEKeyArt.jpg/115x170bb.png",
    "url": "https://tv.apple.com/us/movie/id6807575287",
    "summary": "From the mind of visionary filmmaker Zach Cregger (Weapons, Barbarian) comes a thrilling — and terrifying — reinvention "
+  },
+  {
+   "rank": 11,
+   "name": "Home Alone 2: Lost In New York",
+   "genre": "Comedy",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video124/v4/da/2d/95/da2d9531-f63a-50e8-7fcc-631c82980fa6/FOX_HOME_ALONE_2_ENGLISH_POST_HOLIDAY_WW_ARTWORK_EN_2000x3000_2K36LY000000LP.png/115x170bb.png",
+   "url": "https://tv.apple.com/us/movie/id581019360",
+   "summary": "Great news – Kevin McCallister (Macaulay Culkin) is spending the holidays in New York City! Bad news – his parents are s"
   },
   {
    "rank": 12,
@@ -308,6 +308,14 @@
   },
   {
    "rank": 14,
+   "name": "Elf (2003)",
+   "genre": "Comedy",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video112/v4/cd/f1/29/cdf129c7-04ec-ddb0-bdde-b366295d3194/pr_source.lsr/115x170bb.png",
+   "url": "https://tv.apple.com/us/movie/id287917512",
+   "summary": "One Christmas Eve a long time ago, a baby crawled into Santa's bag of toys... Raised as an elf, Buddy grows into an adul"
+  },
+  {
+   "rank": 15,
    "name": "It's a Wonderful Life",
    "genre": "Holiday",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/45/09/71/45097101-16a5-d2c5-023d-b6519fbc12e4/Its_a_Wonderful_Life_US_2000x3000.png/115x170bb.png",
@@ -315,20 +323,12 @@
    "summary": "George Bailey has so many problems he is thinking about ending it all – and it’s Christmas! As the angels discuss George"
   },
   {
-   "rank": 15,
+   "rank": 16,
    "name": "The Year Without a Santa Claus (1974)",
    "genre": "Holiday",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video3/v4/1b/ab/97/1bab97d7-8c8a-5095-3d95-86c2effb987d/Year_without_a_Santa_Claus_1400x2100_EN.jpg/115x170bb.png",
    "url": "https://tv.apple.com/us/movie/id997182704",
    "summary": "Mrs. Santa Claus tells the story of the year that Santa Claus, feeling ill and unwanted, decided to take a holiday. But "
-  },
-  {
-   "rank": 16,
-   "name": "Elf (2003)",
-   "genre": "Comedy",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video112/v4/cd/f1/29/cdf129c7-04ec-ddb0-bdde-b366295d3194/pr_source.lsr/115x170bb.png",
-   "url": "https://tv.apple.com/us/movie/id287917512",
-   "summary": "One Christmas Eve a long time ago, a baby crawled into Santa's bag of toys... Raised as an elf, Buddy grows into an adul"
   },
   {
    "rank": 17,
@@ -340,19 +340,19 @@
   },
   {
    "rank": 18,
-   "name": "A Christmas Story (1983)",
-   "genre": "Comedy",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video112/v4/9f/fc/84/9ffc8472-4959-c571-e32a-2f1087a31c82/pr_source.lsr/115x170bb.png",
-   "url": "https://tv.apple.com/us/movie/id713880066",
-   "summary": "It's the final days before Christmas in early 1940s Cleveland, and 9-year-old Ralphie wants one thing from Santa Clause "
-  },
-  {
-   "rank": 19,
    "name": "Club Kid",
    "genre": "Drama",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/f4/b5/bf/f4b5bf4c-3f25-0c53-c233-c2333ff32451/A24-ClubKid-Transactional-Movies-Cover.png/115x170bb.png",
    "url": "https://tv.apple.com/us/movie/id6837065686",
    "summary": "A New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew h"
+  },
+  {
+   "rank": 19,
+   "name": "A Christmas Story (1983)",
+   "genre": "Comedy",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video112/v4/9f/fc/84/9ffc8472-4959-c571-e32a-2f1087a31c82/pr_source.lsr/115x170bb.png",
+   "url": "https://tv.apple.com/us/movie/id713880066",
+   "summary": "It's the final days before Christmas in early 1940s Cleveland, and 9-year-old Ralphie wants one thing from Santa Clause "
   },
   {
    "rank": 20,
@@ -388,19 +388,19 @@
   },
   {
    "rank": 24,
-   "name": "The Holiday",
-   "genre": "Comedy",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/55/5c/dd/555cdd75-aaf0-596d-384e-e88605c75da2/DP_10385383_HOLIDAYTHE_U00282006_U0029_2000x3000_HEwithredbowKeyArt.jpg/115x170bb.png",
-   "url": "https://tv.apple.com/us/movie/id271282883",
-   "summary": "In Nancy Meyers' The Holiday, a romantic comedy from the director of Something's Gotta Give and What Women Want, two wom"
-  },
-  {
-   "rank": 25,
    "name": "Wildwood",
    "genre": "Action & Adventure",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/55/09/54/55095453-24d1-d810-aa82-9ab84cd058a7/Wildwood_iTunes_BoxArt_2000x3000.jpg/115x170bb.png",
    "url": "https://tv.apple.com/us/movie/id6819998893",
    "summary": "Wildwood is a handcrafted epic fantasy that transports audiences into a secret, dangerously alive world. A girl's desper"
+  },
+  {
+   "rank": 25,
+   "name": "The Holiday",
+   "genre": "Comedy",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/55/5c/dd/555cdd75-aaf0-596d-384e-e88605c75da2/DP_10385383_HOLIDAYTHE_U00282006_U0029_2000x3000_HEwithredbowKeyArt.jpg/115x170bb.png",
+   "url": "https://tv.apple.com/us/movie/id271282883",
+   "summary": "In Nancy Meyers' The Holiday, a romantic comedy from the director of Something's Gotta Give and What Women Want, two wom"
   }
  ]
 }

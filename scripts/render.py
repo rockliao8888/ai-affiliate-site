@@ -1944,7 +1944,7 @@ FEAT_CSS = """
 .feat .fhead b{color:var(--ink);font-size:18px}.feat .fhead a{margin-left:auto}
 .fgrid{display:grid;grid-template-columns:3fr 2fr;gap:14px}@media(max-width:820px){.fgrid{grid-template-columns:1fr}}
 .fmain{display:flex;flex-direction:column;justify-content:flex-end;min-height:260px;padding:22px;border-radius:18px;color:#fff}
-.fmain:hover{text-decoration:none;filter:brightness(1.05)}.fmain .tag{align-self:flex-start;font-size:12px;padding:3px 10px;border-radius:999px;background:rgba(255,255,255,.18)}
+.fmain:hover{text-decoration:none;filter:brightness(1.05)}.fmain .tag{align-self:flex-start;font-size:12px;padding:3px 10px;border-radius:999px;background:rgba(255,255,255,.18);color:#fff;border-color:rgba(255,255,255,.55)}
 .fmain h2{color:#fff;font-size:24px;line-height:1.4;margin:10px 0 8px}.fmain p{margin:0 0 14px;opacity:.9;line-height:1.7;font-size:15px}
 .fmain .btn{align-self:flex-start}@media(max-width:620px){.fmain{min-height:0;padding:18px}.fmain h2{font-size:20px}}
 .fside{list-style:none;margin:0;padding:6px 16px;background:var(--card);border:1px solid var(--line);border-radius:18px}

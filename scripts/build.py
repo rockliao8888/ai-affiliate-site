@@ -235,7 +235,8 @@ def page_dates(ctx, urls, pages, posts):
 def write_feeds(ctx, posts, pages):
     base = ctx.site["base_url"].rstrip("/")
     # support.html 只有聯盟商品，設為 noindex，不放進 sitemap
-    urls = [h for h, _ in R.NAV if h != "support.html"] + ["about.html", "privacy.html"] + [g[0] for g in R.GAMES] + ["blog/%s.html" % p["slug"] for p in posts]
+    urls = [h for h, _ in R.NAV if h != "support.html"] + ["jobs.html", "about.html", "privacy.html"] + [g[0] for g in R.GAMES] + ["blog/%s.html" % p["slug"] for p in posts]
+    urls = list(dict.fromkeys(urls))  # 去除重複網址（例如 blog/ 出現兩次）
     dates = page_dates(ctx, urls, pages, posts)
     write_text(os.path.join(PUBLIC_DIR, "sitemap.xml"),
                '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">%s</urlset>'

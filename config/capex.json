@@ -28,7 +28,7 @@
   {"name": "甲骨文 Oracle", "p": [557, 557], "n": [900, 950], "basis": "公司展望", "note": "會計年度，到 2027 年 5 月為止", "src": [["Luminix", "https://www.useluminix.com/reports/industry-analysis/ai-capex-2027-what-is-committed"]]},
   {"name": "美光 Micron", "p": [273.7, 273.7], "n": [480, 480], "ntxt": "480 以上", "gtxt_plus": 1, "basis": "公司展望", "note": "會計年度，約到 2027 年 8 月底；公司預估上半年約 240 億美元、下半年更高，本站以兩倍計為下限", "src": [["美光財報", "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000018/a2026q4ex991-pressrelease.htm"], ["Yahoo Finance", "https://finance.yahoo.com/markets/stocks/articles/micron-trimmed-first-half-capex-005019537.html"]]},
   {"name": "埃克森美孚 ExxonMobil", "p": [270, 290], "n": [280, 300], "basis": "公司展望", "note": "", "src": [["Motley Fool", "https://www.fool.com/investing/2026/12/05/2-oil-giants-2-different-bets-heading-into-2027-which-one-should-you-buy/"]]},
-  {"name": "雪佛龍 Chevron", "p": [180, 190], "n": [185, 195], "basis": "公司展望", "note": "不含關聯企業的 24～28 億美元", "src": [["雪佛龍新聞稿", "https://www.chevron.com/newsroom/2026/q4/chevron-announces-2027-capex-budget"], ["Wisevoter", "https://wisevoter.com/world/2026/12/07/exxon-chevron-2027-capital-spending-plans"]]}
+  {"name": "雪佛龍 Chevron", "p": [180, 190], "n": [185, 195], "basis": "公司展望", "note": "不含關聯企業的 24～28 億美元", "src": [["雪佛龍新聞稿", "https://www.chevron.com/newsroom/2026/q4/chevron-announces-2027-capex-budget"]]}
  ],
  "tw_watch": [
   "鴻海：2026 年預估比 2025 年的 1,738 億元增加 3 成以上，2027 年未公布",

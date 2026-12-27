@@ -1,17 +1,6 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "items": [
-  {
-   "name": "山海農村派對｜農村集章・漫遊花蓮",
-   "place": "花蓮縣",
-   "start": "2026-12-26",
-   "end": "2026-12-26",
-   "intl": false,
-   "desc": "12月一起走進花蓮農村，收藏山海間的美好風景！「山海農村派對｜農村集章・漫遊花蓮」邀請大家沿著縱谷與山海，走訪花蓮特色農村，透過「四條路線 ",
-   "url": "https://www.google.com/search?q=%E5%B1%B1%E6%B5%B7%E8%BE%B2%E6%9D%91%E6%B4%BE%E5%B0%8D%EF%BD%9C%E8%BE%B2%E6%9D%91%E9%9B%86%E7%AB%A0%E3%83%BB%E6%BC%AB%E9%81%8A%E8%8A%B1%E8%93%AE%20%E8%8A%B1%E8%93%AE%E7%B8%A3",
-   "official": false,
-   "rank": 1
-  },
   {
    "name": "流動的空間—2026水彩的可能桃園水彩藝術展",
    "place": "桃園市",
@@ -21,7 +10,7 @@
    "desc": "￭活動相關細節可電洽本府文化局 (03-3322592#8305)",
    "url": "https://www.google.com/search?q=%E6%B5%81%E5%8B%95%E7%9A%84%E7%A9%BA%E9%96%93%E2%80%942026%E6%B0%B4%E5%BD%A9%E7%9A%84%E5%8F%AF%E8%83%BD%E6%A1%83%E5%9C%92%E6%B0%B4%E5%BD%A9%E8%97%9D%E8%A1%93%E5%B1%95%20%E6%A1%83%E5%9C%92%E5%B8%82",
    "official": false,
-   "rank": 2
+   "rank": 1
   },
   {
    "name": "中原文創聖誕節活動《逃跑薑餅人》",
@@ -31,6 +20,17 @@
    "intl": false,
    "desc": "￭相關細節可電洽中原文創園區(03-4333833#220)",
    "url": "https://www.google.com/search?q=%E4%B8%AD%E5%8E%9F%E6%96%87%E5%89%B5%E8%81%96%E8%AA%95%E7%AF%80%E6%B4%BB%E5%8B%95%E3%80%8A%E9%80%83%E8%B7%91%E8%96%91%E9%A4%85%E4%BA%BA%E3%80%8B%20%E6%A1%83%E5%9C%92%E5%B8%82",
+   "official": false,
+   "rank": 2
+  },
+  {
+   "name": "丙午年收冬戲",
+   "place": "臺東縣",
+   "start": "2026-12-27",
+   "end": "2026-12-27",
+   "intl": false,
+   "desc": "為傳承客家傳統敬天謝神文化，推廣客家戲曲藝術，由客家委員會主辦的「丙午年收冬戲」巡演活動將於115年10月31日至116年1月16日於新北、",
+   "url": "https://www.google.com/search?q=%E4%B8%99%E5%8D%88%E5%B9%B4%E6%94%B6%E5%86%AC%E6%88%B2%20%E8%87%BA%E6%9D%B1%E7%B8%A3",
    "official": false,
    "rank": 3
   },

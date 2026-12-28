@@ -37,7 +37,7 @@
    "rank": 5,
    "q": "徐永明",
    "views": 11254,
-   "desc": "台湾政治人物",
+   "desc": "臺灣政治學學者、政治人物",
    "url": "https://zh.wikipedia.org/zh-tw/%E5%BE%90%E6%B0%B8%E6%98%8E",
    "rising": false
   },
@@ -69,7 +69,7 @@
    "rank": 9,
    "q": "兰香如故",
    "views": 8689,
-   "desc": "2026年中国戏剧",
+   "desc": "2026年中国电视剧",
    "url": "https://zh.wikipedia.org/zh-tw/%E5%85%B0%E9%A6%99%E5%A6%82%E6%95%85",
    "rising": false
   },
@@ -85,7 +85,7 @@
    "rank": 11,
    "q": "我們的藍調時光 (臺灣電視劇)",
    "views": 7096,
-   "desc": "",
+   "desc": "2026年臺灣戲劇",
    "url": "https://zh.wikipedia.org/zh-tw/%E6%88%91%E5%80%91%E7%9A%84%E8%97%8D%E8%AA%BF%E6%99%82%E5%85%89_%28%E8%87%BA%E7%81%A3%E9%9B%BB%E8%A6%96%E5%8A%87%29",
    "rising": false
   },
@@ -101,7 +101,7 @@
    "rank": 13,
    "q": "六四事件",
    "views": 6711,
-   "desc": "1989年4月开始的中华人民共和国抗议示威活动，当年6月4日始遭到中国人民解放军武力镇压",
+   "desc": "1989年4月開始的中華人民共和國抗議示威活動，當年6月4日始遭到中國人民解放軍武力鎮壓",
    "url": "https://zh.wikipedia.org/zh-tw/%E5%85%AD%E5%9B%9B%E4%BA%8B%E4%BB%B6",
    "rising": false
   },
@@ -117,7 +117,7 @@
    "rank": 15,
    "q": "米津玄師",
    "views": 6128,
-   "desc": "日本创作型男歌手",
+   "desc": "日本創作型男歌手",
    "url": "https://zh.wikipedia.org/zh-tw/%E7%B1%B3%E6%B4%A5%E7%8E%84%E5%B8%AB",
    "rising": false
   },
@@ -125,7 +125,7 @@
    "rank": 16,
    "q": "习近平",
    "views": 5904,
-   "desc": "中国共产党中央委员会总书记（2012年至今）",
+   "desc": "中國共產黨中央委員會總書記（2012年至今）",
    "url": "https://zh.wikipedia.org/zh-tw/%E4%B9%A0%E8%BF%91%E5%B9%B3",
    "rising": false
   },
@@ -149,7 +149,7 @@
    "rank": 19,
    "q": "朱邦復",
    "views": 4871,
-   "desc": "台湾计算科学家",
+   "desc": "臺灣發明家、倉頡輸入法發明者（1937-2026）",
    "url": "https://zh.wikipedia.org/zh-tw/%E6%9C%B1%E9%82%A6%E5%BE%A9",
    "rising": false
   },
@@ -287,27 +287,27 @@
  "onthisday": [
   {
    "year": 1943,
-   "text": "苏联政府以军中大量卡尔梅克人投敌为由，将其强制迁移至阿尔泰边疆区、鄂木斯克、新西伯利亚等地。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E9%98%BF%E5%B0%94%E6%B3%B0%E8%BE%B9%E7%96%86%E5%8C%BA"
+   "text": "蘇聯政府以軍中大量卡爾梅克人投敵為由，將其強制遷移至阿爾泰邊疆區、鄂木斯克、新西伯利亞等地。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E9%84%82%E6%9C%A8%E6%96%AF%E5%85%8B"
   },
   {
    "year": 1908,
-   "text": "义大利西西里岛近海发生MW 7.1级的强烈地震，造成7.5万至8.2万人死亡，为欧洲史上死伤最惨重的地震。",
+   "text": "意大利西西里島近海發生MW 7.1級的強烈地震，造成7.5萬至8.2萬人死亡，為歐洲史上死傷最慘重的地震。",
    "url": "https://zh.wikipedia.org/zh-tw/1908%E5%B9%B4%E5%A2%A8%E8%A5%BF%E6%8B%BF%E5%9C%B0%E9%9C%87"
   },
   {
    "year": 1857,
-   "text": "英国与法国借口亚罗号事件及西林教案联合进攻及占领广州城，并于一周后俘获两广总督叶名琛。",
+   "text": "英國與法國藉口亞羅號事件及西林教案聯合進攻及佔領廣州城，並於一週後俘獲兩廣總督葉名琛。",
    "url": "https://zh.wikipedia.org/zh-tw/%E4%BA%9E%E7%BE%85%E8%99%9F%E4%BA%8B%E4%BB%B6"
   },
   {
    "year": 1767,
-   "text": "率领军队抵抗缅甸入侵的将领郑昭在吞武里被拥立为暹罗国王，建立吞武里王国。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E5%90%9E%E6%AD%A6%E9%87%8C"
+   "text": "率領軍隊抵抗緬甸入侵的將領鄭昭在吞武里被擁立為暹羅國王，建立吞武里王國。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E9%84%AD%E6%98%AD"
   },
   {
    "year": 1612,
-   "text": "义大利天文学家伽利略·伽利莱首次观测到海王星（图），但他误以为是一颗恒星。",
+   "text": "意大利天文學家伽利略·伽利萊首次觀測到海王星，但他誤以為是一顆恆星。",
    "url": "https://zh.wikipedia.org/zh-tw/%E6%B5%B7%E7%8E%8B%E6%98%9F"
   }
  ],

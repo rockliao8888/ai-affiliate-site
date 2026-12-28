@@ -26,19 +26,19 @@
   },
   {
    "rank": 4,
-   "name": "哈利波特：神祕的魔法石",
-   "genre": "兒童與家庭",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/0c/7a/19/0c7a19a5-088b-0e7c-c68d-381d5eb6639e/43dbc16d-3d14-4d05-afbb-9830c0ece855_HP1_PhilosophersStone_2022Drafting_BeastLL_LSR_V_DD_KA_TT_2000x3000_300dpi_TW-srgb.lsr/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id271469503",
-   "summary": "《哈利波特：神秘的魔法石》描述11歲男孩在生日時得知自己是兩位厲害魔法師留下的孤兒，而他自己也有著獨特的法力。受邀到霍格華茲魔法學校就讀，哈利開始了難得的魔法旅程。在霍格華茲，他終於找到屬於他的家人跟家。"
-  },
-  {
-   "rank": 5,
    "name": "從前，有個好萊塢",
    "genre": "劇情片",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/e2/3f/ed/e23fed41-1f38-0da9-4e94-ae5b07afd163/pr_source.lsr/115x170bb.png",
    "url": "https://tv.apple.com/tw/movie/id1474599272",
    "summary": "大導昆汀·塔倫提諾的最新強片【從前，有個好萊塢】，故事在1969年瞬息萬變的洛杉磯展開，電視明星瑞克·達爾頓(李奧納多·狄卡皮歐 飾演)與他長期合作替身搭檔克里夫·布茲(布萊德·彼特 飾演)如何在逐漸陌生的娛樂圈裡，找到自己的一席之地。昆汀"
+  },
+  {
+   "rank": 5,
+   "name": "哈利波特：神祕的魔法石",
+   "genre": "兒童與家庭",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/0c/7a/19/0c7a19a5-088b-0e7c-c68d-381d5eb6639e/43dbc16d-3d14-4d05-afbb-9830c0ece855_HP1_PhilosophersStone_2022Drafting_BeastLL_LSR_V_DD_KA_TT_2000x3000_300dpi_TW-srgb.lsr/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id271469503",
+   "summary": "《哈利波特：神秘的魔法石》描述11歲男孩在生日時得知自己是兩位厲害魔法師留下的孤兒，而他自己也有著獨特的法力。受邀到霍格華茲魔法學校就讀，哈利開始了難得的魔法旅程。在霍格華茲，他終於找到屬於他的家人跟家。"
   },
   {
    "rank": 6,
@@ -58,14 +58,6 @@
   },
   {
    "rank": 8,
-   "name": "飢餓遊戲 The Hunger Games",
-   "genre": "動作與歷險",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/14/dd/b5/14ddb5cb-a98f-b35b-c032-342827bdefce/HungerGamesThe_iTunes_Transactional-Movies-Cover.jpg/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id521035514",
-   "summary": "《飢餓遊戲》系列的第一部電影。根據暢銷小說改編，十六歲的凱妮絲（珍妮佛勞倫斯飾）自願代替妹妹參加飢餓遊戲。"
-  },
-  {
-   "rank": 9,
    "name": "俘虜",
    "genre": "劇情片",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video124/v4/ad/5e/aa/ad5eaa65-a030-4fd7-02de-a055928289dc/deltamactaiwanmerrychristmasmrlawrence_PosterArt_tw.png/115x170bb.png",
@@ -73,20 +65,28 @@
    "summary": "日本導演大島渚的首部英文發音電影,大衛鮑伊、坂本龍一、湯姆康提以及北野武主演,描述一群英軍俘虜在日軍戰俘營的遭遇,透過東西方不同的文化觀,來看待紀律誠信與榮譽等問題。"
   },
   {
-   "rank": 10,
-   "name": "哈利波特 消失的密室",
-   "genre": "兒童與家庭",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/3f/94/b2/3f94b2bb-c375-d518-c43c-663700705ca9/HP2_ChamberOfSecrets_2026_V_DD_KA_TT_2000x3000_300dpi_TW.jpg/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id272931585",
-   "summary": "哈利波特繼續進行他的大冒險...在德思禮家度過漫長的暑假，哈利波特竟然無法搭上回霍格華茲特魔法與巫術學院的快車，返校開始第二個學年。哈利唯一的選擇是飛天魔法車，但是很不幸的，車子撞壞了珍貴的（也非常生氣的）渾拼柳。但是這一切跟開學後在霍格華"
+   "rank": 9,
+   "name": "飢餓遊戲 The Hunger Games",
+   "genre": "動作與歷險",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/14/dd/b5/14ddb5cb-a98f-b35b-c032-342827bdefce/HungerGamesThe_iTunes_Transactional-Movies-Cover.jpg/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id521035514",
+   "summary": "《飢餓遊戲》系列的第一部電影。根據暢銷小說改編，十六歲的凱妮絲（珍妮佛勞倫斯飾）自願代替妹妹參加飢餓遊戲。"
   },
   {
-   "rank": 11,
+   "rank": 10,
    "name": "刺激",
    "genre": "劇情片",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video115/v4/8d/24/78/8d24784e-5b53-8814-d04a-d6487eb247fd/pr_source.lsr/115x170bb.png",
    "url": "https://tv.apple.com/tw/movie/id282875479",
    "summary": "国际著名演员蒂姆·罗宾斯和摩根·弗里曼联袂出演《肖申克的救赎》，讲述了一个有关高墙中的希望、友谊和赎罪的伟大故事。本片由斯蒂芬·金的畅销小说改编，深刻地对人性进行了探讨。瑞德（弗里曼）被判处终身监禁，而安迪·杜佛兰被错判为谋杀犯，在二十多年"
+  },
+  {
+   "rank": 11,
+   "name": "The Godfather",
+   "genre": "劇情片",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/b1/6e/80/b16e8059-04d0-f486-94e2-71eb42565d8a/pr_source.jpg/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id534906082",
+   "summary": "Francis Ford Coppola's epic masterpiece features Marlon Brando in his Oscar©-winning role as the patriarch of the Corleo"
   },
   {
    "rank": 12,
@@ -98,11 +98,11 @@
   },
   {
    "rank": 13,
-   "name": "The Godfather",
-   "genre": "劇情片",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/b1/6e/80/b16e8059-04d0-f486-94e2-71eb42565d8a/pr_source.jpg/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id534906082",
-   "summary": "Francis Ford Coppola's epic masterpiece features Marlon Brando in his Oscar©-winning role as the patriarch of the Corleo"
+   "name": "哈利波特 消失的密室",
+   "genre": "兒童與家庭",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/3f/94/b2/3f94b2bb-c375-d518-c43c-663700705ca9/HP2_ChamberOfSecrets_2026_V_DD_KA_TT_2000x3000_300dpi_TW.jpg/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id272931585",
+   "summary": "哈利波特繼續進行他的大冒險...在德思禮家度過漫長的暑假，哈利波特竟然無法搭上回霍格華茲特魔法與巫術學院的快車，返校開始第二個學年。哈利唯一的選擇是飛天魔法車，但是很不幸的，車子撞壞了珍貴的（也非常生氣的）渾拼柳。但是這一切跟開學後在霍格華"
   },
   {
    "rank": 14,
@@ -114,14 +114,22 @@
   },
   {
    "rank": 15,
-   "name": "野獸之心",
-   "genre": "動作與歷險",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/c2/76/11/c27611d8-93af-b83f-1403-a1b462526d45/Heart_of_the_Beast_TW_2000x3000.jpg/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id6812460052",
-   "summary": "在經歷了可怕的飛機墜落事件後，特種部隊軍官詹姆斯貝爾蒙（布萊德彼特飾）與他的戰鬥偵察犬奧丁受困在阿拉斯加殘酷的荒野深處。在希望渺茫之際，兩人必須依靠他們的訓練、直覺與彼此，展開極致殘酷的求生之戰。由知名導演大衛艾亞執導，《野獸之心》是一部關"
+   "name": "歡樂時光:後編",
+   "genre": "劇情片",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video125/v4/a6/e1/9d/a6e19d95-93f0-21fd-ca54-e2b1c243b79c/deltamactaiwanHappyhourpartii_PosterArt_tw.png/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id1570624098",
+   "summary": "獲得日本電影旬報最佳電影第三名和2015年盧卡諾影展最佳女演員、劇本。大家一開始,都想要當個溫柔的人。四位閨蜜相信彼此無話不談,某日卻打破關係的平衡。"
   },
   {
    "rank": 16,
+   "name": "歡樂時光:前編",
+   "genre": "劇情片",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video115/v4/dc/e9/c8/dce9c868-6b89-e158-15c4-686f1a782cba/deltamactaiwanHappyhourparti_PosterArt_tw.png/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id1570621453",
+   "summary": "獲得日本電影旬報最佳電影第三名和2015年盧卡諾影展最佳女演員、劇本。大家一開始,都想要當個溫柔的人。四位閨蜜相信彼此無話不談,某日卻打破關係的平衡。"
+  },
+  {
+   "rank": 17,
    "name": "飢餓遊戲：星火燎原",
    "genre": "動作與歷險",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video114/v4/27/17/3e/27173ebc-5ecf-ab35-e113-7050f9aa1389/pr_source.lsr/115x170bb.png",
@@ -129,7 +137,15 @@
    "summary": "在【飢餓遊戲：星火燎原】中，一開始凱妮絲·艾佛丁在贏得第74屆飢餓遊戲後，跟同鄉貢品比德·梅爾拉克一起安全返家，不過獲勝也表示他們又要再度離開親友，到各區展開「勝利者巡禮」。在途中，凱妮絲感覺到叛亂似乎到一觸即發，但是都城仍大權在握，接著史"
   },
   {
-   "rank": 17,
+   "rank": 18,
+   "name": "野獸之心",
+   "genre": "動作與歷險",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/c2/76/11/c27611d8-93af-b83f-1403-a1b462526d45/Heart_of_the_Beast_TW_2000x3000.jpg/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id6812460052",
+   "summary": "在經歷了可怕的飛機墜落事件後，特種部隊軍官詹姆斯貝爾蒙（布萊德彼特飾）與他的戰鬥偵察犬奧丁受困在阿拉斯加殘酷的荒野深處。在希望渺茫之際，兩人必須依靠他們的訓練、直覺與彼此，展開極致殘酷的求生之戰。由知名導演大衛艾亞執導，《野獸之心》是一部關"
+  },
+  {
+   "rank": 19,
    "name": "蜘蛛人：無家日",
    "genre": "動作與歷險",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/b0/66/f6/b066f6d1-a36d-2e60-555b-f4bcb5b8cb94/DP_10275982_SpiderManNoWayHome_2000x3000_TW.jpg/115x170bb.png",
@@ -137,7 +153,7 @@
    "summary": "彼得帕克的蜘蛛人身分曝光，甚至被控殺害了神秘法師，讓他個人生活被超級英雄的身分大受影響，再也無法回到原本平凡的生活。他向奇異博士史傳奇尋求幫助，讓他重新回到沒有人知道他是蜘蛛人的時刻，竟意外的打開了多元宇宙，讓狀況變的更加危險，逼得彼得帕克"
   },
   {
-   "rank": 18,
+   "rank": 20,
    "name": "偶然與想像",
    "genre": "劇情片",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video122/v4/72/4f/1f/724f1ff4-1ef3-eaaa-6feb-1ea0a760bb55/wheel_of_fortune_and_fantasy_tw_poster_p3.lsr/115x170bb.png",
@@ -145,31 +161,7 @@
    "summary": "世界到了明天也沒有結束，然後呢？\n一部以偶然發生後的想像力為主題的短編集，宛如三段樂章，在最離奇的轉折閃爍不凡的迷人光芒。\n第壹章：魔法（也比不上的虛幻）\n外拍結束後，兩位好友一同搭車回家。聽著摯友分享最近浪漫的邂逅，也想起了自己的故事。這"
   },
   {
-   "rank": 19,
-   "name": "飢餓遊戲：鳴鳥與游蛇之歌",
-   "genre": "動作與歷險",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video112/v4/af/c6/70/afc6707f-5f66-decc-caaf-125bd870a664/GPitTW24036_PosterArt_tw.png/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id1733210853",
-   "summary": "《飢餓遊戲：鳴鳥與游蛇之歌》背景設定於《飢餓遊戲系列》數十年前，故事聚焦在年輕的「史諾總統」科利奧蘭納斯史諾身上，曾經輝煌的史諾家族在戰後家道中落，十八歲的史諾成為振興落魄家族的最後希望。為了維持生計，史諾不得不接受指派，擔任第十屆飢餓遊戲"
-  },
-  {
-   "rank": 20,
-   "name": "開麥拉驚魂  (Tropic Thunder)",
-   "genre": "喜劇",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/ed/8b/9c/ed8b9cfb-b62e-d058-6c81-082b1143fc72/TropicThunder_EN_2000x3000.png/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id291563909",
-   "summary": "班史提勒，傑克布萊克，小勞勃道尼主演這部自戀的一群演員們想要拍攝最昂貴的戰爭影片。在電影公司因為成本太高而取消拍攝之後，洩氣的導演拒絕停拍，帶領着他的演員們到東南亞的叢林裡，在那裡他們遇到了真正的邪惡份子。"
-  },
-  {
    "rank": 21,
-   "name": "A Fistful of Dollars",
-   "genre": "西部片",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/47/cc/61/47cc619c-6167-ecfe-4789-9b92a4b5cfc0/pr_source.lsr/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id279238067",
-   "summary": "A pancho-clad, cigar-chewing, mysterious 'Man with No Name' rides into a small frontier town which is embroiled in a str"
-  },
-  {
-   "rank": 22,
    "name": "The Godfather, Part II",
    "genre": "劇情片",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/56/3b/11/563b11e6-7264-e05a-525f-e22ae233cb03/pr_source.jpg/115x170bb.png",
@@ -177,7 +169,7 @@
    "summary": "This brilliant companion piece to the original The Godfather continues the saga of two generations of successive power w"
   },
   {
-   "rank": 23,
+   "rank": 22,
    "name": "Unforgiven (1992)",
    "genre": "西部片",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video127/v4/62/a7/54/62a7549f-4d30-1292-4c39-133f0cce50f5/pr_source.lsr/115x170bb.png",
@@ -185,7 +177,7 @@
    "summary": "克林伊斯威特，金哈克曼，摩根費里曼和理查哈里斯在無情的西部傳奇片合演，劇情敘述一位無法擺脫狂野命運的男人。艱難的美國大西部充滿英雄傳說。自從比利慕尼（伊斯威特飾）十一年前放下武器後，已將全付心力奉獻給他的孩子和竭盡心力的農場。但當慕尼受到重"
   },
   {
-   "rank": 24,
+   "rank": 23,
    "name": "飢餓遊戲：自由幻夢 終結戰",
    "genre": "動作與歷險",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video114/v4/72/25/b9/7225b9f1-22d1-2bf5-8dd6-9703e0fbe0ef/pr_source.lsr/115x170bb.png",
@@ -193,12 +185,20 @@
    "summary": "劇情接續前集，施惠國已進入全國性戰爭狀態，凱妮絲挺身對抗都城的史諾總統（唐納·蘇德蘭 飾），決心展開最後殊死戰。她與親密夥伴蓋爾（連恩·漢斯沃 飾）、芬尼克（山姆·克萊弗林 飾）和比德（喬許·哈契遜 飾）攜手反攻，集結第13區反抗軍前進都城"
   },
   {
+   "rank": 24,
+   "name": "飢餓遊戲：鳴鳥與游蛇之歌",
+   "genre": "動作與歷險",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video112/v4/af/c6/70/afc6707f-5f66-decc-caaf-125bd870a664/GPitTW24036_PosterArt_tw.png/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id1733210853",
+   "summary": "《飢餓遊戲：鳴鳥與游蛇之歌》背景設定於《飢餓遊戲系列》數十年前，故事聚焦在年輕的「史諾總統」科利奧蘭納斯史諾身上，曾經輝煌的史諾家族在戰後家道中落，十八歲的史諾成為振興落魄家族的最後希望。為了維持生計，史諾不得不接受指派，擔任第十屆飢餓遊戲"
+  },
+  {
    "rank": 25,
-   "name": "沙丘",
-   "genre": "科幻與奇幻片",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/db/70/97/db709776-087a-f9e8-1528-01ea84489fb8/pr_source.lsr/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id1585877256",
-   "summary": "《沙丘》講述保羅亞崔迪的故事，刻劃充滿神話色彩且高潮迭起的英雄征途。男主角是名天賦異稟的少年，生來命定不凡，他雖難以理解肩負使命，卻注定踏上旅程，勇闖宇宙最危險的星球，拯救家人與族人的命運。沙丘世代，邪惡勢力衝突頻生，為了掌控有力激發人類最"
+   "name": "開麥拉驚魂  (Tropic Thunder)",
+   "genre": "喜劇",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/ed/8b/9c/ed8b9cfb-b62e-d058-6c81-082b1143fc72/TropicThunder_EN_2000x3000.png/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id291563909",
+   "summary": "班史提勒，傑克布萊克，小勞勃道尼主演這部自戀的一群演員們想要拍攝最昂貴的戰爭影片。在電影公司因為成本太高而取消拍攝之後，洩氣的導演拒絕停拍，帶領着他的演員們到東南亞的叢林裡，在那裡他們遇到了真正的邪惡份子。"
   }
  ],
  "world": [
@@ -220,11 +220,11 @@
   },
   {
    "rank": 3,
-   "name": "I Play Rocky",
-   "genre": "Drama",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/8e/6a/6c/8e6a6c8f-0233-0351-72d0-d29f6086cbae/2000x3000_IPlayRocky.jpg/115x170bb.png",
-   "url": "https://tv.apple.com/us/movie/id6828031084",
-   "summary": "The electrifying true story of how Sylvester Stallone bet everything on himself to play the lead role in Rocky against s"
+   "name": "The Hunger Games: Sunrise on the Reaping",
+   "genre": "Action & Adventure",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/6f/5e/31/6f5e31e6-cd9e-8bf6-2937-f0f2b201736c/THGSunriseOnTheReaping_iTunesStore_Movies_Cvr.png/115x170bb.png",
+   "url": "https://tv.apple.com/us/movie/id6833116258",
+   "summary": "Set 24 years before The Hunger Games, Haymitch Abernathy enters the 50th Hunger Games—the Second Quarter Quell—setting i"
   },
   {
    "rank": 4,
@@ -236,11 +236,11 @@
   },
   {
    "rank": 5,
-   "name": "The Hunger Games: Sunrise on the Reaping",
-   "genre": "Action & Adventure",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/6f/5e/31/6f5e31e6-cd9e-8bf6-2937-f0f2b201736c/THGSunriseOnTheReaping_iTunesStore_Movies_Cvr.png/115x170bb.png",
-   "url": "https://tv.apple.com/us/movie/id6833116258",
-   "summary": "Set 24 years before The Hunger Games, Haymitch Abernathy enters the 50th Hunger Games—the Second Quarter Quell—setting i"
+   "name": "I Play Rocky",
+   "genre": "Drama",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/8e/6a/6c/8e6a6c8f-0233-0351-72d0-d29f6086cbae/2000x3000_IPlayRocky.jpg/115x170bb.png",
+   "url": "https://tv.apple.com/us/movie/id6828031084",
+   "summary": "The electrifying true story of how Sylvester Stallone bet everything on himself to play the lead role in Rocky against s"
   },
   {
    "rank": 6,
@@ -340,19 +340,19 @@
   },
   {
    "rank": 18,
-   "name": "Gran Torino",
-   "genre": "Drama",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video118/v4/d3/9c/38/d39c3894-639e-20ea-28a0-9f08cc3dc6b5/pr_source.lsr/115x170bb.png",
-   "url": "https://tv.apple.com/us/movie/id523502254",
-   "summary": "Academy Award-winner Clint Eastwood (\"Million Dollar Baby,\" \"Mystic River\") directs and stars as disgruntled Korean War "
-  },
-  {
-   "rank": 19,
    "name": "The Hunger Games: The Ballad of Songbirds and Snakes",
    "genre": "Action & Adventure",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/5e/05/a9/5e05a98f-1a69-cb03-38d7-30560cb5d566/THG_BSS_iTunes_Transactional-Movies-Cover.png/115x170bb.png",
    "url": "https://tv.apple.com/us/movie/id1715087295",
    "summary": "In this prequel to The Hunger Games, a young Coriolanus (Tom Blyth) is the last hope for the once-proud Snow family that"
+  },
+  {
+   "rank": 19,
+   "name": "Gran Torino",
+   "genre": "Drama",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video118/v4/d3/9c/38/d39c3894-639e-20ea-28a0-9f08cc3dc6b5/pr_source.lsr/115x170bb.png",
+   "url": "https://tv.apple.com/us/movie/id523502254",
+   "summary": "Academy Award-winner Clint Eastwood (\"Million Dollar Baby,\" \"Mystic River\") directs and stars as disgruntled Korean War "
   },
   {
    "rank": 20,
@@ -364,19 +364,19 @@
   },
   {
    "rank": 21,
-   "name": "Dr. Seuss' How the Grinch Stole Christmas",
-   "genre": "Comedy",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video118/v4/bf/0b/e1/bf0be135-a099-6281-4a63-84faf9ac15be/contsched.kgbrgwoe.lsr/115x170bb.png",
-   "url": "https://tv.apple.com/us/movie/id286621192",
-   "summary": "Discover the magic of the Mean One this holiday season! Oscar-winning director Ron Howard and Oscar®-winning producer Br"
-  },
-  {
-   "rank": 22,
    "name": "The Cat In the Hat",
    "genre": "Comedy",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/d9/4f/82/d94f82d3-482f-ccef-89e9-2c577d3efd4a/CatintheHat_2026_PREM_V_KA_TT_2000x3000_300dpi_EN.jpg/115x170bb.png",
    "url": "https://tv.apple.com/us/movie/id6823693602",
    "summary": "Meet the Cat in the Hat you don't know! In the tradition of Dr. Seuss, The Cat in the Hat is an all-new, epic adventure "
+  },
+  {
+   "rank": 22,
+   "name": "Dr. Seuss' How the Grinch Stole Christmas",
+   "genre": "Comedy",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video118/v4/bf/0b/e1/bf0be135-a099-6281-4a63-84faf9ac15be/contsched.kgbrgwoe.lsr/115x170bb.png",
+   "url": "https://tv.apple.com/us/movie/id286621192",
+   "summary": "Discover the magic of the Mean One this holiday season! Oscar-winning director Ron Howard and Oscar®-winning producer Br"
   },
   {
    "rank": 23,

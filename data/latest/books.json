@@ -389,19 +389,19 @@
   },
   {
    "rank": 24,
-   "name": "Peculiar Star̴s",
-   "artist": "Rеb̴eссa Yаrrοꜱ",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/e3/96/02/e3960236-baaa-a5d9-48a8-cbd8f828c9ad/6c301596-166d-4a7d-9fea-f5f2fca76c4a_cover_image.png/100x155bb.png",
-   "url": "https://books.apple.com/us/book/peculiar-star-s/id6843866453",
-   "genre": "Fantasy"
-  },
-  {
-   "rank": 25,
    "name": "Whale Harbor",
    "artist": "Mary Beth Keane",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/00/ed/04/00ed0463-3c4e-a293-488d-28499cbf06f5/9781668224656.jpg/100x152bb.png",
    "url": "https://books.apple.com/us/book/whale-harbor/id6759389034",
    "genre": "Family Fiction & Literature"
+  },
+  {
+   "rank": 25,
+   "name": "Unsheltered",
+   "artist": "Barbara Kingsolver",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication118/v4/a1/3b/17/a13b1799-021a-4a84-6f4e-ad78aa3a71b3/9780062684745.jpg/100x151bb.png",
+   "url": "https://books.apple.com/us/book/unsheltered/id1286659285",
+   "genre": "Literary Fiction"
   }
  ]
 }

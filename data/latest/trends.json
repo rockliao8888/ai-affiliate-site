@@ -1,168 +1,172 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "hot": [
   {
    "rank": 1,
-   "q": "徐永明",
-   "views": 26666,
-   "desc": "台湾政治人物",
-   "url": "https://zh.wikipedia.org/zh-tw/%E5%BE%90%E6%B0%B8%E6%98%8E",
+   "q": "2026年度新城勁爆頒獎禮得獎名單",
+   "views": 21015,
+   "desc": "",
+   "url": "https://zh.wikipedia.org/zh-tw/2026%E5%B9%B4%E5%BA%A6%E6%96%B0%E5%9F%8E%E5%8B%81%E7%88%86%E9%A0%92%E7%8D%8E%E7%A6%AE%E5%BE%97%E7%8D%8E%E5%90%8D%E5%96%AE",
    "rising": true
   },
   {
    "rank": 2,
-   "q": "車侑城",
-   "views": 22422,
-   "desc": "美國籃球運動員",
-   "url": "https://zh.wikipedia.org/zh-tw/%E8%BB%8A%E4%BE%91%E5%9F%8E",
+   "q": "毛远新",
+   "views": 17293,
+   "desc": "毛泽东的侄子",
+   "url": "https://zh.wikipedia.org/zh-tw/%E6%AF%9B%E8%BF%9C%E6%96%B0",
    "rising": false
   },
   {
    "rank": 3,
    "q": "夢響年代",
-   "views": 16528,
+   "views": 15931,
    "desc": "2026年Netflix原創韓國劇集",
    "url": "https://zh.wikipedia.org/zh-tw/%E5%A4%A2%E9%9F%BF%E5%B9%B4%E4%BB%A3",
    "rising": false
   },
   {
    "rank": 4,
-   "q": "復仇者聯盟：末日崛起",
-   "views": 11683,
-   "desc": "2026年美國超級英雄電影",
-   "url": "https://zh.wikipedia.org/zh-tw/%E5%BE%A9%E4%BB%87%E8%80%85%E8%81%AF%E7%9B%9F%EF%BC%9A%E6%9C%AB%E6%97%A5%E5%B4%9B%E8%B5%B7",
+   "q": "車侑城",
+   "views": 11481,
+   "desc": "美國籃球運動員",
+   "url": "https://zh.wikipedia.org/zh-tw/%E8%BB%8A%E4%BE%91%E5%9F%8E",
    "rising": false
   },
   {
    "rank": 5,
-   "q": "毛远新",
-   "views": 11106,
-   "desc": "毛泽东的侄子",
-   "url": "https://zh.wikipedia.org/zh-tw/%E6%AF%9B%E8%BF%9C%E6%96%B0",
-   "rising": true
+   "q": "徐永明",
+   "views": 11254,
+   "desc": "台湾政治人物",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%BE%90%E6%B0%B8%E6%98%8E",
+   "rising": false
   },
   {
    "rank": 6,
    "q": "紫色大丽花",
-   "views": 10700,
+   "views": 10903,
    "desc": "2026中国电视剧",
    "url": "https://zh.wikipedia.org/zh-tw/%E7%B4%AB%E8%89%B2%E5%A4%A7%E4%B8%BD%E8%8A%B1",
    "rising": false
   },
   {
    "rank": 7,
-   "q": "哈利波特 (電視劇)",
-   "views": 10424,
-   "desc": "HBO即將推出的電視劇",
-   "url": "https://zh.wikipedia.org/zh-tw/%E5%93%88%E5%88%A9%E6%B3%A2%E7%89%B9_%28%E9%9B%BB%E8%A6%96%E5%8A%87%29",
+   "q": "復仇者聯盟：末日崛起",
+   "views": 10123,
+   "desc": "2026年美國超級英雄電影",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%BE%A9%E4%BB%87%E8%80%85%E8%81%AF%E7%9B%9F%EF%BC%9A%E6%9C%AB%E6%97%A5%E5%B4%9B%E8%B5%B7",
    "rising": false
   },
   {
    "rank": 8,
-   "q": "兰香如故",
-   "views": 9106,
-   "desc": "2026年中国戏剧",
-   "url": "https://zh.wikipedia.org/zh-tw/%E5%85%B0%E9%A6%99%E5%A6%82%E6%95%85",
-   "rising": false
-  },
-  {
-   "rank": 9,
    "q": "新聊斋",
-   "views": 9078,
+   "views": 9807,
    "desc": "",
    "url": "https://zh.wikipedia.org/zh-tw/%E6%96%B0%E8%81%8A%E6%96%8B",
    "rising": false
   },
   {
+   "rank": 9,
+   "q": "兰香如故",
+   "views": 8689,
+   "desc": "2026年中国戏剧",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%85%B0%E9%A6%99%E5%A6%82%E6%95%85",
+   "rising": false
+  },
+  {
    "rank": 10,
+   "q": "哈利波特 (電視劇)",
+   "views": 8005,
+   "desc": "HBO即將推出的電視劇",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%93%88%E5%88%A9%E6%B3%A2%E7%89%B9_%28%E9%9B%BB%E8%A6%96%E5%8A%87%29",
+   "rising": false
+  },
+  {
+   "rank": 11,
    "q": "我們的藍調時光 (臺灣電視劇)",
-   "views": 7870,
+   "views": 7096,
    "desc": "",
    "url": "https://zh.wikipedia.org/zh-tw/%E6%88%91%E5%80%91%E7%9A%84%E8%97%8D%E8%AA%BF%E6%99%82%E5%85%89_%28%E8%87%BA%E7%81%A3%E9%9B%BB%E8%A6%96%E5%8A%87%29",
    "rising": false
   },
   {
-   "rank": 11,
-   "q": "情书 (1995年电影)",
-   "views": 7698,
-   "desc": "1995年岩井俊二的電影",
-   "url": "https://zh.wikipedia.org/zh-tw/%E6%83%85%E4%B9%A6_%281995%E5%B9%B4%E7%94%B5%E5%BD%B1%29",
-   "rising": true
+   "rank": 12,
+   "q": "天賦 (韓國電視劇)",
+   "views": 6924,
+   "desc": "2026年南韓電視劇",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%A4%A9%E8%B3%A6_%28%E9%9F%93%E5%9C%8B%E9%9B%BB%E8%A6%96%E5%8A%87%29",
+   "rising": false
   },
   {
-   "rank": 12,
+   "rank": 13,
    "q": "六四事件",
-   "views": 7339,
+   "views": 6711,
    "desc": "1989年4月开始的中华人民共和国抗议示威活动，当年6月4日始遭到中国人民解放军武力镇压",
    "url": "https://zh.wikipedia.org/zh-tw/%E5%85%AD%E5%9B%9B%E4%BA%8B%E4%BB%B6",
    "rising": false
   },
   {
-   "rank": 13,
-   "q": "警是個大佬",
-   "views": 7078,
-   "desc": "2026年香港電視劇集",
-   "url": "https://zh.wikipedia.org/zh-tw/%E8%AD%A6%E6%98%AF%E5%80%8B%E5%A4%A7%E4%BD%AC",
-   "rising": false
-  },
-  {
    "rank": 14,
-   "q": "T-ara",
-   "views": 6789,
-   "desc": "韓國女子偶像團體",
-   "url": "https://zh.wikipedia.org/zh-tw/T-ara",
-   "rising": false
-  },
-  {
-   "rank": 15,
-   "q": "朱邦復",
-   "views": 6763,
-   "desc": "台湾计算科学家",
-   "url": "https://zh.wikipedia.org/zh-tw/%E6%9C%B1%E9%82%A6%E5%BE%A9",
-   "rising": true
-  },
-  {
-   "rank": 16,
    "q": "陈靖可",
-   "views": 6523,
+   "views": 6680,
    "desc": "中国男演员",
    "url": "https://zh.wikipedia.org/zh-tw/%E9%99%88%E9%9D%96%E5%8F%AF",
    "rising": false
   },
   {
-   "rank": 17,
-   "q": "丁瑀",
-   "views": 6304,
-   "desc": "台湾政治人物",
-   "url": "https://zh.wikipedia.org/zh-tw/%E4%B8%81%E7%91%80",
+   "rank": 15,
+   "q": "米津玄師",
+   "views": 6128,
+   "desc": "日本创作型男歌手",
+   "url": "https://zh.wikipedia.org/zh-tw/%E7%B1%B3%E6%B4%A5%E7%8E%84%E5%B8%AB",
    "rising": false
   },
   {
-   "rank": 18,
-   "q": "长津湖战役",
-   "views": 6030,
-   "desc": "朝鮮戰爭戰役",
-   "url": "https://zh.wikipedia.org/zh-tw/%E9%95%BF%E6%B4%A5%E6%B9%96%E6%88%98%E5%BD%B9",
-   "rising": false
-  },
-  {
-   "rank": 19,
+   "rank": 16,
    "q": "习近平",
-   "views": 5901,
+   "views": 5904,
    "desc": "中国共产党中央委员会总书记（2012年至今）",
    "url": "https://zh.wikipedia.org/zh-tw/%E4%B9%A0%E8%BF%91%E5%B9%B3",
    "rising": false
   },
   {
-   "rank": 20,
+   "rank": 17,
    "q": "BESTie",
-   "views": 5541,
+   "views": 5576,
    "desc": "",
    "url": "https://zh.wikipedia.org/zh-tw/BESTie",
+   "rising": false
+  },
+  {
+   "rank": 18,
+   "q": "信號2",
+   "views": 4999,
+   "desc": "",
+   "url": "https://zh.wikipedia.org/zh-tw/%E4%BF%A1%E8%99%9F2",
+   "rising": false
+  },
+  {
+   "rank": 19,
+   "q": "朱邦復",
+   "views": 4871,
+   "desc": "台湾计算科学家",
+   "url": "https://zh.wikipedia.org/zh-tw/%E6%9C%B1%E9%82%A6%E5%BE%A9",
+   "rising": false
+  },
+  {
+   "rank": 20,
+   "q": "警是個大佬",
+   "views": 4804,
+   "desc": "2026年香港電視劇集",
+   "url": "https://zh.wikipedia.org/zh-tw/%E8%AD%A6%E6%98%AF%E5%80%8B%E5%A4%A7%E4%BD%AC",
    "rising": false
   }
  ],
  "faq": [
+  {
+   "q": "2026年哪場颶風三次達到五級颶風強度，並在其生命週期的後期侵襲墨西哥西北部地區？",
+   "url": "https://zh.wikipedia.org/zh-tw/%E9%A2%B6%E9%A2%A8%E6%B3%A2%E7%BE%85"
+  },
   {
    "q": "哪家公司是中國建設銀行與摩根士丹利在華合資建立的投資銀行？",
    "url": "https://zh.wikipedia.org/zh-tw/%E4%B8%AD%E9%87%91%E5%85%AC%E5%8F%B8"
@@ -278,179 +282,175 @@
   {
    "q": "哪一口臺灣新竹縣峨眉鄉的古井在峨眉開庄就已存在，今位於峨眉國小？",
    "url": "https://zh.wikipedia.org/zh-tw/%E5%B3%A8%E7%9C%89%E5%BA%84%E8%80%81%E5%8F%A4%E4%BA%95"
-  },
-  {
-   "q": "美國12家地區性聯邦準備銀行中，哪一家聯準銀行的總裁為聯邦公開市場委員會（FOMC）常任委員，且歷任總裁中曾有人出任聯邦準備理事會主席及美國財政部長？",
-   "url": "https://zh.wikipedia.org/zh-tw/%E7%B4%90%E7%B4%84%E8%81%AF%E9%82%A6%E6%BA%96%E5%82%99%E9%8A%80%E8%A1%8C%E7%B8%BD%E8%A3%81%E5%88%97%E8%A1%A8"
   }
  ],
  "onthisday": [
   {
-   "year": 1979,
-   "text": "苏联军队在喀布尔暗杀阿富汗人民民主党总书记哈菲佐拉·阿明，并且进驻阿富汗各地。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E5%96%80%E5%B8%83%E5%B0%94"
+   "year": 1943,
+   "text": "苏联政府以军中大量卡尔梅克人投敌为由，将其强制迁移至阿尔泰边疆区、鄂木斯克、新西伯利亚等地。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E9%98%BF%E5%B0%94%E6%B3%B0%E8%BE%B9%E7%96%86%E5%8C%BA"
   },
   {
-   "year": 1949,
-   "text": "荷兰朱丽安娜女王签署放弃荷属东印度地区主权的文件，正式承认印度尼西亚独立。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E6%9C%B1%E4%B8%BD%E5%AE%89%E5%A8%9C%E5%A5%B3%E7%8E%8B"
+   "year": 1908,
+   "text": "义大利西西里岛近海发生MW 7.1级的强烈地震，造成7.5万至8.2万人死亡，为欧洲史上死伤最惨重的地震。",
+   "url": "https://zh.wikipedia.org/zh-tw/1908%E5%B9%B4%E5%A2%A8%E8%A5%BF%E6%8B%BF%E5%9C%B0%E9%9C%87"
   },
   {
-   "year": 1945,
-   "text": "依据布雷顿森林协定，国际货币基金组织于美国华盛顿特区正式成立。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E5%B8%83%E9%9B%B7%E9%A1%BF%E6%A3%AE%E6%9E%97%E4%BD%93%E7%B3%BB"
+   "year": 1857,
+   "text": "英国与法国借口亚罗号事件及西林教案联合进攻及占领广州城，并于一周后俘获两广总督叶名琛。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E4%BA%9E%E7%BE%85%E8%99%9F%E4%BA%8B%E4%BB%B6"
   },
   {
-   "year": 1923,
-   "text": "日本社会主义者难波大助于东京虎之门外企图刺杀摄政宫裕仁亲王未遂，导致第二次山本内阁总辞。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E8%99%8E%E4%B9%8B%E9%96%80"
+   "year": 1767,
+   "text": "率领军队抵抗缅甸入侵的将领郑昭在吞武里被拥立为暹罗国王，建立吞武里王国。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%90%9E%E6%AD%A6%E9%87%8C"
   },
   {
-   "year": 537,
-   "text": "拜占庭帝国皇帝查士丁尼一世参与位于君士坦丁堡的圣索菲亚大教堂（图）落成仪式。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E6%9F%A5%E5%A3%AB%E4%B8%81%E5%B0%BC%E4%B8%80%E4%B8%96"
+   "year": 1612,
+   "text": "义大利天文学家伽利略·伽利莱首次观测到海王星（图），但他误以为是一颗恒星。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E6%B5%B7%E7%8E%8B%E6%98%9F"
   }
  ],
  "hot_world": [
   {
    "rank": 1,
    "q": "King (2026 film)",
-   "views": 539928,
+   "views": 461954,
    "desc": "Indian film by Siddharth Anand",
    "url": "https://en.wikipedia.org/wiki/King_%282026_film%29"
   },
   {
    "rank": 2,
-   "q": "Harry Potter (TV series)",
-   "views": 534810,
-   "desc": "HBO fantasy television series",
-   "url": "https://en.wikipedia.org/wiki/Harry_Potter_%28TV_series%29"
-  },
-  {
-   "rank": 3,
    "q": "Avengers: Doomsday",
-   "views": 438750,
+   "views": 438901,
    "desc": "2026 Marvel Studios film",
    "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday"
   },
   {
+   "rank": 3,
+   "q": "Harry Potter (TV series)",
+   "views": 382687,
+   "desc": "HBO fantasy television series",
+   "url": "https://en.wikipedia.org/wiki/Harry_Potter_%28TV_series%29"
+  },
+  {
    "rank": 4,
    "q": "Werwulf",
-   "views": 423713,
+   "views": 320848,
    "desc": "2026 film by Robert Eggers",
    "url": "https://en.wikipedia.org/wiki/Werwulf"
   },
   {
    "rank": 5,
    "q": "Clint Eastwood",
-   "views": 258215,
+   "views": 200954,
    "desc": "American actor and filmmaker (1930–2026)",
    "url": "https://en.wikipedia.org/wiki/Clint_Eastwood"
   },
   {
    "rank": 6,
    "q": "The Further Mis-Adventures of Cliff Booth",
-   "views": 186628,
+   "views": 185452,
    "desc": "2026 film by David Fincher",
    "url": "https://en.wikipedia.org/wiki/The_Further_Mis-Adventures_of_Cliff_Booth"
   },
   {
    "rank": 7,
-   "q": "Bel Powley",
-   "views": 164862,
-   "desc": "British actress (born 1992)",
-   "url": "https://en.wikipedia.org/wiki/Bel_Powley"
-  },
-  {
-   "rank": 8,
    "q": "Dune: Part Three",
-   "views": 160919,
+   "views": 177691,
    "desc": "2026 film by Denis Villeneuve",
    "url": "https://en.wikipedia.org/wiki/Dune%3A_Part_Three"
   },
   {
+   "rank": 8,
+   "q": "Aakasamlo Oka Tara",
+   "views": 160797,
+   "desc": "2026 Indian film by Pavan Sadineni",
+   "url": "https://en.wikipedia.org/wiki/Aakasamlo_Oka_Tara"
+  },
+  {
    "rank": 9,
-   "q": "Boxing Day",
-   "views": 159207,
-   "desc": "British-origin holiday on 26 December",
-   "url": "https://en.wikipedia.org/wiki/Boxing_Day"
+   "q": "Irandu Vaanam",
+   "views": 140748,
+   "desc": "2026 film directed by Ram Kumar",
+   "url": "https://en.wikipedia.org/wiki/Irandu_Vaanam"
   },
   {
    "rank": 10,
    "q": "Deaths in 2026",
-   "views": 140747,
+   "views": 140611,
    "desc": "",
    "url": "https://en.wikipedia.org/wiki/Deaths_in_2026"
   },
   {
    "rank": 11,
-   "q": "Aakasamlo Oka Tara",
-   "views": 139537,
-   "desc": "2026 Indian film by Pavan Sadineni",
-   "url": "https://en.wikipedia.org/wiki/Aakasamlo_Oka_Tara"
+   "q": "Bel Powley",
+   "views": 138593,
+   "desc": "British actress (born 1992)",
+   "url": "https://en.wikipedia.org/wiki/Bel_Powley"
   },
   {
    "rank": 12,
-   "q": "Arabella Stanton",
-   "views": 137024,
-   "desc": "British actress (born 2014)",
-   "url": "https://en.wikipedia.org/wiki/Arabella_Stanton"
-  },
-  {
-   "rank": 13,
-   "q": "John Lithgow",
-   "views": 124475,
-   "desc": "American actor (born 1945)",
-   "url": "https://en.wikipedia.org/wiki/John_Lithgow"
-  },
-  {
-   "rank": 14,
-   "q": "Zakk Wylde",
-   "views": 123245,
-   "desc": "American rock musician (born 1967)",
-   "url": "https://en.wikipedia.org/wiki/Zakk_Wylde"
-  },
-  {
-   "rank": 15,
-   "q": "Ah Meng",
-   "views": 121993,
-   "desc": "Sumatran orangutan in Singapore (1960–2008)",
-   "url": "https://en.wikipedia.org/wiki/Ah_Meng"
-  },
-  {
-   "rank": 16,
    "q": "Dominic McLaughlin",
-   "views": 118825,
+   "views": 129529,
    "desc": "British actor",
    "url": "https://en.wikipedia.org/wiki/Dominic_McLaughlin"
   },
   {
+   "rank": 13,
+   "q": "Beau Greaves",
+   "views": 125964,
+   "desc": "English darts player (born 2004)",
+   "url": "https://en.wikipedia.org/wiki/Beau_Greaves"
+  },
+  {
+   "rank": 14,
+   "q": "Arabella Stanton",
+   "views": 111374,
+   "desc": "British actress (born 2014)",
+   "url": "https://en.wikipedia.org/wiki/Arabella_Stanton"
+  },
+  {
+   "rank": 15,
+   "q": "Jumanji: Open World",
+   "views": 106093,
+   "desc": "2026 film by Jake Kasdan",
+   "url": "https://en.wikipedia.org/wiki/Jumanji%3A_Open_World"
+  },
+  {
+   "rank": 16,
+   "q": "Ah Meng",
+   "views": 104977,
+   "desc": "Sumatran orangutan in Singapore (1960–2008)",
+   "url": "https://en.wikipedia.org/wiki/Ah_Meng"
+  },
+  {
    "rank": 17,
-   "q": "National Payments Corporation of India",
-   "views": 117303,
-   "desc": "Indian public sector company",
-   "url": "https://en.wikipedia.org/wiki/National_Payments_Corporation_of_India"
+   "q": "2027 PDC World Darts Championship",
+   "views": 102214,
+   "desc": "Darts tournament",
+   "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
   },
   {
    "rank": 18,
-   "q": "Irandu Vaanam",
-   "views": 116525,
-   "desc": "2026 film directed by Ram Kumar",
-   "url": "https://en.wikipedia.org/wiki/Irandu_Vaanam"
+   "q": "Elizabeth Debicki",
+   "views": 99688,
+   "desc": "Australian actress (born 1990)",
+   "url": "https://en.wikipedia.org/wiki/Elizabeth_Debicki"
   },
   {
    "rank": 19,
-   "q": "Janet McTeer",
-   "views": 114112,
-   "desc": "English actress (born 1961)",
-   "url": "https://en.wikipedia.org/wiki/Janet_McTeer"
+   "q": "Paapa Essiedu",
+   "views": 96487,
+   "desc": "British actor (born 1990)",
+   "url": "https://en.wikipedia.org/wiki/Paapa_Essiedu"
   },
   {
    "rank": 20,
-   "q": "Nick Frost",
-   "views": 112525,
-   "desc": "English actor, comedian and screenwriter (born 1972)",
-   "url": "https://en.wikipedia.org/wiki/Nick_Frost"
+   "q": "Ansel Adams",
+   "views": 95509,
+   "desc": "American photographer and environmentalist (1902–1984)",
+   "url": "https://en.wikipedia.org/wiki/Ansel_Adams"
   }
  ]
 }

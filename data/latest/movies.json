@@ -58,14 +58,6 @@
   },
   {
    "rank": 8,
-   "name": "俘虜",
-   "genre": "劇情片",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video124/v4/ad/5e/aa/ad5eaa65-a030-4fd7-02de-a055928289dc/deltamactaiwanmerrychristmasmrlawrence_PosterArt_tw.png/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id1552821493",
-   "summary": "日本導演大島渚的首部英文發音電影,大衛鮑伊、坂本龍一、湯姆康提以及北野武主演,描述一群英軍俘虜在日軍戰俘營的遭遇,透過東西方不同的文化觀,來看待紀律誠信與榮譽等問題。"
-  },
-  {
-   "rank": 9,
    "name": "飢餓遊戲 The Hunger Games",
    "genre": "動作與歷險",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/14/dd/b5/14ddb5cb-a98f-b35b-c032-342827bdefce/HungerGamesThe_iTunes_Transactional-Movies-Cover.jpg/115x170bb.png",
@@ -73,15 +65,15 @@
    "summary": "《飢餓遊戲》系列的第一部電影。根據暢銷小說改編，十六歲的凱妮絲（珍妮佛勞倫斯飾）自願代替妹妹參加飢餓遊戲。"
   },
   {
-   "rank": 10,
-   "name": "The Godfather",
+   "rank": 9,
+   "name": "俘虜",
    "genre": "劇情片",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/b1/6e/80/b16e8059-04d0-f486-94e2-71eb42565d8a/pr_source.jpg/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id534906082",
-   "summary": "Francis Ford Coppola's epic masterpiece features Marlon Brando in his Oscar©-winning role as the patriarch of the Corleo"
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video124/v4/ad/5e/aa/ad5eaa65-a030-4fd7-02de-a055928289dc/deltamactaiwanmerrychristmasmrlawrence_PosterArt_tw.png/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id1552821493",
+   "summary": "日本導演大島渚的首部英文發音電影,大衛鮑伊、坂本龍一、湯姆康提以及北野武主演,描述一群英軍俘虜在日軍戰俘營的遭遇,透過東西方不同的文化觀,來看待紀律誠信與榮譽等問題。"
   },
   {
-   "rank": 11,
+   "rank": 10,
    "name": "哈利波特 消失的密室",
    "genre": "兒童與家庭",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/3f/94/b2/3f94b2bb-c375-d518-c43c-663700705ca9/HP2_ChamberOfSecrets_2026_V_DD_KA_TT_2000x3000_300dpi_TW.jpg/115x170bb.png",
@@ -89,7 +81,7 @@
    "summary": "哈利波特繼續進行他的大冒險...在德思禮家度過漫長的暑假，哈利波特竟然無法搭上回霍格華茲特魔法與巫術學院的快車，返校開始第二個學年。哈利唯一的選擇是飛天魔法車，但是很不幸的，車子撞壞了珍貴的（也非常生氣的）渾拼柳。但是這一切跟開學後在霍格華"
   },
   {
-   "rank": 12,
+   "rank": 11,
    "name": "刺激",
    "genre": "劇情片",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video115/v4/8d/24/78/8d24784e-5b53-8814-d04a-d6487eb247fd/pr_source.lsr/115x170bb.png",
@@ -97,12 +89,20 @@
    "summary": "国际著名演员蒂姆·罗宾斯和摩根·弗里曼联袂出演《肖申克的救赎》，讲述了一个有关高墙中的希望、友谊和赎罪的伟大故事。本片由斯蒂芬·金的畅销小说改编，深刻地对人性进行了探讨。瑞德（弗里曼）被判处终身监禁，而安迪·杜佛兰被错判为谋杀犯，在二十多年"
   },
   {
-   "rank": 13,
+   "rank": 12,
    "name": "惡靈古堡：爆發夜",
    "genre": "恐怖片",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/2b/4a/74/2b4a745e-32bb-6c7a-d2b9-593e5d119c3c/DP_10619149_ResidentEvil_2026_2000x3000_TW.png/115x170bb.png",
    "url": "https://tv.apple.com/tw/movie/id6807575287",
    "summary": "醫療快遞員布萊恩在毫無預警之下，被捲入一場充滿動作、毫不停歇的生存競賽。"
+  },
+  {
+   "rank": 13,
+   "name": "The Godfather",
+   "genre": "劇情片",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/b1/6e/80/b16e8059-04d0-f486-94e2-71eb42565d8a/pr_source.jpg/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id534906082",
+   "summary": "Francis Ford Coppola's epic masterpiece features Marlon Brando in his Oscar©-winning role as the patriarch of the Corleo"
   },
   {
    "rank": 14,
@@ -122,11 +122,11 @@
   },
   {
    "rank": 16,
-   "name": "A Fistful of Dollars",
-   "genre": "西部片",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/47/cc/61/47cc619c-6167-ecfe-4789-9b92a4b5cfc0/pr_source.lsr/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id279238067",
-   "summary": "A pancho-clad, cigar-chewing, mysterious 'Man with No Name' rides into a small frontier town which is embroiled in a str"
+   "name": "飢餓遊戲：星火燎原",
+   "genre": "動作與歷險",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video114/v4/27/17/3e/27173ebc-5ecf-ab35-e113-7050f9aa1389/pr_source.lsr/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id1449540500",
+   "summary": "在【飢餓遊戲：星火燎原】中，一開始凱妮絲·艾佛丁在贏得第74屆飢餓遊戲後，跟同鄉貢品比德·梅爾拉克一起安全返家，不過獲勝也表示他們又要再度離開親友，到各區展開「勝利者巡禮」。在途中，凱妮絲感覺到叛亂似乎到一觸即發，但是都城仍大權在握，接著史"
   },
   {
    "rank": 17,
@@ -138,11 +138,11 @@
   },
   {
    "rank": 18,
-   "name": "The Godfather, Part II",
+   "name": "偶然與想像",
    "genre": "劇情片",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/56/3b/11/563b11e6-7264-e05a-525f-e22ae233cb03/pr_source.jpg/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id534960656",
-   "summary": "This brilliant companion piece to the original The Godfather continues the saga of two generations of successive power w"
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video122/v4/72/4f/1f/724f1ff4-1ef3-eaaa-6feb-1ea0a760bb55/wheel_of_fortune_and_fantasy_tw_poster_p3.lsr/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id1618700856",
+   "summary": "世界到了明天也沒有結束，然後呢？\n一部以偶然發生後的想像力為主題的短編集，宛如三段樂章，在最離奇的轉折閃爍不凡的迷人光芒。\n第壹章：魔法（也比不上的虛幻）\n外拍結束後，兩位好友一同搭車回家。聽著摯友分享最近浪漫的邂逅，也想起了自己的故事。這"
   },
   {
    "rank": 19,
@@ -154,22 +154,6 @@
   },
   {
    "rank": 20,
-   "name": "飢餓遊戲：星火燎原",
-   "genre": "動作與歷險",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video114/v4/27/17/3e/27173ebc-5ecf-ab35-e113-7050f9aa1389/pr_source.lsr/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id1449540500",
-   "summary": "在【飢餓遊戲：星火燎原】中，一開始凱妮絲·艾佛丁在贏得第74屆飢餓遊戲後，跟同鄉貢品比德·梅爾拉克一起安全返家，不過獲勝也表示他們又要再度離開親友，到各區展開「勝利者巡禮」。在途中，凱妮絲感覺到叛亂似乎到一觸即發，但是都城仍大權在握，接著史"
-  },
-  {
-   "rank": 21,
-   "name": "沙丘",
-   "genre": "科幻與奇幻片",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/db/70/97/db709776-087a-f9e8-1528-01ea84489fb8/pr_source.lsr/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id1585877256",
-   "summary": "《沙丘》講述保羅亞崔迪的故事，刻劃充滿神話色彩且高潮迭起的英雄征途。男主角是名天賦異稟的少年，生來命定不凡，他雖難以理解肩負使命，卻注定踏上旅程，勇闖宇宙最危險的星球，拯救家人與族人的命運。沙丘世代，邪惡勢力衝突頻生，為了掌控有力激發人類最"
-  },
-  {
-   "rank": 22,
    "name": "開麥拉驚魂  (Tropic Thunder)",
    "genre": "喜劇",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/ed/8b/9c/ed8b9cfb-b62e-d058-6c81-082b1143fc72/TropicThunder_EN_2000x3000.png/115x170bb.png",
@@ -177,15 +161,23 @@
    "summary": "班史提勒，傑克布萊克，小勞勃道尼主演這部自戀的一群演員們想要拍攝最昂貴的戰爭影片。在電影公司因為成本太高而取消拍攝之後，洩氣的導演拒絕停拍，帶領着他的演員們到東南亞的叢林裡，在那裡他們遇到了真正的邪惡份子。"
   },
   {
-   "rank": 23,
-   "name": "偶然與想像",
-   "genre": "劇情片",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video122/v4/72/4f/1f/724f1ff4-1ef3-eaaa-6feb-1ea0a760bb55/wheel_of_fortune_and_fantasy_tw_poster_p3.lsr/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id1618700856",
-   "summary": "世界到了明天也沒有結束，然後呢？\n一部以偶然發生後的想像力為主題的短編集，宛如三段樂章，在最離奇的轉折閃爍不凡的迷人光芒。\n第壹章：魔法（也比不上的虛幻）\n外拍結束後，兩位好友一同搭車回家。聽著摯友分享最近浪漫的邂逅，也想起了自己的故事。這"
+   "rank": 21,
+   "name": "A Fistful of Dollars",
+   "genre": "西部片",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/47/cc/61/47cc619c-6167-ecfe-4789-9b92a4b5cfc0/pr_source.lsr/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id279238067",
+   "summary": "A pancho-clad, cigar-chewing, mysterious 'Man with No Name' rides into a small frontier town which is embroiled in a str"
   },
   {
-   "rank": 24,
+   "rank": 22,
+   "name": "The Godfather, Part II",
+   "genre": "劇情片",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/56/3b/11/563b11e6-7264-e05a-525f-e22ae233cb03/pr_source.jpg/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id534960656",
+   "summary": "This brilliant companion piece to the original The Godfather continues the saga of two generations of successive power w"
+  },
+  {
+   "rank": 23,
    "name": "Unforgiven (1992)",
    "genre": "西部片",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video127/v4/62/a7/54/62a7549f-4d30-1292-4c39-133f0cce50f5/pr_source.lsr/115x170bb.png",
@@ -193,12 +185,20 @@
    "summary": "克林伊斯威特，金哈克曼，摩根費里曼和理查哈里斯在無情的西部傳奇片合演，劇情敘述一位無法擺脫狂野命運的男人。艱難的美國大西部充滿英雄傳說。自從比利慕尼（伊斯威特飾）十一年前放下武器後，已將全付心力奉獻給他的孩子和竭盡心力的農場。但當慕尼受到重"
   },
   {
+   "rank": 24,
+   "name": "飢餓遊戲：自由幻夢 終結戰",
+   "genre": "動作與歷險",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video114/v4/72/25/b9/7225b9f1-22d1-2bf5-8dd6-9703e0fbe0ef/pr_source.lsr/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id1449541220",
+   "summary": "劇情接續前集，施惠國已進入全國性戰爭狀態，凱妮絲挺身對抗都城的史諾總統（唐納·蘇德蘭 飾），決心展開最後殊死戰。她與親密夥伴蓋爾（連恩·漢斯沃 飾）、芬尼克（山姆·克萊弗林 飾）和比德（喬許·哈契遜 飾）攜手反攻，集結第13區反抗軍前進都城"
+  },
+  {
    "rank": 25,
-   "name": "哈利波特 阿茲卡班的逃犯",
-   "genre": "兒童與家庭",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/84/cb/bb/84cbbba8-e3cd-4618-d6c9-316900f21977/HP3_PrisonerOfAzkaban_2026_V_DD_KA_TT_2000x3000_300dpi_TW.jpg/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id285825306",
-   "summary": "天狼星布萊克從阿茲卡班逃獄了...而且還在找哈利波特的下落！已經是青少年的哈利、榮恩與妙麗返校回霍格華茲魔法與巫術學院念三年級。然而哈利，還有整個魔法世界的命運前途黯淡，因為聲名狼藉的天狼星布萊克 -- 曾為協助黑魔王佛地魔，以單一詛咒殺了"
+   "name": "沙丘",
+   "genre": "科幻與奇幻片",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/db/70/97/db709776-087a-f9e8-1528-01ea84489fb8/pr_source.lsr/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id1585877256",
+   "summary": "《沙丘》講述保羅亞崔迪的故事，刻劃充滿神話色彩且高潮迭起的英雄征途。男主角是名天賦異稟的少年，生來命定不凡，他雖難以理解肩負使命，卻注定踏上旅程，勇闖宇宙最危險的星球，拯救家人與族人的命運。沙丘世代，邪惡勢力衝突頻生，為了掌控有力激發人類最"
   }
  ],
  "world": [
@@ -236,19 +236,19 @@
   },
   {
    "rank": 5,
-   "name": "Ghost Soldier",
-   "genre": "Action & Adventure",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/db/96/43/db9643cd-c6e7-2f43-0752-d5e52ba895f5/DP_10638661_GHOSTSOLDIER_2000x3000_PreorderwithGunKeyArt.png/115x170bb.png",
-   "url": "https://tv.apple.com/us/movie/id6828530304",
-   "summary": "In the action-thriller Ghost Soldier, Jim Caviezel stars as Henry “Fitz” Fitzgerald, a solitary man with a mysterious pa"
-  },
-  {
-   "rank": 6,
    "name": "The Hunger Games: Sunrise on the Reaping",
    "genre": "Action & Adventure",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/6f/5e/31/6f5e31e6-cd9e-8bf6-2937-f0f2b201736c/THGSunriseOnTheReaping_iTunesStore_Movies_Cvr.png/115x170bb.png",
    "url": "https://tv.apple.com/us/movie/id6833116258",
    "summary": "Set 24 years before The Hunger Games, Haymitch Abernathy enters the 50th Hunger Games—the Second Quarter Quell—setting i"
+  },
+  {
+   "rank": 6,
+   "name": "Ghost Soldier",
+   "genre": "Action & Adventure",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/db/96/43/db9643cd-c6e7-2f43-0752-d5e52ba895f5/DP_10638661_GHOSTSOLDIER_2000x3000_PreorderwithGunKeyArt.png/115x170bb.png",
+   "url": "https://tv.apple.com/us/movie/id6828530304",
+   "summary": "In the action-thriller Ghost Soldier, Jim Caviezel stars as Henry “Fitz” Fitzgerald, a solitary man with a mysterious pa"
   },
   {
    "rank": 7,

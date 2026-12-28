@@ -1,44 +1,14 @@
 {
- "date": "2026-12-27",
- "n": 27679,
- "p": 104602,
+ "date": "2026-12-28",
+ "n": 27940,
+ "p": 106723,
  "demand": [
   {
    "rank": 1,
-   "name": "照顧服務員",
-   "big": "醫療／美容／保健",
-   "n": 2543,
-   "p": 11865,
-   "lo": "3.2 萬",
-   "hi": "3.5 萬",
-   "hr": 220,
-   "pt": 345,
-   "cities": [
-    "台中市",
-    "台北市",
-    "新北市"
-   ],
-   "new": {
-    "title": "家庭照顧服務員",
-    "city": "高雄市苓雅區",
-    "sal": "月薪 32,000～35,000",
-    "url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=2739983&HIRE_ID=14904601",
-    "d": "20261226"
-   },
-   "newpt": {
-    "title": "服務照顧員",
-    "city": "台北市中山區",
-    "sal": "時薪 270",
-    "url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=2404849&HIRE_ID=14764159",
-    "d": "20261224"
-   }
-  },
-  {
-   "rank": 2,
    "name": "其它機械操作員",
    "big": "技術／維修／操作",
-   "n": 1869,
-   "p": 11738,
+   "n": 2017,
+   "p": 12858,
    "lo": "3.1 萬",
    "hi": "3.6 萬",
    "hr": null,
@@ -51,9 +21,9 @@
    "new": {
     "title": "操作工",
     "city": "高雄市岡山區",
-    "sal": "月薪 31,500～38,430",
-    "url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=1059411&HIRE_ID=14899309",
-    "d": "20261224"
+    "sal": "月薪 33,494～43,006",
+    "url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=1126841&HIRE_ID=14903903",
+    "d": "20261228"
    },
    "newpt": {
     "title": "CNC銑床作業員",
@@ -64,41 +34,71 @@
    }
   },
   {
+   "rank": 2,
+   "name": "照顧服務員",
+   "big": "醫療／美容／保健",
+   "n": 2525,
+   "p": 11822,
+   "lo": "3.2 萬",
+   "hi": "3.5 萬",
+   "hr": 220,
+   "pt": 337,
+   "cities": [
+    "台中市",
+    "台北市",
+    "新北市"
+   ],
+   "new": {
+    "title": "照顧服務員",
+    "city": "台北市大同區",
+    "sal": "時薪 250",
+    "url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=327718&HIRE_ID=14904923",
+    "d": "20261228"
+   },
+   "newpt": {
+    "title": "居家照顧服務員(適用缺工就業獎勵)",
+    "city": "屏東縣東港鎮",
+    "sal": "時薪 220～230",
+    "url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=2428331&HIRE_ID=14904853",
+    "d": "20261228"
+   }
+  },
+  {
    "rank": 3,
    "name": "餐飲服務及接待員",
    "big": "旅遊／餐飲／休閒",
    "n": 1107,
-   "p": 5503,
+   "p": 5500,
    "lo": "3.3 萬",
    "hi": "3.7 萬",
    "hr": 205,
-   "pt": 223,
+   "pt": 224,
    "cities": [
     "桃園市",
     "台北市",
     "新竹市"
    ],
    "new": {
-    "title": "內外場計時人員【京都勝牛-新竹巨城店】 -",
+    "title": "【定食8湳雅大全聯店】門市兼職服務人員",
     "city": "新竹市新竹市",
-    "sal": "時薪 230～270",
-    "url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=2311647&HIRE_ID=14752465",
-    "d": "20261224"
+    "sal": "時薪 211",
+    "url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=3416&HIRE_ID=14728269",
+    "d": "20261228"
    },
    "newpt": {
-    "title": "內外場計時人員【京都勝牛-新竹巨城店】 -",
+    "title": "【定食8湳雅大全聯店】門市兼職服務人員",
     "city": "新竹市新竹市",
-    "sal": "時薪 230～270",
-    "url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=2311647&HIRE_ID=14752465",
-    "d": "20261224"
+    "sal": "時薪 211",
+    "url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=3416&HIRE_ID=14728269",
+    "d": "20261228"
    }
   },
   {
    "rank": 4,
    "name": "專櫃／門市（人員／儲備幹部）",
    "big": "客服／門市",
-   "n": 792,
-   "p": 3354,
+   "n": 787,
+   "p": 3349,
    "lo": "3.1 萬",
    "hi": "3.6 萬",
    "hr": 200,
@@ -109,11 +109,11 @@
     "高雄市"
    ],
    "new": {
-    "title": "門市人員",
-    "city": "高雄市楠梓區",
-    "sal": "月薪 35,000～45,000",
-    "url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=2497027&HIRE_ID=14902555",
-    "d": "20261224"
+    "title": "門市計時人員(中彰投地區)",
+    "city": "台中市不限",
+    "sal": "時薪 205",
+    "url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=105593&HIRE_ID=14869461",
+    "d": "20261228"
    },
    "newpt": {
     "title": "台日商品銷售人員",
@@ -127,8 +127,8 @@
    "rank": 5,
    "name": "手工組裝體力工",
    "big": "品管／製造／環衛",
-   "n": 318,
-   "p": 2767,
+   "n": 355,
+   "p": 3272,
    "lo": "3.1 萬",
    "hi": "3.6 萬",
    "hr": null,
@@ -140,10 +140,10 @@
    ],
    "new": {
     "title": "操作工",
-    "city": "高雄市岡山區",
-    "sal": "月薪 31,500～41,958",
-    "url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=59644&HIRE_ID=14887553",
-    "d": "20261224"
+    "city": "新竹縣新埔鎮",
+    "sal": "月薪 33,494～35,839",
+    "url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=151568&HIRE_ID=14904757",
+    "d": "20261228"
    },
    "newpt": null
   },
@@ -151,8 +151,8 @@
    "rank": 6,
    "name": "製程技術員",
    "big": "品管／製造／環衛",
-   "n": 356,
-   "p": 2568,
+   "n": 355,
+   "p": 2550,
    "lo": "3.2 萬",
    "hi": "3.9 萬",
    "hr": null,
@@ -163,11 +163,11 @@
     "台南市"
    ],
    "new": {
-    "title": "裕隆汽車註廠人員(時薪)",
-    "city": "苗栗縣三義鄉",
-    "sal": "時薪 205～215",
-    "url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=97772&HIRE_ID=14904565",
-    "d": "20261226"
+    "title": "副技師(CNC銑床機台操作人員)",
+    "city": "台中市外埔區",
+    "sal": "月薪 40,000～45,000",
+    "url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=2523255&HIRE_ID=14904697",
+    "d": "20261228"
    },
    "newpt": {
     "title": "全職長期工讀生",
@@ -181,8 +181,8 @@
    "rank": 7,
    "name": "包裝作業員",
    "big": "品管／製造／環衛",
-   "n": 505,
-   "p": 2510,
+   "n": 504,
+   "p": 2503,
    "lo": "3.1 萬",
    "hi": "3.2 萬",
    "hr": 205,
@@ -193,26 +193,26 @@
     "台中市"
    ],
    "new": {
-    "title": "包裝作業員",
-    "city": "高雄市大社區",
-    "sal": "時薪 205",
-    "url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=2226499&HIRE_ID=14901857",
-    "d": "20261224"
+    "title": "設備產線管理員",
+    "city": "台南市善化區",
+    "sal": "月薪 32,000～36,000",
+    "url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=92497&HIRE_ID=14904907",
+    "d": "20261228"
    },
    "newpt": {
-    "title": "(兼職) 包裝作業員",
-    "city": "屏東縣萬巒鄉",
+    "title": "兼職人員(生產作業員)",
+    "city": "新北市新店區",
     "sal": "時薪 205",
-    "url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=357992&HIRE_ID=14865057",
-    "d": "20261224"
+    "url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=2287463&HIRE_ID=14905147",
+    "d": "20261228"
    }
   },
   {
    "rank": 8,
    "name": "保全人員",
    "big": "保全／軍警消",
-   "n": 453,
-   "p": 1819,
+   "n": 451,
+   "p": 1803,
    "lo": "3.8 萬",
    "hi": "4.2 萬",
    "hr": 315,
@@ -223,11 +223,11 @@
     "新竹縣"
    ],
    "new": {
-    "title": "協勤人員(保全)-高雄機場",
-    "city": "高雄市小港區",
-    "sal": "月薪 48,000～57,600",
-    "url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=93869&HIRE_ID=14791449",
-    "d": "20261224"
+    "title": "工地保全人員_台南萬年五街(早班)",
+    "city": "台南市不限",
+    "sal": "月薪 31,000～33,000",
+    "url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=1180430&HIRE_ID=14904967",
+    "d": "20261228"
    },
    "newpt": {
     "title": "航務安全檢查員-桃園機場",
@@ -241,8 +241,8 @@
    "rank": 9,
    "name": "環境清潔工",
    "big": "清潔／家事／托育(保母)",
-   "n": 440,
-   "p": 1594,
+   "n": 443,
+   "p": 1603,
    "lo": "3.1 萬",
    "hi": "3.2 萬",
    "hr": 205,
@@ -253,11 +253,11 @@
     "苗栗縣"
    ],
    "new": {
-    "title": "臺大醫院健康大樓B1美食街公區清潔人員(中班10:00-19:00國定例假日休假",
-    "city": "台北市中正區",
-    "sal": "月薪 31,000",
-    "url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=2444763&HIRE_ID=14904263",
-    "d": "20261225"
+    "title": "兼職社區駐點清潔員",
+    "city": "台中市不限",
+    "sal": "時薪 205",
+    "url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=2724181&HIRE_ID=14788765",
+    "d": "20261228"
    },
    "newpt": {
     "title": "固定星期日上班09:00-20:00美食街清潔員；不用洗廁所、不用洗廁所、日薪2",
@@ -271,7 +271,7 @@
    "rank": 10,
    "name": "業務人員",
    "big": "業務／貿易／銷售",
-   "n": 529,
+   "n": 525,
    "p": 1371,
    "lo": "3.5 萬",
    "hi": "4.5 萬",
@@ -283,11 +283,11 @@
     "台南市"
    ],
    "new": {
-    "title": "卡客車單位業務",
-    "city": "新北市五股區",
-    "sal": "月薪 37,000～50,000",
-    "url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=6584&HIRE_ID=14547161",
-    "d": "20261227"
+    "title": "高雄_業務人員",
+    "city": "高雄市楠梓區",
+    "sal": "月薪 38,000～46,000",
+    "url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=718172&HIRE_ID=14905059",
+    "d": "20261228"
    },
    "newpt": {
     "title": "租屋專員",
@@ -303,22 +303,22 @@
    "rank": 1,
    "name": "藥師",
    "big": "醫療／美容／保健",
-   "n": 38,
-   "p": 145,
-   "lo": "6.7 萬",
+   "n": 36,
+   "p": 130,
+   "lo": "6.5 萬",
    "hi": "7.2 萬",
    "hr": null,
    "pt": 1,
    "cities": [
     "新竹市",
     "雲林縣",
-    "台南市"
+    "嘉義市"
    ],
    "new": {
-    "title": "藥師(含儲備藥師)",
-    "city": "台南市安南區",
-    "sal": "月薪 77,500～90,000",
-    "url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=1166205&HIRE_ID=14894767",
+    "title": "預備藥師(虎尾藥局)",
+    "city": "雲林縣虎尾鎮",
+    "sal": "月薪 60,000",
+    "url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=16458&HIRE_ID=14902057",
     "d": "20261224"
    },
    "newpt": {
@@ -333,8 +333,8 @@
    "rank": 2,
    "name": "職業聯結車司機",
    "big": "物流／運輸／資材",
-   "n": 34,
-   "p": 148,
+   "n": 33,
+   "p": 146,
    "lo": "5.2 萬",
    "hi": "8 萬",
    "hr": null,
@@ -357,8 +357,8 @@
    "rank": 3,
    "name": "大廈或社區總幹事/幹事",
    "big": "經營／行政／總務",
-   "n": 33,
-   "p": 57,
+   "n": 34,
+   "p": 58,
    "lo": "4.5 萬",
    "hi": "4.5 萬",
    "hr": null,
@@ -369,11 +369,11 @@
     "新北市"
    ],
    "new": {
-    "title": "社區總幹事",
-    "city": "台北市文山區",
-    "sal": "月薪 52,000",
-    "url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=2731625&HIRE_ID=14904065",
-    "d": "20261224"
+    "title": "社區大樓總幹事(前鎮區)",
+    "city": "高雄市前鎮區",
+    "sal": "月薪 45,000",
+    "url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=109117&HIRE_ID=14904975",
+    "d": "20261228"
    },
    "newpt": null
   },
@@ -406,7 +406,7 @@
    "name": "工地監工",
    "big": "營建／製圖／施作",
    "n": 99,
-   "p": 321,
+   "p": 318,
    "lo": "4.2 萬",
    "hi": "5.5 萬",
    "hr": null,
@@ -417,11 +417,11 @@
     "台中市"
    ],
    "new": {
-    "title": "工地主任 【台北/新北】",
-    "city": "台北市內湖區",
-    "sal": "月薪 60,000",
-    "url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=90130&HIRE_ID=14713265",
-    "d": "20261224"
+    "title": "工地主任",
+    "city": "台中市北屯區",
+    "sal": "",
+    "url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=835832&HIRE_ID=14827697",
+    "d": "20261228"
    },
    "newpt": null
   },
@@ -465,11 +465,11 @@
     "南投縣"
    ],
    "new": {
-    "title": "急徵-高等法院-司機人員",
-    "city": "台北市中正區",
-    "sal": "",
-    "url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=2208093&HIRE_ID=14899343",
-    "d": "20261223"
+    "title": "遊覽車司機",
+    "city": "屏東縣屏東市",
+    "sal": "月薪 40,000～50,000",
+    "url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=2432611&HIRE_ID=14797893",
+    "d": "20261228"
    },
    "newpt": {
     "title": "遊覽車司機 / 駕駛",
@@ -484,7 +484,7 @@
    "name": "土木工程師",
    "big": "營建／製圖／施作",
    "n": 47,
-   "p": 145,
+   "p": 140,
    "lo": "4 萬",
    "hi": "5.1 萬",
    "hr": null,
@@ -495,11 +495,11 @@
     "台北市"
    ],
    "new": {
-    "title": "Project Coordinator",
-    "city": "台北市信義區",
-    "sal": "",
-    "url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=674455&HIRE_ID=14781915",
-    "d": "20261224"
+    "title": "現場工程師",
+    "city": "花蓮縣玉里鎮",
+    "sal": "月薪 48,000",
+    "url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=2418751&HIRE_ID=14879949",
+    "d": "20261228"
    },
    "newpt": null
   },
@@ -529,27 +529,33 @@
   },
   {
    "rank": 10,
-   "name": "營建施工人員",
-   "big": "營建／製圖／施作",
-   "n": 75,
-   "p": 282,
+   "name": "機電整合工程師",
+   "big": "工程／研發／生技",
+   "n": 51,
+   "p": 157,
    "lo": "4 萬",
-   "hi": "5 萬",
+   "hi": "4.8 萬",
    "hr": null,
-   "pt": 0,
+   "pt": 1,
    "cities": [
-    "新竹縣",
-    "雲林縣",
+    "高雄市",
+    "桃園市",
     "台中市"
    ],
    "new": {
-    "title": "施工人員",
-    "city": "屏東縣不限",
-    "sal": "月薪 30,900",
-    "url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=694052&HIRE_ID=14902231",
+    "title": "自動化設備電氣裝配工程師",
+    "city": "台南市仁德區",
+    "sal": "月薪 40,000",
+    "url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=2407813&HIRE_ID=14901847",
     "d": "20261224"
    },
-   "newpt": null
+   "newpt": {
+    "title": "機電工程師",
+    "city": "彰化縣線西鄉",
+    "sal": "月薪 35,000～45,000",
+    "url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=2503875&HIRE_ID=14900413",
+    "d": "20261223"
+   }
   }
  ],
  "part": [
@@ -557,30 +563,30 @@
    "rank": 1,
    "name": "照顧服務員",
    "big": "醫療／美容／保健",
-   "n": 2543,
-   "p": 11865,
+   "n": 2525,
+   "p": 11822,
    "lo": "3.2 萬",
    "hi": "3.5 萬",
    "hr": 220,
-   "pt": 345,
+   "pt": 337,
    "cities": [
     "台中市",
     "台北市",
     "新北市"
    ],
    "new": {
-    "title": "家庭照顧服務員",
-    "city": "高雄市苓雅區",
-    "sal": "月薪 32,000～35,000",
-    "url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=2739983&HIRE_ID=14904601",
-    "d": "20261226"
+    "title": "照顧服務員",
+    "city": "台北市大同區",
+    "sal": "時薪 250",
+    "url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=327718&HIRE_ID=14904923",
+    "d": "20261228"
    },
    "newpt": {
-    "title": "服務照顧員",
-    "city": "台北市中山區",
-    "sal": "時薪 270",
-    "url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=2404849&HIRE_ID=14764159",
-    "d": "20261224"
+    "title": "居家照顧服務員(適用缺工就業獎勵)",
+    "city": "屏東縣東港鎮",
+    "sal": "時薪 220～230",
+    "url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=2428331&HIRE_ID=14904853",
+    "d": "20261228"
    }
   },
   {
@@ -588,52 +594,52 @@
    "name": "餐飲服務及接待員",
    "big": "旅遊／餐飲／休閒",
    "n": 1107,
-   "p": 5503,
+   "p": 5500,
    "lo": "3.3 萬",
    "hi": "3.7 萬",
    "hr": 205,
-   "pt": 223,
+   "pt": 224,
    "cities": [
     "桃園市",
     "台北市",
     "新竹市"
    ],
    "new": {
-    "title": "內外場計時人員【京都勝牛-新竹巨城店】 -",
+    "title": "【定食8湳雅大全聯店】門市兼職服務人員",
     "city": "新竹市新竹市",
-    "sal": "時薪 230～270",
-    "url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=2311647&HIRE_ID=14752465",
-    "d": "20261224"
+    "sal": "時薪 211",
+    "url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=3416&HIRE_ID=14728269",
+    "d": "20261228"
    },
    "newpt": {
-    "title": "內外場計時人員【京都勝牛-新竹巨城店】 -",
+    "title": "【定食8湳雅大全聯店】門市兼職服務人員",
     "city": "新竹市新竹市",
-    "sal": "時薪 230～270",
-    "url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=2311647&HIRE_ID=14752465",
-    "d": "20261224"
+    "sal": "時薪 211",
+    "url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=3416&HIRE_ID=14728269",
+    "d": "20261228"
    }
   },
   {
    "rank": 3,
    "name": "兼職人員",
    "big": "其他職類",
-   "n": 443,
-   "p": 2523,
+   "n": 441,
+   "p": 2524,
    "lo": "3.2 萬",
    "hi": "3.2 萬",
    "hr": 200,
-   "pt": 171,
+   "pt": 169,
    "cities": [
     "嘉義市",
     "桃園市",
     "花蓮縣"
    ],
    "new": {
-    "title": "(1/4景美站小徵)兼職 服務人員",
+    "title": "早/晚/夜 調度計時(自備機車)(01月05日(二)內湖站徵才)",
     "city": "台北市不限",
-    "sal": "時薪 205～235",
-    "url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=41434&HIRE_ID=14902457",
-    "d": "20261224"
+    "sal": "時薪 210～255",
+    "url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=2260365&HIRE_ID=14905045",
+    "d": "20261228"
    },
    "newpt": {
     "title": "早班PT人員",
@@ -647,8 +653,8 @@
    "rank": 4,
    "name": "專櫃／門市（人員／儲備幹部）",
    "big": "客服／門市",
-   "n": 792,
-   "p": 3354,
+   "n": 787,
+   "p": 3349,
    "lo": "3.1 萬",
    "hi": "3.6 萬",
    "hr": 200,
@@ -659,11 +665,11 @@
     "高雄市"
    ],
    "new": {
-    "title": "門市人員",
-    "city": "高雄市楠梓區",
-    "sal": "月薪 35,000～45,000",
-    "url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=2497027&HIRE_ID=14902555",
-    "d": "20261224"
+    "title": "門市計時人員(中彰投地區)",
+    "city": "台中市不限",
+    "sal": "時薪 205",
+    "url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=105593&HIRE_ID=14869461",
+    "d": "20261228"
    },
    "newpt": {
     "title": "台日商品銷售人員",
@@ -677,23 +683,23 @@
    "rank": 5,
    "name": "廚師助理",
    "big": "旅遊／餐飲／休閒",
-   "n": 359,
-   "p": 1207,
+   "n": 363,
+   "p": 1218,
    "lo": "3.2 萬",
    "hi": "3.6 萬",
    "hr": 205,
-   "pt": 43,
+   "pt": 42,
    "cities": [
-    "新竹縣",
     "高雄市",
+    "新竹縣",
     "台北市"
    ],
    "new": {
-    "title": "內場正職【116/1/28(四)下午2-4點，艋舺站現場徵才】",
-    "city": "台北市不限",
-    "sal": "月薪 37,000～41,000",
-    "url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=2392871&HIRE_ID=14902559",
-    "d": "20261224"
+    "title": "煮麵人員",
+    "city": "屏東縣內埔鄉",
+    "sal": "月薪 35,000",
+    "url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=2252407&HIRE_ID=14810567",
+    "d": "20261228"
    },
    "newpt": {
     "title": "廚師助理(計時)",
@@ -707,8 +713,8 @@
    "rank": 6,
    "name": "環境清潔工",
    "big": "清潔／家事／托育(保母)",
-   "n": 440,
-   "p": 1594,
+   "n": 443,
+   "p": 1603,
    "lo": "3.1 萬",
    "hi": "3.2 萬",
    "hr": 205,
@@ -719,11 +725,11 @@
     "苗栗縣"
    ],
    "new": {
-    "title": "臺大醫院健康大樓B1美食街公區清潔人員(中班10:00-19:00國定例假日休假",
-    "city": "台北市中正區",
-    "sal": "月薪 31,000",
-    "url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=2444763&HIRE_ID=14904263",
-    "d": "20261225"
+    "title": "兼職社區駐點清潔員",
+    "city": "台中市不限",
+    "sal": "時薪 205",
+    "url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=2724181&HIRE_ID=14788765",
+    "d": "20261228"
    },
    "newpt": {
     "title": "固定星期日上班09:00-20:00美食街清潔員；不用洗廁所、不用洗廁所、日薪2",
@@ -737,8 +743,8 @@
    "rank": 7,
    "name": "大樓及辦公室清潔員",
    "big": "清潔／家事／托育(保母)",
-   "n": 328,
-   "p": 1231,
+   "n": 329,
+   "p": 1232,
    "lo": "3.1 萬",
    "hi": "3.2 萬",
    "hr": 205,
@@ -749,11 +755,11 @@
     "新竹市"
    ],
    "new": {
-    "title": "日月光駐廠清潔員【116年1月15日(五)下午14:30-16:00 宏昌等六里",
-    "city": "高雄市不限",
-    "sal": "月薪 30,900～33,400",
-    "url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=22712&HIRE_ID=14903675",
-    "d": "20261224"
+    "title": "(急)商辦清潔員",
+    "city": "台北市大安區",
+    "sal": "月薪 31,000",
+    "url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=2328217&HIRE_ID=14737893",
+    "d": "20261228"
    },
    "newpt": {
     "title": "清潔人員(長期、兼職)",
@@ -767,8 +773,8 @@
    "rank": 8,
    "name": "小客(貨)車司機",
    "big": "物流／運輸／資材",
-   "n": 430,
-   "p": 987,
+   "n": 433,
+   "p": 992,
    "lo": "3.5 萬",
    "hi": "4 萬",
    "hr": 220,
@@ -776,14 +782,14 @@
    "cities": [
     "高雄市",
     "桃園市",
-    "新北市"
+    "彰化縣"
    ],
    "new": {
     "title": "小貨車司機",
-    "city": "彰化縣和美鎮",
-    "sal": "月薪 32,000",
-    "url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=2719765&HIRE_ID=14904603",
-    "d": "20261226"
+    "city": "高雄市鳥松區",
+    "sal": "月薪 35,000",
+    "url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=350795&HIRE_ID=14904885",
+    "d": "20261228"
    },
    "newpt": {
     "title": "兼職早班蔬果送貨",
@@ -798,7 +804,7 @@
    "name": "房務員",
    "big": "旅遊／餐飲／休閒",
    "n": 161,
-   "p": 573,
+   "p": 578,
    "lo": "3.1 萬",
    "hi": "3.3 萬",
    "hr": 200,
@@ -809,11 +815,11 @@
     "台北市"
    ],
    "new": {
-    "title": "【適用職場支持輔導費】房務兼職人員",
-    "city": "台中市霧峰區",
-    "sal": "時薪 205～210",
-    "url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=2675625&HIRE_ID=14901961",
-    "d": "20261224"
+    "title": "房務人員",
+    "city": "台南市永康區",
+    "sal": "月薪 31,000～33,000",
+    "url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=2519789&HIRE_ID=14905053",
+    "d": "20261228"
    },
    "newpt": {
     "title": "房務人員(兼職)",
@@ -827,8 +833,8 @@
    "rank": 10,
    "name": "行政助理",
    "big": "經營／行政／總務",
-   "n": 591,
-   "p": 1222,
+   "n": 592,
+   "p": 1231,
    "lo": "3.1 萬",
    "hi": "3.5 萬",
    "hr": 205,
@@ -839,18 +845,18 @@
     "新北市"
    ],
    "new": {
-    "title": "商務助理人員",
-    "city": "台北市中正區",
-    "sal": "月薪 30,900～40,000",
-    "url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=233546&HIRE_ID=14892541",
-    "d": "20261226"
+    "title": "辦理「116年度南化水庫水質水量保護區－水源保育與回饋計畫」約用人員",
+    "city": "高雄市甲仙區",
+    "sal": "月薪 33,990",
+    "url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=488828&HIRE_ID=14904281",
+    "d": "20261228"
    },
    "newpt": {
     "title": "商務助理人員",
     "city": "台北市中正區",
     "sal": "月薪 30,900～40,000",
     "url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=233546&HIRE_ID=14892541",
-    "d": "20261226"
+    "d": "20261227"
    }
   }
  ],
@@ -858,124 +864,124 @@
   {
    "rank": 1,
    "name": "技術／維修／操作",
-   "p": 21074,
-   "pct": 20.1
+   "p": 22507,
+   "pct": 21.1
   },
   {
    "rank": 2,
    "name": "品管／製造／環衛",
-   "p": 18133,
-   "pct": 17.3
+   "p": 18625,
+   "pct": 17.5
   },
   {
    "rank": 3,
    "name": "醫療／美容／保健",
-   "p": 14490,
-   "pct": 13.9
+   "p": 14453,
+   "pct": 13.5
   },
   {
    "rank": 4,
    "name": "旅遊／餐飲／休閒",
-   "p": 10034,
-   "pct": 9.6
+   "p": 10002,
+   "pct": 9.4
   },
   {
    "rank": 5,
    "name": "物流／運輸／資材",
-   "p": 5596,
+   "p": 5625,
    "pct": 5.3
   },
   {
    "rank": 6,
    "name": "客服／門市",
-   "p": 5512,
-   "pct": 5.3
+   "p": 5510,
+   "pct": 5.2
   },
   {
    "rank": 7,
    "name": "營建／製圖／施作",
-   "p": 4467,
+   "p": 4598,
    "pct": 4.3
   },
   {
    "rank": 8,
    "name": "工程／研發／生技",
-   "p": 4465,
-   "pct": 4.3
+   "p": 4429,
+   "pct": 4.1
   },
   {
    "rank": 9,
    "name": "清潔／家事／托育(保母)",
-   "p": 4065,
+   "p": 4142,
    "pct": 3.9
   },
   {
    "rank": 10,
    "name": "經營／行政／總務",
-   "p": 3304,
-   "pct": 3.2
+   "p": 3308,
+   "pct": 3.1
   }
  ],
  "city": [
   {
    "rank": 1,
    "name": "桃園市",
-   "p": 14354,
-   "pct": 13.7
+   "p": 15004,
+   "pct": 14.1
   },
   {
    "rank": 2,
    "name": "高雄市",
-   "p": 12123,
+   "p": 12401,
    "pct": 11.6
   },
   {
    "rank": 3,
    "name": "台中市",
-   "p": 11423,
-   "pct": 10.9
+   "p": 11711,
+   "pct": 11.0
   },
   {
    "rank": 4,
-   "name": "台南市",
-   "p": 8242,
-   "pct": 7.9
+   "name": "新北市",
+   "p": 8520,
+   "pct": 8.0
   },
   {
    "rank": 5,
-   "name": "新北市",
-   "p": 8169,
-   "pct": 7.8
+   "name": "台南市",
+   "p": 8461,
+   "pct": 7.9
   },
   {
    "rank": 6,
    "name": "彰化縣",
-   "p": 8033,
+   "p": 8204,
    "pct": 7.7
   },
   {
    "rank": 7,
    "name": "新竹縣",
-   "p": 6296,
-   "pct": 6.0
+   "p": 6309,
+   "pct": 5.9
   },
   {
    "rank": 8,
    "name": "台北市",
-   "p": 5327,
-   "pct": 5.1
+   "p": 5381,
+   "pct": 5.0
   },
   {
    "rank": 9,
    "name": "苗栗縣",
-   "p": 4864,
-   "pct": 4.7
+   "p": 4916,
+   "pct": 4.6
   },
   {
    "rank": 10,
    "name": "新竹市",
-   "p": 4212,
-   "pct": 4.0
+   "p": 4196,
+   "pct": 3.9
   }
  ]
 }

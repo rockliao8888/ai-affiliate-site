@@ -1,10 +1,10 @@
 {
  "index.html": {
-  "hash": "c868eb1ca3671c55",
+  "hash": "530b3aa27cb436bd",
   "date": "2026-12-29"
  },
  "trends.html": {
-  "hash": "f0cebb2ada5b7b9f",
+  "hash": "b4f7a6a0d10cc21f",
   "date": "2026-12-29"
  },
  "stocks.html": {
@@ -20,8 +20,8 @@
   "date": "2026-12-25"
  },
  "fx.html": {
-  "hash": "3d8c1da0677e3859",
-  "date": "2026-12-28"
+  "hash": "85bf25d06fc2a8b9",
+  "date": "2026-12-29"
  },
  "music.html": {
   "hash": "58fb198c66a2b63f",
@@ -36,11 +36,11 @@
   "date": "2026-12-29"
  },
  "top10.html": {
-  "hash": "0c4b0886165061cc",
+  "hash": "b40499e6c14c0219",
   "date": "2026-12-29"
  },
  "popular.html": {
-  "hash": "ecc390134a7eaecc",
+  "hash": "ee1967f89b498539",
   "date": "2026-12-29"
  },
  "rankings.html": {
@@ -52,7 +52,7 @@
   "date": "2026-12-29"
  },
  "apps.html": {
-  "hash": "f2579aeae5e6b37f",
+  "hash": "b8fe8d169f76eae3",
   "date": "2026-12-29"
  },
  "seasons.html": {
@@ -68,8 +68,8 @@
   "date": "2026-12-19"
  },
  "blog/index.html": {
-  "hash": "7b8c568c72ac5512",
-  "date": "2026-12-25"
+  "hash": "d35018a5a7546c7f",
+  "date": "2026-12-29"
  },
  "about.html": {
   "hash": "18b3c1ba0f267b16",
@@ -106,6 +106,10 @@
  "games/chess.html": {
   "hash": "ace2e9157029c6cf",
   "date": "2026-12-17"
+ },
+ "blog/2026-12-29-herstory-2-mayday-covers.html": {
+  "hash": "61480893191f6b8f",
+  "date": "2026-12-29"
  },
  "blog/2026-12-25-zelda-live-action-movie-guide.html": {
   "hash": "78ebdbf927f3de5f",

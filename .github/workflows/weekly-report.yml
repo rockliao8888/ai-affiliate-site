@@ -1,0 +1,50 @@
+name: Weekly report
+
+on:
+  schedule:
+    # 台灣時間每週一 08:13（UTC 00:13）。GitHub 排程可能延遲數小時，報表固定統計上一個完整週，不受影響
+    - cron: "13 0 * * 1"
+  workflow_dispatch: {}
+  # 修改巡檢程式時先試跑：不寄信、不使用任何金鑰
+  pull_request:
+    paths:
+      - "scripts/weekly.py"
+      - "scripts/linkcheck.py"
+      - "tests/test_weekly.py"
+      - ".github/workflows/weekly-report.yml"
+
+permissions:
+  contents: read
+  actions: read
+
+concurrency:
+  group: weekly-report-${{ github.event_name }}
+  cancel-in-progress: false
+
+jobs:
+  weekly:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m unittest discover -s tests -v
+      - name: Dry run
+        if: github.event_name == 'pull_request'
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python scripts/weekly.py --dry-run
+      - name: Send weekly report
+        if: github.event_name != 'pull_request'
+        env:
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}
+          GA4_PROPERTY_ID: ${{ secrets.GA4_PROPERTY_ID }}
+          GA4_SA_KEY: ${{ secrets.GA4_SA_KEY }}
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          pip install -q google-auth requests
+          python scripts/weekly.py

@@ -39,6 +39,24 @@
 5. 到 **Actions → Auto update site → Run workflow**，手動執行一次。完成後網站就上線了，之後會依排程自動更新。
 6. 到 Google Search Console 提交 `sitemap.xml`。
 
+## 每週報表（連結巡檢＋網站成效）
+
+`weekly-report.yml` 每週一早上執行，寄到和每日報表相同的信箱，統計上一個週一到週日。也可以到 **Actions → Weekly report → Run workflow** 手動執行。
+
+- **聯盟追蹤連結（蝦皮、通路王等）只檢查格式，程式不會連過去**，避免產生假點擊。新增聯盟平台時，請把追蹤網域加到 `scripts/linkcheck.py` 的 `AFF_HOSTS`。
+- 只回報問題，不會自動刪改連結。
+
+**顯示流量與聯盟點擊（選填，免費）**
+
+1. 到 [Google Cloud Console](https://console.cloud.google.com/) 建立專案，啟用 **Google Analytics Data API**（不需要綁信用卡）。
+2. 建立服務帳號（不用給任何專案角色），在「金鑰」新增 JSON 金鑰並下載。
+3. 到 GA4 **管理 → 資源存取權管理**，把服務帳號的 email 加為「檢視者」。
+4. 到 repo 的 **Settings → Secrets and variables → Actions** 新增：
+   - `GA4_PROPERTY_ID`：GA4「資源設定」裡的純數字資源編號（不是 `G-` 開頭的 ID）
+   - `GA4_SA_KEY`：JSON 金鑰檔的完整內容
+
+金鑰只能放在 Secrets，不要放進 repo。
+
 ## 本機測試
 
 ```bash

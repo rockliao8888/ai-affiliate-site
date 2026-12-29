@@ -35,6 +35,14 @@
   },
   {
    "rank": 5,
+   "name": "易經",
+   "artist": "無名氏",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/d7/6c/69/d76c69bb-0cd1-da61-b60f-72b584c1e272/coverArt.bcbc69.jpg/100x148bb.png",
+   "url": "https://books.apple.com/tw/book/%E6%98%93%E7%B6%93/id883132621",
+   "genre": "宗教與靈修"
+  },
+  {
+   "rank": 6,
    "name": "世說新語",
    "artist": "劉義慶",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/70/2a/47/702a47c7-6946-489a-4821-9950d2d99c53/coverArt.459199.jpg/100x148bb.png",
@@ -42,20 +50,12 @@
    "genre": "小說與文學"
   },
   {
-   "rank": 6,
+   "rank": 7,
    "name": "道德經",
    "artist": "老子",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/e2/a1/98/e2a1986f-e6b3-80d6-d032-1565e6a57849/coverArt.aa427f.jpg/100x148bb.png",
    "url": "https://books.apple.com/tw/book/%E9%81%93%E5%BE%B7%E7%B6%93/id880958138",
    "genre": "哲學"
-  },
-  {
-   "rank": 7,
-   "name": "易經",
-   "artist": "無名氏",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/d7/6c/69/d76c69bb-0cd1-da61-b60f-72b584c1e272/coverArt.bcbc69.jpg/100x148bb.png",
-   "url": "https://books.apple.com/tw/book/%E6%98%93%E7%B6%93/id883132621",
-   "genre": "宗教與靈修"
   },
   {
    "rank": 8,
@@ -205,19 +205,19 @@
  "world": [
   {
    "rank": 1,
-   "name": "Big Little Truths: Reese's Book Club",
-   "artist": "Liane Moriarty",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/30/2d/66/302d66a0-0108-f05e-0fd0-616ef4b57737/9780593798645.d.jpg/100x152bb.png",
-   "url": "https://books.apple.com/us/book/big-little-truths-reeses-book-club/id6759817623",
-   "genre": "Fiction & Literature"
-  },
-  {
-   "rank": 2,
    "name": "American Hagwon",
    "artist": "Min Jin Lee",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/a8/50/66/a850666c-c6b5-f9e2-ef27-82fc1bb67dc7/9781538752043.jpg/100x151bb.png",
    "url": "https://books.apple.com/us/book/american-hagwon/id6757141458",
    "genre": "Literary Fiction"
+  },
+  {
+   "rank": 2,
+   "name": "Big Little Truths: Reese's Book Club",
+   "artist": "Liane Moriarty",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/30/2d/66/302d66a0-0108-f05e-0fd0-616ef4b57737/9780593798645.d.jpg/100x152bb.png",
+   "url": "https://books.apple.com/us/book/big-little-truths-reeses-book-club/id6759817623",
+   "genre": "Fiction & Literature"
   },
   {
    "rank": 3,
@@ -261,19 +261,19 @@
   },
   {
    "rank": 8,
-   "name": "Win",
-   "artist": "Harlan Coben",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/3b/c2/d2/3bc2d22a-641f-400d-fe50-6217231a097c/9781538748268.jpg/100x179bb.png",
-   "url": "https://books.apple.com/us/book/win/id1516920549",
-   "genre": "Mysteries & Thrillers"
-  },
-  {
-   "rank": 9,
    "name": "Theo of Golden",
    "artist": "Allen Levi",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/fe/24/06/fe2406e0-733e-0813-d035-2ebcade8bea3/9781668236536.jpg/100x155bb.png",
    "url": "https://books.apple.com/us/book/theo-of-golden/id6753592922",
    "genre": "Fiction & Literature"
+  },
+  {
+   "rank": 9,
+   "name": "Win",
+   "artist": "Harlan Coben",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/3b/c2/d2/3bc2d22a-641f-400d-fe50-6217231a097c/9781538748268.jpg/100x179bb.png",
+   "url": "https://books.apple.com/us/book/win/id1516920549",
+   "genre": "Mysteries & Thrillers"
   },
   {
    "rank": 10,
@@ -293,18 +293,18 @@
   },
   {
    "rank": 12,
-   "name": "The Whole Truth",
-   "artist": "David Baldacci",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication123/v4/92/4d/7a/924d7abe-a02a-4881-5310-91d11541fbe6/9780446536141.jpg/100x152bb.png",
-   "url": "https://books.apple.com/us/book/the-whole-truth/id357664937",
-   "genre": "Mysteries & Thrillers"
-  },
-  {
-   "rank": 13,
    "name": "All In",
    "artist": "David Baldacci",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/21/e4/2a/21e42a29-cff4-ff45-e0e9-e5e8194e05e3/9781538758090.jpg/100x151bb.png",
    "url": "https://books.apple.com/us/book/all-in/id6759938865",
+   "genre": "Mysteries & Thrillers"
+  },
+  {
+   "rank": 13,
+   "name": "The Whole Truth",
+   "artist": "David Baldacci",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication123/v4/92/4d/7a/924d7abe-a02a-4881-5310-91d11541fbe6/9780446536141.jpg/100x152bb.png",
+   "url": "https://books.apple.com/us/book/the-whole-truth/id357664937",
    "genre": "Mysteries & Thrillers"
   },
   {
@@ -325,14 +325,6 @@
   },
   {
    "rank": 16,
-   "name": "Whistler",
-   "artist": "Ann Patchett",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/e1/f4/a5/e1f4a502-9136-f220-0c92-facdfaa78e58/9780063511651.jpg/100x152bb.png",
-   "url": "https://books.apple.com/us/book/whistler/id6753892862",
-   "genre": "Literary Fiction"
-  },
-  {
-   "rank": 17,
    "name": "The Hollow",
    "artist": "Michael Connelly",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/81/0e/a6/810ea6fe-9596-285f-b404-6e658c6bb19d/9780316563888.jpg/100x160bb.png",
@@ -340,20 +332,28 @@
    "genre": "Mysteries & Thrillers"
   },
   {
-   "rank": 18,
-   "name": "Chain Reaction",
-   "artist": "Lee Child & Andrew Child",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/e7/66/72/e76672df-1d1c-efb2-a2ad-71b5772770f0/9798217375165.d.jpg/100x150bb.png",
-   "url": "https://books.apple.com/us/book/chain-reaction/id6758229442",
-   "genre": "Mysteries & Thrillers"
+   "rank": 17,
+   "name": "Whistler",
+   "artist": "Ann Patchett",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/e1/f4/a5/e1f4a502-9136-f220-0c92-facdfaa78e58/9780063511651.jpg/100x152bb.png",
+   "url": "https://books.apple.com/us/book/whistler/id6753892862",
+   "genre": "Literary Fiction"
   },
   {
-   "rank": 19,
+   "rank": 18,
    "name": "1873",
    "artist": "Liaquat Ahamed",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/32/5d/b4/325db4ef-f33a-42ca-d5dc-612492a0a84a/9798217058884.d.jpg/100x150bb.png",
    "url": "https://books.apple.com/us/book/1873/id6751867334",
    "genre": "Economics"
+  },
+  {
+   "rank": 19,
+   "name": "Yesteryear: A GMA Book Club Pick",
+   "artist": "Caro Claire Burke",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/83/35/a9/8335a977-61f3-2f2c-22e2-a0551cf8707f/9780593804223.d.jpg/100x148bb.png",
+   "url": "https://books.apple.com/us/book/yesteryear-a-gma-book-club-pick/id6748329385",
+   "genre": "Fiction & Literature"
   },
   {
    "rank": 20,
@@ -365,11 +365,11 @@
   },
   {
    "rank": 21,
-   "name": "Yesteryear: A GMA Book Club Pick",
-   "artist": "Caro Claire Burke",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/83/35/a9/8335a977-61f3-2f2c-22e2-a0551cf8707f/9780593804223.d.jpg/100x148bb.png",
-   "url": "https://books.apple.com/us/book/yesteryear-a-gma-book-club-pick/id6748329385",
-   "genre": "Fiction & Literature"
+   "name": "Chain Reaction",
+   "artist": "Lee Child & Andrew Child",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/e7/66/72/e76672df-1d1c-efb2-a2ad-71b5772770f0/9798217375165.d.jpg/100x150bb.png",
+   "url": "https://books.apple.com/us/book/chain-reaction/id6758229442",
+   "genre": "Mysteries & Thrillers"
   },
   {
    "rank": 22,
@@ -389,11 +389,11 @@
   },
   {
    "rank": 24,
-   "name": "Unsheltered",
-   "artist": "Barbara Kingsolver",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication118/v4/a1/3b/17/a13b1799-021a-4a84-6f4e-ad78aa3a71b3/9780062684745.jpg/100x151bb.png",
-   "url": "https://books.apple.com/us/book/unsheltered/id1286659285",
-   "genre": "Literary Fiction"
+   "name": "Adam and Eve",
+   "artist": "Jeffrey Archer",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/31/dc/96/31dc9699-c34e-2422-75d8-ca0e03abc3ea/9780008640392.jpg/100x154bb.png",
+   "url": "https://books.apple.com/us/book/adam-and-eve/id6758039683",
+   "genre": "Historical Fiction"
   },
   {
    "rank": 25,

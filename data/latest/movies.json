@@ -66,19 +66,19 @@
   },
   {
    "rank": 9,
-   "name": "飢餓遊戲 The Hunger Games",
-   "genre": "動作與歷險",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/14/dd/b5/14ddb5cb-a98f-b35b-c032-342827bdefce/HungerGamesThe_iTunes_Transactional-Movies-Cover.jpg/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id521035514",
-   "summary": "《飢餓遊戲》系列的第一部電影。根據暢銷小說改編，十六歲的凱妮絲（珍妮佛勞倫斯飾）自願代替妹妹參加飢餓遊戲。"
-  },
-  {
-   "rank": 10,
    "name": "刺激",
    "genre": "劇情片",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video115/v4/8d/24/78/8d24784e-5b53-8814-d04a-d6487eb247fd/pr_source.lsr/115x170bb.png",
    "url": "https://tv.apple.com/tw/movie/id282875479",
    "summary": "国际著名演员蒂姆·罗宾斯和摩根·弗里曼联袂出演《肖申克的救赎》，讲述了一个有关高墙中的希望、友谊和赎罪的伟大故事。本片由斯蒂芬·金的畅销小说改编，深刻地对人性进行了探讨。瑞德（弗里曼）被判处终身监禁，而安迪·杜佛兰被错判为谋杀犯，在二十多年"
+  },
+  {
+   "rank": 10,
+   "name": "飢餓遊戲 The Hunger Games",
+   "genre": "動作與歷險",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/14/dd/b5/14ddb5cb-a98f-b35b-c032-342827bdefce/HungerGamesThe_iTunes_Transactional-Movies-Cover.jpg/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id521035514",
+   "summary": "《飢餓遊戲》系列的第一部電影。根據暢銷小說改編，十六歲的凱妮絲（珍妮佛勞倫斯飾）自願代替妹妹參加飢餓遊戲。"
   },
   {
    "rank": 11,
@@ -106,22 +106,6 @@
   },
   {
    "rank": 14,
-   "name": "飢餓遊戲：星火燎原",
-   "genre": "動作與歷險",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video114/v4/27/17/3e/27173ebc-5ecf-ab35-e113-7050f9aa1389/pr_source.lsr/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id1449540500",
-   "summary": "在【飢餓遊戲：星火燎原】中，一開始凱妮絲·艾佛丁在贏得第74屆飢餓遊戲後，跟同鄉貢品比德·梅爾拉克一起安全返家，不過獲勝也表示他們又要再度離開親友，到各區展開「勝利者巡禮」。在途中，凱妮絲感覺到叛亂似乎到一觸即發，但是都城仍大權在握，接著史"
-  },
-  {
-   "rank": 15,
-   "name": "飢餓遊戲：自由幻夢 I",
-   "genre": "動作與歷險",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video114/v4/f3/49/f6/f349f63b-45b9-b59e-4e9d-5ffdbfa9e21e/pr_source.lsr/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id1449438153",
-   "summary": "「燃燒的女孩」凱妮絲·艾佛丁（珍妮佛·勞倫斯 飾）在大旬祭上被反抗軍救走，比德（喬許·哈契遜 飾）卻不幸落入都城手裡。\n凱妮絲被帶到傳說中已成廢墟的第13區，在反抗軍領袖柯茵（茱莉安·摩爾 飾）和戰友支持下，銜命成為革命的象徵，領導施惠國各"
-  },
-  {
-   "rank": 16,
    "name": "歡樂時光:後編",
    "genre": "劇情片",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video125/v4/a6/e1/9d/a6e19d95-93f0-21fd-ca54-e2b1c243b79c/deltamactaiwanHappyhourpartii_PosterArt_tw.png/115x170bb.png",
@@ -129,12 +113,28 @@
    "summary": "獲得日本電影旬報最佳電影第三名和2015年盧卡諾影展最佳女演員、劇本。大家一開始,都想要當個溫柔的人。四位閨蜜相信彼此無話不談,某日卻打破關係的平衡。"
   },
   {
-   "rank": 17,
+   "rank": 15,
    "name": "歡樂時光:前編",
    "genre": "劇情片",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video115/v4/dc/e9/c8/dce9c868-6b89-e158-15c4-686f1a782cba/deltamactaiwanHappyhourparti_PosterArt_tw.png/115x170bb.png",
    "url": "https://tv.apple.com/tw/movie/id1570621453",
    "summary": "獲得日本電影旬報最佳電影第三名和2015年盧卡諾影展最佳女演員、劇本。大家一開始,都想要當個溫柔的人。四位閨蜜相信彼此無話不談,某日卻打破關係的平衡。"
+  },
+  {
+   "rank": 16,
+   "name": "飢餓遊戲：星火燎原",
+   "genre": "動作與歷險",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video114/v4/27/17/3e/27173ebc-5ecf-ab35-e113-7050f9aa1389/pr_source.lsr/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id1449540500",
+   "summary": "在【飢餓遊戲：星火燎原】中，一開始凱妮絲·艾佛丁在贏得第74屆飢餓遊戲後，跟同鄉貢品比德·梅爾拉克一起安全返家，不過獲勝也表示他們又要再度離開親友，到各區展開「勝利者巡禮」。在途中，凱妮絲感覺到叛亂似乎到一觸即發，但是都城仍大權在握，接著史"
+  },
+  {
+   "rank": 17,
+   "name": "飢餓遊戲：自由幻夢 I",
+   "genre": "動作與歷險",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video114/v4/f3/49/f6/f349f63b-45b9-b59e-4e9d-5ffdbfa9e21e/pr_source.lsr/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id1449438153",
+   "summary": "「燃燒的女孩」凱妮絲·艾佛丁（珍妮佛·勞倫斯 飾）在大旬祭上被反抗軍救走，比德（喬許·哈契遜 飾）卻不幸落入都城手裡。\n凱妮絲被帶到傳說中已成廢墟的第13區，在反抗軍領袖柯茵（茱莉安·摩爾 飾）和戰友支持下，銜命成為革命的象徵，領導施惠國各"
   },
   {
    "rank": 18,
@@ -154,14 +154,6 @@
   },
   {
    "rank": 20,
-   "name": "Unforgiven (1992)",
-   "genre": "西部片",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video127/v4/62/a7/54/62a7549f-4d30-1292-4c39-133f0cce50f5/pr_source.lsr/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id516227533",
-   "summary": "克林伊斯威特，金哈克曼，摩根費里曼和理查哈里斯在無情的西部傳奇片合演，劇情敘述一位無法擺脫狂野命運的男人。艱難的美國大西部充滿英雄傳說。自從比利慕尼（伊斯威特飾）十一年前放下武器後，已將全付心力奉獻給他的孩子和竭盡心力的農場。但當慕尼受到重"
-  },
-  {
-   "rank": 21,
    "name": "The Godfather, Part II",
    "genre": "劇情片",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/56/3b/11/563b11e6-7264-e05a-525f-e22ae233cb03/pr_source.jpg/115x170bb.png",
@@ -169,23 +161,15 @@
    "summary": "This brilliant companion piece to the original The Godfather continues the saga of two generations of successive power w"
   },
   {
+   "rank": 21,
+   "name": "Unforgiven (1992)",
+   "genre": "西部片",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video127/v4/62/a7/54/62a7549f-4d30-1292-4c39-133f0cce50f5/pr_source.lsr/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id516227533",
+   "summary": "克林伊斯威特，金哈克曼，摩根費里曼和理查哈里斯在無情的西部傳奇片合演，劇情敘述一位無法擺脫狂野命運的男人。艱難的美國大西部充滿英雄傳說。自從比利慕尼（伊斯威特飾）十一年前放下武器後，已將全付心力奉獻給他的孩子和竭盡心力的農場。但當慕尼受到重"
+  },
+  {
    "rank": 22,
-   "name": "開麥拉驚魂  (Tropic Thunder)",
-   "genre": "喜劇",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/ed/8b/9c/ed8b9cfb-b62e-d058-6c81-082b1143fc72/TropicThunder_EN_2000x3000.png/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id291563909",
-   "summary": "班史提勒，傑克布萊克，小勞勃道尼主演這部自戀的一群演員們想要拍攝最昂貴的戰爭影片。在電影公司因為成本太高而取消拍攝之後，洩氣的導演拒絕停拍，帶領着他的演員們到東南亞的叢林裡，在那裡他們遇到了真正的邪惡份子。"
-  },
-  {
-   "rank": 23,
-   "name": "偶然與想像",
-   "genre": "劇情片",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video122/v4/72/4f/1f/724f1ff4-1ef3-eaaa-6feb-1ea0a760bb55/wheel_of_fortune_and_fantasy_tw_poster_p3.lsr/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id1618700856",
-   "summary": "世界到了明天也沒有結束，然後呢？\n一部以偶然發生後的想像力為主題的短編集，宛如三段樂章，在最離奇的轉折閃爍不凡的迷人光芒。\n第壹章：魔法（也比不上的虛幻）\n外拍結束後，兩位好友一同搭車回家。聽著摯友分享最近浪漫的邂逅，也想起了自己的故事。這"
-  },
-  {
-   "rank": 24,
    "name": "沙丘",
    "genre": "科幻與奇幻片",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/db/70/97/db709776-087a-f9e8-1528-01ea84489fb8/pr_source.lsr/115x170bb.png",
@@ -193,30 +177,46 @@
    "summary": "《沙丘》講述保羅亞崔迪的故事，刻劃充滿神話色彩且高潮迭起的英雄征途。男主角是名天賦異稟的少年，生來命定不凡，他雖難以理解肩負使命，卻注定踏上旅程，勇闖宇宙最危險的星球，拯救家人與族人的命運。沙丘世代，邪惡勢力衝突頻生，為了掌控有力激發人類最"
   },
   {
-   "rank": 25,
+   "rank": 23,
+   "name": "開麥拉驚魂  (Tropic Thunder)",
+   "genre": "喜劇",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/ed/8b/9c/ed8b9cfb-b62e-d058-6c81-082b1143fc72/TropicThunder_EN_2000x3000.png/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id291563909",
+   "summary": "班史提勒，傑克布萊克，小勞勃道尼主演這部自戀的一群演員們想要拍攝最昂貴的戰爭影片。在電影公司因為成本太高而取消拍攝之後，洩氣的導演拒絕停拍，帶領着他的演員們到東南亞的叢林裡，在那裡他們遇到了真正的邪惡份子。"
+  },
+  {
+   "rank": 24,
    "name": "A Fistful of Dollars",
    "genre": "西部片",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/47/cc/61/47cc619c-6167-ecfe-4789-9b92a4b5cfc0/pr_source.lsr/115x170bb.png",
    "url": "https://tv.apple.com/tw/movie/id279238067",
    "summary": "A pancho-clad, cigar-chewing, mysterious 'Man with No Name' rides into a small frontier town which is embroiled in a str"
+  },
+  {
+   "rank": 25,
+   "name": "偶然與想像",
+   "genre": "劇情片",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video122/v4/72/4f/1f/724f1ff4-1ef3-eaaa-6feb-1ea0a760bb55/wheel_of_fortune_and_fantasy_tw_poster_p3.lsr/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id1618700856",
+   "summary": "世界到了明天也沒有結束，然後呢？\n一部以偶然發生後的想像力為主題的短編集，宛如三段樂章，在最離奇的轉折閃爍不凡的迷人光芒。\n第壹章：魔法（也比不上的虛幻）\n外拍結束後，兩位好友一同搭車回家。聽著摯友分享最近浪漫的邂逅，也想起了自己的故事。這"
   }
  ],
  "world": [
   {
    "rank": 1,
-   "name": "The Odyssey (2026)",
-   "genre": "Action & Adventure",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/d8/84/43/d88443cf-b9c1-ca18-9ffb-4283bd423f3d/UNI_ODYSSEY_THE_TH_ITUNES_EPO_ARTWORK_WW_ARTWORK_EN_2000x3000_5LMHTJ00000933.jpg/115x170bb.png",
-   "url": "https://tv.apple.com/us/movie/id6821732138",
-   "summary": "Christopher Nolan brings Homer's foundational saga of heroes, gods and monsters to the screen as a mythic action epic sh"
-  },
-  {
-   "rank": 2,
    "name": "The Hunger Games: Sunrise on the Reaping",
    "genre": "Action & Adventure",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/6f/5e/31/6f5e31e6-cd9e-8bf6-2937-f0f2b201736c/THGSunriseOnTheReaping_iTunesStore_Movies_Cvr.png/115x170bb.png",
    "url": "https://tv.apple.com/us/movie/id6833116258",
    "summary": "Set 24 years before The Hunger Games, Haymitch Abernathy enters the 50th Hunger Games—the Second Quarter Quell—setting i"
+  },
+  {
+   "rank": 2,
+   "name": "The Odyssey (2026)",
+   "genre": "Action & Adventure",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/d8/84/43/d88443cf-b9c1-ca18-9ffb-4283bd423f3d/UNI_ODYSSEY_THE_TH_ITUNES_EPO_ARTWORK_WW_ARTWORK_EN_2000x3000_5LMHTJ00000933.jpg/115x170bb.png",
+   "url": "https://tv.apple.com/us/movie/id6821732138",
+   "summary": "Christopher Nolan brings Homer's foundational saga of heroes, gods and monsters to the screen as a mythic action epic sh"
   },
   {
    "rank": 3,
@@ -268,19 +268,19 @@
   },
   {
    "rank": 9,
-   "name": "Unforgiven",
-   "genre": "Western",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video127/v4/09/34/2b/09342b1f-07e2-ebe4-c0d9-c3120c0d73aa/pr_source.lsr/115x170bb.png",
-   "url": "https://tv.apple.com/us/movie/id273937379",
-   "summary": "Clint Eastwood and Morgan Freeman play retired, down-on-their-luck outlaws who pick up their guns one last time to colle"
-  },
-  {
-   "rank": 10,
    "name": "Dune: Part Two",
    "genre": "Action & Adventure",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/71/a8/31/71a8312e-a20a-29b2-af70-5cab08908657/aca7621e-74e7-419a-96cd-5aaff99fb0cc_DUNE_PART2_V_DD_KA_TT_2000x3000_300dpi_EN-srgb.lsr/115x170bb.png",
    "url": "https://tv.apple.com/us/movie/id1725365997",
    "summary": "Dune: Part Two explores the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a warpath of"
+  },
+  {
+   "rank": 10,
+   "name": "Unforgiven",
+   "genre": "Western",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video127/v4/09/34/2b/09342b1f-07e2-ebe4-c0d9-c3120c0d73aa/pr_source.lsr/115x170bb.png",
+   "url": "https://tv.apple.com/us/movie/id273937379",
+   "summary": "Clint Eastwood and Morgan Freeman play retired, down-on-their-luck outlaws who pick up their guns one last time to colle"
   },
   {
    "rank": 11,
@@ -332,14 +332,6 @@
   },
   {
    "rank": 17,
-   "name": "Street Fighter",
-   "genre": "Action & Adventure",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/fc/d1/e3/fcd1e3b5-3f90-fa34-6e39-1a71b5c96ba8/Street_Fighter_EN_2000x3000.png/115x170bb.png",
-   "url": "https://tv.apple.com/us/movie/id6818669720",
-   "summary": "Set in 1993, legendary fighters Ryu (Andrew Koji) and Ken Masters (Noah Centineo) reunite after years apart when the mys"
-  },
-  {
-   "rank": 18,
    "name": "The Hunger Games: The Ballad of Songbirds and Snakes",
    "genre": "Action & Adventure",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/5e/05/a9/5e05a98f-1a69-cb03-38d7-30560cb5d566/THG_BSS_iTunes_Transactional-Movies-Cover.png/115x170bb.png",
@@ -347,20 +339,28 @@
    "summary": "In this prequel to The Hunger Games, a young Coriolanus (Tom Blyth) is the last hope for the once-proud Snow family that"
   },
   {
-   "rank": 19,
-   "name": "Gran Torino",
-   "genre": "Drama",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video118/v4/d3/9c/38/d39c3894-639e-20ea-28a0-9f08cc3dc6b5/pr_source.lsr/115x170bb.png",
-   "url": "https://tv.apple.com/us/movie/id523502254",
-   "summary": "Academy Award-winner Clint Eastwood (\"Million Dollar Baby,\" \"Mystic River\") directs and stars as disgruntled Korean War "
+   "rank": 18,
+   "name": "Street Fighter",
+   "genre": "Action & Adventure",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/fc/d1/e3/fcd1e3b5-3f90-fa34-6e39-1a71b5c96ba8/Street_Fighter_EN_2000x3000.png/115x170bb.png",
+   "url": "https://tv.apple.com/us/movie/id6818669720",
+   "summary": "Set in 1993, legendary fighters Ryu (Andrew Koji) and Ken Masters (Noah Centineo) reunite after years apart when the mys"
   },
   {
-   "rank": 20,
+   "rank": 19,
    "name": "The Cat In the Hat",
    "genre": "Comedy",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/d9/4f/82/d94f82d3-482f-ccef-89e9-2c577d3efd4a/CatintheHat_2026_PREM_V_KA_TT_2000x3000_300dpi_EN.jpg/115x170bb.png",
    "url": "https://tv.apple.com/us/movie/id6823693602",
    "summary": "Meet the Cat in the Hat you don't know! In the tradition of Dr. Seuss, The Cat in the Hat is an all-new, epic adventure "
+  },
+  {
+   "rank": 20,
+   "name": "Gran Torino",
+   "genre": "Drama",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video118/v4/d3/9c/38/d39c3894-639e-20ea-28a0-9f08cc3dc6b5/pr_source.lsr/115x170bb.png",
+   "url": "https://tv.apple.com/us/movie/id523502254",
+   "summary": "Academy Award-winner Clint Eastwood (\"Million Dollar Baby,\" \"Mystic River\") directs and stars as disgruntled Korean War "
   },
   {
    "rank": 21,
@@ -380,14 +380,6 @@
   },
   {
    "rank": 23,
-   "name": "Dr. Seuss' How the Grinch Stole Christmas",
-   "genre": "Comedy",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video118/v4/bf/0b/e1/bf0be135-a099-6281-4a63-84faf9ac15be/contsched.kgbrgwoe.lsr/115x170bb.png",
-   "url": "https://tv.apple.com/us/movie/id286621192",
-   "summary": "Discover the magic of the Mean One this holiday season! Oscar-winning director Ron Howard and Oscar®-winning producer Br"
-  },
-  {
-   "rank": 24,
    "name": "The Hunger Games: Catching Fire",
    "genre": "Action & Adventure",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/2d/44/f3/2d44f38b-fe5d-b50e-23ee-20d6f0260613/THG_CatchingFire_iTunes_Transactional-Movies-Cover.png/115x170bb.png",
@@ -395,12 +387,20 @@
    "summary": "Academy Award® winner Jennifer Lawrence returns as Katniss Everdeen in this thrilling second adventure from THE HUNGER G"
   },
   {
+   "rank": 24,
+   "name": "Dr. Seuss' How the Grinch Stole Christmas",
+   "genre": "Comedy",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video118/v4/bf/0b/e1/bf0be135-a099-6281-4a63-84faf9ac15be/contsched.kgbrgwoe.lsr/115x170bb.png",
+   "url": "https://tv.apple.com/us/movie/id286621192",
+   "summary": "Discover the magic of the Mean One this holiday season! Oscar-winning director Ron Howard and Oscar®-winning producer Br"
+  },
+  {
    "rank": 25,
-   "name": "Jimmy",
-   "genre": "Drama",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/78/cd/86/78cd86e4-a7c8-2b56-2304-8603191900c5/SPE_JIMMY_TH_ITUNES_WW_ARTWORK_EN-US_2000x3000_5LZDOO0000039M.jpg/115x170bb.png",
-   "url": "https://tv.apple.com/us/movie/id6831299853",
-   "summary": "Based on the untold true story of America's most-beloved actor and the iconic role that saved him. From winning the Acad"
+   "name": "The Hunger Games: Mockingjay - Part 1",
+   "genre": "Action & Adventure",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/57/ec/11/57ec1118-77ea-de78-a792-d20d2648a5d9/THG_Mockingjay-Pt1_iTunes_Transactional-Movies-Cover.png/115x170bb.png",
+   "url": "https://tv.apple.com/us/movie/id938538816",
+   "summary": "Katniss Everdeen (Jennifer Lawrence), is rescued by the rebels and  brought to District 13 after she shatters the Hunger"
   }
  ]
 }

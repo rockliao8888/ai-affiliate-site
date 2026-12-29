@@ -18,19 +18,19 @@
   },
   {
    "rank": 3,
-   "name": "擱淺",
-   "artist": "周杰倫",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/29/c1/2d/29c12de6-54b4-f549-9d9f-07d8a04221ea/JAY.jpg/100x111bb.jpg",
-   "url": "https://music.apple.com/tw/album/%E6%93%B1%E6%B7%BA/536114662?i=536115199",
-   "genre": "華語流行樂"
-  },
-  {
-   "rank": 4,
    "name": "NEON",
    "artist": "A2O & A2O LITE",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/9c/af/479caf36-9941-3b8e-51f5-98e761463502/888272190403_Cover.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/tw/album/neon/6820428726?i=6820428730",
    "genre": "韓國流行樂"
+  },
+  {
+   "rank": 4,
+   "name": "擱淺",
+   "artist": "周杰倫",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/29/c1/2d/29c12de6-54b4-f549-9d9f-07d8a04221ea/JAY.jpg/100x111bb.jpg",
+   "url": "https://music.apple.com/tw/album/%E6%93%B1%E6%B7%BA/536114662?i=536115199",
+   "genre": "華語流行樂"
   },
   {
    "rank": 5,
@@ -90,14 +90,6 @@
   },
   {
    "rank": 12,
-   "name": "稻香",
-   "artist": "周杰倫",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/1b/63/9e/1b639e5b-f8ca-a6e1-8612-6396bc9ff0eb/4711448407424.jpg/100x134bb.jpg",
-   "url": "https://music.apple.com/tw/album/%E7%A8%BB%E9%A6%99/1624000713?i=1624001324",
-   "genre": "華語流行樂"
-  },
-  {
-   "rank": 13,
    "name": "BAD",
    "artist": "ATEEZ",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/15/5e/a0/155ea070-3f0d-84ae-7883-128ecd9ed5bf/196874257944.jpg/200x200bb.jpg",
@@ -105,20 +97,28 @@
    "genre": "韓國流行樂"
   },
   {
-   "rank": 14,
-   "name": "我不難過",
-   "artist": "孫燕姿",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/24/fc/1d/24fc1d3e-b37f-968f-3d21-880edc8f8d79/mzi.ybwydvjn.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/%E6%88%91%E4%B8%8D%E9%9B%A3%E9%81%8E/255920420?i=255921025",
+   "rank": 13,
+   "name": "稻香",
+   "artist": "周杰倫",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/1b/63/9e/1b639e5b-f8ca-a6e1-8612-6396bc9ff0eb/4711448407424.jpg/100x134bb.jpg",
+   "url": "https://music.apple.com/tw/album/%E7%A8%BB%E9%A6%99/1624000713?i=1624001324",
    "genre": "華語流行樂"
   },
   {
-   "rank": 15,
+   "rank": 14,
    "name": "You’re Under Arrest",
    "artist": "ILLIT",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b9/40/bf/b940bf84-9f10-15e6-423f-3cdca2bbdd21/823375411949_Cover.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/tw/album/youre-under-arrest/6818511623?i=6818511627",
    "genre": "韓國流行樂"
+  },
+  {
+   "rank": 15,
+   "name": "我不難過",
+   "artist": "孫燕姿",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/24/fc/1d/24fc1d3e-b37f-968f-3d21-880edc8f8d79/mzi.ybwydvjn.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/%E6%88%91%E4%B8%8D%E9%9B%A3%E9%81%8E/255920420?i=255921025",
+   "genre": "華語流行樂"
   },
   {
    "rank": 16,
@@ -186,19 +186,19 @@
   },
   {
    "rank": 24,
-   "name": "愛情轉移",
-   "artist": "陳奕迅",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/27/cb/d6/27cbd6b4-c991-cd95-49e3-b6019462ff97/00602517338845.rgb.jpg/100x91bb.jpg",
-   "url": "https://music.apple.com/tw/album/%E6%84%9B%E6%83%85%E8%BD%89%E7%A7%BB/1443352354?i=1443352465",
-   "genre": "華語流行樂"
-  },
-  {
-   "rank": 25,
    "name": "Golden",
    "artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI & KPop Demon Hunters Cast",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e1/15/42/e1154273-8ecd-5702-e6e6-597f28001681/25UMGIM82363.rgb.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/tw/album/golden/1820264137?i=1820264150",
    "genre": "韓國流行樂"
+  },
+  {
+   "rank": 25,
+   "name": "愛情轉移",
+   "artist": "陳奕迅",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/27/cb/d6/27cbd6b4-c991-cd95-49e3-b6019462ff97/00602517338845.rgb.jpg/100x91bb.jpg",
+   "url": "https://music.apple.com/tw/album/%E6%84%9B%E6%83%85%E8%BD%89%E7%A7%BB/1443352354?i=1443352465",
+   "genre": "華語流行樂"
   }
  ],
  "en": [
@@ -212,18 +212,18 @@
   },
   {
    "rank": 2,
-   "name": "Janice STFU",
-   "artist": "Drake",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/35/b9/06/35b90629-a873-14f8-4789-ffc324960038/26UMGIM63614.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/janice-stfu/6769568449?i=6769568596",
-   "genre": "Hip-Hop/Rap"
-  },
-  {
-   "rank": 3,
    "name": "In A Minute",
    "artist": "Lil Baby",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/9f/c0/99/9fc09958-180d-e66a-bbf7-9462289435f6/22UM1IM13098.rgb.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/us/album/in-a-minute/1648587138?i=1648587330",
+   "genre": "Hip-Hop/Rap"
+  },
+  {
+   "rank": 3,
+   "name": "Janice STFU",
+   "artist": "Drake",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/35/b9/06/35b90629-a873-14f8-4789-ffc324960038/26UMGIM63614.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/janice-stfu/6769568449?i=6769568596",
    "genre": "Hip-Hop/Rap"
   },
   {
@@ -300,19 +300,19 @@
   },
   {
    "rank": 13,
-   "name": "stupid song",
-   "artist": "Olivia Rodrigo",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/1b/f9/1d1bf9b1-44c6-9a6c-6ffb-c158488c06ce/26UMGIM39303.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/stupid-song/1889992111?i=1889992115",
-   "genre": "Pop"
-  },
-  {
-   "rank": 14,
    "name": "Marvins Room",
    "artist": "Drake",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/74/fb/d3/74fbd365-bd52-23b4-604b-7f164407b0a9/00602527899107.rgb.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/us/album/marvins-room/1440642493?i=1440642743",
    "genre": "Hip-Hop/Rap"
+  },
+  {
+   "rank": 14,
+   "name": "stupid song",
+   "artist": "Olivia Rodrigo",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/1b/f9/1d1bf9b1-44c6-9a6c-6ffb-c158488c06ce/26UMGIM39303.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/stupid-song/1889992111?i=1889992115",
+   "genre": "Pop"
   },
   {
    "rank": 15,
@@ -332,14 +332,6 @@
   },
   {
    "rank": 17,
-   "name": "Power Trip (feat. Miguel)",
-   "artist": "J. Cole",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/4f/c3/f3/4fc3f366-1148-74fe-2e88-ee37d4e633dd/20UMGIM65999.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/power-trip-feat-miguel/1529510479?i=1529510489",
-   "genre": "Hip-Hop/Rap"
-  },
-  {
-   "rank": 18,
    "name": "Wicked Games",
    "artist": "The Weeknd",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/66/d5/13/66d513dd-3cb0-b86b-4d11-1fbab2e6a639/12UMGIM54989.rgb.jpg/200x200bb.jpg",
@@ -347,20 +339,28 @@
    "genre": "R&B/Soul"
   },
   {
-   "rank": 19,
-   "name": "A Couple Minutes",
-   "artist": "Olivia Dean",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/08/e2/21/08e22164-7c0b-1522-818f-e0e74f62dc49/25UMGIM69703.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/a-couple-minutes/1817609404?i=1817609514",
-   "genre": "Pop"
+   "rank": 18,
+   "name": "Power Trip (feat. Miguel)",
+   "artist": "J. Cole",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/4f/c3/f3/4fc3f366-1148-74fe-2e88-ee37d4e633dd/20UMGIM65999.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/power-trip-feat-miguel/1529510479?i=1529510489",
+   "genre": "Hip-Hop/Rap"
   },
   {
-   "rank": 20,
+   "rank": 19,
    "name": "Frozen",
    "artist": "Lil Baby",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/4c/5c/d2/4c5cd2e1-2244-2527-3ea3-2003ee734428/22UMGIM45519.rgb.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/us/album/frozen/1621207919?i=1621207921",
    "genre": "Hip-Hop/Rap"
+  },
+  {
+   "rank": 20,
+   "name": "A Couple Minutes",
+   "artist": "Olivia Dean",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/08/e2/21/08e22164-7c0b-1522-818f-e0e74f62dc49/25UMGIM69703.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/a-couple-minutes/1817609404?i=1817609514",
+   "genre": "Pop"
   },
   {
    "rank": 21,
@@ -388,19 +388,19 @@
   },
   {
    "rank": 24,
-   "name": "All I Want for Christmas Is You",
-   "artist": "Mariah Carey",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/all-i-want-for-christmas-is-you/585972750?i=585972803",
-   "genre": "Music"
+   "name": "Kacey Talk",
+   "artist": "YoungBoy Never Broke Again",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/13/d6/e3/13d6e3ac-7a38-c6c3-6566-e027f3735426/075679802378.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/kacey-talk/1530122403?i=1530123009",
+   "genre": "Hip-Hop/Rap"
   },
   {
    "rank": 25,
-   "name": "Be Her",
-   "artist": "Ella Langley",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a1/ba/64/a1ba6484-f462-1b88-ddff-d4c014d5f265/196874018361.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/be-her/1869436835?i=1869436845",
-   "genre": "Country"
+   "name": "I'M DAT N***A",
+   "artist": "Future",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/65/f2/06/65f2067b-a8ea-239c-c219-8e0f0282dcea/196589073693.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/im-dat-n-a/1621119097?i=1621119426",
+   "genre": "Hip-Hop/Rap"
   }
  ]
 }

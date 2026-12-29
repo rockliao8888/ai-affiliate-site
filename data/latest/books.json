@@ -3,14 +3,6 @@
  "items": [
   {
    "rank": 1,
-   "name": "孫子兵法",
-   "artist": "孫武",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/dd/ae/17/ddae1757-3b2c-ddeb-5fac-ca38ea1b0e19/coverArt.d4ac41.jpg/100x148bb.png",
-   "url": "https://books.apple.com/tw/book/%E5%AD%AB%E5%AD%90%E5%85%B5%E6%B3%95/id881082488",
-   "genre": "亞洲史"
-  },
-  {
-   "rank": 2,
    "name": "紅樓夢",
    "artist": "曹雪芹 & 高鹗",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/5f/ed/08/5fed08ca-3919-3594-f81d-092f3642cba9/coverArt.18814c.jpg/100x148bb.png",
@@ -18,7 +10,23 @@
    "genre": "古典名著"
   },
   {
+   "rank": 2,
+   "name": "孫子兵法",
+   "artist": "孫武",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/dd/ae/17/ddae1757-3b2c-ddeb-5fac-ca38ea1b0e19/coverArt.d4ac41.jpg/100x148bb.png",
+   "url": "https://books.apple.com/tw/book/%E5%AD%AB%E5%AD%90%E5%85%B5%E6%B3%95/id881082488",
+   "genre": "亞洲史"
+  },
+  {
    "rank": 3,
+   "name": "阿Q正傳",
+   "artist": "魯迅",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/57/0a/77/570a7728-5b12-23be-53f3-f777f13181c2/coverArt.0d4fbd.jpg/100x148bb.png",
+   "url": "https://books.apple.com/tw/book/%E9%98%BFq%E6%AD%A3%E5%82%B3/id887371775",
+   "genre": "小說與文學"
+  },
+  {
+   "rank": 4,
    "name": "易經",
    "artist": "無名氏",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/d7/6c/69/d76c69bb-0cd1-da61-b60f-72b584c1e272/coverArt.bcbc69.jpg/100x148bb.png",
@@ -26,19 +34,11 @@
    "genre": "宗教與靈修"
   },
   {
-   "rank": 4,
+   "rank": 5,
    "name": "Pride and Prejudice",
    "artist": "Jane Austen",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/c2/d3/13/c2d3135e-89c9-d032-12e3-46be81d32f50/BKS-WW-ABC-Pride_and_Prejudice-Jane_Austen.png/100x156bb.png",
    "url": "https://books.apple.com/tw/book/pride-and-prejudice/id395534643",
-   "genre": "小說與文學"
-  },
-  {
-   "rank": 5,
-   "name": "阿Q正傳",
-   "artist": "魯迅",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/57/0a/77/570a7728-5b12-23be-53f3-f777f13181c2/coverArt.0d4fbd.jpg/100x148bb.png",
-   "url": "https://books.apple.com/tw/book/%E9%98%BFq%E6%AD%A3%E5%82%B3/id887371775",
    "genre": "小說與文學"
   },
   {
@@ -107,6 +107,22 @@
   },
   {
    "rank": 14,
+   "name": "The Happy Prince and Other Tales",
+   "artist": "奥斯卡·王爾德",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/8a/c1/1d/8ac11d16-5fb5-5a9b-1013-d24d0c0350b2/cover.png/100x150bb.png",
+   "url": "https://books.apple.com/tw/book/the-happy-prince-and-other-tales/id492292612",
+   "genre": "童話、神話與寓言（青少年）"
+  },
+  {
+   "rank": 15,
+   "name": "阿Q正传",
+   "artist": "魯迅",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication6/v4/0c/e1/47/0ce147f5-3b7b-e418-7ba3-50c254a84d11/50279.jpg/100x154bb.png",
+   "url": "https://books.apple.com/tw/book/%E9%98%BFq%E6%AD%A3%E4%BC%A0/id896240356",
+   "genre": "小說與文學"
+  },
+  {
+   "rank": 16,
    "name": "西游记",
    "artist": "吳承恩",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication6/v4/66/cf/26/66cf2672-83b0-fa17-eaa5-ebdfbb36f757/50171.jpg/100x154bb.png",
@@ -114,7 +130,7 @@
    "genre": "童話、神話與寓言"
   },
   {
-   "rank": 15,
+   "rank": 17,
    "name": "金剛般若波羅蜜經",
    "artist": "黃崑山",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/c1/8e/ba/c18eba65-145b-4316-9767-9f26b8ddf0a3/coverArt.73b48e.jpg/100x148bb.png",
@@ -122,7 +138,7 @@
    "genre": "佛教"
   },
   {
-   "rank": 16,
+   "rank": 18,
    "name": "封神演義",
    "artist": "陸西星",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/41/1e/fb/411efbd1-69cd-cc17-619d-ac85222b1deb/coverArt.1076fa.jpg/100x148bb.png",
@@ -130,7 +146,7 @@
    "genre": "社會科學"
   },
   {
-   "rank": 17,
+   "rank": 19,
    "name": "六祖壇經",
    "artist": "慧能",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/1a/5a/73/1a5a738a-3398-6a3e-53ab-097eca862400/coverArt.4cc34a.jpg/100x148bb.png",
@@ -138,7 +154,7 @@
    "genre": "佛教"
   },
   {
-   "rank": 18,
+   "rank": 20,
    "name": "狂人日記",
    "artist": "魯迅",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/c7/2d/fe/c72dfe73-f378-921b-23dd-372fdf65c0d2/coverArt.458c76.jpg/100x148bb.png",
@@ -146,7 +162,15 @@
    "genre": "文學小說"
   },
   {
-   "rank": 19,
+   "rank": 21,
+   "name": "Emma",
+   "artist": "Jane Austen",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/d2/fb/ee/d2fbee5c-b4d6-4710-fb1a-51ee7ca27d52/BKS-WW-ABC-Emma-Jane_Austen.png/100x156bb.png",
+   "url": "https://books.apple.com/tw/book/emma/id395536171",
+   "genre": "愛情"
+  },
+  {
+   "rank": 22,
    "name": "老殘遊記",
    "artist": "劉鶚",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/a9/38/5b/a9385bd2-391a-3418-9441-e923d28c8e58/coverArt.5ba095.jpg/100x148bb.png",
@@ -154,7 +178,7 @@
    "genre": "歷史創作"
   },
   {
-   "rank": 20,
+   "rank": 23,
    "name": "The Odyssey",
    "artist": "Homer",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/75/cc/01/75cc01bc-bac6-c792-cb8d-f68958ca3b84/coverArt.0712c0.jpg/100x148bb.png",
@@ -162,36 +186,12 @@
    "genre": "歷史"
   },
   {
-   "rank": 21,
+   "rank": 24,
    "name": "莊子的故事",
    "artist": "宋曄",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/fc/8b/3b/fc8b3b04-30a2-cdc7-ca8d-631a74af24ef/coverArt.16adf9.jpg/100x148bb.png",
    "url": "https://books.apple.com/tw/book/%E8%8E%8A%E5%AD%90%E7%9A%84%E6%95%85%E4%BA%8B/id878635719",
    "genre": "哲學"
-  },
-  {
-   "rank": 22,
-   "name": "孙子兵法",
-   "artist": "孙武",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication62/v4/f8/46/41/f846416e-b0eb-9dec-eb26-046bdb23ace6/mzm.ylonimzk.jpg/100x154bb.png",
-   "url": "https://books.apple.com/tw/book/%E5%AD%99%E5%AD%90%E5%85%B5%E6%B3%95/id895890603",
-   "genre": "亞洲史"
-  },
-  {
-   "rank": 23,
-   "name": "iPhone 使用手冊(適用於 iOS 12)",
-   "artist": "Apple Inc.",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication113/v4/54/84/65/548465d3-0027-86f2-f560-a6ef4853d6dd/ePubCover_iPhone.png/100x145bb.png",
-   "url": "https://books.apple.com/tw/book/iphone-%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8A-%E9%81%A9%E7%94%A8%E6%96%BC-ios-12/id1438551105",
-   "genre": "電腦"
-  },
-  {
-   "rank": 24,
-   "name": "A Pocket Dictionary",
-   "artist": "William Richards",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication7/v4/e3/c7/5f/e3c75f8f-b16b-cb76-4776-a0f17756aac3/coverArt.96ac89.jpg/100x148bb.png",
-   "url": "https://books.apple.com/tw/book/a-pocket-dictionary/id395687622",
-   "genre": "字典與同義詞詞典"
   }
  ],
  "world": [
@@ -253,19 +253,19 @@
   },
   {
    "rank": 8,
-   "name": "Summer Island",
-   "artist": "Kristin Hannah",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/a9/01/02/a90102c1-3a26-aded-63ef-006e5873c182/9780345459527.d.jpg/100x154bb.png",
-   "url": "https://books.apple.com/us/book/summer-island/id419981055",
-   "genre": "Contemporary Romance"
-  },
-  {
-   "rank": 9,
    "name": "The Hollow",
    "artist": "Michael Connelly",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/81/0e/a6/810ea6fe-9596-285f-b404-6e658c6bb19d/9780316563888.jpg/100x160bb.png",
    "url": "https://books.apple.com/us/book/the-hollow/id6759150786",
    "genre": "Mysteries & Thrillers"
+  },
+  {
+   "rank": 9,
+   "name": "Summer Island",
+   "artist": "Kristin Hannah",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/a9/01/02/a90102c1-3a26-aded-63ef-006e5873c182/9780345459527.d.jpg/100x154bb.png",
+   "url": "https://books.apple.com/us/book/summer-island/id419981055",
+   "genre": "Contemporary Romance"
   },
   {
    "rank": 10,
@@ -293,14 +293,6 @@
   },
   {
    "rank": 13,
-   "name": "Win",
-   "artist": "Harlan Coben",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/3b/c2/d2/3bc2d22a-641f-400d-fe50-6217231a097c/9781538748268.jpg/100x179bb.png",
-   "url": "https://books.apple.com/us/book/win/id1516920549",
-   "genre": "Mysteries & Thrillers"
-  },
-  {
-   "rank": 14,
    "name": "Dune",
    "artist": "Frank Herbert",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/85/70/2f/85702f34-2982-e2ee-d883-b5ffc3ae0897/9781101658055.d.jpg/100x179bb.png",
@@ -308,23 +300,15 @@
    "genre": "Science Fiction"
   },
   {
-   "rank": 15,
-   "name": "Darkness of Dragons: A Graphic Novel (Wings of Fire Graphic Novel #10)",
-   "artist": "Tui T. Sutherland & Mike Holmes",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/3b/94/9c/3b949cd9-032b-dfc7-92ab-6cb8bb71c43d/9781546111382.jpg/100x150bb.png",
-   "url": "https://books.apple.com/us/book/darkness-of-dragons-a-graphic-novel-wings-of/id6761285939",
-   "genre": "Comics & Graphic Novels for Kids"
-  },
-  {
-   "rank": 16,
-   "name": "Private Monaco",
-   "artist": "James Patterson & Adam Hamdy",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/8c/ac/ed/8cacedd3-9370-231b-cf2e-4130b1124870/9780316600224.jpg/100x151bb.png",
-   "url": "https://books.apple.com/us/book/private-monaco/id6761702738",
+   "rank": 14,
+   "name": "Win",
+   "artist": "Harlan Coben",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/3b/c2/d2/3bc2d22a-641f-400d-fe50-6217231a097c/9781538748268.jpg/100x179bb.png",
+   "url": "https://books.apple.com/us/book/win/id1516920549",
    "genre": "Mysteries & Thrillers"
   },
   {
-   "rank": 17,
+   "rank": 15,
    "name": "The French Illusion",
    "artist": "John Grisham",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/98/75/fe/9875fece-5c92-f168-a676-a891ffe1492b/9780385550550.d.jpg/100x152bb.png",
@@ -332,20 +316,36 @@
    "genre": "Mysteries & Thrillers"
   },
   {
-   "rank": 18,
-   "name": "Whistler",
-   "artist": "Ann Patchett",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/e1/f4/a5/e1f4a502-9136-f220-0c92-facdfaa78e58/9780063511651.jpg/100x152bb.png",
-   "url": "https://books.apple.com/us/book/whistler/id6753892862",
-   "genre": "Literary Fiction"
+   "rank": 16,
+   "name": "Darkness of Dragons: A Graphic Novel (Wings of Fire Graphic Novel #10)",
+   "artist": "Tui T. Sutherland & Mike Holmes",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/3b/94/9c/3b949cd9-032b-dfc7-92ab-6cb8bb71c43d/9781546111382.jpg/100x150bb.png",
+   "url": "https://books.apple.com/us/book/darkness-of-dragons-a-graphic-novel-wings-of/id6761285939",
+   "genre": "Comics & Graphic Novels for Kids"
   },
   {
-   "rank": 19,
+   "rank": 17,
+   "name": "Private Monaco",
+   "artist": "James Patterson & Adam Hamdy",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/8c/ac/ed/8cacedd3-9370-231b-cf2e-4130b1124870/9780316600224.jpg/100x151bb.png",
+   "url": "https://books.apple.com/us/book/private-monaco/id6761702738",
+   "genre": "Mysteries & Thrillers"
+  },
+  {
+   "rank": 18,
    "name": "Chain Reaction",
    "artist": "Lee Child & Andrew Child",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/e7/66/72/e76672df-1d1c-efb2-a2ad-71b5772770f0/9798217375165.d.jpg/100x150bb.png",
    "url": "https://books.apple.com/us/book/chain-reaction/id6758229442",
    "genre": "Mysteries & Thrillers"
+  },
+  {
+   "rank": 19,
+   "name": "Whistler",
+   "artist": "Ann Patchett",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/e1/f4/a5/e1f4a502-9136-f220-0c92-facdfaa78e58/9780063511651.jpg/100x152bb.png",
+   "url": "https://books.apple.com/us/book/whistler/id6753892862",
+   "genre": "Literary Fiction"
   },
   {
    "rank": 20,
@@ -373,14 +373,6 @@
   },
   {
    "rank": 23,
-   "name": "Bluebell Homecoming",
-   "artist": "Katie Winters",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/c2/aa/7e/c2aa7ea3-4fd8-730c-8693-b4b2be7696aa/0004434383.jpg/100x152bb.png",
-   "url": "https://books.apple.com/us/book/bluebell-homecoming/id6815718585",
-   "genre": "Family Fiction & Literature"
-  },
-  {
-   "rank": 24,
    "name": "Hollow Bones",
    "artist": "Jodi Picoult",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/f6/a3/34/f6a33418-a7d9-6ba7-e2a4-c6881b883ed6/9780593726266.d.jpg/100x151bb.png",
@@ -388,12 +380,20 @@
    "genre": "Fiction & Literature"
   },
   {
-   "rank": 25,
+   "rank": 24,
    "name": "A Court of Splintered Harmony",
    "artist": "Sarah J. Maas",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/0e/9a/7d/0e9a7d29-a120-33c8-38ed-7304b21b9a10/1064696121.jpg/100x153bb.png",
    "url": "https://books.apple.com/us/book/a-court-of-splintered-harmony/id6760126452",
    "genre": "Paranormal Romance"
+  },
+  {
+   "rank": 25,
+   "name": "Bluebell Homecoming",
+   "artist": "Katie Winters",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/c2/aa/7e/c2aa7ea3-4fd8-730c-8693-b4b2be7696aa/0004434383.jpg/100x152bb.png",
+   "url": "https://books.apple.com/us/book/bluebell-homecoming/id6815718585",
+   "genre": "Family Fiction & Literature"
   }
  ]
 }

@@ -42,18 +42,18 @@
   },
   {
    "rank": 6,
-   "name": "ChatGPT",
-   "artist": "OpenAI OpCo, LLC",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/79/d5/73/79d57389-3bdc-2667-60a5-bdbfe128f6a5/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/chatgpt/id6448311069",
+   "name": "Google Gemini",
+   "artist": "Google",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6b/0f/0c/6b0f0cc0-8996-e680-a9f7-f6dc48ff9f4a/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/google-gemini/id6477489729",
    "genre": ""
   },
   {
    "rank": 7,
-   "name": "For Reel 福瑞爾 - 照片自動變Vlog",
-   "artist": "Dongwoo Ha",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/06/9b/59/069b5900-e6ec-3486-09a7-cb3448188521/AppIcon-0-0-1x_U007epad-0-1-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/for-reel-%E7%A6%8F%E7%91%9E%E7%88%BE-%E7%85%A7%E7%89%87%E8%87%AA%E5%8B%95%E8%AE%8Avlog/id6809392871",
+   "name": "ChatGPT",
+   "artist": "OpenAI OpCo, LLC",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/79/d5/73/79d57389-3bdc-2667-60a5-bdbfe128f6a5/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/chatgpt/id6448311069",
    "genre": ""
   },
   {
@@ -66,14 +66,6 @@
   },
   {
    "rank": 9,
-   "name": "Google Gemini",
-   "artist": "Google",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6b/0f/0c/6b0f0cc0-8996-e680-a9f7-f6dc48ff9f4a/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/google-gemini/id6477489729",
-   "genre": ""
-  },
-  {
-   "rank": 10,
    "name": "威秀影城訂票App",
    "artist": "威秀影城",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ab/85/51/ab8551c3-a41b-b0c1-6e59-4cb7dd9b7665/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/200x200bb.png",
@@ -81,7 +73,23 @@
    "genre": ""
   },
   {
+   "rank": 10,
+   "name": "Taiwan PASS",
+   "artist": "Fontrip Technology co.,LTD.",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b0/21/84/b0218421-cbcc-d1a2-9e06-315c835cfb7a/taiwan_production-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/taiwan-pass/id6472249629",
+   "genre": ""
+  },
+  {
    "rank": 11,
+   "name": "For Reel 福瑞爾 - 照片自動變Vlog",
+   "artist": "Dongwoo Ha",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/06/9b/59/069b5900-e6ec-3486-09a7-cb3448188521/AppIcon-0-0-1x_U007epad-0-1-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/for-reel-%E7%A6%8F%E7%91%9E%E7%88%BE-%E7%85%A7%E7%89%87%E8%87%AA%E5%8B%95%E8%AE%8Avlog/id6809392871",
+   "genre": "照片和影片"
+  },
+  {
+   "rank": 12,
    "name": "HBO Max：串流播放電視節目和電影",
    "artist": "WarnerMedia Global Digital Services, LLC",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9f/06/36/9f0636f9-2a00-d362-c93b-7bd6429f32d5/AppIcon-0-0-1x_U007epad-0-1-85-220.png/200x200bb.png",
@@ -89,7 +97,15 @@
    "genre": "娛樂"
   },
   {
-   "rank": 12,
+   "rank": 13,
+   "name": "極行",
+   "artist": "CHIACHE HSIEH",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a1/5a/d5/a15ad5b9-610b-87a7-9da8-a96d41ebac20/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/%E6%A5%B5%E8%A1%8C/id6755052698",
+   "genre": "導航"
+  },
+  {
+   "rank": 14,
    "name": "LINE Pay - 支付體驗 煥然一新",
    "artist": "LINE Pay Taiwan Limited",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ae/f2/5a/aef25adc-adbd-07cf-aee3-16401e223397/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/200x200bb.png",
@@ -97,47 +113,7 @@
    "genre": "財經"
   },
   {
-   "rank": 13,
-   "name": "Taiwan PASS",
-   "artist": "Fontrip Technology co.,LTD.",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b0/21/84/b0218421-cbcc-d1a2-9e06-315c835cfb7a/taiwan_production-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/taiwan-pass/id6472249629",
-   "genre": "旅遊"
-  },
-  {
-   "rank": 14,
-   "name": "bilibili-追番追劇彈幕",
-   "artist": "BILIBILI SINGAPORE PTE. LTD.",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/61/30/85/61308548-3ec4-2518-f0b0-ec5532aa11bb/appicon-inter-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/bilibili-%E8%BF%BD%E7%95%AA%E8%BF%BD%E5%8A%87%E5%BD%88%E5%B9%95/id1517062289",
-   "genre": "娛樂"
-  },
-  {
    "rank": 15,
-   "name": "TW投資人行動網",
-   "artist": "TWCA",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f0/30/30/f03030b3-3c84-3c31-5c2c-8e3cdcc94ac2/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/tw%E6%8A%95%E8%B3%87%E4%BA%BA%E8%A1%8C%E5%8B%95%E7%B6%B2/id971043141",
-   "genre": "財經"
-  },
-  {
-   "rank": 16,
-   "name": "GU Taiwan",
-   "artist": "G.U.CO.,LTD",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f1/63/08/f1630898-c101-1694-a64c-0cd15d67b7e1/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/gu-taiwan/id1448665971",
-   "genre": "購物"
-  },
-  {
-   "rank": 17,
-   "name": "萬家福 PROSPERiTY PLAZA",
-   "artist": "Uni-Prosperity Lifestyle Corp.",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/db/6c/e2/db6ce284-38ea-454c-8f63-362a77319fb7/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/%E8%90%AC%E5%AE%B6%E7%A6%8F-prosperity-plaza/id6761046326",
-   "genre": "購物"
-  },
-  {
-   "rank": 18,
    "name": "土銀行動銀行",
    "artist": "臺灣土地銀行",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/58/ab/af/58abaf01-2def-d41f-0c5e-15894c92e140/AppIcon-0-1x_U007emarketing-0-6-0-85-220-0.jpeg/200x200bb.png",
@@ -145,12 +121,36 @@
    "genre": "財經"
   },
   {
-   "rank": 19,
+   "rank": 16,
    "name": "永豐銀行行動銀行",
    "artist": "Bank SinoPac",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ff/56/1f/ff561f3f-02c0-c219-4320-c9fa57a3c841/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/200x200bb.png",
    "url": "https://apps.apple.com/tw/app/%E6%B0%B8%E8%B1%90%E9%8A%80%E8%A1%8C%E8%A1%8C%E5%8B%95%E9%8A%80%E8%A1%8C/id393497156",
    "genre": "財經"
+  },
+  {
+   "rank": 17,
+   "name": "反詐戰警",
+   "artist": "Taiwan Mobile Co., Ltd.",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d8/94/ca/d894cae3-a522-be92-e7da-ec3c1c100629/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/%E5%8F%8D%E8%A9%90%E6%88%B0%E8%AD%A6/id6450108772",
+   "genre": "工具程式"
+  },
+  {
+   "rank": 18,
+   "name": "TW投資人行動網",
+   "artist": "TWCA",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f0/30/30/f03030b3-3c84-3c31-5c2c-8e3cdcc94ac2/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/tw%E6%8A%95%E8%B3%87%E4%BA%BA%E8%A1%8C%E5%8B%95%E7%B6%B2/id971043141",
+   "genre": "財經"
+  },
+  {
+   "rank": 19,
+   "name": "bilibili-追番追劇彈幕",
+   "artist": "BILIBILI SINGAPORE PTE. LTD.",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/61/30/85/61308548-3ec4-2518-f0b0-ec5532aa11bb/appicon-inter-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/bilibili-%E8%BF%BD%E7%95%AA%E8%BF%BD%E5%8A%87%E5%BD%88%E5%B9%95/id1517062289",
+   "genre": "娛樂"
   },
   {
    "rank": 20,
@@ -162,6 +162,14 @@
   },
   {
    "rank": 21,
+   "name": "萬家福 PROSPERiTY PLAZA",
+   "artist": "Uni-Prosperity Lifestyle Corp.",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/db/6c/e2/db6ce284-38ea-454c-8f63-362a77319fb7/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/%E8%90%AC%E5%AE%B6%E7%A6%8F-prosperity-plaza/id6761046326",
+   "genre": "購物"
+  },
+  {
+   "rank": 22,
    "name": "麥當勞APP",
    "artist": "McDonald's Global Markets LLC",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fc/92/0b/fc920b44-c045-5927-5391-13d06fdfcf05/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/200x200bb.png",
@@ -169,36 +177,28 @@
    "genre": "美食佳飲"
   },
   {
-   "rank": 22,
-   "name": "極行",
-   "artist": "CHIACHE HSIEH",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a1/5a/d5/a15ad5b9-610b-87a7-9da8-a96d41ebac20/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/%E6%A5%B5%E8%A1%8C/id6755052698",
-   "genre": "導航"
-  },
-  {
    "rank": 23,
-   "name": "Bump - 好友地圖",
-   "artist": "amo",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/79/ae/17/79ae17f5-d27d-e32a-a1ed-527c6b3c33b2/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/bump-%E5%A5%BD%E5%8F%8B%E5%9C%B0%E5%9C%96/id6471519217",
-   "genre": "工具程式"
+   "name": "GU Taiwan",
+   "artist": "G.U.CO.,LTD",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f1/63/08/f1630898-c101-1694-a64c-0cd15d67b7e1/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/gu-taiwan/id1448665971",
+   "genre": "購物"
   },
   {
    "rank": 24,
-   "name": "Trip.com - 酒店機票高鐵預訂平台",
-   "artist": "Trip.com Travel Singapore Pte. Ltd.",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/db/e6/9f/dbe69f8f-dee7-1f24-5ef5-95473d9de64c/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/trip-com-%E9%85%92%E5%BA%97%E6%A9%9F%E7%A5%A8%E9%AB%98%E9%90%B5%E9%A0%90%E8%A8%82%E5%B9%B3%E5%8F%B0/id681752345",
-   "genre": "旅遊"
+   "name": "翻譯 AI: 語音與拍照",
+   "artist": "Hong Kong Wenzel Limited",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4a/de/3d/4ade3deb-1bb9-c313-6861-45d44095c31f/AppIcon-B-0-0-1x_U007ephone-0-1-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/%E7%BF%BB%E8%AD%AF-ai-%E8%AA%9E%E9%9F%B3%E8%88%87%E6%8B%8D%E7%85%A7/id6740012904",
+   "genre": "參考"
   },
   {
    "rank": 25,
-   "name": "Coupang 酷澎購物-隔日到貨天天低價",
-   "artist": "Coupang Corp.",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ee/ec/e8/eeece861-760d-6c01-50f2-69bf505f41e9/LSAppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/tw/app/coupang-%E9%85%B7%E6%BE%8E%E8%B3%BC%E7%89%A9-%E9%9A%94%E6%97%A5%E5%88%B0%E8%B2%A8%E5%A4%A9%E5%A4%A9%E4%BD%8E%E5%83%B9/id1567026344",
-   "genre": "購物"
+   "name": "Manus AI",
+   "artist": "BUTTERFLY EFFECT PTE. LTD.",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e8/fd/d6/e8fdd60c-8ad5-c12a-fa43-7481afc04206/IconManus-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/tw/app/manus-ai/id6740909540",
+   "genre": "生產力工具"
   }
  ],
  "podcasts": [
@@ -510,30 +510,6 @@
   },
   {
    "rank": 14,
-   "name": "NetShort - Popular Dramas & TV",
-   "artist": "NETSTORY PTE. LTD.",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ef/05/fb/ef05fb26-ef18-f377-cedd-fa895c282997/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/netshort-popular-dramas-tv/id6504849169",
-   "genre": "Entertainment"
-  },
-  {
-   "rank": 15,
-   "name": "Google Gemini",
-   "artist": "Google",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6b/0f/0c/6b0f0cc0-8996-e680-a9f7-f6dc48ff9f4a/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/google-gemini/id6477489729",
-   "genre": "Productivity"
-  },
-  {
-   "rank": 16,
-   "name": "Frameo",
-   "artist": "Frameo A/S",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d7/f2/55/d7f25550-0384-4953-6c4d-fd11eff37bec/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/frameo/id1179744119",
-   "genre": "Photo & Video"
-  },
-  {
-   "rank": 17,
    "name": "Whatnot: Shop, Sell, Connect",
    "artist": "Whatnot Inc.",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/83/34/e7/8334e79a-8a07-805a-8d70-22cfde9f4c36/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/200x200bb.png",
@@ -541,15 +517,23 @@
    "genre": "Shopping"
   },
   {
-   "rank": 18,
-   "name": "Google",
-   "artist": "Google",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b8/46/ba/b846ba8e-5fec-0db3-290f-d779a78f016d/SuperG_ios26-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/google/id284815942",
-   "genre": "Utilities"
+   "rank": 15,
+   "name": "MyTSA PreCheck ID",
+   "artist": "Transportation Security Administration",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/03/02/f7/0302f780-3b90-f838-7485-442869ac19bd/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/mytsa-precheck-id/id6757905722",
+   "genre": "Travel"
   },
   {
-   "rank": 19,
+   "rank": 16,
+   "name": "NetShort - Popular Dramas & TV",
+   "artist": "NETSTORY PTE. LTD.",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ef/05/fb/ef05fb26-ef18-f377-cedd-fa895c282997/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/netshort-popular-dramas-tv/id6504849169",
+   "genre": "Entertainment"
+  },
+  {
+   "rank": 17,
    "name": "DFAS myPay",
    "artist": "Defense Finance & Accounting Service",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/37/57/49/375749e0-f4b9-b6eb-fb8a-fe60a6f23251/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/200x200bb.png",
@@ -557,28 +541,44 @@
    "genre": "Finance"
   },
   {
-   "rank": 20,
-   "name": "Gmail - Email by Google",
+   "rank": 18,
+   "name": "Google Gemini",
    "artist": "Google",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1c/e8/97/1ce897e9-f41e-1997-be2c-7e59182a76ea/gmail_2026_ios-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/gmail-email-by-google/id422689480",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6b/0f/0c/6b0f0cc0-8996-e680-a9f7-f6dc48ff9f4a/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/google-gemini/id6477489729",
    "genre": "Productivity"
   },
   {
-   "rank": 21,
-   "name": "TikTok - Videos, Shop & LIVE",
-   "artist": "TikTok Ltd.",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6f/68/66/6f686648-0461-6a4b-03dc-aefd10ff85e1/TikTok_AppIcon26-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/tiktok-videos-shop-live/id835599320",
+   "rank": 19,
+   "name": "HBO Max: Stream Movies & TV",
+   "artist": "WarnerMedia Global Digital Services, LLC",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9f/06/36/9f0636f9-2a00-d362-c93b-7bd6429f32d5/AppIcon-0-0-1x_U007epad-0-1-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/hbo-max-stream-movies-tv/id1666653815",
    "genre": "Entertainment"
   },
   {
+   "rank": 20,
+   "name": "Frameo",
+   "artist": "Frameo A/S",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d7/f2/55/d7f25550-0384-4953-6c4d-fd11eff37bec/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/frameo/id1179744119",
+   "genre": "Photo & Video"
+  },
+  {
+   "rank": 21,
+   "name": "DoorDash: Food, Grocery, More",
+   "artist": "DoorDash, Inc.",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/03/1e/e0/031ee040-f7a7-604a-d52e-f5609049ea08/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/doordash-food-grocery-more/id719972451",
+   "genre": "Food & Drink"
+  },
+  {
    "rank": 22,
-   "name": "WhatsApp",
-   "artist": "WhatsApp Inc.",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/23/2f/43/232f435a-134a-6d3c-19c4-89b50bf25852/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/whatsapp/id310633997",
-   "genre": "Social Networking"
+   "name": "Google",
+   "artist": "Google",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b8/46/ba/b846ba8e-5fec-0db3-290f-d779a78f016d/SuperG_ios26-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/google/id284815942",
+   "genre": "Utilities"
   },
   {
    "rank": 23,
@@ -590,19 +590,19 @@
   },
   {
    "rank": 24,
-   "name": "HBO Max: Stream Movies & TV",
-   "artist": "WarnerMedia Global Digital Services, LLC",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9f/06/36/9f0636f9-2a00-d362-c93b-7bd6429f32d5/AppIcon-0-0-1x_U007epad-0-1-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/hbo-max-stream-movies-tv/id1666653815",
-   "genre": "Entertainment"
+   "name": "Gmail - Email by Google",
+   "artist": "Google",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1c/e8/97/1ce897e9-f41e-1997-be2c-7e59182a76ea/gmail_2026_ios-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/gmail-email-by-google/id422689480",
+   "genre": "Productivity"
   },
   {
    "rank": 25,
-   "name": "DoorDash: Food, Grocery, More",
-   "artist": "DoorDash, Inc.",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/03/1e/e0/031ee040-f7a7-604a-d52e-f5609049ea08/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/200x200bb.png",
-   "url": "https://apps.apple.com/us/app/doordash-food-grocery-more/id719972451",
-   "genre": "Food & Drink"
+   "name": "WhatsApp",
+   "artist": "WhatsApp Inc.",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/23/2f/43/232f435a-134a-6d3c-19c4-89b50bf25852/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/200x200bb.png",
+   "url": "https://apps.apple.com/us/app/whatsapp/id310633997",
+   "genre": "Social Networking"
   }
  ],
  "podcasts_world": [

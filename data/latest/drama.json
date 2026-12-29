@@ -1,188 +1,188 @@
 {
- "week": "2026-12-20",
+ "week": "2026-12-27",
  "items": [
   {
    "rank": 1,
+   "name": "Tantara",
+   "season": "Tantara: Limited Series",
+   "weeks": 3,
+   "img": "",
+   "url": "https://www.google.com/search?q=Tantara%20Netflix"
+  },
+  {
+   "rank": 2,
    "name": "Our Blues",
    "season": "Our Blues: Season 1",
-   "weeks": 3,
+   "weeks": 4,
    "img": "",
    "url": "https://www.google.com/search?q=Our%20Blues%20Netflix"
   },
   {
-   "rank": 2,
-   "name": "Tantara",
-   "season": "Tantara: Limited Series",
-   "weeks": 2,
+   "rank": 3,
+   "name": "Purple Dahlia",
+   "season": "Purple Dahlia: Season 1",
+   "weeks": 1,
    "img": "",
-   "url": "https://www.google.com/search?q=Tantara%20Netflix"
+   "url": "https://www.google.com/search?q=Purple%20Dahlia%20Netflix"
   },
   {
-   "rank": 3,
+   "rank": 4,
+   "name": "Emily in Paris",
+   "season": "Emily in Paris: Season 6",
+   "weeks": 1,
+   "img": "",
+   "url": "https://www.google.com/search?q=Emily%20in%20Paris%20Netflix"
+  },
+  {
+   "rank": 5,
    "name": "Gift",
    "season": "Gift: Limited Series",
-   "weeks": 2,
+   "weeks": 3,
    "img": "",
    "url": "https://www.google.com/search?q=Gift%20Netflix"
   },
   {
-   "rank": 4,
+   "rank": 6,
    "name": "100 Days of Deception",
    "season": "100 Days of Deception: Limited Series",
-   "weeks": 10,
+   "weeks": 11,
    "img": "",
    "url": "https://www.google.com/search?q=100%20Days%20of%20Deception%20Netflix"
   },
   {
-   "rank": 5,
+   "rank": 7,
    "name": "The Apothecary Diaries",
    "season": "The Apothecary Diaries: Season 3",
-   "weeks": 11,
+   "weeks": 12,
    "img": "",
    "url": "https://www.google.com/search?q=The%20Apothecary%20Diaries%20Netflix"
   },
   {
-   "rank": 6,
-   "name": "Fool Night",
-   "season": "Fool Night: Season 1",
-   "weeks": 4,
-   "img": "",
-   "url": "https://www.google.com/search?q=Fool%20Night%20Netflix"
-  },
-  {
-   "rank": 7,
-   "name": "River of No Return",
-   "season": "River of No Return: Season 1",
-   "weeks": 4,
-   "img": "",
-   "url": "https://www.google.com/search?q=River%20of%20No%20Return%20Netflix"
-  },
-  {
    "rank": 8,
-   "name": "Special Ops: Lioness",
-   "season": "Special Ops: Lioness: Season 1",
-   "weeks": 2,
+   "name": "Quiztopia",
+   "season": "Quiztopia: Season 1",
+   "weeks": 1,
    "img": "",
-   "url": "https://www.google.com/search?q=Special%20Ops%3A%20Lioness%20Netflix"
+   "url": "https://www.google.com/search?q=Quiztopia%20Netflix"
   },
   {
    "rank": 9,
-   "name": "The Story Untold",
-   "season": "The Story Untold: Season 1",
-   "weeks": 2,
+   "name": "Blossom in Darkness",
+   "season": "Blossom in Darkness: Season 1",
+   "weeks": 1,
    "img": "",
-   "url": "https://www.google.com/search?q=The%20Story%20Untold%20Netflix"
+   "url": "https://www.google.com/search?q=Blossom%20in%20Darkness%20Netflix"
   },
   {
    "rank": 10,
-   "name": "Miracles of the ER",
-   "season": "Miracles of the ER: Season 1",
-   "weeks": 6,
+   "name": "Fool Night",
+   "season": "Fool Night: Season 1",
+   "weeks": 5,
    "img": "",
-   "url": "https://www.google.com/search?q=Miracles%20of%20the%20ER%20Netflix"
+   "url": "https://www.google.com/search?q=Fool%20Night%20Netflix"
   }
  ],
- "global_week": "2026-12-20",
+ "global_week": "2026-12-27",
  "global_items": [
   {
    "rank": 1,
-   "name": "The Murder of JonBenét Ramsey",
-   "season": "The Murder of JonBenét Ramsey: Limited Series",
-   "weeks": 2,
+   "name": "Emily in Paris",
+   "season": "Emily in Paris: Season 6",
+   "weeks": 1,
    "img": "",
    "lang": "英語",
-   "views": 12000000,
-   "url": "https://www.google.com/search?q=The%20Murder%20of%20JonBen%C3%A9t%20Ramsey%20Netflix"
+   "views": 12700000,
+   "url": "https://www.google.com/search?q=Emily%20in%20Paris%20Netflix"
   },
   {
    "rank": 2,
-   "name": "Grifters",
-   "season": "Grifters: Season 1",
-   "weeks": 2,
-   "img": "",
-   "lang": "非英語",
-   "views": 7500000,
-   "url": "https://www.google.com/search?q=Grifters%20Netflix"
-  },
-  {
-   "rank": 3,
-   "name": "Trinity",
-   "season": "Trinity: Season 1",
-   "weeks": 3,
-   "img": "",
-   "lang": "英語",
-   "views": 3700000,
-   "url": "https://www.google.com/search?q=Trinity%20Netflix"
-  },
-  {
-   "rank": 4,
-   "name": "From",
-   "season": "From: Season 1",
-   "weeks": 6,
-   "img": "",
-   "lang": "英語",
-   "views": 3700000,
-   "url": "https://www.google.com/search?q=From%20Netflix"
-  },
-  {
-   "rank": 5,
-   "name": "Pride and Prejudice",
-   "season": "Pride and Prejudice: Limited Series",
-   "weeks": 3,
-   "img": "",
-   "lang": "英語",
-   "views": 3400000,
-   "url": "https://www.google.com/search?q=Pride%20and%20Prejudice%20Netflix"
-  },
-  {
-   "rank": 6,
    "name": "Raising The Cannons",
    "season": "Raising The Cannons: Season 1",
-   "weeks": 1,
+   "weeks": 2,
    "img": "",
    "lang": "英語",
-   "views": 3300000,
+   "views": 6600000,
    "url": "https://www.google.com/search?q=Raising%20The%20Cannons%20Netflix"
   },
   {
-   "rank": 7,
-   "name": "Tantara",
-   "season": "Tantara: Limited Series",
+   "rank": 3,
+   "name": "The Murder of JonBenét Ramsey",
+   "season": "The Murder of JonBenét Ramsey: Limited Series",
+   "weeks": 3,
+   "img": "",
+   "lang": "英語",
+   "views": 4600000,
+   "url": "https://www.google.com/search?q=The%20Murder%20of%20JonBen%C3%A9t%20Ramsey%20Netflix"
+  },
+  {
+   "rank": 4,
+   "name": "Grifters",
+   "season": "Grifters: Season 1",
+   "weeks": 3,
+   "img": "",
+   "lang": "非英語",
+   "views": 3600000,
+   "url": "https://www.google.com/search?q=Grifters%20Netflix"
+  },
+  {
+   "rank": 5,
+   "name": "Million Dollar Secret: Mexico",
+   "season": "Million Dollar Secret: Mexico: Season 1",
    "weeks": 2,
    "img": "",
    "lang": "非英語",
-   "views": 3000000,
-   "url": "https://www.google.com/search?q=Tantara%20Netflix"
+   "views": 3500000,
+   "url": "https://www.google.com/search?q=Million%20Dollar%20Secret%3A%20Mexico%20Netflix"
   },
   {
-   "rank": 8,
-   "name": "The Hunting Wives",
-   "season": "The Hunting Wives: Season 2",
-   "weeks": 4,
+   "rank": 6,
+   "name": "From",
+   "season": "From: Season 1",
+   "weeks": 7,
    "img": "",
    "lang": "英語",
-   "views": 2600000,
-   "url": "https://www.google.com/search?q=The%20Hunting%20Wives%20Netflix"
+   "views": 3300000,
+   "url": "https://www.google.com/search?q=From%20Netflix"
   },
   {
-   "rank": 9,
+   "rank": 7,
    "name": "Hide and See!",
    "season": "Hide and See!: Limited Series",
-   "weeks": 1,
+   "weeks": 2,
    "img": "",
    "lang": "非英語",
-   "views": 2500000,
+   "views": 2900000,
    "url": "https://www.google.com/search?q=Hide%20and%20See%21%20Netflix"
   },
   {
-   "rank": 10,
-   "name": "The Body",
-   "season": "The Body: Season 1",
-   "weeks": 6,
+   "rank": 8,
+   "name": "Goliath",
+   "season": "Goliath: Season 1",
+   "weeks": 1,
    "img": "",
    "lang": "英語",
-   "views": 2200000,
-   "url": "https://www.google.com/search?q=The%20Body%20Netflix"
+   "views": 2500000,
+   "url": "https://www.google.com/search?q=Goliath%20Netflix"
+  },
+  {
+   "rank": 9,
+   "name": "Tantara",
+   "season": "Tantara: Limited Series",
+   "weeks": 3,
+   "img": "",
+   "lang": "非英語",
+   "views": 2500000,
+   "url": "https://www.google.com/search?q=Tantara%20Netflix"
+  },
+  {
+   "rank": 10,
+   "name": "Trinity",
+   "season": "Trinity: Season 1",
+   "weeks": 4,
+   "img": "",
+   "lang": "英語",
+   "views": 2400000,
+   "url": "https://www.google.com/search?q=Trinity%20Netflix"
   }
  ]
 }

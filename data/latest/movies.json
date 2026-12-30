@@ -2,19 +2,19 @@
  "items": [
   {
    "rank": 1,
-   "name": "沙丘：第二部",
-   "genre": "動作與歷險",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/57/d6/8c/57d68c7f-4711-0736-737f-295f09ee0a3a/b1ebf15d-d04d-49bd-93af-f98e570fbfd7_DUNE_PART2_PVOD_V_DD_KA_TT_2000x3000_300dpi_TW-srgb.lsr/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id1725365997",
-   "summary": "《沙丘：第二部》將探索保羅亞崔迪的偉大神祕之旅，他將和荃妮以及弗瑞曼人聯手，對毀滅其家族的陰謀者展開報復。保羅必須在他的畢生摯愛與宇宙命運之間做出抉擇，並努力阻止只有他能預見的可怕未來。"
-  },
-  {
-   "rank": 2,
    "name": "aespa: MY First Page",
    "genre": "紀錄片",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/c6/98/99/c69899c9-f170-e136-edd1-595407aab2a3/GPitTW24189_PosterArt_tw.png/115x170bb.png",
    "url": "https://tv.apple.com/tw/movie/id1783498755",
    "summary": "aespa自2020年出道以來,即以「Black Mamba」、「Next Level」、「Savage」及「Girls」等熱門歌曲打破世界紀錄,不斷展現耀眼的蛻變過程。本作不僅記錄了aespa嶄新的音樂世界和獨特的舞臺實況,還揭曉了從未公"
+  },
+  {
+   "rank": 2,
+   "name": "沙丘：第二部",
+   "genre": "動作與歷險",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/57/d6/8c/57d68c7f-4711-0736-737f-295f09ee0a3a/b1ebf15d-d04d-49bd-93af-f98e570fbfd7_DUNE_PART2_PVOD_V_DD_KA_TT_2000x3000_300dpi_TW-srgb.lsr/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id1725365997",
+   "summary": "《沙丘：第二部》將探索保羅亞崔迪的偉大神祕之旅，他將和荃妮以及弗瑞曼人聯手，對毀滅其家族的陰謀者展開報復。保羅必須在他的畢生摯愛與宇宙命運之間做出抉擇，並努力阻止只有他能預見的可怕未來。"
   },
   {
    "rank": 3,
@@ -50,14 +50,6 @@
   },
   {
    "rank": 7,
-   "name": "American Sniper",
-   "genre": "劇情片",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/0b/9f/56/0b9f5688-4c6c-74f0-01ff-4ac5911ec536/b096671e-6223-41cb-b584-ae49aa5d8308_American_Sniper_4K_LSR_V_DD_KA_TT_2000x3000_300dpi_TW-srgb.lsr/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id948537335",
-   "summary": "美國海豹突擊隊的克里斯凱爾被派往伊拉克只有一個使命，保護他的同袍弟兄，而他神準的命中率拯救了戰場上無數的性命，隨著他英勇事蹟的傳開，他贏得了〝傳奇〞的封號。然而，他的名氣也在敵方越來越大，要懸賞他的人頭並使他成為叛軍的主要目標，同時，他也面"
-  },
-  {
-   "rank": 8,
    "name": "哈利波特：神祕的魔法石",
    "genre": "兒童與家庭",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/0c/7a/19/0c7a19a5-088b-0e7c-c68d-381d5eb6639e/43dbc16d-3d14-4d05-afbb-9830c0ece855_HP1_PhilosophersStone_2022Drafting_BeastLL_LSR_V_DD_KA_TT_2000x3000_300dpi_TW-srgb.lsr/115x170bb.png",
@@ -65,7 +57,7 @@
    "summary": "《哈利波特：神秘的魔法石》描述11歲男孩在生日時得知自己是兩位厲害魔法師留下的孤兒，而他自己也有著獨特的法力。受邀到霍格華茲魔法學校就讀，哈利開始了難得的魔法旅程。在霍格華茲，他終於找到屬於他的家人跟家。"
   },
   {
-   "rank": 9,
+   "rank": 8,
    "name": "刺激",
    "genre": "劇情片",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video115/v4/8d/24/78/8d24784e-5b53-8814-d04a-d6487eb247fd/pr_source.lsr/115x170bb.png",
@@ -73,15 +65,15 @@
    "summary": "国际著名演员蒂姆·罗宾斯和摩根·弗里曼联袂出演《肖申克的救赎》，讲述了一个有关高墙中的希望、友谊和赎罪的伟大故事。本片由斯蒂芬·金的畅销小说改编，深刻地对人性进行了探讨。瑞德（弗里曼）被判处终身监禁，而安迪·杜佛兰被错判为谋杀犯，在二十多年"
   },
   {
-   "rank": 10,
-   "name": "愛你致死不渝",
-   "genre": "恐怖片",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/e2/4d/97/e24d9774-8cc1-d970-8778-7e9850571fd6/OBS_Digital_Keyart_APP_2000x3000_TW_ZH-T_XYi.jpg/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id1895899231",
-   "summary": "一名無可救藥的浪漫主義者，為了贏得暗戀對象的芳心而折斷神祕的「一願柳」。他確實得償所願，但他很快就發現，有些渴望會要人付出黑暗而邪惡的代價。"
+   "rank": 9,
+   "name": "American Sniper",
+   "genre": "劇情片",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/0b/9f/56/0b9f5688-4c6c-74f0-01ff-4ac5911ec536/b096671e-6223-41cb-b584-ae49aa5d8308_American_Sniper_4K_LSR_V_DD_KA_TT_2000x3000_300dpi_TW-srgb.lsr/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id948537335",
+   "summary": "美國海豹突擊隊的克里斯凱爾被派往伊拉克只有一個使命，保護他的同袍弟兄，而他神準的命中率拯救了戰場上無數的性命，隨著他英勇事蹟的傳開，他贏得了〝傳奇〞的封號。然而，他的名氣也在敵方越來越大，要懸賞他的人頭並使他成為叛軍的主要目標，同時，他也面"
   },
   {
-   "rank": 11,
+   "rank": 10,
    "name": "開麥拉驚魂  (Tropic Thunder)",
    "genre": "喜劇",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/ed/8b/9c/ed8b9cfb-b62e-d058-6c81-082b1143fc72/TropicThunder_EN_2000x3000.png/115x170bb.png",
@@ -89,7 +81,7 @@
    "summary": "班史提勒，傑克布萊克，小勞勃道尼主演這部自戀的一群演員們想要拍攝最昂貴的戰爭影片。在電影公司因為成本太高而取消拍攝之後，洩氣的導演拒絕停拍，帶領着他的演員們到東南亞的叢林裡，在那裡他們遇到了真正的邪惡份子。"
   },
   {
-   "rank": 12,
+   "rank": 11,
    "name": "Thelma & Louise",
    "genre": "劇情片",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/4f/38/04/4f38041c-438f-fe54-6f02-0c957583aef6/pr_source.lsr/115x170bb.png",
@@ -97,20 +89,28 @@
    "summary": "Somebody said get a life...so they did. In Ridley Scott's adventurous road picture, two friends --unhappy housewife Thel"
   },
   {
-   "rank": 13,
-   "name": "極限返航- Project Hail Mary",
-   "genre": "動作與歷險",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/58/ef/36/58ef36cd-7a39-705a-df63-741330694f62/2000x3000_ProjectHailMary_INTL_zh-Hant.jpg/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id1880810604",
-   "summary": "受困在距離地球數光年外的萊倫格雷斯，必須拯救衰竭的太陽，卻得到一個意想不到的朋友相助。"
+   "rank": 12,
+   "name": "愛你致死不渝",
+   "genre": "恐怖片",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/e2/4d/97/e24d9774-8cc1-d970-8778-7e9850571fd6/OBS_Digital_Keyart_APP_2000x3000_TW_ZH-T_XYi.jpg/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id1895899231",
+   "summary": "一名無可救藥的浪漫主義者，為了贏得暗戀對象的芳心而折斷神祕的「一願柳」。他確實得償所願，但他很快就發現，有些渴望會要人付出黑暗而邪惡的代價。"
   },
   {
-   "rank": 14,
+   "rank": 13,
    "name": "惡靈古堡：爆發夜",
    "genre": "恐怖片",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/2b/4a/74/2b4a745e-32bb-6c7a-d2b9-593e5d119c3c/DP_10619149_ResidentEvil_2026_2000x3000_TW.png/115x170bb.png",
    "url": "https://tv.apple.com/tw/movie/id6807575287",
    "summary": "醫療快遞員布萊恩在毫無預警之下，被捲入一場充滿動作、毫不停歇的生存競賽。"
+  },
+  {
+   "rank": 14,
+   "name": "極限返航- Project Hail Mary",
+   "genre": "動作與歷險",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/58/ef/36/58ef36cd-7a39-705a-df63-741330694f62/2000x3000_ProjectHailMary_INTL_zh-Hant.jpg/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id1880810604",
+   "summary": "受困在距離地球數光年外的萊倫格雷斯，必須拯救衰竭的太陽，卻得到一個意想不到的朋友相助。"
   },
   {
    "rank": 15,
@@ -122,38 +122,6 @@
   },
   {
    "rank": 16,
-   "name": "The Godfather",
-   "genre": "劇情片",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/b1/6e/80/b16e8059-04d0-f486-94e2-71eb42565d8a/pr_source.jpg/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id534906082",
-   "summary": "Francis Ford Coppola's epic masterpiece features Marlon Brando in his Oscar©-winning role as the patriarch of the Corleo"
-  },
-  {
-   "rank": 17,
-   "name": "飢餓遊戲 The Hunger Games",
-   "genre": "動作與歷險",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/14/dd/b5/14ddb5cb-a98f-b35b-c032-342827bdefce/HungerGamesThe_iTunes_Transactional-Movies-Cover.jpg/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id521035514",
-   "summary": "《飢餓遊戲》系列的第一部電影。根據暢銷小說改編，十六歲的凱妮絲（珍妮佛勞倫斯飾）自願代替妹妹參加飢餓遊戲。"
-  },
-  {
-   "rank": 18,
-   "name": "邪惡根本不存在",
-   "genre": "劇情片",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/b3/54/e0/b354e026-733f-7b7b-f5c8-9a394317be4b/evil_does_not_exist_poster_p3.lsr/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id1768922288",
-   "summary": "2023威尼斯影展 評審團大獎銀獅獎\r\n費比西國際影評人獎等5項大獎\r\n一對住在東京近郊山村的父女，過著順應自然的恬靜日子，直到城市裡的開發商企圖在森林興建豪華露營區，不僅嚴重影響水源和自然生態，他們和村民原本平凡簡單的生活也被打亂...."
-  },
-  {
-   "rank": 19,
-   "name": "北西北",
-   "genre": "劇情片",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/6b/29/e5/6b29e524-ac51-c684-3d5e-30d6dacadc00/NorthByNorthwest_4K_V_DD_KA_TT_2000x3000_300dpi_TW.jpg/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id328530108",
-   "summary": "卡萊葛倫在導演亞佛烈德希區考克的經典驚悚片中，飾演一名被誤認為間諜的無辜男子。當廣告業主管羅傑索荷 (葛倫飾) 離開紐約廣場飯店時，不巧在有人呼叫「喬治凱普林」時正好站著，因此被誤認身分而惹來殺身之禍。他一面被間諜特務追殺，一面被警察懷疑是"
-  },
-  {
-   "rank": 20,
    "name": "哈利波特 消失的密室",
    "genre": "兒童與家庭",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/3f/94/b2/3f94b2bb-c375-d518-c43c-663700705ca9/HP2_ChamberOfSecrets_2026_V_DD_KA_TT_2000x3000_300dpi_TW.jpg/115x170bb.png",
@@ -161,12 +129,44 @@
    "summary": "哈利波特繼續進行他的大冒險...在德思禮家度過漫長的暑假，哈利波特竟然無法搭上回霍格華茲特魔法與巫術學院的快車，返校開始第二個學年。哈利唯一的選擇是飛天魔法車，但是很不幸的，車子撞壞了珍貴的（也非常生氣的）渾拼柳。但是這一切跟開學後在霍格華"
   },
   {
-   "rank": 21,
+   "rank": 17,
    "name": "俘虜",
    "genre": "劇情片",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Video124/v4/ad/5e/aa/ad5eaa65-a030-4fd7-02de-a055928289dc/deltamactaiwanmerrychristmasmrlawrence_PosterArt_tw.png/115x170bb.png",
    "url": "https://tv.apple.com/tw/movie/id1552821493",
    "summary": "日本導演大島渚的首部英文發音電影,大衛鮑伊、坂本龍一、湯姆康提以及北野武主演,描述一群英軍俘虜在日軍戰俘營的遭遇,透過東西方不同的文化觀,來看待紀律誠信與榮譽等問題。"
+  },
+  {
+   "rank": 18,
+   "name": "飢餓遊戲 The Hunger Games",
+   "genre": "動作與歷險",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/14/dd/b5/14ddb5cb-a98f-b35b-c032-342827bdefce/HungerGamesThe_iTunes_Transactional-Movies-Cover.jpg/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id521035514",
+   "summary": "《飢餓遊戲》系列的第一部電影。根據暢銷小說改編，十六歲的凱妮絲（珍妮佛勞倫斯飾）自願代替妹妹參加飢餓遊戲。"
+  },
+  {
+   "rank": 19,
+   "name": "Red Corner",
+   "genre": "劇情片",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video/v4/cb/3d/c0/cb3dc051-f039-cbac-8b40-323a1a504d69/mza_7226084803746026179.jpg/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id328547036",
+   "summary": "Wealthy American businessman Jack Moore (Richard Gere) is working in China to put together a satellite communications de"
+  },
+  {
+   "rank": 20,
+   "name": "The Godfather",
+   "genre": "劇情片",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/b1/6e/80/b16e8059-04d0-f486-94e2-71eb42565d8a/pr_source.jpg/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id534906082",
+   "summary": "Francis Ford Coppola's epic masterpiece features Marlon Brando in his Oscar©-winning role as the patriarch of the Corleo"
+  },
+  {
+   "rank": 21,
+   "name": "再見機器人",
+   "genre": "劇情片",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/56/58/ea/5658eae0-3c1f-c2bb-de5d-cc9cb9cceff0/robot_dreams_poster_p3.lsr/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id1768923261",
+   "summary": "一隻住在曼哈頓的狗狗厭倦了孤獨，他決定購入高科技機器人作伴，兩人在《動物方城市》般的紐約街頭共舞同歡，友誼日漸深厚、密不可分。某日，他們在海灘上慵懶午睡，機器人醒來後卻再也無法動彈，狗狗只能帶著沈痛的心情，在夏夜中被迫離開。在無盡的等待中，"
   },
   {
    "rank": 22,
@@ -178,27 +178,27 @@
   },
   {
    "rank": 23,
-   "name": "再見機器人",
+   "name": "邪惡根本不存在",
    "genre": "劇情片",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/56/58/ea/5658eae0-3c1f-c2bb-de5d-cc9cb9cceff0/robot_dreams_poster_p3.lsr/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id1768923261",
-   "summary": "一隻住在曼哈頓的狗狗厭倦了孤獨，他決定購入高科技機器人作伴，兩人在《動物方城市》般的紐約街頭共舞同歡，友誼日漸深厚、密不可分。某日，他們在海灘上慵懶午睡，機器人醒來後卻再也無法動彈，狗狗只能帶著沈痛的心情，在夏夜中被迫離開。在無盡的等待中，"
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/b3/54/e0/b354e026-733f-7b7b-f5c8-9a394317be4b/evil_does_not_exist_poster_p3.lsr/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id1768922288",
+   "summary": "2023威尼斯影展 評審團大獎銀獅獎\r\n費比西國際影評人獎等5項大獎\r\n一對住在東京近郊山村的父女，過著順應自然的恬靜日子，直到城市裡的開發商企圖在森林興建豪華露營區，不僅嚴重影響水源和自然生態，他們和村民原本平凡簡單的生活也被打亂...."
   },
   {
    "rank": 24,
-   "name": "艾蜜莉的異想世界",
+   "name": "北西北",
    "genre": "劇情片",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video128/v4/fa/b2/0f/fab20fe6-849f-4aa2-4e9c-c74ead7218fc/contsched.rlhtbiaz.lsr/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id1317214701",
-   "summary": "艾蜜莉（奧黛莉·朵杜 飾）總是天馬行空想著許多事，作為一個咖啡館的女侍，她喜歡收集石頭、沒事就愛掏掏口袋深處看看有些什麼驚喜。有天她在自己五樓小公寓的浴室裡發現一個藏起來的小寶盒，歷經一番波折終於物歸原主，看著陷入童年回憶開心落淚的老先生，"
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/6b/29/e5/6b29e524-ac51-c684-3d5e-30d6dacadc00/NorthByNorthwest_4K_V_DD_KA_TT_2000x3000_300dpi_TW.jpg/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id328530108",
+   "summary": "卡萊葛倫在導演亞佛烈德希區考克的經典驚悚片中，飾演一名被誤認為間諜的無辜男子。當廣告業主管羅傑索荷 (葛倫飾) 離開紐約廣場飯店時，不巧在有人呼叫「喬治凱普林」時正好站著，因此被誤認身分而惹來殺身之禍。他一面被間諜特務追殺，一面被警察懷疑是"
   },
   {
    "rank": 25,
-   "name": "The Godfather, Part II",
+   "name": "一個人的逃亡",
    "genre": "劇情片",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/56/3b/11/563b11e6-7264-e05a-525f-e22ae233cb03/pr_source.jpg/115x170bb.png",
-   "url": "https://tv.apple.com/tw/movie/id534960656",
-   "summary": "This brilliant companion piece to the original The Godfather continues the saga of two generations of successive power w"
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/75/01/b1/7501b111-15f3-dec1-cf63-59be8e310d6c/the_great_escaper_poster_p3.lsr/115x170bb.png",
+   "url": "https://tv.apple.com/tw/movie/id1729723005",
+   "summary": "「奧斯卡得主」米高·肯恩暨「奧斯卡影后」葛蘭黛·傑克森，傳奇演藝生涯謝幕之作！\n89歲的二戰老兵伯尼，與他行動不便的妻子芮妮同住在養老院裡，過著規律又寧靜的晚年生活。適逢諾曼第登陸70週年，伯尼打算參加紀念活動，卻錯過團體報名的機會。當他準"
   }
  ],
  "world": [

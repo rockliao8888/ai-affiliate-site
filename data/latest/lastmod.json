@@ -1,18 +1,18 @@
 {
  "index.html": {
-  "hash": "e54ed3bce4b6ad9e",
+  "hash": "6fae5197a2fa1725",
   "date": "2026-12-30"
  },
  "trends.html": {
-  "hash": "dc1ef3aeaa27ccff",
+  "hash": "32efa3c6cc835def",
   "date": "2026-12-30"
  },
  "stocks.html": {
-  "hash": "91111e7e2d743628",
+  "hash": "351175a9d1c52a63",
   "date": "2026-12-30"
  },
  "etf.html": {
-  "hash": "4dc7acf204ac31d7",
+  "hash": "349aad3e59fae623",
   "date": "2026-12-30"
  },
  "capex.html": {
@@ -20,31 +20,31 @@
   "date": "2026-12-25"
  },
  "fx.html": {
-  "hash": "85bf25d06fc2a8b9",
-  "date": "2026-12-29"
+  "hash": "ac0ede84fbac633e",
+  "date": "2026-12-30"
  },
  "music.html": {
-  "hash": "7aac753b11455e8c",
+  "hash": "fdef3c2a13a6702e",
   "date": "2026-12-30"
  },
  "books.html": {
-  "hash": "660296158e9aa8af",
+  "hash": "059e0dd9f3c4ff52",
   "date": "2026-12-30"
  },
  "movies.html": {
-  "hash": "b2e62130851585d3",
+  "hash": "cf95c89bee68f6f2",
   "date": "2026-12-30"
  },
  "top10.html": {
-  "hash": "70e0482682043f1c",
+  "hash": "6869359d43696b5f",
   "date": "2026-12-30"
  },
  "popular.html": {
-  "hash": "a106389b262da9ad",
+  "hash": "4a1f741b622dfb90",
   "date": "2026-12-30"
  },
  "rankings.html": {
-  "hash": "fd7595b1ab836a3b",
+  "hash": "0917525da6dae733",
   "date": "2026-12-30"
  },
  "deals.html": {
@@ -52,7 +52,7 @@
   "date": "2026-12-30"
  },
  "apps.html": {
-  "hash": "6144ac54c9e23705",
+  "hash": "5d918b407dbc4c85",
   "date": "2026-12-30"
  },
  "seasons.html": {
@@ -68,8 +68,8 @@
   "date": "2026-12-19"
  },
  "blog/index.html": {
-  "hash": "d35018a5a7546c7f",
-  "date": "2026-12-29"
+  "hash": "63e285763471db25",
+  "date": "2026-12-30"
  },
  "about.html": {
   "hash": "18b3c1ba0f267b16",
@@ -107,6 +107,10 @@
   "hash": "ace2e9157029c6cf",
   "date": "2026-12-17"
  },
+ "blog/2026-12-02-passive-income-guide.html": {
+  "hash": "e64dbc19746670a5",
+  "date": "2026-12-30"
+ },
  "blog/2026-12-29-herstory-2-mayday-covers.html": {
   "hash": "61480893191f6b8f",
   "date": "2026-12-29"
@@ -114,10 +118,6 @@
  "blog/2026-12-25-zelda-live-action-movie-guide.html": {
   "hash": "78ebdbf927f3de5f",
   "date": "2026-12-25"
- },
- "blog/2026-12-02-passive-income-guide.html": {
-  "hash": "ec512c9624314c8f",
-  "date": "2026-12-23"
  },
  "blog/2026-12-22-tantara-netflix-guide.html": {
   "hash": "a5e050f9ca6a0c03",

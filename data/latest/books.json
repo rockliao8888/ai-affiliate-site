@@ -205,19 +205,19 @@
   },
   {
    "rank": 2,
-   "name": "Big Little Truths: Reese's Book Club",
-   "artist": "Liane Moriarty",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/30/2d/66/302d66a0-0108-f05e-0fd0-616ef4b57737/9780593798645.d.jpg/100x152bb.png",
-   "url": "https://books.apple.com/us/book/big-little-truths-reeses-book-club/id6759817623",
-   "genre": "Fiction & Literature"
-  },
-  {
-   "rank": 3,
    "name": "Remain",
    "artist": "Nicholas Sparks & M. Night Shyamalan",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/e0/d7/44/e0d744f8-b4e1-b30c-3612-baa7f633e977/9798217154067.d.jpg/100x154bb.png",
    "url": "https://books.apple.com/us/book/remain/id6742767752",
    "genre": "Paranormal Romance"
+  },
+  {
+   "rank": 3,
+   "name": "Big Little Truths: Reese's Book Club",
+   "artist": "Liane Moriarty",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/30/2d/66/302d66a0-0108-f05e-0fd0-616ef4b57737/9780593798645.d.jpg/100x152bb.png",
+   "url": "https://books.apple.com/us/book/big-little-truths-reeses-book-club/id6759817623",
+   "genre": "Fiction & Literature"
   },
   {
    "rank": 4,
@@ -285,19 +285,19 @@
   },
   {
    "rank": 12,
-   "name": "When He Returns",
-   "artist": "Cynthia Eden",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/b4/99/27/b4992755-e1c2-c8c0-dc7c-8862d231c96a/WhenHeReturns_1800x2700.jpg/100x150bb.png",
-   "url": "https://books.apple.com/us/book/when-he-returns/id6798831775",
-   "genre": "Romantic Suspense"
-  },
-  {
-   "rank": 13,
    "name": "Chain Reaction",
    "artist": "Lee Child & Andrew Child",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/e7/66/72/e76672df-1d1c-efb2-a2ad-71b5772770f0/9798217375165.d.jpg/100x150bb.png",
    "url": "https://books.apple.com/us/book/chain-reaction/id6758229442",
    "genre": "Mysteries & Thrillers"
+  },
+  {
+   "rank": 13,
+   "name": "When He Returns",
+   "artist": "Cynthia Eden",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/b4/99/27/b4992755-e1c2-c8c0-dc7c-8862d231c96a/WhenHeReturns_1800x2700.jpg/100x150bb.png",
+   "url": "https://books.apple.com/us/book/when-he-returns/id6798831775",
+   "genre": "Romantic Suspense"
   },
   {
    "rank": 14,
@@ -309,14 +309,6 @@
   },
   {
    "rank": 15,
-   "name": "Dune",
-   "artist": "Frank Herbert",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/85/70/2f/85702f34-2982-e2ee-d883-b5ffc3ae0897/9781101658055.d.jpg/100x179bb.png",
-   "url": "https://books.apple.com/us/book/dune/id597944491",
-   "genre": "Science Fiction"
-  },
-  {
-   "rank": 16,
    "name": "The French Illusion",
    "artist": "John Grisham",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/98/75/fe/9875fece-5c92-f168-a676-a891ffe1492b/9780385550550.d.jpg/100x152bb.png",
@@ -324,15 +316,15 @@
    "genre": "Mysteries & Thrillers"
   },
   {
-   "rank": 17,
-   "name": "Win",
-   "artist": "Harlan Coben",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/3b/c2/d2/3bc2d22a-641f-400d-fe50-6217231a097c/9781538748268.jpg/100x179bb.png",
-   "url": "https://books.apple.com/us/book/win/id1516920549",
-   "genre": "Mysteries & Thrillers"
+   "rank": 16,
+   "name": "Dune",
+   "artist": "Frank Herbert",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/85/70/2f/85702f34-2982-e2ee-d883-b5ffc3ae0897/9781101658055.d.jpg/100x179bb.png",
+   "url": "https://books.apple.com/us/book/dune/id597944491",
+   "genre": "Science Fiction"
   },
   {
-   "rank": 18,
+   "rank": 17,
    "name": "Whistler",
    "artist": "Ann Patchett",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/e1/f4/a5/e1f4a502-9136-f220-0c92-facdfaa78e58/9780063511651.jpg/100x152bb.png",
@@ -340,11 +332,19 @@
    "genre": "Literary Fiction"
   },
   {
-   "rank": 19,
+   "rank": 18,
    "name": "Private Monaco",
    "artist": "James Patterson & Adam Hamdy",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/8c/ac/ed/8cacedd3-9370-231b-cf2e-4130b1124870/9780316600224.jpg/100x151bb.png",
    "url": "https://books.apple.com/us/book/private-monaco/id6761702738",
+   "genre": "Mysteries & Thrillers"
+  },
+  {
+   "rank": 19,
+   "name": "Win",
+   "artist": "Harlan Coben",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/3b/c2/d2/3bc2d22a-641f-400d-fe50-6217231a097c/9781538748268.jpg/100x179bb.png",
+   "url": "https://books.apple.com/us/book/win/id1516920549",
    "genre": "Mysteries & Thrillers"
   },
   {
@@ -381,10 +381,10 @@
   },
   {
    "rank": 24,
-   "name": "Yesteryear: A GMA Book Club Pick",
-   "artist": "Caro Claire Burke",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/83/35/a9/8335a977-61f3-2f2c-22e2-a0551cf8707f/9780593804223.d.jpg/100x148bb.png",
-   "url": "https://books.apple.com/us/book/yesteryear-a-gma-book-club-pick/id6748329385",
+   "name": "The Four Winds",
+   "artist": "Kristin Hannah",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/72/bd/5e/72bd5e6a-7f4b-9311-b03a-7a3aff559d67/9781250178626.jpg/100x164bb.png",
+   "url": "https://books.apple.com/us/book/the-four-winds/id1512016741",
    "genre": "Fiction & Literature"
   },
   {

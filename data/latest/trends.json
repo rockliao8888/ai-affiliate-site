@@ -1,168 +1,176 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "hot": [
   {
    "rank": 1,
    "q": "劉方慈",
-   "views": 51646,
-   "desc": "台湾电视主持人",
+   "views": 60666,
+   "desc": "台灣新聞主播",
    "url": "https://zh.wikipedia.org/zh-tw/%E5%8A%89%E6%96%B9%E6%85%88",
-   "rising": true
+   "rising": false
   },
   {
    "rank": 2,
+   "q": "N221/222次列车",
+   "views": 29858,
+   "desc": "",
+   "url": "https://zh.wikipedia.org/zh-tw/N221/222%E6%AC%A1%E5%88%97%E8%BD%A6",
+   "rising": true
+  },
+  {
+   "rank": 3,
+   "q": "谭秦东事件",
+   "views": 27884,
+   "desc": "鸿毛药酒跨省追捕案",
+   "url": "https://zh.wikipedia.org/zh-tw/%E8%B0%AD%E7%A7%A6%E4%B8%9C%E4%BA%8B%E4%BB%B6",
+   "rising": false
+  },
+  {
+   "rank": 4,
+   "q": "劉香慈",
+   "views": 20395,
+   "desc": "台湾女演员",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%8A%89%E9%A6%99%E6%85%88",
+   "rising": false
+  },
+  {
+   "rank": 5,
+   "q": "南大碎尸案",
+   "views": 19217,
+   "desc": "1996年南京未破谋杀案",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%8D%97%E5%A4%A7%E7%A2%8E%E5%B0%B8%E6%A1%88",
+   "rising": false
+  },
+  {
+   "rank": 6,
+   "q": "PlentyOfFish",
+   "views": 18104,
+   "desc": "",
+   "url": "https://zh.wikipedia.org/zh-tw/PlentyOfFish",
+   "rising": true
+  },
+  {
+   "rank": 7,
+   "q": "鸿茅药酒",
+   "views": 16124,
+   "desc": "内蒙古药酒",
+   "url": "https://zh.wikipedia.org/zh-tw/%E9%B8%BF%E8%8C%85%E8%8D%AF%E9%85%92",
+   "rising": false
+  },
+  {
+   "rank": 8,
+   "q": "EXO",
+   "views": 11744,
+   "desc": "韩国男子流行演唱组合",
+   "url": "https://zh.wikipedia.org/zh-tw/EXO",
+   "rising": true
+  },
+  {
+   "rank": 9,
    "q": "林玉書 (演員)",
-   "views": 41347,
+   "views": 11650,
    "desc": "",
    "url": "https://zh.wikipedia.org/zh-tw/%E6%9E%97%E7%8E%89%E6%9B%B8_%28%E6%BC%94%E5%93%A1%29",
    "rising": false
   },
   {
-   "rank": 3,
-   "q": "谭秦东事件",
-   "views": 25282,
-   "desc": "鸿毛药酒跨省追捕案",
-   "url": "https://zh.wikipedia.org/zh-tw/%E8%B0%AD%E7%A7%A6%E4%B8%9C%E4%BA%8B%E4%BB%B6",
-   "rising": true
-  },
-  {
-   "rank": 4,
-   "q": "古巴",
-   "views": 23017,
-   "desc": "北美洲社会主义国家",
-   "url": "https://zh.wikipedia.org/zh-tw/%E5%8F%A4%E5%B7%B4",
-   "rising": false
-  },
-  {
-   "rank": 5,
-   "q": "劉香慈",
-   "views": 15028,
-   "desc": "台湾女演员",
-   "url": "https://zh.wikipedia.org/zh-tw/%E5%8A%89%E9%A6%99%E6%85%88",
-   "rising": true
-  },
-  {
-   "rank": 6,
-   "q": "陳海茵",
-   "views": 10607,
-   "desc": "",
-   "url": "https://zh.wikipedia.org/zh-tw/%E9%99%B3%E6%B5%B7%E8%8C%B5",
-   "rising": true
-  },
-  {
-   "rank": 7,
-   "q": "南大碎尸案",
-   "views": 10232,
-   "desc": "1996年谋杀悬案",
-   "url": "https://zh.wikipedia.org/zh-tw/%E5%8D%97%E5%A4%A7%E7%A2%8E%E5%B0%B8%E6%A1%88",
-   "rising": true
-  },
-  {
-   "rank": 8,
-   "q": "2026年美国袭击古巴",
-   "views": 10206,
-   "desc": "",
-   "url": "https://zh.wikipedia.org/zh-tw/2026%E5%B9%B4%E7%BE%8E%E5%9B%BD%E8%A2%AD%E5%87%BB%E5%8F%A4%E5%B7%B4",
-   "rising": false
-  },
-  {
-   "rank": 9,
-   "q": "夢響年代",
-   "views": 9787,
-   "desc": "2026年Netflix原創韓國劇集",
-   "url": "https://zh.wikipedia.org/zh-tw/%E5%A4%A2%E9%9F%BF%E5%B9%B4%E4%BB%A3",
-   "rising": false
-  },
-  {
    "rank": 10,
-   "q": "車侑城",
-   "views": 9765,
-   "desc": "美國籃球運動員",
-   "url": "https://zh.wikipedia.org/zh-tw/%E8%BB%8A%E4%BE%91%E5%9F%8E",
-   "rising": false
+   "q": "任志强批评党媒姓党事件",
+   "views": 11259,
+   "desc": "2016年中国媒体事件",
+   "url": "https://zh.wikipedia.org/zh-tw/%E4%BB%BB%E5%BF%97%E5%BC%BA%E6%89%B9%E8%AF%84%E5%85%9A%E5%AA%92%E5%A7%93%E5%85%9A%E4%BA%8B%E4%BB%B6",
+   "rising": true
   },
   {
    "rank": 11,
-   "q": "警是個大佬",
-   "views": 9387,
-   "desc": "2026年香港電視劇集",
-   "url": "https://zh.wikipedia.org/zh-tw/%E8%AD%A6%E6%98%AF%E5%80%8B%E5%A4%A7%E4%BD%AC",
-   "rising": false
+   "q": "魔星傳奇",
+   "views": 9620,
+   "desc": "",
+   "url": "https://zh.wikipedia.org/zh-tw/%E9%AD%94%E6%98%9F%E5%82%B3%E5%A5%87",
+   "rising": true
   },
   {
    "rank": 12,
-   "q": "兰香如故",
-   "views": 8766,
-   "desc": "2026年中国戏剧",
-   "url": "https://zh.wikipedia.org/zh-tw/%E5%85%B0%E9%A6%99%E5%A6%82%E6%95%85",
+   "q": "古巴",
+   "views": 9523,
+   "desc": "美洲國家",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%8F%A4%E5%B7%B4",
    "rising": false
   },
   {
    "rank": 13,
    "q": "紫色大丽花",
-   "views": 8237,
+   "views": 9291,
    "desc": "2026中国电视剧",
    "url": "https://zh.wikipedia.org/zh-tw/%E7%B4%AB%E8%89%B2%E5%A4%A7%E4%B8%BD%E8%8A%B1",
    "rising": false
   },
   {
    "rank": 14,
-   "q": "毛远新",
-   "views": 8195,
-   "desc": "毛泽东的侄子",
-   "url": "https://zh.wikipedia.org/zh-tw/%E6%AF%9B%E8%BF%9C%E6%96%B0",
+   "q": "警是個大佬",
+   "views": 9263,
+   "desc": "2026年香港電視劇集",
+   "url": "https://zh.wikipedia.org/zh-tw/%E8%AD%A6%E6%98%AF%E5%80%8B%E5%A4%A7%E4%BD%AC",
    "rising": false
   },
   {
    "rank": 15,
-   "q": "鸿茅药酒",
-   "views": 7776,
-   "desc": "内蒙古药酒",
-   "url": "https://zh.wikipedia.org/zh-tw/%E9%B8%BF%E8%8C%85%E8%8D%AF%E9%85%92",
-   "rising": true
+   "q": "兰香如故",
+   "views": 8751,
+   "desc": "2026年中国戏剧",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%85%B0%E9%A6%99%E5%A6%82%E6%95%85",
+   "rising": false
   },
   {
    "rank": 16,
+   "q": "夢響年代",
+   "views": 8634,
+   "desc": "2026年Netflix原創韓國劇集",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%A4%A2%E9%9F%BF%E5%B9%B4%E4%BB%A3",
+   "rising": false
+  },
+  {
+   "rank": 17,
+   "q": "吳傑莊",
+   "views": 8299,
+   "desc": "",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%90%B3%E5%82%91%E8%8E%8A",
+   "rising": true
+  },
+  {
+   "rank": 18,
+   "q": "六四事件",
+   "views": 8025,
+   "desc": "1989年4月开始的中华人民共和国抗议游行示威活动，当年6月4日始遭到中国人民解放军武力镇压",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%85%AD%E5%9B%9B%E4%BA%8B%E4%BB%B6",
+   "rising": false
+  },
+  {
+   "rank": 19,
    "q": "新聊斋",
-   "views": 7345,
+   "views": 7278,
    "desc": "",
    "url": "https://zh.wikipedia.org/zh-tw/%E6%96%B0%E8%81%8A%E6%96%8B",
    "rising": false
   },
   {
-   "rank": 17,
-   "q": "復仇者聯盟：末日崛起",
-   "views": 6910,
-   "desc": "2026年美國超級英雄電影",
-   "url": "https://zh.wikipedia.org/zh-tw/%E5%BE%A9%E4%BB%87%E8%80%85%E8%81%AF%E7%9B%9F%EF%BC%9A%E6%9C%AB%E6%97%A5%E5%B4%9B%E8%B5%B7",
-   "rising": false
-  },
-  {
-   "rank": 18,
-   "q": "信號2",
-   "views": 6721,
-   "desc": "",
-   "url": "https://zh.wikipedia.org/zh-tw/%E4%BF%A1%E8%99%9F2",
-   "rising": false
-  },
-  {
-   "rank": 19,
-   "q": "六四事件",
-   "views": 6524,
-   "desc": "1989年4月开始的中华人民共和国抗议示威活动，当年6月4日始遭到中国人民解放军武力镇压",
-   "url": "https://zh.wikipedia.org/zh-tw/%E5%85%AD%E5%9B%9B%E4%BA%8B%E4%BB%B6",
-   "rising": false
-  },
-  {
    "rank": 20,
-   "q": "菲德尔·卡斯特罗",
-   "views": 6141,
-   "desc": "前古巴共产党中央委员会第一书记",
-   "url": "https://zh.wikipedia.org/zh-tw/%E8%8F%B2%E5%BE%B7%E5%B0%94%C2%B7%E5%8D%A1%E6%96%AF%E7%89%B9%E7%BD%97",
-   "rising": false
+   "q": "金馬獎年度臺灣傑出電影工作者",
+   "views": 7087,
+   "desc": "",
+   "url": "https://zh.wikipedia.org/zh-tw/%E9%87%91%E9%A6%AC%E7%8D%8E%E5%B9%B4%E5%BA%A6%E8%87%BA%E7%81%A3%E5%82%91%E5%87%BA%E9%9B%BB%E5%BD%B1%E5%B7%A5%E4%BD%9C%E8%80%85",
+   "rising": true
   }
  ],
  "faq": [
+  {
+   "q": "臺灣女子音樂團體W!nky是自哪一個選秀節目出道？",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%A5%B3%E5%AD%90%E9%9F%B3%E4%B9%90%E7%BB%84%E5%90%88"
+  },
+  {
+   "q": "2026年12月24日，千里達及托巴哥與哪國持續54年的外交關係斷絕？",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%8F%A4%E5%B7%B4%E2%80%94%E5%8D%83%E9%87%8C%E9%81%94%E5%8F%8A%E6%89%98%E5%B7%B4%E5%93%A5%E9%97%9C%E4%BF%82"
+  },
   {
    "q": "哪一種懸索橋以底索承載？",
    "url": "https://zh.wikipedia.org/zh-tw/%E7%B4%A2%E9%81%93%E6%A1%A5"
@@ -274,183 +282,175 @@
   {
    "q": "哪個車站是馬德里地鐵3號線北端終點站，亦為該線與6號線的轉乘站？",
    "url": "https://zh.wikipedia.org/zh-tw/%E8%92%99%E5%85%8B%E6%B4%9B%E4%BA%9E%E7%AB%99"
-  },
-  {
-   "q": "法國尚托奈地區市鎮公共社區的行政辦公駐地位於哪個市鎮？",
-   "url": "https://zh.wikipedia.org/zh-tw/%E5%B0%9A%E6%89%98%E5%A5%88%E5%9C%B0%E5%8C%BA%E5%B8%82%E9%95%87%E5%85%AC%E5%85%B1%E7%A4%BE%E5%8C%BA"
-  },
-  {
-   "q": "中國抗日戰爭時期的朝鮮義勇軍是哪個政治團體的軍事組織？",
-   "url": "https://zh.wikipedia.org/zh-tw/%E6%9C%9D%E9%B2%9C%E7%8B%AC%E7%AB%8B%E5%90%8C%E7%9B%9F"
   }
  ],
  "onthisday": [
   {
-   "year": 2006,
-   "text": "伊拉克前总统萨达姆·侯赛因因为在杜贾尔村犯下危害人类罪，而在巴格达接受绞刑。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E8%90%A8%E8%BE%BE%E5%A7%86%C2%B7%E4%BE%AF%E8%B5%9B%E5%9B%A0"
+   "year": 2004,
+   "text": "座落于台湾台北市信义区的台北101（图）正式启用，为当时世界上最高的摩天大楼。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%8F%B0%E5%8C%97101"
   },
   {
-   "year": 1927,
-   "text": "日本东京地下铁银座线上野站－浅草站间正式通车，为亚洲第一条地下铁路线。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E4%B8%8A%E9%87%8E%E7%AB%99"
+   "year": 1999,
+   "text": "鲍里斯·叶利钦宣布辞去俄罗斯总统一职，总理弗拉基米尔·普京成为代理总统。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E9%B2%8D%E9%87%8C%E6%96%AF%C2%B7%E5%8F%B6%E5%88%A9%E9%92%A6"
   },
   {
-   "year": 1922,
-   "text": "苏维埃俄国、乌克兰、白俄罗斯、外高加索联邦正式签署《苏联成立条约》（图）而组成苏联。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E8%8B%8F%E8%81%94"
+   "year": 1939,
+   "text": "奥地利维也纳爱乐乐团在金色大厅举行首场维也纳新年音乐会，由克莱门斯·克劳斯担任指挥。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E7%BB%B4%E4%B9%9F%E7%BA%B3%E7%88%B1%E4%B9%90%E4%B9%90%E5%9B%A2"
   },
   {
-   "year": 1903,
-   "text": "美国芝加哥易洛魁剧院发生大火，造成至少602人死亡，为美国历史上死伤最惨重的单一建筑物火灾。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E8%8A%9D%E5%8A%A0%E5%93%A5"
+   "year": 1857,
+   "text": "英国女王维多利亚选择小型伐木城镇渥太华为殖民地加拿大省的省会。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%8A%A0%E6%8B%BF%E5%A4%A7%E7%9C%81"
   },
   {
-   "year": 1853,
-   "text": "美国以1,000万美元购买墨西哥希拉河南部与格兰德河西部土地，约有77,700平方千米。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E5%B8%8C%E6%8B%89%E6%B2%B3"
+   "year": 1600,
+   "text": "英格兰女王伊丽莎白一世颁授皇家特许状给不列颠东印度公司，赋予该公司贸易垄断权。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E4%BC%8A%E4%B8%BD%E8%8E%8E%E7%99%BD%E4%B8%80%E4%B8%96"
   }
  ],
  "hot_world": [
   {
    "rank": 1,
    "q": "Avengers: Doomsday",
-   "views": 332375,
+   "views": 314008,
    "desc": "2026 Marvel Studios film",
    "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday"
   },
   {
    "rank": 2,
-   "q": "National Payments Corporation of India",
-   "views": 324263,
-   "desc": "Indian public sector company",
-   "url": "https://en.wikipedia.org/wiki/National_Payments_Corporation_of_India"
-  },
-  {
-   "rank": 3,
    "q": "King (2026 film)",
-   "views": 310490,
+   "views": 270276,
    "desc": "Indian film by Siddharth Anand",
    "url": "https://en.wikipedia.org/wiki/King_%282026_film%29"
   },
   {
+   "rank": 3,
+   "q": "National Payments Corporation of India",
+   "views": 236507,
+   "desc": "Indian public sector company",
+   "url": "https://en.wikipedia.org/wiki/National_Payments_Corporation_of_India"
+  },
+  {
    "rank": 4,
    "q": "Werwulf",
-   "views": 205728,
+   "views": 208736,
    "desc": "2026 film by Robert Eggers",
    "url": "https://en.wikipedia.org/wiki/Werwulf"
   },
   {
    "rank": 5,
+   "q": "Diógenes (footballer, born 2001)",
+   "views": 156615,
+   "desc": "Brazilian footballer (2001–2026)",
+   "url": "https://en.wikipedia.org/wiki/Di%C3%B3genes_%28footballer%2C_born_2001%29"
+  },
+  {
+   "rank": 6,
    "q": "Harry Potter (TV series)",
-   "views": 205443,
+   "views": 155740,
    "desc": "HBO fantasy television series",
    "url": "https://en.wikipedia.org/wiki/Harry_Potter_%28TV_series%29"
   },
   {
-   "rank": 6,
-   "q": "Cuba",
-   "views": 177047,
-   "desc": "Country in the Caribbean",
-   "url": "https://en.wikipedia.org/wiki/Cuba"
-  },
-  {
    "rank": 7,
-   "q": "Clint Eastwood",
-   "views": 164781,
-   "desc": "American actor and filmmaker (1930–2026)",
-   "url": "https://en.wikipedia.org/wiki/Clint_Eastwood"
-  },
-  {
-   "rank": 8,
-   "q": "2026 United States attack on Cuba",
-   "views": 159204,
-   "desc": "Airstrikes on Havana, Cuba",
-   "url": "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba"
-  },
-  {
-   "rank": 9,
    "q": "Irandu Vaanam",
-   "views": 157633,
+   "views": 146739,
    "desc": "2026 Indian film",
    "url": "https://en.wikipedia.org/wiki/Irandu_Vaanam"
   },
   {
-   "rank": 10,
-   "q": "Jarman Impey",
-   "views": 156184,
-   "desc": "Australian rules footballer (1995–2026)",
-   "url": "https://en.wikipedia.org/wiki/Jarman_Impey"
-  },
-  {
-   "rank": 11,
-   "q": "Fidel Castro",
-   "views": 147983,
-   "desc": "Leader of Cuba from 1959 to 2008",
-   "url": "https://en.wikipedia.org/wiki/Fidel_Castro"
-  },
-  {
-   "rank": 12,
+   "rank": 8,
    "q": "Deaths in 2026",
-   "views": 145929,
+   "views": 144943,
    "desc": "",
    "url": "https://en.wikipedia.org/wiki/Deaths_in_2026"
   },
   {
-   "rank": 13,
-   "q": "Dune: Part Three",
-   "views": 138308,
-   "desc": "2026 film by Denis Villeneuve",
-   "url": "https://en.wikipedia.org/wiki/Dune%3A_Part_Three"
-  },
-  {
-   "rank": 14,
+   "rank": 9,
    "q": "2027 PDC World Darts Championship",
-   "views": 133870,
+   "views": 137087,
    "desc": "Darts tournament",
    "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
   },
   {
+   "rank": 10,
+   "q": "Dune: Part Three",
+   "views": 135431,
+   "desc": "2026 film by Denis Villeneuve",
+   "url": "https://en.wikipedia.org/wiki/Dune%3A_Part_Three"
+  },
+  {
+   "rank": 11,
+   "q": "Clint Eastwood",
+   "views": 114666,
+   "desc": "American actor and filmmaker (1930–2026)",
+   "url": "https://en.wikipedia.org/wiki/Clint_Eastwood"
+  },
+  {
+   "rank": 12,
+   "q": "Alexandr Wang",
+   "views": 109188,
+   "desc": "American entrepreneur (born 1997)",
+   "url": "https://en.wikipedia.org/wiki/Alexandr_Wang"
+  },
+  {
+   "rank": 13,
+   "q": "The Further Mis-Adventures of Cliff Booth",
+   "views": 101866,
+   "desc": "2026 film by David Fincher",
+   "url": "https://en.wikipedia.org/wiki/The_Further_Mis-Adventures_of_Cliff_Booth"
+  },
+  {
+   "rank": 14,
+   "q": "Fidel Castro",
+   "views": 96051,
+   "desc": "Leader of Cuba from 1959 to 2008",
+   "url": "https://en.wikipedia.org/wiki/Fidel_Castro"
+  },
+  {
    "rank": 15,
    "q": "Aakasamlo Oka Tara",
-   "views": 118864,
+   "views": 90792,
    "desc": "2026 Indian film by Pavan Sadineni",
    "url": "https://en.wikipedia.org/wiki/Aakasamlo_Oka_Tara"
   },
   {
    "rank": 16,
-   "q": "The Further Mis-Adventures of Cliff Booth",
-   "views": 116880,
-   "desc": "2026 film by David Fincher",
-   "url": "https://en.wikipedia.org/wiki/The_Further_Mis-Adventures_of_Cliff_Booth"
+   "q": "Ansel Adams",
+   "views": 88984,
+   "desc": "American photographer and environmentalist (1902–1984)",
+   "url": "https://en.wikipedia.org/wiki/Ansel_Adams"
   },
   {
    "rank": 17,
-   "q": "Raúl Castro",
-   "views": 103489,
-   "desc": "First Secretary of the Communist Party of Cuba from 2011 to 2021",
-   "url": "https://en.wikipedia.org/wiki/Ra%C3%BAl_Castro"
+   "q": "Cuba",
+   "views": 86180,
+   "desc": "Country in the Caribbean",
+   "url": "https://en.wikipedia.org/wiki/Cuba"
   },
   {
    "rank": 18,
-   "q": "Eve Brenner",
-   "views": 94081,
-   "desc": "American actress (1925–2026)",
-   "url": "https://en.wikipedia.org/wiki/Eve_Brenner"
+   "q": "Spider-Man: Brand New Day",
+   "views": 79950,
+   "desc": "2026 Marvel Studios film",
+   "url": "https://en.wikipedia.org/wiki/Spider-Man%3A_Brand_New_Day"
   },
   {
    "rank": 19,
-   "q": "Miguel Díaz-Canel",
-   "views": 89447,
-   "desc": "Leader of Cuba since 2021",
-   "url": "https://en.wikipedia.org/wiki/Miguel_D%C3%ADaz-Canel"
+   "q": "2026 United States attack on Cuba",
+   "views": 75862,
+   "desc": "Airstrikes on Havana, Cuba",
+   "url": "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba"
   },
   {
    "rank": 20,
-   "q": "Ansel Adams",
-   "views": 88396,
-   "desc": "American photographer and environmentalist (1902–1984)",
-   "url": "https://en.wikipedia.org/wiki/Ansel_Adams"
+   "q": "Jumanji: Open World",
+   "views": 65723,
+   "desc": "2026 film by Jake Kasdan",
+   "url": "https://en.wikipedia.org/wiki/Jumanji%3A_Open_World"
   }
  ]
 }

@@ -1,10 +1,10 @@
 {
  "index.html": {
-  "hash": "cc00b273a7d66965",
+  "hash": "a8546384d0992145",
   "date": "2027-01-01"
  },
  "trends.html": {
-  "hash": "d8a5e5e336768760",
+  "hash": "0581b4cc22225b3c",
   "date": "2027-01-01"
  },
  "stocks.html": {
@@ -24,27 +24,27 @@
   "date": "2026-12-31"
  },
  "music.html": {
-  "hash": "ba82c3bbea02402b",
+  "hash": "9b4085f7a42fb49a",
   "date": "2027-01-01"
  },
  "books.html": {
-  "hash": "438826c7cb3b801e",
+  "hash": "cdc04633b7a0495c",
   "date": "2027-01-01"
  },
  "movies.html": {
-  "hash": "d31c52d9fe25f866",
+  "hash": "04f94cae298363c2",
   "date": "2027-01-01"
  },
  "top10.html": {
-  "hash": "cb26b84c90f9153b",
+  "hash": "b5f08e9813c71ebc",
   "date": "2027-01-01"
  },
  "popular.html": {
-  "hash": "e24c023bd0215736",
+  "hash": "7d56871c2ba3eb46",
   "date": "2027-01-01"
  },
  "rankings.html": {
-  "hash": "bbf5614807975318",
+  "hash": "2c03f5116b0494cd",
   "date": "2027-01-01"
  },
  "deals.html": {
@@ -52,7 +52,7 @@
   "date": "2027-01-01"
  },
  "apps.html": {
-  "hash": "1054418ac35d9169",
+  "hash": "5699d6f16f18c35f",
   "date": "2027-01-01"
  },
  "seasons.html": {

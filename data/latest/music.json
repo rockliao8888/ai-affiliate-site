@@ -26,19 +26,19 @@
   },
   {
    "rank": 4,
-   "name": "我的煙蒂燒掉你的床",
-   "artist": "阿密特",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/95/51/6a/95516a20-54ef-644e-5dd8-b5eb6fd16817/26UM1IM61366.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/%E6%88%91%E7%9A%84%E7%85%99%E8%92%82%E7%87%92%E6%8E%89%E4%BD%A0%E7%9A%84%E5%BA%8A/6851257346?i=6851257593",
-   "genre": "華語流行樂"
-  },
-  {
-   "rank": 5,
    "name": "NEON",
    "artist": "A2O & A2O LITE",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/9c/af/479caf36-9941-3b8e-51f5-98e761463502/888272190403_Cover.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/tw/album/neon/6820428726?i=6820428730",
    "genre": "韓國流行樂"
+  },
+  {
+   "rank": 5,
+   "name": "我的煙蒂燒掉你的床",
+   "artist": "阿密特",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/95/51/6a/95516a20-54ef-644e-5dd8-b5eb6fd16817/26UM1IM61366.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/%E6%88%91%E7%9A%84%E7%85%99%E8%92%82%E7%87%92%E6%8E%89%E4%BD%A0%E7%9A%84%E5%BA%8A/6851257346?i=6851257593",
+   "genre": "華語流行樂"
   },
   {
    "rank": 6,
@@ -228,22 +228,6 @@
   },
   {
    "rank": 4,
-   "name": "Freestyle",
-   "artist": "Lil Baby",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/93/e7/aa/93e7aa59-da8b-15bc-2992-5803f70fe8fa/17UM1IM55478.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/freestyle/1440928174?i=1440929293",
-   "genre": "Hip-Hop/Rap"
-  },
-  {
-   "rank": 5,
-   "name": "BbY WOW",
-   "artist": "KAROL G, Judeline & rusowsky",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2b/66/b2/2b66b26c-ab23-faa1-c4ee-06fa2cce8f76/26UM1IM00558.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/bby-wow/6796864741?i=6796864754",
-   "genre": "Music"
-  },
-  {
-   "rank": 6,
    "name": "Been By Now",
    "artist": "Morgan Wallen",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9f/8d/52/9f8d52a0-b6d9-d038-327b-4fe58bedce67/26UMGIM94572.rgb.jpg/200x200bb.jpg",
@@ -251,12 +235,28 @@
    "genre": "Country"
   },
   {
-   "rank": 7,
-   "name": "Best I Ever Had",
-   "artist": "Drake",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7e/b0/35/7eb0353b-8f25-32dd-5f5e-71d9ed700247/00602577524004.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/best-i-ever-had/1452017773?i=1452017954",
+   "rank": 5,
+   "name": "Freestyle",
+   "artist": "Lil Baby",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/93/e7/aa/93e7aa59-da8b-15bc-2992-5803f70fe8fa/17UM1IM55478.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/freestyle/1440928174?i=1440929293",
    "genre": "Hip-Hop/Rap"
+  },
+  {
+   "rank": 6,
+   "name": "BbY WOW",
+   "artist": "KAROL G, Judeline & rusowsky",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2b/66/b2/2b66b26c-ab23-faa1-c4ee-06fa2cce8f76/26UM1IM00558.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/bby-wow/6796864741?i=6796864754",
+   "genre": "Music"
+  },
+  {
+   "rank": 7,
+   "name": "Last Thing You Need",
+   "artist": "Morgan Wallen",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/last-thing-you-need/6812476961?i=6812477290",
+   "genre": "Country"
   },
   {
    "rank": 8,
@@ -268,6 +268,14 @@
   },
   {
    "rank": 9,
+   "name": "Best I Ever Had",
+   "artist": "Drake",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7e/b0/35/7eb0353b-8f25-32dd-5f5e-71d9ed700247/00602577524004.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/best-i-ever-had/1452017773?i=1452017954",
+   "genre": "Hip-Hop/Rap"
+  },
+  {
+   "rank": 10,
    "name": "VOGUE (feat. Tame Impala & FKA twigs)",
    "artist": "Don Toliver",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
@@ -275,20 +283,12 @@
    "genre": "Hip-Hop/Rap"
   },
   {
-   "rank": 10,
+   "rank": 11,
    "name": "LIKE ME (feat. 42 Dugg & Lil Baby)",
    "artist": "Future",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/c1/27/d1/c127d12a-d259-dbd9-7d02-75056e376fb6/196589131805.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/us/album/like-me-feat-42-dugg-lil-baby/1621803882?i=1621803969",
    "genre": "Hip-Hop/Rap"
-  },
-  {
-   "rank": 11,
-   "name": "Last Thing You Need",
-   "artist": "Morgan Wallen",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/last-thing-you-need/6812476961?i=6812477290",
-   "genre": "Country"
   },
   {
    "rank": 12,
@@ -364,30 +364,6 @@
   },
   {
    "rank": 21,
-   "name": "Knife Talk (feat. 21 Savage & Project Pat)",
-   "artist": "Drake",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/11/36/38/1136384a-eebc-697a-c005-d890e41c0854/21UM1IM07518.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/knife-talk-feat-21-savage-project-pat/1584281467?i=1584281787",
-   "genre": "Hip-Hop/Rap"
-  },
-  {
-   "rank": 22,
-   "name": "I'M DAT N***A",
-   "artist": "Future",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/65/f2/06/65f2067b-a8ea-239c-c219-8e0f0282dcea/196589073693.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/im-dat-n-a/1621119097?i=1621119426",
-   "genre": "Hip-Hop/Rap"
-  },
-  {
-   "rank": 23,
-   "name": "deja vu",
-   "artist": "Olivia Rodrigo",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/33/fd/32/33fd32b1-0e43-9b4a-8ed6-19643f23544e/21UMGIM26092.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/deja-vu/1560735414?i=1560735548",
-   "genre": "Pop"
-  },
-  {
-   "rank": 24,
    "name": "Be Her",
    "artist": "Ella Langley",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a1/ba/64/a1ba6484-f462-1b88-ddff-d4c014d5f265/196874018361.jpg/200x200bb.jpg",
@@ -395,12 +371,36 @@
    "genre": "Country"
   },
   {
+   "rank": 22,
+   "name": "Knife Talk (feat. 21 Savage & Project Pat)",
+   "artist": "Drake",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/11/36/38/1136384a-eebc-697a-c005-d890e41c0854/21UM1IM07518.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/knife-talk-feat-21-savage-project-pat/1584281467?i=1584281787",
+   "genre": "Hip-Hop/Rap"
+  },
+  {
+   "rank": 23,
+   "name": "I'M DAT N***A",
+   "artist": "Future",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/65/f2/06/65f2067b-a8ea-239c-c219-8e0f0282dcea/196589073693.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/im-dat-n-a/1621119097?i=1621119426",
+   "genre": "Hip-Hop/Rap"
+  },
+  {
+   "rank": 24,
+   "name": "I Can't Love You Anymore",
+   "artist": "Ella Langley & Morgan Wallen",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d9/7a/6e/d97a6e25-ef5c-0c26-64e9-266c18641a57/196874324103.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/i-cant-love-you-anymore/1895158676?i=6763091996",
+   "genre": "Country"
+  },
+  {
    "rank": 25,
-   "name": "Wicked Games",
-   "artist": "The Weeknd",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/66/d5/13/66d513dd-3cb0-b86b-4d11-1fbab2e6a639/12UMGIM54989.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/wicked-games/1714908584?i=1714908987",
-   "genre": "R&B/Soul"
+   "name": "deja vu",
+   "artist": "Olivia Rodrigo",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/33/fd/32/33fd32b1-0e43-9b4a-8ed6-19643f23544e/21UMGIM26092.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/deja-vu/1560735414?i=1560735548",
+   "genre": "Pop"
   }
  ]
 }

@@ -1,50 +1,50 @@
 {
  "index.html": {
-  "hash": "e55377db00a30df9",
+  "hash": "84342f282eac35c2",
   "date": "2026-12-31"
  },
  "trends.html": {
-  "hash": "e8caf216d5e61b38",
+  "hash": "b1bc1bda4037fc6e",
   "date": "2026-12-31"
  },
  "stocks.html": {
-  "hash": "a20829d64adf808a",
+  "hash": "72899039c22817d0",
   "date": "2026-12-31"
  },
  "etf.html": {
-  "hash": "8186d56ef775350a",
-  "date": "2026-12-30"
+  "hash": "0326c841790e2e67",
+  "date": "2026-12-31"
  },
  "capex.html": {
   "hash": "f1d38cf7132ac95c",
   "date": "2026-12-25"
  },
  "fx.html": {
-  "hash": "ac0ede84fbac633e",
-  "date": "2026-12-30"
+  "hash": "a6573a7fbaac183e",
+  "date": "2026-12-31"
  },
  "music.html": {
-  "hash": "9a7384c1eefdf7e4",
+  "hash": "1f905d594c4eabb8",
   "date": "2026-12-31"
  },
  "books.html": {
-  "hash": "bcc9ef68bb36af52",
+  "hash": "ee8401897889f868",
   "date": "2026-12-31"
  },
  "movies.html": {
-  "hash": "b88058e187e44a5d",
+  "hash": "9cb4906d7de4640c",
   "date": "2026-12-31"
  },
  "top10.html": {
-  "hash": "4e29c7fb20f6f60b",
+  "hash": "27f141905f74b9bd",
   "date": "2026-12-31"
  },
  "popular.html": {
-  "hash": "5ce1cf64b643fefa",
+  "hash": "8ec6151b5108ecbc",
   "date": "2026-12-31"
  },
  "rankings.html": {
-  "hash": "448e1eb6188c5f68",
+  "hash": "dc0fc997cc3c5260",
   "date": "2026-12-31"
  },
  "deals.html": {
@@ -52,7 +52,7 @@
   "date": "2026-12-31"
  },
  "apps.html": {
-  "hash": "039938d6df69918e",
+  "hash": "a1de4cb6f9bb5222",
   "date": "2026-12-31"
  },
  "seasons.html": {

@@ -1,50 +1,50 @@
 {
  "index.html": {
-  "hash": "24cc47bf2f7b824b",
+  "hash": "1dfef753aa887848",
   "date": "2027-01-01"
  },
  "trends.html": {
-  "hash": "74850d21ff2a96c5",
+  "hash": "c778c1532757e08a",
   "date": "2027-01-01"
  },
  "stocks.html": {
-  "hash": "d342e70704ea6847",
+  "hash": "938dd61d045c6aa6",
   "date": "2027-01-01"
  },
  "etf.html": {
-  "hash": "30bd25e1d63fa4e9",
-  "date": "2026-12-31"
+  "hash": "59675a83e917cc40",
+  "date": "2027-01-01"
  },
  "capex.html": {
   "hash": "f1d38cf7132ac95c",
   "date": "2026-12-25"
  },
  "fx.html": {
-  "hash": "a6573a7fbaac183e",
-  "date": "2026-12-31"
+  "hash": "e6f5efef613a45cd",
+  "date": "2027-01-01"
  },
  "music.html": {
-  "hash": "9b4085f7a42fb49a",
+  "hash": "aab6b9063f3d3c91",
   "date": "2027-01-01"
  },
  "books.html": {
-  "hash": "cdc04633b7a0495c",
+  "hash": "eb292fea2bedfb6f",
   "date": "2027-01-01"
  },
  "movies.html": {
-  "hash": "04f94cae298363c2",
+  "hash": "00010ddd1a80b481",
   "date": "2027-01-01"
  },
  "top10.html": {
-  "hash": "72b1cbef2d35e0cb",
+  "hash": "c2c4dda60a8585a6",
   "date": "2027-01-01"
  },
  "popular.html": {
-  "hash": "acfadafcc7e73aa5",
+  "hash": "bb9f8be0322d55b9",
   "date": "2027-01-01"
  },
  "rankings.html": {
-  "hash": "2c03f5116b0494cd",
+  "hash": "fb23dead69be03f9",
   "date": "2027-01-01"
  },
  "deals.html": {
@@ -52,7 +52,7 @@
   "date": "2027-01-01"
  },
  "apps.html": {
-  "hash": "5699d6f16f18c35f",
+  "hash": "950fd41432d7cc0d",
   "date": "2027-01-01"
  },
  "seasons.html": {
@@ -68,8 +68,8 @@
   "date": "2026-12-19"
  },
  "blog/index.html": {
-  "hash": "63e285763471db25",
-  "date": "2026-12-30"
+  "hash": "356822bb84d2c65f",
+  "date": "2027-01-01"
  },
  "about.html": {
   "hash": "18b3c1ba0f267b16",
@@ -106,6 +106,10 @@
  "games/chess.html": {
   "hash": "ace2e9157029c6cf",
   "date": "2026-12-17"
+ },
+ "blog/2027-01-01-amit-3-zero-album-guide.html": {
+  "hash": "8e39fbee71783546",
+  "date": "2027-01-01"
  },
  "blog/2026-12-02-passive-income-guide.html": {
   "hash": "e64dbc19746670a5",

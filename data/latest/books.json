@@ -245,19 +245,19 @@
   },
   {
    "rank": 7,
-   "name": "Harry Potter and the Sorcerer's Stone (Enhanced Edition)",
-   "artist": "J.K. Rowling",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/bd/f8/2f/bdf82fe6-9d8e-4825-96d9-89c43bf7a547/9781781105849.jpg/100x131bb.png",
-   "url": "https://books.apple.com/us/book/harry-potter-and-the-sorcerers-stone-enhanced-edition/id1037193578",
-   "genre": "Action & Adventure Fiction for Kids"
-  },
-  {
-   "rank": 8,
    "name": "Big Little Truths: Reese's Book Club",
    "artist": "Liane Moriarty",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/30/2d/66/302d66a0-0108-f05e-0fd0-616ef4b57737/9780593798645.d.jpg/100x152bb.png",
    "url": "https://books.apple.com/us/book/big-little-truths-reeses-book-club/id6759817623",
    "genre": "Fiction & Literature"
+  },
+  {
+   "rank": 8,
+   "name": "Harry Potter and the Sorcerer's Stone (Enhanced Edition)",
+   "artist": "J.K. Rowling",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/bd/f8/2f/bdf82fe6-9d8e-4825-96d9-89c43bf7a547/9781781105849.jpg/100x131bb.png",
+   "url": "https://books.apple.com/us/book/harry-potter-and-the-sorcerers-stone-enhanced-edition/id1037193578",
+   "genre": "Action & Adventure Fiction for Kids"
   },
   {
    "rank": 9,
@@ -277,6 +277,14 @@
   },
   {
    "rank": 11,
+   "name": "Summer Island",
+   "artist": "Kristin Hannah",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/a9/01/02/a90102c1-3a26-aded-63ef-006e5873c182/9780345459527.d.jpg/100x154bb.png",
+   "url": "https://books.apple.com/us/book/summer-island/id419981055",
+   "genre": "Contemporary Romance"
+  },
+  {
+   "rank": 12,
    "name": "Red Rising",
    "artist": "Pierce Brown",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/10/1f/b7/101fb78b-a06b-3427-8876-773ed9bc8351/9780345539793.jpg/100x151bb.png",
@@ -284,20 +292,12 @@
    "genre": "Adventure Sci-Fi"
   },
   {
-   "rank": 12,
+   "rank": 13,
    "name": "American Hagwon",
    "artist": "Min Jin Lee",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/a8/50/66/a850666c-c6b5-f9e2-ef27-82fc1bb67dc7/9781538752043.jpg/100x151bb.png",
    "url": "https://books.apple.com/us/book/american-hagwon/id6757141458",
    "genre": "Literary Fiction"
-  },
-  {
-   "rank": 13,
-   "name": "Summer Island",
-   "artist": "Kristin Hannah",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/a9/01/02/a90102c1-3a26-aded-63ef-006e5873c182/9780345459527.d.jpg/100x154bb.png",
-   "url": "https://books.apple.com/us/book/summer-island/id419981055",
-   "genre": "Contemporary Romance"
   },
   {
    "rank": 14,
@@ -333,27 +333,27 @@
   },
   {
    "rank": 18,
-   "name": "Sunrise on the Reaping (The Hunger Games)",
-   "artist": "Suzanne Collins",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/b2/44/87/b244876f-b6e1-fc67-a11e-d36fb41d3948/9781546171478.jpg/100x152bb.png",
-   "url": "https://books.apple.com/us/book/sunrise-on-the-reaping-the-hunger-games/id6504027655",
-   "genre": "Dystopian Fiction for Young Adults"
-  },
-  {
-   "rank": 19,
-   "name": "The Murder Trial",
-   "artist": "James Patterson & Nancy Allen",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/06/88/cf/0688cfb3-47ab-c6e0-04e7-7aeeac2fea12/9781538758533.jpg/100x151bb.png",
-   "url": "https://books.apple.com/us/book/the-murder-trial/id6758604349",
-   "genre": "Mysteries & Thrillers"
-  },
-  {
-   "rank": 20,
    "name": "The Nightingale",
    "artist": "Kristin Hannah",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/85/d3/37/85d33722-63ac-1c0f-32e6-b27ebdf913aa/9781466850606.jpg/100x150bb.png",
    "url": "https://books.apple.com/us/book/the-nightingale/id896490253",
    "genre": "Historical Fiction"
+  },
+  {
+   "rank": 19,
+   "name": "The Whole Truth",
+   "artist": "David Baldacci",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication123/v4/92/4d/7a/924d7abe-a02a-4881-5310-91d11541fbe6/9780446536141.jpg/100x152bb.png",
+   "url": "https://books.apple.com/us/book/the-whole-truth/id357664937",
+   "genre": "Mysteries & Thrillers"
+  },
+  {
+   "rank": 20,
+   "name": "Sunrise on the Reaping (The Hunger Games)",
+   "artist": "Suzanne Collins",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/b2/44/87/b244876f-b6e1-fc67-a11e-d36fb41d3948/9781546171478.jpg/100x152bb.png",
+   "url": "https://books.apple.com/us/book/sunrise-on-the-reaping-the-hunger-games/id6504027655",
+   "genre": "Dystopian Fiction for Young Adults"
   },
   {
    "rank": 21,
@@ -365,22 +365,14 @@
   },
   {
    "rank": 22,
-   "name": "The Whole Truth",
-   "artist": "David Baldacci",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication123/v4/92/4d/7a/924d7abe-a02a-4881-5310-91d11541fbe6/9780446536141.jpg/100x152bb.png",
-   "url": "https://books.apple.com/us/book/the-whole-truth/id357664937",
+   "name": "The Murder Trial",
+   "artist": "James Patterson & Nancy Allen",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/06/88/cf/0688cfb3-47ab-c6e0-04e7-7aeeac2fea12/9781538758533.jpg/100x151bb.png",
+   "url": "https://books.apple.com/us/book/the-murder-trial/id6758604349",
    "genre": "Mysteries & Thrillers"
   },
   {
    "rank": 23,
-   "name": "Living Faith - Daily Catholic Devotions January, February, March 2027",
-   "artist": "Living Faith",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/fd/d5/0f/fdd50f87-e456-34f0-8b21-1a7cc4604896/899620d6-f0bb-4316-a434-8398994b318a_cover_image.jpg/100x133bb.png",
-   "url": "https://books.apple.com/us/book/living-faith-daily-catholic-devotions-january-february/id6844249375",
-   "genre": "Christianity"
-  },
-  {
-   "rank": 24,
    "name": "Whale Harbor",
    "artist": "Mary Beth Keane",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/00/ed/04/00ed0463-3c4e-a293-488d-28499cbf06f5/9781668224656.jpg/100x152bb.png",
@@ -388,12 +380,20 @@
    "genre": "Family Fiction & Literature"
   },
   {
+   "rank": 24,
+   "name": "Living Faith - Daily Catholic Devotions January, February, March 2027",
+   "artist": "Living Faith",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/fd/d5/0f/fdd50f87-e456-34f0-8b21-1a7cc4604896/899620d6-f0bb-4316-a434-8398994b318a_cover_image.jpg/100x133bb.png",
+   "url": "https://books.apple.com/us/book/living-faith-daily-catholic-devotions-january-february/id6844249375",
+   "genre": "Christianity"
+  },
+  {
    "rank": 25,
-   "name": "A Court of Splintered Harmony",
-   "artist": "Sarah J. Maas",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/0e/9a/7d/0e9a7d29-a120-33c8-38ed-7304b21b9a10/1064696121.jpg/100x153bb.png",
-   "url": "https://books.apple.com/us/book/a-court-of-splintered-harmony/id6760126452",
-   "genre": "Paranormal Romance"
+   "name": "All In",
+   "artist": "David Baldacci",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/21/e4/2a/21e42a29-cff4-ff45-e0e9-e5e8194e05e3/9781538758090.jpg/100x151bb.png",
+   "url": "https://books.apple.com/us/book/all-in/id6759938865",
+   "genre": "Mysteries & Thrillers"
   }
  ]
 }

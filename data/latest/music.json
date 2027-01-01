@@ -74,14 +74,6 @@
   },
   {
    "rank": 10,
-   "name": "裡面",
-   "artist": "阿密特",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/11/88/501188b6-7885-8b6c-1fae-641ca3ae0132/26UM1IM61409.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/%E8%A3%A1%E9%9D%A2/6851255797?i=6851256215",
-   "genre": "華語流行樂"
-  },
-  {
-   "rank": 11,
    "name": "七里香",
    "artist": "周杰倫",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/29/c1/2d/29c12de6-54b4-f549-9d9f-07d8a04221ea/JAY.jpg/100x111bb.jpg",
@@ -89,19 +81,27 @@
    "genre": "華語流行樂"
   },
   {
-   "rank": 12,
-   "name": "木頭人",
+   "rank": 11,
+   "name": "裡面",
    "artist": "阿密特",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/07/10/57/07105752-182f-8894-371d-af0171a1fe53/26UM1IM61367.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/%E6%9C%A8%E9%A0%AD%E4%BA%BA/6851257345?i=6851257347",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/11/88/501188b6-7885-8b6c-1fae-641ca3ae0132/26UM1IM61409.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/%E8%A3%A1%E9%9D%A2/6851255797?i=6851256215",
    "genre": "華語流行樂"
   },
   {
-   "rank": 13,
+   "rank": 12,
    "name": "晴天",
    "artist": "周杰倫",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/45/8a/e4/458ae484-dc8b-5683-ce04-8d2948346462/JAY.jpg/100x109bb.jpg",
    "url": "https://music.apple.com/tw/album/%E6%99%B4%E5%A4%A9/535824731?i=535824738",
+   "genre": "華語流行樂"
+  },
+  {
+   "rank": 13,
+   "name": "木頭人",
+   "artist": "阿密特",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/07/10/57/07105752-182f-8894-371d-af0171a1fe53/26UM1IM61367.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/%E6%9C%A8%E9%A0%AD%E4%BA%BA/6851257345?i=6851257347",
    "genre": "華語流行樂"
   },
   {
@@ -114,6 +114,14 @@
   },
   {
    "rank": 15,
+   "name": "You’re Under Arrest",
+   "artist": "ILLIT",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b9/40/bf/b940bf84-9f10-15e6-423f-3cdca2bbdd21/823375411949_Cover.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/youre-under-arrest/6818511623?i=6818511627",
+   "genre": "韓國流行樂"
+  },
+  {
+   "rank": 16,
    "name": "Good Goodbye",
    "artist": "HWASA",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7c/bd/f4/7cbdf4a9-50e6-ec52-7e54-644c80e6b86d/cover_KM0023526_1.jpg/200x200bb.jpg",
@@ -121,20 +129,12 @@
    "genre": "韓國流行樂"
   },
   {
-   "rank": 16,
+   "rank": 17,
    "name": "稻香",
    "artist": "周杰倫",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/1b/63/9e/1b639e5b-f8ca-a6e1-8612-6396bc9ff0eb/4711448407424.jpg/100x134bb.jpg",
    "url": "https://music.apple.com/tw/album/%E7%A8%BB%E9%A6%99/1624000713?i=1624001324",
    "genre": "華語流行樂"
-  },
-  {
-   "rank": 17,
-   "name": "You’re Under Arrest",
-   "artist": "ILLIT",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b9/40/bf/b940bf84-9f10-15e6-423f-3cdca2bbdd21/823375411949_Cover.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/youre-under-arrest/6818511623?i=6818511627",
-   "genre": "韓國流行樂"
   },
   {
    "rank": 18,
@@ -154,18 +154,18 @@
   },
   {
    "rank": 20,
-   "name": "破掉",
-   "artist": "阿密特",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/52/14/bd/5214bd71-4b85-28d5-f268-c25eb5d04182/26UM1IM61368.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/%E7%A0%B4%E6%8E%89/6851259717?i=6851259718",
-   "genre": "華語流行樂"
-  },
-  {
-   "rank": 21,
    "name": "受",
    "artist": "阿密特",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1c/76/b6/1c76b674-79aa-f4e9-77c2-247c515c356e/26UM1IM61370.rgb.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/tw/album/%E5%8F%97/6851259807?i=6851260091",
+   "genre": "華語流行樂"
+  },
+  {
+   "rank": 21,
+   "name": "破掉",
+   "artist": "阿密特",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/52/14/bd/5214bd71-4b85-28d5-f268-c25eb5d04182/26UM1IM61368.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/%E7%A0%B4%E6%8E%89/6851259717?i=6851259718",
    "genre": "華語流行樂"
   },
   {
@@ -178,18 +178,18 @@
   },
   {
    "rank": 23,
-   "name": "為什麼不敢",
-   "artist": "阿密特",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/11/88/501188b6-7885-8b6c-1fae-641ca3ae0132/26UM1IM61409.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/%E7%82%BA%E4%BB%80%E9%BA%BC%E4%B8%8D%E6%95%A2/6851255797?i=6851256225",
-   "genre": "華語流行樂"
-  },
-  {
-   "rank": 24,
    "name": "我不難過",
    "artist": "孫燕姿",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/24/fc/1d/24fc1d3e-b37f-968f-3d21-880edc8f8d79/mzi.ybwydvjn.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/tw/album/%E6%88%91%E4%B8%8D%E9%9B%A3%E9%81%8E/255920420?i=255921025",
+   "genre": "華語流行樂"
+  },
+  {
+   "rank": 24,
+   "name": "如果雨之後",
+   "artist": "周興哲",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e9/7f/5c/e97f5cd3-b170-62d8-5695-57054dcafe54/886446853208.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/%E5%A6%82%E6%9E%9C%E9%9B%A8%E4%B9%8B%E5%BE%8C/1321295182?i=1321295662",
    "genre": "華語流行樂"
   },
   {
@@ -228,14 +228,6 @@
   },
   {
    "rank": 4,
-   "name": "VOGUE (feat. Tame Impala & FKA twigs)",
-   "artist": "Don Toliver",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/vogue-feat-tame-impala-fka-twigs/6842594048?i=6842594052",
-   "genre": "Hip-Hop/Rap"
-  },
-  {
-   "rank": 5,
    "name": "Freestyle",
    "artist": "Lil Baby",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/93/e7/aa/93e7aa59-da8b-15bc-2992-5803f70fe8fa/17UM1IM55478.rgb.jpg/200x200bb.jpg",
@@ -243,11 +235,19 @@
    "genre": "Hip-Hop/Rap"
   },
   {
-   "rank": 6,
+   "rank": 5,
    "name": "In A Minute",
    "artist": "Lil Baby",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/9f/c0/99/9fc09958-180d-e66a-bbf7-9462289435f6/22UM1IM13098.rgb.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/us/album/in-a-minute/1648587138?i=1648587330",
+   "genre": "Hip-Hop/Rap"
+  },
+  {
+   "rank": 6,
+   "name": "VOGUE (feat. Tame Impala & FKA twigs)",
+   "artist": "Don Toliver",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/vogue-feat-tame-impala-fka-twigs/6842594048?i=6842594052",
    "genre": "Hip-Hop/Rap"
   },
   {
@@ -292,14 +292,6 @@
   },
   {
    "rank": 12,
-   "name": "Man I Need",
-   "artist": "Olivia Dean",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/08/e2/21/08e22164-7c0b-1522-818f-e0e74f62dc49/25UMGIM69703.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/man-i-need/1817609404?i=1817609509",
-   "genre": "Pop"
-  },
-  {
-   "rank": 13,
    "name": "March Madness",
    "artist": "Future",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f4/5c/bc/f45cbc87-8e29-b069-39d8-71db2fc0d1e3/886448381211.jpg/200x200bb.jpg",
@@ -307,20 +299,28 @@
    "genre": "Hip-Hop/Rap"
   },
   {
-   "rank": 14,
-   "name": "Last Thing You Need",
-   "artist": "Morgan Wallen",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/last-thing-you-need/6812476961?i=6812477290",
-   "genre": "Country"
-  },
-  {
-   "rank": 15,
+   "rank": 13,
    "name": "Wants and Needs (feat. Lil Baby)",
    "artist": "Drake",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/63/2a/34/632a3488-d104-3ff1-dc02-4ed86f58ed05/21UMGIM18577.rgb.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/us/album/wants-and-needs-feat-lil-baby/1556669854?i=1556670532",
    "genre": "Hip-Hop/Rap"
+  },
+  {
+   "rank": 14,
+   "name": "Man I Need",
+   "artist": "Olivia Dean",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/08/e2/21/08e22164-7c0b-1522-818f-e0e74f62dc49/25UMGIM69703.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/man-i-need/1817609404?i=1817609509",
+   "genre": "Pop"
+  },
+  {
+   "rank": 15,
+   "name": "Last Thing You Need",
+   "artist": "Morgan Wallen",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/last-thing-you-need/6812476961?i=6812477290",
+   "genre": "Country"
   },
   {
    "rank": 16,
@@ -372,14 +372,6 @@
   },
   {
    "rank": 22,
-   "name": "Dead Fresh",
-   "artist": "Lil Baby",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/74/80/37/748037d7-71c1-feff-4d38-3ef0a25578b6/26UMGIM85451.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/dead-fresh/6790569132?i=6790569133",
-   "genre": "Hip-Hop/Rap"
-  },
-  {
-   "rank": 23,
    "name": "the cure",
    "artist": "Olivia Rodrigo",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/1b/f9/1d1bf9b1-44c6-9a6c-6ffb-c158488c06ce/26UMGIM39303.rgb.jpg/200x200bb.jpg",
@@ -387,20 +379,28 @@
    "genre": "Pop"
   },
   {
-   "rank": 24,
-   "name": "Be Her",
-   "artist": "Ella Langley",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a1/ba/64/a1ba6484-f462-1b88-ddff-d4c014d5f265/196874018361.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/be-her/1869436835?i=1869436845",
-   "genre": "Country"
+   "rank": 23,
+   "name": "Dead Fresh",
+   "artist": "Lil Baby",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/74/80/37/748037d7-71c1-feff-4d38-3ef0a25578b6/26UMGIM85451.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/dead-fresh/6790569132?i=6790569133",
+   "genre": "Hip-Hop/Rap"
   },
   {
-   "rank": 25,
+   "rank": 24,
    "name": "Kacey Talk",
    "artist": "YoungBoy Never Broke Again",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/13/d6/e3/13d6e3ac-7a38-c6c3-6566-e027f3735426/075679802378.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/us/album/kacey-talk/1530122403?i=1530123009",
    "genre": "Hip-Hop/Rap"
+  },
+  {
+   "rank": 25,
+   "name": "Be Her",
+   "artist": "Ella Langley",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a1/ba/64/a1ba6484-f462-1b88-ddff-d4c014d5f265/196874018361.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/be-her/1869436835?i=1869436845",
+   "genre": "Country"
   }
  ]
 }

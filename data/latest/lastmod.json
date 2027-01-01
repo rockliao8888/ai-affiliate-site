@@ -1,10 +1,10 @@
 {
  "index.html": {
-  "hash": "23916295487dc9e5",
+  "hash": "74018e3005d87875",
   "date": "2027-01-02"
  },
  "trends.html": {
-  "hash": "db3fa68ccc40441a",
+  "hash": "106f2ef1545fa614",
   "date": "2027-01-02"
  },
  "stocks.html": {
@@ -28,19 +28,19 @@
   "date": "2027-01-01"
  },
  "books.html": {
-  "hash": "e8e9a05e3e1cb9cf",
-  "date": "2027-01-01"
+  "hash": "ec1d962f84aa6826",
+  "date": "2027-01-02"
  },
  "movies.html": {
-  "hash": "62c57b6e3ecfc75a",
-  "date": "2027-01-01"
+  "hash": "8db49e16caced69c",
+  "date": "2027-01-02"
  },
  "top10.html": {
-  "hash": "67e88243b0d0576e",
+  "hash": "5e5dbb40e48332fc",
   "date": "2027-01-02"
  },
  "popular.html": {
-  "hash": "451a9ba51fde28a4",
+  "hash": "962fb4a59a28f6a2",
   "date": "2027-01-02"
  },
  "rankings.html": {

@@ -1,168 +1,180 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "hot": [
   {
    "rank": 1,
-   "q": "劉方慈",
-   "views": 60666,
-   "desc": "台灣新聞主播",
-   "url": "https://zh.wikipedia.org/zh-tw/%E5%8A%89%E6%96%B9%E6%85%88",
+   "q": "N221/222次列车",
+   "views": 177983,
+   "desc": "",
+   "url": "https://zh.wikipedia.org/zh-tw/N221/222%E6%AC%A1%E5%88%97%E8%BD%A6",
    "rising": false
   },
   {
    "rank": 2,
-   "q": "N221/222次列车",
-   "views": 29858,
+   "q": "PlentyOfFish",
+   "views": 117715,
    "desc": "",
-   "url": "https://zh.wikipedia.org/zh-tw/N221/222%E6%AC%A1%E5%88%97%E8%BD%A6",
-   "rising": true
+   "url": "https://zh.wikipedia.org/zh-tw/PlentyOfFish",
+   "rising": false
   },
   {
    "rank": 3,
+   "q": "任志强批评党媒姓党事件",
+   "views": 64185,
+   "desc": "2016年中国媒体事件",
+   "url": "https://zh.wikipedia.org/zh-tw/%E4%BB%BB%E5%BF%97%E5%BC%BA%E6%89%B9%E8%AF%84%E5%85%9A%E5%AA%92%E5%A7%93%E5%85%9A%E4%BA%8B%E4%BB%B6",
+   "rising": false
+  },
+  {
+   "rank": 4,
+   "q": "魔星傳奇",
+   "views": 60850,
+   "desc": "",
+   "url": "https://zh.wikipedia.org/zh-tw/%E9%AD%94%E6%98%9F%E5%82%B3%E5%A5%87",
+   "rising": false
+  },
+  {
+   "rank": 5,
+   "q": "金馬獎年度臺灣傑出電影工作者",
+   "views": 49809,
+   "desc": "",
+   "url": "https://zh.wikipedia.org/zh-tw/%E9%87%91%E9%A6%AC%E7%8D%8E%E5%B9%B4%E5%BA%A6%E8%87%BA%E7%81%A3%E5%82%91%E5%87%BA%E9%9B%BB%E5%BD%B1%E5%B7%A5%E4%BD%9C%E8%80%85",
+   "rising": false
+  },
+  {
+   "rank": 6,
+   "q": "卡路士·伊度亞度·費拉利",
+   "views": 36184,
+   "desc": "巴西男子足球运动员",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%8D%A1%E8%B7%AF%E5%A3%AB%C2%B7%E4%BC%8A%E5%BA%A6%E4%BA%9E%E5%BA%A6%C2%B7%E8%B2%BB%E6%8B%89%E5%88%A9",
+   "rising": false
+  },
+  {
+   "rank": 7,
+   "q": "劉方慈",
+   "views": 32062,
+   "desc": "台湾电视主持人",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%8A%89%E6%96%B9%E6%85%88",
+   "rising": false
+  },
+  {
+   "rank": 8,
+   "q": "林宜瑾",
+   "views": 27890,
+   "desc": "台湾政治人物",
+   "url": "https://zh.wikipedia.org/zh-tw/%E6%9E%97%E5%AE%9C%E7%91%BE",
+   "rising": true
+  },
+  {
+   "rank": 9,
+   "q": "崔叡娜",
+   "views": 26600,
+   "desc": "韩国女歌手",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%B4%94%E5%8F%A1%E5%A8%9C",
+   "rising": true
+  },
+  {
+   "rank": 10,
+   "q": "第77回NHK紅白歌合戰",
+   "views": 17311,
+   "desc": "",
+   "url": "https://zh.wikipedia.org/zh-tw/%E7%AC%AC77%E5%9B%9ENHK%E7%B4%85%E7%99%BD%E6%AD%8C%E5%90%88%E6%88%B0",
+   "rising": true
+  },
+  {
+   "rank": 11,
+   "q": "南大碎尸案",
+   "views": 16986,
+   "desc": "1996年谋杀悬案",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%8D%97%E5%A4%A7%E7%A2%8E%E5%B0%B8%E6%A1%88",
+   "rising": false
+  },
+  {
+   "rank": 12,
+   "q": "5566",
+   "views": 14824,
+   "desc": "团体",
+   "url": "https://zh.wikipedia.org/zh-tw/5566",
+   "rising": true
+  },
+  {
+   "rank": 13,
    "q": "谭秦东事件",
-   "views": 27884,
+   "views": 12737,
    "desc": "鸿毛药酒跨省追捕案",
    "url": "https://zh.wikipedia.org/zh-tw/%E8%B0%AD%E7%A7%A6%E4%B8%9C%E4%BA%8B%E4%BB%B6",
    "rising": false
   },
   {
-   "rank": 4,
+   "rank": 14,
+   "q": "告五人",
+   "views": 10982,
+   "desc": "臺灣樂團",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%91%8A%E4%BA%94%E4%BA%BA",
+   "rising": true
+  },
+  {
+   "rank": 15,
    "q": "劉香慈",
-   "views": 20395,
+   "views": 10273,
    "desc": "台湾女演员",
    "url": "https://zh.wikipedia.org/zh-tw/%E5%8A%89%E9%A6%99%E6%85%88",
    "rising": false
   },
   {
-   "rank": 5,
-   "q": "南大碎尸案",
-   "views": 19217,
-   "desc": "1996年南京未破谋杀案",
-   "url": "https://zh.wikipedia.org/zh-tw/%E5%8D%97%E5%A4%A7%E7%A2%8E%E5%B0%B8%E6%A1%88",
-   "rising": false
-  },
-  {
-   "rank": 6,
-   "q": "PlentyOfFish",
-   "views": 18104,
+   "rank": 16,
+   "q": "鄭崇華",
+   "views": 9642,
    "desc": "",
-   "url": "https://zh.wikipedia.org/zh-tw/PlentyOfFish",
+   "url": "https://zh.wikipedia.org/zh-tw/%E9%84%AD%E5%B4%87%E8%8F%AF",
    "rising": true
   },
   {
-   "rank": 7,
-   "q": "鸿茅药酒",
-   "views": 16124,
-   "desc": "内蒙古药酒",
-   "url": "https://zh.wikipedia.org/zh-tw/%E9%B8%BF%E8%8C%85%E8%8D%AF%E9%85%92",
-   "rising": false
-  },
-  {
-   "rank": 8,
-   "q": "EXO",
-   "views": 11744,
-   "desc": "韓國男性偶像團體",
-   "url": "https://zh.wikipedia.org/zh-tw/EXO",
+   "rank": 17,
+   "q": "孫淑媚",
+   "views": 9476,
+   "desc": "臺灣女演員與歌手",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%AD%AB%E6%B7%91%E5%AA%9A",
    "rising": true
   },
   {
-   "rank": 9,
-   "q": "林玉書 (演員)",
-   "views": 11650,
-   "desc": "",
-   "url": "https://zh.wikipedia.org/zh-tw/%E6%9E%97%E7%8E%89%E6%9B%B8_%28%E6%BC%94%E5%93%A1%29",
-   "rising": false
-  },
-  {
-   "rank": 10,
-   "q": "任志强批评党媒姓党事件",
-   "views": 11259,
-   "desc": "2016年中国媒体事件",
-   "url": "https://zh.wikipedia.org/zh-tw/%E4%BB%BB%E5%BF%97%E5%BC%BA%E6%89%B9%E8%AF%84%E5%85%9A%E5%AA%92%E5%A7%93%E5%85%9A%E4%BA%8B%E4%BB%B6",
-   "rising": true
-  },
-  {
-   "rank": 11,
-   "q": "魔星傳奇",
-   "views": 9620,
-   "desc": "",
-   "url": "https://zh.wikipedia.org/zh-tw/%E9%AD%94%E6%98%9F%E5%82%B3%E5%A5%87",
-   "rising": true
-  },
-  {
-   "rank": 12,
-   "q": "古巴",
-   "views": 9523,
-   "desc": "國家",
-   "url": "https://zh.wikipedia.org/zh-tw/%E5%8F%A4%E5%B7%B4",
-   "rising": false
-  },
-  {
-   "rank": 13,
-   "q": "紫色大丽花",
-   "views": 9291,
-   "desc": "2026中国电视剧",
-   "url": "https://zh.wikipedia.org/zh-tw/%E7%B4%AB%E8%89%B2%E5%A4%A7%E4%B8%BD%E8%8A%B1",
-   "rising": false
-  },
-  {
-   "rank": 14,
+   "rank": 18,
    "q": "警是個大佬",
-   "views": 9263,
+   "views": 9234,
    "desc": "2026年香港電視劇集",
    "url": "https://zh.wikipedia.org/zh-tw/%E8%AD%A6%E6%98%AF%E5%80%8B%E5%A4%A7%E4%BD%AC",
    "rising": false
   },
   {
-   "rank": 15,
-   "q": "兰香如故",
-   "views": 8751,
-   "desc": "2026年中国电视剧",
-   "url": "https://zh.wikipedia.org/zh-tw/%E5%85%B0%E9%A6%99%E5%A6%82%E6%95%85",
-   "rising": false
-  },
-  {
-   "rank": 16,
-   "q": "夢響年代",
-   "views": 8634,
-   "desc": "2026年Netflix原創韓國劇集",
-   "url": "https://zh.wikipedia.org/zh-tw/%E5%A4%A2%E9%9F%BF%E5%B9%B4%E4%BB%A3",
-   "rising": false
-  },
-  {
-   "rank": 17,
-   "q": "吳傑莊",
-   "views": 8299,
-   "desc": "",
-   "url": "https://zh.wikipedia.org/zh-tw/%E5%90%B3%E5%82%91%E8%8E%8A",
-   "rising": true
-  },
-  {
-   "rank": 18,
-   "q": "六四事件",
-   "views": 8025,
-   "desc": "1989年4月開始的中華人民共和國抗議示威活動，當年6月4日始遭到中國人民解放軍武力鎮壓",
-   "url": "https://zh.wikipedia.org/zh-tw/%E5%85%AD%E5%9B%9B%E4%BA%8B%E4%BB%B6",
-   "rising": false
-  },
-  {
    "rank": 19,
-   "q": "新聊斋",
-   "views": 7278,
-   "desc": "",
-   "url": "https://zh.wikipedia.org/zh-tw/%E6%96%B0%E8%81%8A%E6%96%8B",
-   "rising": false
+   "q": "跨年",
+   "views": 8722,
+   "desc": "12月31日跨1月1日",
+   "url": "https://zh.wikipedia.org/zh-tw/%E8%B7%A8%E5%B9%B4",
+   "rising": true
   },
   {
    "rank": 20,
-   "q": "金馬獎年度臺灣傑出電影工作者",
-   "views": 7087,
-   "desc": "",
-   "url": "https://zh.wikipedia.org/zh-tw/%E9%87%91%E9%A6%AC%E7%8D%8E%E5%B9%B4%E5%BA%A6%E8%87%BA%E7%81%A3%E5%82%91%E5%87%BA%E9%9B%BB%E5%BD%B1%E5%B7%A5%E4%BD%9C%E8%80%85",
-   "rising": true
+   "q": "鸿茅药酒",
+   "views": 8705,
+   "desc": "内蒙古药酒",
+   "url": "https://zh.wikipedia.org/zh-tw/%E9%B8%BF%E8%8C%85%E8%8D%AF%E9%85%92",
+   "rising": false
   }
  ],
  "faq": [
+  {
+   "q": "丹麥在《人類非物質文化遺產代表作名錄》中擁有哪些項目？",
+   "url": "https://zh.wikipedia.org/zh-tw/%E4%B8%B9%E9%BA%A5%E9%9D%9E%E7%89%A9%E8%B3%AA%E6%96%87%E5%8C%96%E9%81%BA%E7%94%A2%E5%90%8D%E9%8C%84"
+  },
+  {
+   "q": "英國在二戰後服役的哪種裝甲輸送車取代了通用載具和洛伊德運載車？",
+   "url": "https://zh.wikipedia.org/zh-tw/%E7%89%9B%E6%B4%A5%E5%B1%A5%E5%B8%A6%E5%BC%8F%E8%BF%90%E8%BD%BD%E8%BD%A6"
+  },
+  {
+   "q": "哪一位日本指揮家原本主修鋼琴，後因受到同窗小澤征爾的影響而決定師從齋藤秀雄學習指揮？",
+   "url": "https://zh.wikipedia.org/zh-tw/%E7%A7%8B%E5%B1%B1%E5%92%8C%E5%BA%86"
+  },
   {
    "q": "西班牙城市翁達與哪個法國市鎮互結為友好城市？",
    "url": "https://zh.wikipedia.org/zh-tw/%E7%BF%81%E8%BE%BE"
@@ -270,187 +282,175 @@
   {
    "q": "中華民國金門縣哪一洋樓群修築於1947年至1949年間，2004年指定為金門縣歷史建築？",
    "url": "https://zh.wikipedia.org/zh-tw/%E6%B9%96%E4%B8%8B%E4%B8%89%E9%96%93%E6%A8%93%E4%BB%94"
-  },
-  {
-   "q": "根據2023年的統計數據，法國海外省瓜德羅普人口最多的是哪個市鎮？",
-   "url": "https://zh.wikipedia.org/zh-tw/%E7%93%9C%E5%BE%B7%E7%BD%97%E6%99%AE"
-  },
-  {
-   "q": "新疆阿瓦提縣盛產哪一種葡萄酒？",
-   "url": "https://zh.wikipedia.org/zh-tw/%E6%85%95%E8%90%A8%E8%8E%B1%E6%80%9D"
-  },
-  {
-   "q": "哪一次訪問是自1982年金日成訪華以來，朝鮮民主主義人民共和國領導人首次對中華人民共和國進行國事訪問？",
-   "url": "https://zh.wikipedia.org/zh-tw/2026%E5%B9%B4%E9%87%91%E6%AD%A3%E6%81%A9%E5%AF%B9%E5%8D%8E%E5%9B%BD%E4%BA%8B%E8%AE%BF%E9%97%AE"
   }
  ],
  "onthisday": [
   {
-   "year": 2004,
-   "text": "座落於臺灣臺北市信義區的台北101正式啟用，為當時世界上最高的摩天大樓。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E8%87%BA%E5%8C%97%E5%B8%82"
+   "year": 2002,
+   "text": "德国、法国、义大利、荷兰等12个欧洲联盟成员国组成的欧元区正式启用欧元（图）。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E6%AC%A7%E6%B4%B2%E8%81%94%E7%9B%9F%E6%88%90%E5%91%98%E5%9B%BD"
   },
   {
-   "year": 1999,
-   "text": "鮑利斯·葉利欽宣布辭去俄羅斯總統一職，總理弗拉迪米爾·普京成為代理總統。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E9%B2%8D%E9%87%8C%E6%96%AF%C2%B7%E5%8F%B6%E5%88%A9%E9%92%A6"
+   "year": 1959,
+   "text": "菲德尔·卡斯特罗领导的革命军控制古巴首都哈瓦那，富尔亨西奥·巴蒂斯塔政权垮台。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E8%8F%B2%E5%BE%B7%E5%B0%94%C2%B7%E5%8D%A1%E6%96%AF%E7%89%B9%E7%BD%97"
   },
   {
-   "year": 1939,
-   "text": "奧地利維也納愛樂樂團在金色大廳舉行首場維也納新年音樂會，由克萊門斯·克勞斯擔任指揮。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E5%85%8B%E8%90%8A%E9%96%80%E6%96%AF%C2%B7%E5%85%8B%E5%8B%9E%E6%96%AF"
+   "year": 1901,
+   "text": "英国在澳大利亚的六个海外殖民地合并成立澳大利亚联邦，埃德蒙·巴顿成为首任总理。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A"
   },
   {
-   "year": 1857,
-   "text": "英國女皇維多利亞選擇小型伐木城鎮渥太華為殖民地加拿大省的省會。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E6%B8%A5%E5%A4%AA%E8%8F%AF"
+   "year": 1801,
+   "text": "大不列颠王国和爱尔兰王国根据《联合法令》建立大不列颠暨爱尔兰联合王国。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%A4%A7%E4%B8%8D%E5%88%97%E9%A1%9B%E7%8E%8B%E5%9C%8B"
   },
   {
-   "year": 1600,
-   "text": "英格蘭女皇伊利沙伯一世頒授皇家特許狀給不列顛東印度公司，賦予該公司貿易壟斷權。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E7%9A%87%E5%AE%B6%E7%89%B9%E8%A8%B1%E7%8B%80"
+   "year": -45,
+   "text": "罗马共和国独裁官尤利乌斯·凯撒规定开始使用儒略历，取代旧有的罗马历。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E7%BD%97%E9%A9%AC%E5%85%B1%E5%92%8C%E5%9B%BD"
   }
  ],
  "hot_world": [
   {
    "rank": 1,
    "q": "Avengers: Doomsday",
-   "views": 314008,
+   "views": 274387,
    "desc": "2026 Marvel Studios film",
    "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday"
   },
   {
    "rank": 2,
    "q": "King (2026 film)",
-   "views": 270276,
+   "views": 220669,
    "desc": "Indian film by Siddharth Anand",
    "url": "https://en.wikipedia.org/wiki/King_%282026_film%29"
   },
   {
    "rank": 3,
-   "q": "National Payments Corporation of India",
-   "views": 236507,
-   "desc": "Indian public sector company",
-   "url": "https://en.wikipedia.org/wiki/National_Payments_Corporation_of_India"
-  },
-  {
-   "rank": 4,
    "q": "Werwulf",
-   "views": 208736,
+   "views": 184047,
    "desc": "2026 film by Robert Eggers",
    "url": "https://en.wikipedia.org/wiki/Werwulf"
   },
   {
+   "rank": 4,
+   "q": "Deaths in 2026",
+   "views": 154974,
+   "desc": "",
+   "url": "https://en.wikipedia.org/wiki/Deaths_in_2026"
+  },
+  {
    "rank": 5,
-   "q": "Diógenes (footballer, born 2001)",
-   "views": 156615,
-   "desc": "Brazilian footballer (2001–2026)",
-   "url": "https://en.wikipedia.org/wiki/Di%C3%B3genes_%28footballer%2C_born_2001%29"
+   "q": "Irandu Vaanam",
+   "views": 147504,
+   "desc": "2026 Indian film",
+   "url": "https://en.wikipedia.org/wiki/Irandu_Vaanam"
   },
   {
    "rank": 6,
    "q": "Harry Potter (TV series)",
-   "views": 155740,
+   "views": 125013,
    "desc": "HBO fantasy television series",
    "url": "https://en.wikipedia.org/wiki/Harry_Potter_%28TV_series%29"
   },
   {
    "rank": 7,
-   "q": "Irandu Vaanam",
-   "views": 146739,
-   "desc": "2026 Indian film",
-   "url": "https://en.wikipedia.org/wiki/Irandu_Vaanam"
-  },
-  {
-   "rank": 8,
-   "q": "Deaths in 2026",
-   "views": 144943,
-   "desc": "",
-   "url": "https://en.wikipedia.org/wiki/Deaths_in_2026"
-  },
-  {
-   "rank": 9,
-   "q": "2027 PDC World Darts Championship",
-   "views": 137087,
-   "desc": "Darts tournament",
-   "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
-  },
-  {
-   "rank": 10,
    "q": "Dune: Part Three",
-   "views": 135431,
+   "views": 115905,
    "desc": "2026 film by Denis Villeneuve",
    "url": "https://en.wikipedia.org/wiki/Dune%3A_Part_Three"
   },
   {
+   "rank": 8,
+   "q": "Mary Bell",
+   "views": 98033,
+   "desc": "Britain's youngest female killer (1957–2026)",
+   "url": "https://en.wikipedia.org/wiki/Mary_Bell"
+  },
+  {
+   "rank": 9,
+   "q": "New Year's Eve",
+   "views": 92074,
+   "desc": "Last day of the Gregorian year",
+   "url": "https://en.wikipedia.org/wiki/New_Year%27s_Eve"
+  },
+  {
+   "rank": 10,
+   "q": "National Payments Corporation of India",
+   "views": 89898,
+   "desc": "Indian public sector company",
+   "url": "https://en.wikipedia.org/wiki/National_Payments_Corporation_of_India"
+  },
+  {
    "rank": 11,
-   "q": "Clint Eastwood",
-   "views": 114666,
-   "desc": "American actor and filmmaker (1930–2026)",
-   "url": "https://en.wikipedia.org/wiki/Clint_Eastwood"
+   "q": "Peter Walker (actor)",
+   "views": 88159,
+   "desc": "American film, stage and television actor (1927–2026)",
+   "url": "https://en.wikipedia.org/wiki/Peter_Walker_%28actor%29"
   },
   {
    "rank": 12,
-   "q": "Alexandr Wang",
-   "views": 109188,
-   "desc": "American entrepreneur (born 1997)",
-   "url": "https://en.wikipedia.org/wiki/Alexandr_Wang"
-  },
-  {
-   "rank": 13,
    "q": "The Further Mis-Adventures of Cliff Booth",
-   "views": 101866,
+   "views": 87836,
    "desc": "2026 film by David Fincher",
    "url": "https://en.wikipedia.org/wiki/The_Further_Mis-Adventures_of_Cliff_Booth"
   },
   {
+   "rank": 13,
+   "q": "Clint Eastwood",
+   "views": 87156,
+   "desc": "American actor and filmmaker (1930–2026)",
+   "url": "https://en.wikipedia.org/wiki/Clint_Eastwood"
+  },
+  {
    "rank": 14,
-   "q": "Fidel Castro",
-   "views": 96051,
-   "desc": "Leader of Cuba from 1959 to 2008",
-   "url": "https://en.wikipedia.org/wiki/Fidel_Castro"
+   "q": "Linford Christie",
+   "views": 84460,
+   "desc": "Jamaican-born British sprinter (born 1960)",
+   "url": "https://en.wikipedia.org/wiki/Linford_Christie"
   },
   {
    "rank": 15,
-   "q": "Aakasamlo Oka Tara",
-   "views": 90792,
-   "desc": "2026 Indian film by Pavan Sadineni",
-   "url": "https://en.wikipedia.org/wiki/Aakasamlo_Oka_Tara"
-  },
-  {
-   "rank": 16,
    "q": "Ansel Adams",
-   "views": 88984,
+   "views": 77493,
    "desc": "American photographer and environmentalist (1902–1984)",
    "url": "https://en.wikipedia.org/wiki/Ansel_Adams"
   },
   {
+   "rank": 16,
+   "q": "Auld Lang Syne",
+   "views": 73504,
+   "desc": "Robert Burns poem set to traditional melody",
+   "url": "https://en.wikipedia.org/wiki/Auld_Lang_Syne"
+  },
+  {
    "rank": 17,
-   "q": "Cuba",
-   "views": 86180,
-   "desc": "Country in the Caribbean",
-   "url": "https://en.wikipedia.org/wiki/Cuba"
+   "q": "Jumanji: Open World",
+   "views": 70691,
+   "desc": "2026 film by Jake Kasdan",
+   "url": "https://en.wikipedia.org/wiki/Jumanji%3A_Open_World"
   },
   {
    "rank": 18,
+   "q": "Aakasamlo Oka Tara",
+   "views": 70217,
+   "desc": "2026 Indian film by Pavan Sadineni",
+   "url": "https://en.wikipedia.org/wiki/Aakasamlo_Oka_Tara"
+  },
+  {
+   "rank": 19,
    "q": "Spider-Man: Brand New Day",
-   "views": 79950,
+   "views": 69110,
    "desc": "2026 Marvel Studios film",
    "url": "https://en.wikipedia.org/wiki/Spider-Man%3A_Brand_New_Day"
   },
   {
-   "rank": 19,
-   "q": "2026 United States attack on Cuba",
-   "views": 75862,
-   "desc": "Airstrikes on Havana, Cuba",
-   "url": "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba"
-  },
-  {
    "rank": 20,
-   "q": "Jumanji: Open World",
-   "views": 65723,
-   "desc": "2026 film by Jake Kasdan",
-   "url": "https://en.wikipedia.org/wiki/Jumanji%3A_Open_World"
+   "q": "Devon Dampier",
+   "views": 61695,
+   "desc": "American football player (born 2004)",
+   "url": "https://en.wikipedia.org/wiki/Devon_Dampier"
   }
  ]
 }

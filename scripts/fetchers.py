@@ -21,16 +21,9 @@ def fetch_stock_screen():
     vdate = roc_to_iso((val[0] if val else {}).get("Date", ""))
     ddate = roc_to_iso((day_rows[0] if day_rows else {}).get("Date", ""))
     base = {d["Code"]: d for d in day_rows} if ddate == vdate else {}  # 與本益比同一天的收盤價，換算用
-    # OpenAPI 常常隔天才更新；證交所官網的盤後資料當天下午就有，收盤價優先用官網的
-    try:
-        ndate, new_rows = twse_day_all()
-    except Exception as ex:  # noqa: BLE001
-        print("[stocks] 官網盤後資料取得失敗：%s" % ex)
-        ndate, new_rows = "", {}
-    if ndate and ndate > ddate:
-        pdate, day = ndate, new_rows
-    else:
-        pdate, day = ddate, {d["Code"]: d for d in day_rows}
+    # 只用證交所 OpenAPI（政府資料開放授權）。官網 www.twse.com.tw 的網頁端點依證交所網站使用條款
+    # 不得以自動程式下載，所以不再抓；代價是收盤價常要隔天才更新。
+    pdate, day = ddate, {d["Code"]: d for d in day_rows}
     if pdate != vdate and not base:
         print("[stocks] 本益比資料 %s 與收盤資料 %s 日期不同且無法換算，等下次更新" % (vdate, pdate))
         return None
@@ -68,42 +61,6 @@ def fetch_stock_screen():
     from util import now_tw
     return {"date": pdate, "val_date": vdate, "picks": picks[:20], "universe": len(val),
             "fetched_at": now_tw().strftime("%Y-%m-%d %H:%M")}
-
-
-def twse_day_all():
-    """證交所官網「每日收盤行情（全部）」，收盤後當天就有資料（OpenAPI 同一份資料常常隔天才更新）。
-    回傳 (ISO 日期, {代號: {ClosingPrice, Change, TradeValue}})，欄位名稱比照 OpenAPI。"""
-    import json as _json
-    raw = http_get("https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY_ALL?response=json")
-    try:
-        j = _json.loads(raw)
-    except ValueError:
-        if raw.lstrip("\ufeff").startswith("日期,") or "證券代號" in raw[:200]:
-            # 官網現在即使指定 response=json 也回傳 CSV（第一欄是民國日期），轉成 dict 列給下面共用
-            j = list(csv.DictReader(io.StringIO(raw.lstrip("\ufeff"))))
-        else:
-            raise RuntimeError("回應不是 JSON 也不是 CSV（%d 字元）：%r" % (len(raw), raw[:160]))
-    if isinstance(j, dict) and j.get("stat") not in (None, "OK"):
-        return "", {}
-    fields = [str(f).strip() for f in (j.get("fields") or [])] if isinstance(j, dict) else []
-    rows = (j.get("data") or []) if isinstance(j, dict) else j
-    top = str(j.get("date") or "") if isinstance(j, dict) else ""
-    date = "%s-%s-%s" % (top[:4], top[4:6], top[6:8]) if len(top) == 8 and top.isdigit() else ""
-    out = {}
-    for r in rows:
-        r = dict(zip(fields, r)) if isinstance(r, list) else {str(k).strip(): v for k, v in r.items()}
-        code = str(r.get("證券代號") or r.get("Code") or "").strip()
-        if not code:
-            continue
-        if r.get("日期"):
-            date = roc_to_iso(str(r["日期"]).strip())
-        chg = str(r.get("漲跌價差") if r.get("漲跌價差") is not None else r.get("Change", "")).strip()
-        sign = str(r.get("漲跌(+/-)") or "")  # 舊格式把正負號放在另一欄（可能含 HTML）
-        if "-" in sign and not chg.startswith("-"):
-            chg = "-" + chg
-        out[code] = {"ClosingPrice": r.get("收盤價", r.get("ClosingPrice")), "Change": chg,
-                     "TradeValue": r.get("成交金額", r.get("TradeValue"))}
-    return (date if out else ""), out
 
 
 # ------------------------------------------------------------- ETF 折溢價排行 ----

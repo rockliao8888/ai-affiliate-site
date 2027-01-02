@@ -49,11 +49,11 @@ products: video-stream
 - 片尾字幕是「THERE ARE MANY STORIES, BUT ONLY ONE LEGEND」，意思大概是「故事有很多個，傳說只有一個」，很符合這個系列每代主角都叫林克、但故事各自獨立的特色。
 - 配樂用了大家熟悉的經典旋律，光聽前奏就起雞皮疙瘩。
 
-外媒觀察，薩爾達的服裝明顯參考《曠野之息》，林克的造型則比較接近《黎明公主》。至於故事，外媒報導宮本茂先前表示這是原創劇情，所以不用擔心「我沒玩過某一代就看不懂」。
+造型方面，[TechRadar](https://www.techradar.com/streaming/entertainment/nintendo-releases-first-official-photos-for-the-legend-of-zelda-movie-and-they-might-confirm-which-game-its-based-on) 看了任天堂 2025 年 11 月公布的劇照，認為薩爾達的服裝和《曠野之息》裡的很像；[GamesRadar](https://www.gamesradar.com/entertainment/live-action-movies/links-leaked-look-from-the-legend-of-zelda-movie-is-twilight-princess-coded-with-a-bold-new-design-choice/) 則覺得林克戴帽子、偏深綠的造型很有《黎明公主》的味道。至於故事，據 [Inven Global](https://www.invenglobal.com/articles/30339/nintendo-unveils-the-first-trailer-for-the-legend-of-zelda-movie) 報導，宮本茂說他和電影團隊花了很長時間討論要從 20 多部作品裡帶哪些元素進來，預告看起來也是混合多代設定、說自己的故事，不是照某一代改編，所以不用擔心「我沒玩過某一代就看不懂」。
 
 ## 沒玩過遊戲，要補什麼嗎？
 
-很多朋友問站長：「我只知道那個綠衣服的人，這樣看得懂嗎？」老實說，既然是原創故事，完全沒玩過應該也能看。但如果你有幾個月時間，想多一點「認出來」的樂趣，可以照自己的狀況挑：
+很多朋友問站長：「我只知道那個綠衣服的人，這樣看得懂嗎？」老實說，既然不是照某一代改編，完全沒玩過應該也能看。但如果你有幾個月時間，想多一點「認出來」的樂趣，可以照自己的狀況挑：
 
 1. **時間最多、有 Switch 或 Switch 2**：玩《曠野之息》（2017）。這代開放世界自由度高，種族、地形和預告裡的很多畫面都對得上，是最直接的補課。
 2. **想體驗續作**：《王國之淚》（2023）接續《曠野之息》，空中遺跡的部分跟預告裡的浮空場景很有呼應。

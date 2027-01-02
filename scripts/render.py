@@ -445,10 +445,10 @@ def page(ctx, path, title, body, desc="", side="", top=""):
 <p><b>聯盟行銷揭露：</b>本站部分連結為聯盟行銷連結，您透過連結購買或申辦時，本站可能獲得佣金，不影響您的價格。</p>
 <p><b>投資免責聲明：</b>本站理財資訊由程式自公開資料彙整，僅供參考與教育用途，不構成任何投資建議或要約；
 投資有風險，請自行判斷並承擔損益。健康內容僅為一般衛教，不能取代專業醫療診斷。</p>
-<p>資料來源：臺灣證券交易所、Apple Marketing Tools RSS、<a href="https://zh.wikipedia.org/" target="_blank" rel="noopener">中文維基百科</a>（<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh_TW" target="_blank" rel="noopener">CC BY-SA 4.0</a>）、<a href="https://www.ey.gov.tw/" target="_blank" rel="noopener">行政院新聞</a>、<a href="https://plvr.land.moi.gov.tw/" target="_blank" rel="noopener">內政部實價登錄</a>、Netflix Top 10、YouTube、交通部觀光署（政府資料開放授權條款第 1 版）、<a href="https://www.exchangerate-api.com" target="_blank" rel="noopener">Rates By Exchange Rate API</a>。最後更新：%(now)s
+<p>資料來源：%(sources)s。最後更新：%(now)s
 ｜© %(brand)s｜<a href="%(pre)sabout.html">關於與揭露</a>｜<a href="%(pre)sprivacy.html">隱私權政策</a>%(contact)s｜<a href="%(pre)srss.xml">RSS</a></p></div></footer>%(visits)s%(tl)s%(hscroll)s
 </body></html>""" % {
-        "hscroll": HSCROLL,
+        "hscroll": HSCROLL, "sources": SOURCES_HTML,
         "lang": site.get("lang", "zh-Hant"), "t": e(full_title), "d": e(desc or site["tagline"]),
         "c": e(canonical), "pre": pre, "he": head_extra, "name": e(site["name"]), "tag": e(site["tagline"]), "brand": e(brand),
         "en_logo": (' <small style="font-weight:700;color:var(--mute)">%s</small>' % e(site["brand_en"])) if site.get("brand_en") else "",
@@ -456,6 +456,21 @@ def page(ctx, path, title, body, desc="", side="", top=""):
         "contact": ('｜<a href="mailto:%s">聯絡我們</a>' % e(site["contact_email"])) if site.get("contact_email") else "",
     }
     return apply_shop_rule(html, path)
+
+
+# 頁尾與關於頁共用的資料來源清單（12/28 侵權檢查：頁尾要列出所有實際使用的來源）
+_CC = '<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh_TW" target="_blank" rel="noopener">CC BY-SA 4.0</a>'
+SOURCES_HTML = (
+    '政府開放資料（依<a href="https://data.gov.tw/license" target="_blank" rel="noopener">政府資料開放授權條款第 1 版</a>）：'
+    '臺灣證券交易所 OpenAPI、證券櫃檯買賣中心 OpenAPI、中華民國證券投資信託暨顧問商業同業公會、'
+    '<a href="https://www.ey.gov.tw/" target="_blank" rel="noopener">行政院新聞</a>、'
+    '<a href="https://plvr.land.moi.gov.tw/" target="_blank" rel="noopener">內政部實價登錄</a>、'
+    '勞動部台灣就業通、交通部觀光署；'
+    '美國勞工統計局（BLS，美國政府公有領域資料）；'
+    '<a href="https://zh.wikipedia.org/" target="_blank" rel="noopener">中文維基百科</a>與'
+    '<a href="https://en.wikipedia.org/" target="_blank" rel="noopener">英文維基百科</a>（%s）；'
+    'Apple Marketing Tools RSS、Netflix Top 10、YouTube；'
+    '<a href="https://www.exchangerate-api.com" target="_blank" rel="noopener">Rates By Exchange Rate API</a>' % _CC)
 
 
 def visits_badge(v):
@@ -1594,6 +1609,9 @@ def rankings_page(ctx, d):
 WIKI_CC = ('<p class="cc">熱門話題與冷知識取自<a href="https://zh.wikipedia.org/" target="_blank" rel="noopener">中文維基百科</a>'
            '（每日閱讀排行、首頁「你知道嗎？」與「歷史上的今天」），文字依 '
            '<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh_TW" target="_blank" rel="noopener">CC BY-SA 4.0</a> 授權使用。</p>')
+# 首頁小區塊用的短版出處（12/28 侵權檢查：冷知識區塊旁要標出處與授權）
+WIKI_CC_MINI = ('<p class="mini">出處：<a href="https://zh.wikipedia.org/" target="_blank" rel="noopener">中文維基百科</a>，'
+                '<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh_TW" target="_blank" rel="noopener">CC BY-SA 4.0</a></p>')
 
 
 def _sq(q, pre=""):
@@ -1895,8 +1913,8 @@ def home_page(ctx, d, brief, posts):
 
     tiles = [
         _tile("📜 每日一句", "health.html#quote", quote_html(ctx, full=False)) if quote_html(ctx) else "",
-        _tile("🔥 熱門話題", "trends.html", hot_list(tr.get("hot", []), 10)) if tr.get("hot") else "",
-        _tile("💡 你知道嗎？冷知識", "trends.html", faq_list(tr.get("faq", []), 4)) if tr.get("faq") else "",
+        _tile("🔥 熱門話題", "trends.html", hot_list(tr.get("hot", []), 10) + WIKI_CC_MINI) if tr.get("hot") else "",
+        _tile("💡 你知道嗎？冷知識", "trends.html", faq_list(tr.get("faq", []), 4) + WIKI_CC_MINI) if tr.get("faq") else "",
         _tile("📈 潛力觀察股", "stocks.html", stock_li + CLOSE_BADGE_JS),
         _tile("⚖️ ETF 折溢價", "etf.html", '<p class="mini">買 ETF 前，先確認市價有沒有偏離淨值太多。</p>'
               '<p><a class="btn" href="%s" target="_blank" rel="noopener">證交所即時折溢價 →</a></p>' % e(ETF_MIS)),
@@ -1993,12 +2011,13 @@ def featured_posts(posts, n=5):
 
 def about_page(ctx):
     body = """<h1>關於本站與揭露</h1><div class="card"><article>
-<p>%s 以程式自動彙整公開資料（臺灣證券交易所、Apple 排行榜、Netflix Top 10、匯率 API），每日自動更新。</p>
+<p>%s 以程式自動彙整公開資料，每日自動更新。</p>
+<h2>資料來源與授權</h2><p>%s。各頁面另有個別出處標示；排行榜只列標題並連回原平台。</p>
 <h2>聯盟行銷揭露</h2><p>本站部分連結為聯盟行銷連結（標示「贊助推薦」或連往購物平台），若您透過連結消費，本站可能獲得佣金，您的購買價格不會因此提高。商品推薦依主題相關性自動配對。</p>
 <h2>投資免責</h2><p>本站所有理財內容為數據整理與教育資訊，非證券投資顧問業務，不提供個別有價證券之買賣建議。投資前請詳閱公開說明書並自行評估風險。</p>
 <h2>內容說明</h2><p>資料由程式自公開資料彙整，僅供參考，可能有疏漏；若發現錯誤歡迎來信更正。另請參閱<a href="privacy.html">隱私權政策</a>。</p>
 <h2>著作權</h2><p>排行榜僅列標題並連結至原始平台，封面與縮圖由各平台提供，著作權屬原權利人所有。如認為本站內容侵害您的權利，請來信告知，我們會儘速處理。</p>%s</article></div>""" % (
-        e(ctx.site["name"]), ('<h2>聯絡我們</h2><p><a href="mailto:%s">%s</a></p>' % (e(ctx.site["contact_email"]), e(ctx.site["contact_email"])))
+        e(ctx.site["name"]), SOURCES_HTML, ('<h2>聯絡我們</h2><p><a href="mailto:%s">%s</a></p>' % (e(ctx.site["contact_email"]), e(ctx.site["contact_email"])))
         if ctx.site.get("contact_email") else "")
     return page(ctx, "about.html", "關於與揭露", body)
 

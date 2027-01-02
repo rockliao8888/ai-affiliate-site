@@ -249,6 +249,23 @@ def write_feeds(ctx, posts, pages):
                % (e(R.site_brand(ctx.site)), base + "/", e(ctx.site["tagline"]), items))
 
 
+def write_maintenance(site):
+    """暫停服務期間只產生公告頁；舊網址由 404.html 顯示同一份公告。內容都留在 repo，關閉 maintenance 即可恢復。"""
+    shutil.rmtree(PUBLIC_DIR, ignore_errors=True)
+    mail = e(site.get("contact_email") or "")
+    html = """<!doctype html><html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>暫停服務｜%s</title><style>body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#f4f7fb;color:#1f2937;font-family:system-ui,"Noto Sans TC",sans-serif;line-height:1.8}
+main{max-width:520px;margin:20px;padding:32px;background:#fff;border:1px solid #e5e7eb;border-radius:18px}h1{margin:0 0 12px;font-size:24px;color:#0f766e}a{color:#0f766e}</style></head>
+<body><main><h1>網站暫停服務</h1><p>%s目前暫停更新，正在檢視與調整網站內容。造成不便，敬請見諒。</p>%s</main></body></html>""" % (
+        e(site["name"]), e(site["name"]), ('<p>聯絡信箱：<a href="mailto:%s">%s</a></p>' % (mail, mail)) if mail else "")
+    for name in ("index.html", "404.html"):
+        write_text(os.path.join(PUBLIC_DIR, name), html)
+    write_text(os.path.join(PUBLIC_DIR, ".nojekyll"), "")
+    if site.get("custom_domain"):
+        write_text(os.path.join(PUBLIC_DIR, "CNAME"), site["custom_domain"] + "\n")
+    print("[build] maintenance page -> %s" % PUBLIC_DIR)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--no-fetch", action="store_true")
@@ -256,6 +273,9 @@ def main():
     args = ap.parse_args()
 
     site = config("site.json")
+    if site.get("maintenance"):  # 暫停服務：只發布公告頁，不抓資料、不放廣告與統計
+        write_maintenance(site)
+        return
     # 手動填的聯盟商品＋蝦皮聯盟 Open API 每天自動抓的商品（有設定金鑰才會抓）
     products = config("affiliates.json").get("products", []) + (shopee_aff.fetch() if not args.no_fetch else
                                                                  (load_json(shopee_aff.CACHE) or {}).get("products", []))

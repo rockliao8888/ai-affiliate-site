@@ -7,6 +7,8 @@
  "seo_description": "每日自動更新的台灣排行榜網站：台股潛力觀察股（殖利率、本益比、三大法人籌碼）、ETF 折溢價、今日匯率，YouTube 發燒影片、熱門音樂、電影、Netflix 追劇排行，美食運動旅遊熱門影片、熱門景點、電子書、優惠活動與健康小百科。",
  "base_url": "https://www.yours-news.com",
  "custom_domain": "www.yours-news.com",
+ "_maintenance說明": "true＝暫停服務，全站只顯示公告頁；改成 false 並重新啟用 GitHub Actions 即可恢復。",
+ "maintenance": true,
  "lang": "zh-Hant-TW",
  "adsense_client": "ca-pub-7755347599410519",
  "ga4_id": "G-4XLWMTBEFS",

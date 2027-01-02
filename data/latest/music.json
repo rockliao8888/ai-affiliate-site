@@ -50,14 +50,6 @@
   },
   {
    "rank": 7,
-   "name": "我的煙蒂燒掉你的床",
-   "artist": "阿密特",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/11/88/501188b6-7885-8b6c-1fae-641ca3ae0132/26UM1IM61409.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/%E6%88%91%E7%9A%84%E7%85%99%E8%92%82%E7%87%92%E6%8E%89%E4%BD%A0%E7%9A%84%E5%BA%8A/6851255797?i=6851256217",
-   "genre": "華語流行樂"
-  },
-  {
-   "rank": 8,
    "name": "不該 (with 張惠妹)",
    "artist": "周杰倫",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/58/28/f4/5828f491-62ab-61b6-25b4-23838e4f1dcf/dj.sxbqzong.jpg/200x200bb.jpg",
@@ -65,19 +57,27 @@
    "genre": "華語流行樂"
   },
   {
-   "rank": 9,
-   "name": "放在我肩上",
+   "rank": 8,
+   "name": "我的煙蒂燒掉你的床",
    "artist": "阿密特",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/11/88/501188b6-7885-8b6c-1fae-641ca3ae0132/26UM1IM61409.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/%E6%94%BE%E5%9C%A8%E6%88%91%E8%82%A9%E4%B8%8A/6851255797?i=6851256213",
+   "url": "https://music.apple.com/tw/album/%E6%88%91%E7%9A%84%E7%85%99%E8%92%82%E7%87%92%E6%8E%89%E4%BD%A0%E7%9A%84%E5%BA%8A/6851255797?i=6851256217",
    "genre": "華語流行樂"
   },
   {
-   "rank": 10,
+   "rank": 9,
    "name": "七里香",
    "artist": "周杰倫",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/29/c1/2d/29c12de6-54b4-f549-9d9f-07d8a04221ea/JAY.jpg/100x111bb.jpg",
    "url": "https://music.apple.com/tw/album/%E4%B8%83%E9%87%8C%E9%A6%99/536114662?i=536115195",
+   "genre": "華語流行樂"
+  },
+  {
+   "rank": 10,
+   "name": "放在我肩上",
+   "artist": "阿密特",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/11/88/501188b6-7885-8b6c-1fae-641ca3ae0132/26UM1IM61409.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/%E6%94%BE%E5%9C%A8%E6%88%91%E8%82%A9%E4%B8%8A/6851255797?i=6851256213",
    "genre": "華語流行樂"
   },
   {
@@ -122,14 +122,6 @@
   },
   {
    "rank": 16,
-   "name": "Good Goodbye",
-   "artist": "HWASA",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7c/bd/f4/7cbdf4a9-50e6-ec52-7e54-644c80e6b86d/cover_KM0023526_1.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/good-goodbye/1843518967?i=1843518968",
-   "genre": "韓國流行樂"
-  },
-  {
-   "rank": 17,
    "name": "稻香",
    "artist": "周杰倫",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/1b/63/9e/1b639e5b-f8ca-a6e1-8612-6396bc9ff0eb/4711448407424.jpg/100x134bb.jpg",
@@ -137,11 +129,19 @@
    "genre": "華語流行樂"
   },
   {
-   "rank": 18,
+   "rank": 17,
    "name": "Heavy Serenade",
    "artist": "NMIXX",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d4/4b/ad/d44bad0b-9d7b-f68c-f6d7-3eca7036036d/8809928958262_Cover.jpg/200x200bb.jpg",
    "url": "https://music.apple.com/tw/album/heavy-serenade/1892154305?i=1892154309",
+   "genre": "韓國流行樂"
+  },
+  {
+   "rank": 18,
+   "name": "Good Goodbye",
+   "artist": "HWASA",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7c/bd/f4/7cbdf4a9-50e6-ec52-7e54-644c80e6b86d/cover_KM0023526_1.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/good-goodbye/1843518967?i=1843518968",
    "genre": "韓國流行樂"
   },
   {
@@ -170,14 +170,6 @@
   },
   {
    "rank": 22,
-   "name": "給我一首歌的時間",
-   "artist": "周杰倫",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/1b/63/9e/1b639e5b-f8ca-a6e1-8612-6396bc9ff0eb/4711448407424.jpg/100x134bb.jpg",
-   "url": "https://music.apple.com/tw/album/%E7%B5%A6%E6%88%91%E4%B8%80%E9%A6%96%E6%AD%8C%E7%9A%84%E6%99%82%E9%96%93/1624000713?i=1624000715",
-   "genre": "華語流行樂"
-  },
-  {
-   "rank": 23,
    "name": "我不難過",
    "artist": "孫燕姿",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/24/fc/1d/24fc1d3e-b37f-968f-3d21-880edc8f8d79/mzi.ybwydvjn.jpg/200x200bb.jpg",
@@ -185,7 +177,7 @@
    "genre": "華語流行樂"
   },
   {
-   "rank": 24,
+   "rank": 23,
    "name": "如果雨之後",
    "artist": "周興哲",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e9/7f/5c/e97f5cd3-b170-62d8-5695-57054dcafe54/886446853208.jpg/200x200bb.jpg",
@@ -193,12 +185,20 @@
    "genre": "華語流行樂"
   },
   {
+   "rank": 24,
+   "name": "給我一首歌的時間",
+   "artist": "周杰倫",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/1b/63/9e/1b639e5b-f8ca-a6e1-8612-6396bc9ff0eb/4711448407424.jpg/100x134bb.jpg",
+   "url": "https://music.apple.com/tw/album/%E7%B5%A6%E6%88%91%E4%B8%80%E9%A6%96%E6%AD%8C%E7%9A%84%E6%99%82%E9%96%93/1624000713?i=1624000715",
+   "genre": "華語流行樂"
+  },
+  {
    "rank": 25,
-   "name": "SWIM",
-   "artist": "防彈少年團",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/83/cb/bc/83cbbc49-cfad-aeaf-3292-0dd428290d81/198704942365_Cover.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/tw/album/swim/1868862375?i=1868862384",
-   "genre": "流行樂"
+   "name": "找",
+   "artist": "阿密特",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/98/57/30/98573081-2392-39a6-93af-004777ed03cf/26UM1IM61371.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/tw/album/%E6%89%BE/6851259483?i=6851259484",
+   "genre": "華語流行樂"
   }
  ],
  "en": [
@@ -228,11 +228,11 @@
   },
   {
    "rank": 4,
-   "name": "Freestyle",
-   "artist": "Lil Baby",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/93/e7/aa/93e7aa59-da8b-15bc-2992-5803f70fe8fa/17UM1IM55478.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/freestyle/1440928174?i=1440929293",
-   "genre": "Hip-Hop/Rap"
+   "name": "Been By Now",
+   "artist": "Morgan Wallen",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9f/8d/52/9f8d52a0-b6d9-d038-327b-4fe58bedce67/26UMGIM94572.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/been-by-now/6792676858?i=6792676860",
+   "genre": "Country"
   },
   {
    "rank": 5,
@@ -244,6 +244,14 @@
   },
   {
    "rank": 6,
+   "name": "Freestyle",
+   "artist": "Lil Baby",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/93/e7/aa/93e7aa59-da8b-15bc-2992-5803f70fe8fa/17UM1IM55478.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/freestyle/1440928174?i=1440929293",
+   "genre": "Hip-Hop/Rap"
+  },
+  {
+   "rank": 7,
    "name": "VOGUE (feat. Tame Impala & FKA twigs)",
    "artist": "Don Toliver",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/200x200bb.jpg",
@@ -251,7 +259,7 @@
    "genre": "Hip-Hop/Rap"
   },
   {
-   "rank": 7,
+   "rank": 8,
    "name": "Best I Ever Had",
    "artist": "Drake",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7e/b0/35/7eb0353b-8f25-32dd-5f5e-71d9ed700247/00602577524004.rgb.jpg/200x200bb.jpg",
@@ -259,7 +267,7 @@
    "genre": "Hip-Hop/Rap"
   },
   {
-   "rank": 8,
+   "rank": 9,
    "name": "LIKE ME (feat. 42 Dugg & Lil Baby)",
    "artist": "Future",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/c1/27/d1/c127d12a-d259-dbd9-7d02-75056e376fb6/196589131805.jpg/200x200bb.jpg",
@@ -267,55 +275,7 @@
    "genre": "Hip-Hop/Rap"
   },
   {
-   "rank": 9,
-   "name": "WAIT FOR U (feat. Drake & Tems)",
-   "artist": "Future",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/65/f2/06/65f2067b-a8ea-239c-c219-8e0f0282dcea/196589073693.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/wait-for-u-feat-drake-tems/1621119097?i=1621119447",
-   "genre": "Hip-Hop/Rap"
-  },
-  {
    "rank": 10,
-   "name": "Been By Now",
-   "artist": "Morgan Wallen",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9f/8d/52/9f8d52a0-b6d9-d038-327b-4fe58bedce67/26UMGIM94572.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/been-by-now/6792676858?i=6792676860",
-   "genre": "Country"
-  },
-  {
-   "rank": 11,
-   "name": "Housewife",
-   "artist": "Tate McRae",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/69/64/e4/6964e483-c02c-e389-14f4-c426e8c65f2c/196874840146.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/housewife/6822497770?i=6822497774",
-   "genre": "Pop"
-  },
-  {
-   "rank": 12,
-   "name": "March Madness",
-   "artist": "Future",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f4/5c/bc/f45cbc87-8e29-b069-39d8-71db2fc0d1e3/886448381211.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/march-madness/1506297314?i=1506297772",
-   "genre": "Hip-Hop/Rap"
-  },
-  {
-   "rank": 13,
-   "name": "Wants and Needs (feat. Lil Baby)",
-   "artist": "Drake",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/63/2a/34/632a3488-d104-3ff1-dc02-4ed86f58ed05/21UMGIM18577.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/wants-and-needs-feat-lil-baby/1556669854?i=1556670532",
-   "genre": "Hip-Hop/Rap"
-  },
-  {
-   "rank": 14,
-   "name": "Man I Need",
-   "artist": "Olivia Dean",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/08/e2/21/08e22164-7c0b-1522-818f-e0e74f62dc49/25UMGIM69703.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/man-i-need/1817609404?i=1817609509",
-   "genre": "Pop"
-  },
-  {
-   "rank": 15,
    "name": "Last Thing You Need",
    "artist": "Morgan Wallen",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/200x200bb.jpg",
@@ -323,12 +283,52 @@
    "genre": "Country"
   },
   {
-   "rank": 16,
-   "name": "Marvins Room",
-   "artist": "Drake",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/74/fb/d3/74fbd365-bd52-23b4-604b-7f164407b0a9/00602527899107.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/marvins-room/1440642493?i=1440642743",
+   "rank": 11,
+   "name": "WAIT FOR U (feat. Drake & Tems)",
+   "artist": "Future",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/65/f2/06/65f2067b-a8ea-239c-c219-8e0f0282dcea/196589073693.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/wait-for-u-feat-drake-tems/1621119097?i=1621119447",
    "genre": "Hip-Hop/Rap"
+  },
+  {
+   "rank": 12,
+   "name": "Housewife",
+   "artist": "Tate McRae",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/69/64/e4/6964e483-c02c-e389-14f4-c426e8c65f2c/196874840146.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/housewife/6822497770?i=6822497774",
+   "genre": "Pop"
+  },
+  {
+   "rank": 13,
+   "name": "Man I Need",
+   "artist": "Olivia Dean",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/08/e2/21/08e22164-7c0b-1522-818f-e0e74f62dc49/25UMGIM69703.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/man-i-need/1817609404?i=1817609509",
+   "genre": "Pop"
+  },
+  {
+   "rank": 14,
+   "name": "Wants and Needs (feat. Lil Baby)",
+   "artist": "Drake",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/63/2a/34/632a3488-d104-3ff1-dc02-4ed86f58ed05/21UMGIM18577.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/wants-and-needs-feat-lil-baby/1556669854?i=1556670532",
+   "genre": "Hip-Hop/Rap"
+  },
+  {
+   "rank": 15,
+   "name": "March Madness",
+   "artist": "Future",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f4/5c/bc/f45cbc87-8e29-b069-39d8-71db2fc0d1e3/886448381211.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/march-madness/1506297314?i=1506297772",
+   "genre": "Hip-Hop/Rap"
+  },
+  {
+   "rank": 16,
+   "name": "Be Her",
+   "artist": "Ella Langley",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a1/ba/64/a1ba6484-f462-1b88-ddff-d4c014d5f265/196874018361.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/be-her/1869436835?i=1869436845",
+   "genre": "Country"
   },
   {
    "rank": 17,
@@ -340,6 +340,14 @@
   },
   {
    "rank": 18,
+   "name": "Marvins Room",
+   "artist": "Drake",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/74/fb/d3/74fbd365-bd52-23b4-604b-7f164407b0a9/00602527899107.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/marvins-room/1440642493?i=1440642743",
+   "genre": "Hip-Hop/Rap"
+  },
+  {
+   "rank": 19,
    "name": "Power Trip (feat. Miguel)",
    "artist": "J. Cole",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/4f/c3/f3/4fc3f366-1148-74fe-2e88-ee37d4e633dd/20UMGIM65999.rgb.jpg/200x200bb.jpg",
@@ -347,7 +355,7 @@
    "genre": "Hip-Hop/Rap"
   },
   {
-   "rank": 19,
+   "rank": 20,
    "name": "I'M DAT N***A",
    "artist": "Future",
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/65/f2/06/65f2067b-a8ea-239c-c219-8e0f0282dcea/196589073693.jpg/200x200bb.jpg",
@@ -355,20 +363,12 @@
    "genre": "Hip-Hop/Rap"
   },
   {
-   "rank": 20,
-   "name": "Knife Talk (feat. 21 Savage & Project Pat)",
-   "artist": "Drake",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/11/36/38/1136384a-eebc-697a-c005-d890e41c0854/21UM1IM07518.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/knife-talk-feat-21-savage-project-pat/1584281467?i=1584281787",
-   "genre": "Hip-Hop/Rap"
-  },
-  {
    "rank": 21,
-   "name": "Stick Talk",
-   "artist": "Future",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0a/46/ab/0a46ab3a-2415-0659-2cc2-f3f173144bd5/886445328530.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/stick-talk/1017053934?i=1017055092",
-   "genre": "Music"
+   "name": "I Can't Love You Anymore",
+   "artist": "Ella Langley & Morgan Wallen",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d9/7a/6e/d97a6e25-ef5c-0c26-64e9-266c18641a57/196874324103.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/i-cant-love-you-anymore/1895158676?i=6763091996",
+   "genre": "Country"
   },
   {
    "rank": 22,
@@ -380,27 +380,27 @@
   },
   {
    "rank": 23,
-   "name": "Dead Fresh",
-   "artist": "Lil Baby",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/74/80/37/748037d7-71c1-feff-4d38-3ef0a25578b6/26UMGIM85451.rgb.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/dead-fresh/6790569132?i=6790569133",
+   "name": "Knife Talk (feat. 21 Savage & Project Pat)",
+   "artist": "Drake",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/11/36/38/1136384a-eebc-697a-c005-d890e41c0854/21UM1IM07518.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/knife-talk-feat-21-savage-project-pat/1584281467?i=1584281787",
    "genre": "Hip-Hop/Rap"
   },
   {
    "rank": 24,
-   "name": "Kacey Talk",
-   "artist": "YoungBoy Never Broke Again",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/13/d6/e3/13d6e3ac-7a38-c6c3-6566-e027f3735426/075679802378.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/kacey-talk/1530122403?i=1530123009",
-   "genre": "Hip-Hop/Rap"
+   "name": "Stick Talk",
+   "artist": "Future",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0a/46/ab/0a46ab3a-2415-0659-2cc2-f3f173144bd5/886445328530.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/stick-talk/1017053934?i=1017055092",
+   "genre": "Music"
   },
   {
    "rank": 25,
-   "name": "Be Her",
-   "artist": "Ella Langley",
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a1/ba/64/a1ba6484-f462-1b88-ddff-d4c014d5f265/196874018361.jpg/200x200bb.jpg",
-   "url": "https://music.apple.com/us/album/be-her/1869436835?i=1869436845",
-   "genre": "Country"
+   "name": "stupid song",
+   "artist": "Olivia Rodrigo",
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/1b/f9/1d1bf9b1-44c6-9a6c-6ffb-c158488c06ce/26UMGIM39303.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/stupid-song/1889992111?i=1889992115",
+   "genre": "Pop"
   }
  ]
 }

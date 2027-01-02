@@ -1,10 +1,10 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "hot": [
   {
    "rank": 1,
    "q": "N221/222次列车",
-   "views": 177983,
+   "views": 185212,
    "desc": "",
    "url": "https://zh.wikipedia.org/zh-tw/N221/222%E6%AC%A1%E5%88%97%E8%BD%A6",
    "rising": false
@@ -12,157 +12,165 @@
   {
    "rank": 2,
    "q": "PlentyOfFish",
-   "views": 117715,
+   "views": 161275,
    "desc": "",
    "url": "https://zh.wikipedia.org/zh-tw/PlentyOfFish",
    "rising": false
   },
   {
    "rank": 3,
-   "q": "任志强批评党媒姓党事件",
-   "views": 64185,
-   "desc": "2016年中国媒体事件",
-   "url": "https://zh.wikipedia.org/zh-tw/%E4%BB%BB%E5%BF%97%E5%BC%BA%E6%89%B9%E8%AF%84%E5%85%9A%E5%AA%92%E5%A7%93%E5%85%9A%E4%BA%8B%E4%BB%B6",
-   "rising": false
-  },
-  {
-   "rank": 4,
    "q": "魔星傳奇",
-   "views": 60850,
+   "views": 75077,
    "desc": "",
    "url": "https://zh.wikipedia.org/zh-tw/%E9%AD%94%E6%98%9F%E5%82%B3%E5%A5%87",
    "rising": false
   },
   {
+   "rank": 4,
+   "q": "任志强批评党媒姓党事件",
+   "views": 70835,
+   "desc": "2016年中国媒体事件",
+   "url": "https://zh.wikipedia.org/zh-tw/%E4%BB%BB%E5%BF%97%E5%BC%BA%E6%89%B9%E8%AF%84%E5%85%9A%E5%AA%92%E5%A7%93%E5%85%9A%E4%BA%8B%E4%BB%B6",
+   "rising": false
+  },
+  {
    "rank": 5,
    "q": "金馬獎年度臺灣傑出電影工作者",
-   "views": 49809,
+   "views": 67267,
    "desc": "",
    "url": "https://zh.wikipedia.org/zh-tw/%E9%87%91%E9%A6%AC%E7%8D%8E%E5%B9%B4%E5%BA%A6%E8%87%BA%E7%81%A3%E5%82%91%E5%87%BA%E9%9B%BB%E5%BD%B1%E5%B7%A5%E4%BD%9C%E8%80%85",
    "rising": false
   },
   {
    "rank": 6,
+   "q": "2026年度叱咤樂壇流行榜頒獎典禮得獎名單",
+   "views": 52227,
+   "desc": "",
+   "url": "https://zh.wikipedia.org/zh-tw/2026%E5%B9%B4%E5%BA%A6%E5%8F%B1%E5%92%A4%E6%A8%82%E5%A3%87%E6%B5%81%E8%A1%8C%E6%A6%9C%E9%A0%92%E7%8D%8E%E5%85%B8%E7%A6%AE%E5%BE%97%E7%8D%8E%E5%90%8D%E5%96%AE",
+   "rising": true
+  },
+  {
+   "rank": 7,
    "q": "卡路士·伊度亞度·費拉利",
-   "views": 36184,
+   "views": 46145,
    "desc": "巴西男子足球运动员",
    "url": "https://zh.wikipedia.org/zh-tw/%E5%8D%A1%E8%B7%AF%E5%A3%AB%C2%B7%E4%BC%8A%E5%BA%A6%E4%BA%9E%E5%BA%A6%C2%B7%E8%B2%BB%E6%8B%89%E5%88%A9",
    "rising": false
   },
   {
-   "rank": 7,
-   "q": "劉方慈",
-   "views": 32062,
-   "desc": "台湾电视主持人",
-   "url": "https://zh.wikipedia.org/zh-tw/%E5%8A%89%E6%96%B9%E6%85%88",
+   "rank": 8,
+   "q": "崔叡娜",
+   "views": 19854,
+   "desc": "韩国女歌手",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%B4%94%E5%8F%A1%E5%A8%9C",
    "rising": false
   },
   {
-   "rank": 8,
-   "q": "林宜瑾",
-   "views": 27890,
-   "desc": "台湾政治人物",
-   "url": "https://zh.wikipedia.org/zh-tw/%E6%9E%97%E5%AE%9C%E7%91%BE",
-   "rising": true
-  },
-  {
    "rank": 9,
-   "q": "崔叡娜",
-   "views": 26600,
-   "desc": "韩国女歌手",
-   "url": "https://zh.wikipedia.org/zh-tw/%E5%B4%94%E5%8F%A1%E5%A8%9C",
+   "q": "九龍城寨之圍城",
+   "views": 17994,
+   "desc": "2024年香港電影",
+   "url": "https://zh.wikipedia.org/zh-tw/%E4%B9%9D%E9%BE%8D%E5%9F%8E%E5%AF%A8%E4%B9%8B%E5%9C%8D%E5%9F%8E",
    "rising": true
   },
   {
    "rank": 10,
-   "q": "第77回NHK紅白歌合戰",
-   "views": 17311,
+   "q": "Moon tang",
+   "views": 16190,
    "desc": "",
-   "url": "https://zh.wikipedia.org/zh-tw/%E7%AC%AC77%E5%9B%9ENHK%E7%B4%85%E7%99%BD%E6%AD%8C%E5%90%88%E6%88%B0",
+   "url": "https://zh.wikipedia.org/zh-tw/Moon_tang",
    "rising": true
   },
   {
    "rank": 11,
-   "q": "南大碎尸案",
-   "views": 16986,
-   "desc": "1996年谋杀悬案",
-   "url": "https://zh.wikipedia.org/zh-tw/%E5%8D%97%E5%A4%A7%E7%A2%8E%E5%B0%B8%E6%A1%88",
-   "rising": false
+   "q": "余家麗",
+   "views": 14731,
+   "desc": "香港饒舌歌手",
+   "url": "https://zh.wikipedia.org/zh-tw/%E4%BD%99%E5%AE%B6%E9%BA%97",
+   "rising": true
   },
   {
    "rank": 12,
-   "q": "5566",
-   "views": 14824,
-   "desc": "团体",
-   "url": "https://zh.wikipedia.org/zh-tw/5566",
+   "q": "Pandora樂隊",
+   "views": 14716,
+   "desc": "香港樂隊",
+   "url": "https://zh.wikipedia.org/zh-tw/Pandora%E6%A8%82%E9%9A%8A",
    "rising": true
   },
   {
    "rank": 13,
-   "q": "谭秦东事件",
-   "views": 12737,
-   "desc": "鸿毛药酒跨省追捕案",
-   "url": "https://zh.wikipedia.org/zh-tw/%E8%B0%AD%E7%A7%A6%E4%B8%9C%E4%BA%8B%E4%BB%B6",
+   "q": "劉方慈",
+   "views": 14681,
+   "desc": "台灣新聞主播",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%8A%89%E6%96%B9%E6%85%88",
    "rising": false
   },
   {
    "rank": 14,
-   "q": "告五人",
-   "views": 10982,
-   "desc": "臺灣樂團",
-   "url": "https://zh.wikipedia.org/zh-tw/%E5%91%8A%E4%BA%94%E4%BA%BA",
+   "q": "ZPOT",
+   "views": 12130,
+   "desc": "",
+   "url": "https://zh.wikipedia.org/zh-tw/ZPOT",
    "rising": true
   },
   {
    "rank": 15,
-   "q": "劉香慈",
-   "views": 10273,
-   "desc": "台湾女演员",
-   "url": "https://zh.wikipedia.org/zh-tw/%E5%8A%89%E9%A6%99%E6%85%88",
-   "rising": false
+   "q": "彭羚",
+   "views": 10522,
+   "desc": "香港女歌手",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%BD%AD%E7%BE%9A",
+   "rising": true
   },
   {
    "rank": 16,
-   "q": "鄭崇華",
-   "views": 9642,
-   "desc": "",
-   "url": "https://zh.wikipedia.org/zh-tw/%E9%84%AD%E5%B4%87%E8%8F%AF",
+   "q": "泳兒",
+   "views": 10291,
+   "desc": "香港女歌手",
+   "url": "https://zh.wikipedia.org/zh-tw/%E6%B3%B3%E5%85%92",
    "rising": true
   },
   {
    "rank": 17,
-   "q": "孫淑媚",
-   "views": 9476,
-   "desc": "臺灣女演員與歌手",
-   "url": "https://zh.wikipedia.org/zh-tw/%E5%AD%AB%E6%B7%91%E5%AA%9A",
+   "q": "炎明熹",
+   "views": 9933,
+   "desc": "香港女歌手、香港女子組合After Class前成員",
+   "url": "https://zh.wikipedia.org/zh-tw/%E7%82%8E%E6%98%8E%E7%86%B9",
    "rising": true
   },
   {
    "rank": 18,
-   "q": "警是個大佬",
-   "views": 9234,
-   "desc": "2026年香港電視劇集",
-   "url": "https://zh.wikipedia.org/zh-tw/%E8%AD%A6%E6%98%AF%E5%80%8B%E5%A4%A7%E4%BD%AC",
-   "rising": false
-  },
-  {
-   "rank": 19,
-   "q": "跨年",
-   "views": 8722,
-   "desc": "12月31日跨1月1日",
-   "url": "https://zh.wikipedia.org/zh-tw/%E8%B7%A8%E5%B9%B4",
+   "q": "叱咤樂壇流行榜頒獎典禮",
+   "views": 9744,
+   "desc": "香港流行音樂頒獎典禮",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%8F%B1%E5%92%A4%E6%A8%82%E5%A3%87%E6%B5%81%E8%A1%8C%E6%A6%9C%E9%A0%92%E7%8D%8E%E5%85%B8%E7%A6%AE",
    "rising": true
   },
   {
-   "rank": 20,
-   "q": "鸿茅药酒",
-   "views": 8705,
-   "desc": "内蒙古药酒",
-   "url": "https://zh.wikipedia.org/zh-tw/%E9%B8%BF%E8%8C%85%E8%8D%AF%E9%85%92",
+   "rank": 19,
+   "q": "林宜瑾",
+   "views": 8986,
+   "desc": "臺灣政治人物",
+   "url": "https://zh.wikipedia.org/zh-tw/%E6%9E%97%E5%AE%9C%E7%91%BE",
    "rising": false
+  },
+  {
+   "rank": 20,
+   "q": "蔡俊彥",
+   "views": 8558,
+   "desc": "香港劍擊運動員",
+   "url": "https://zh.wikipedia.org/zh-tw/%E8%94%A1%E4%BF%8A%E5%BD%A5",
+   "rising": true
   }
  ],
  "faq": [
+  {
+   "q": "哪座道光二十六年建於臺灣彰化縣秀水鄉馬興村的三落大厝，列國定古蹟？",
+   "url": "https://zh.wikipedia.org/zh-tw/%E9%A6%AC%E8%88%88%E9%99%B3%E5%AE%85"
+  },
+  {
+   "q": "法國區域性的鐵路樞紐車站克勒茲河畔比索站位於哪個市鎮境內？",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%85%8B%E5%8B%92%E5%85%B9%E6%B2%B3%E7%95%94%E6%AF%94%E7%B4%A2%E7%AB%99"
+  },
   {
    "q": "印度卡納塔克邦邁索爾有哪一座興建於1258年、如今列為世界文化遺產的毘濕奴派印度教神廟？",
    "url": "https://zh.wikipedia.org/zh-tw/%E5%88%87%E7%B4%8D%E5%85%8B%E8%96%A9%E7%93%A6%E5%BB%9F_(%E6%9D%BE%E7%B4%8D%E7%89%B9%E6%99%AE%E7%88%BE)"
@@ -274,41 +282,33 @@
   {
    "q": "2026年哪場颶風三次達到五級颶風強度，並在其生命週期的後期侵襲墨西哥西北部地區？",
    "url": "https://zh.wikipedia.org/zh-tw/%E9%A2%B6%E9%A2%A8%E6%B3%A2%E7%BE%85"
-  },
-  {
-   "q": "哪家公司是中國建設銀行與摩根士丹利在華合資建立的投資銀行？",
-   "url": "https://zh.wikipedia.org/zh-tw/%E4%B8%AD%E9%87%91%E5%85%AC%E5%8F%B8"
-  },
-  {
-   "q": "中國人民解放軍濟南軍區副司令員固輝和河南省長何竹康在1986年7月28日參加了哪一座黃河索道橋的通車儀式？",
-   "url": "https://zh.wikipedia.org/zh-tw/%E7%99%BD%E6%B5%AA%E9%BB%84%E6%B2%B3%E7%B4%A2%E9%81%93%E6%A1%A5"
   }
  ],
  "onthisday": [
   {
-   "year": 2002,
-   "text": "德国、法国、义大利、荷兰等12个欧洲联盟成员国组成的欧元区正式启用欧元（图）。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E6%AC%A7%E6%B4%B2%E8%81%94%E7%9B%9F%E6%88%90%E5%91%98%E5%9B%BD"
+   "year": 2004,
+   "text": "美國太空探測器星塵號飛越維爾特二號彗星收集彗髮塵埃，並攜帶樣品返回地球。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%BD%97%E9%AB%AE"
   },
   {
    "year": 1959,
-   "text": "菲德尔·卡斯特罗领导的革命军控制古巴首都哈瓦那，富尔亨西奥·巴蒂斯塔政权垮台。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E8%8F%B2%E5%BE%B7%E5%B0%94%C2%B7%E5%8D%A1%E6%96%AF%E7%89%B9%E7%BD%97"
+   "text": "蘇聯在拜科努爾太空發射場發射第一個星際探測器月球1號，並掠過月球上空。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E6%9C%88%E7%90%83"
   },
   {
-   "year": 1901,
-   "text": "英国在澳大利亚的六个海外殖民地合并成立澳大利亚联邦，埃德蒙·巴顿成为首任总理。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A"
+   "year": 1680,
+   "text": "在杜魯諾佐約起義結束後，馬打蘭蘇丹阿莽古拉特二世和朝臣處決杜魯諾佐約。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E6%9D%9C%E9%AD%AF%E8%AB%BE%E4%BD%90%E7%B4%84"
   },
   {
-   "year": 1801,
-   "text": "大不列颠王国和爱尔兰王国根据《联合法令》建立大不列颠暨爱尔兰联合王国。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E5%A4%A7%E4%B8%8D%E5%88%97%E9%A1%9B%E7%8E%8B%E5%9C%8B"
+   "year": 1492,
+   "text": "卡斯提爾王國和亞拉岡王國軍隊攻陷格拉納達酋長國，收復失地運動結束。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E6%A0%BC%E6%8B%89%E7%B4%8D%E9%81%94%E9%85%8B%E9%95%B7%E5%9C%8B"
   },
   {
-   "year": -45,
-   "text": "罗马共和国独裁官尤利乌斯·凯撒规定开始使用儒略历，取代旧有的罗马历。",
-   "url": "https://zh.wikipedia.org/zh-tw/%E7%BD%97%E9%A9%AC%E5%85%B1%E5%92%8C%E5%9B%BD"
+   "year": 533,
+   "text": "天主教會神父墨丘利當選成為教宗若望二世，是第一位使用名號即位的教宗。",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%A4%A9%E4%B8%BB%E6%95%99"
   }
  ],
  "hot_world": [

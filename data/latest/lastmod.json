@@ -1,10 +1,10 @@
 {
  "index.html": {
-  "hash": "892d8fce643c429f",
+  "hash": "a90931d6dcfed55d",
   "date": "2027-01-02"
  },
  "trends.html": {
-  "hash": "65bc5db8793bc1fd",
+  "hash": "d405871e72d2188b",
   "date": "2027-01-02"
  },
  "stocks.html": {
@@ -16,8 +16,8 @@
   "date": "2027-01-01"
  },
  "capex.html": {
-  "hash": "f1d38cf7132ac95c",
-  "date": "2026-12-25"
+  "hash": "a12258cb95708d6d",
+  "date": "2027-01-02"
  },
  "fx.html": {
   "hash": "5dfadc63231c9224",
@@ -36,11 +36,11 @@
   "date": "2027-01-02"
  },
  "top10.html": {
-  "hash": "f42eed5c81185a44",
+  "hash": "cd89f2e37895ea0d",
   "date": "2027-01-02"
  },
  "popular.html": {
-  "hash": "e2afe9d9b2a225b7",
+  "hash": "137dda19e7733f8d",
   "date": "2027-01-02"
  },
  "rankings.html": {
@@ -70,6 +70,10 @@
  "blog/index.html": {
   "hash": "356822bb84d2c65f",
   "date": "2027-01-01"
+ },
+ "jobs.html": {
+  "hash": "8a99d80b17b57be0",
+  "date": "2027-01-02"
  },
  "about.html": {
   "hash": "22222dd424814389",

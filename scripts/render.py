@@ -37,7 +37,7 @@ table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:8px 6px;b
 th:first-child,td:first-child,th:nth-child(2),td:nth-child(2){text-align:left}th{color:var(--mute);font-weight:600}
 .tbl{overflow-x:auto}.up{color:var(--up)}.down{color:var(--down)}
 .rank{list-style:none;padding:0;margin:0}.rank li{display:flex;gap:12px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}
-.rank b{width:28px;text-align:center;color:var(--brand);font-size:18px}.rank img{width:56px;height:56px;border-radius:8px;object-fit:cover;background:var(--line)}
+.rank b{width:28px;text-align:center;color:var(--brand);font-size:18px}.rank img{width:56px;height:56px;border-radius:8px;object-fit:cover;background:var(--line)}.pic{display:flex;align-items:center;justify-content:center;flex:none;width:56px;height:56px;border-radius:8px;background:var(--brand2);font-style:normal;font-size:26px;line-height:1}
 .rank .t{flex:1;min-width:0}.rank .t div{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.rank small{color:var(--mute)}
 .btn{display:inline-block;background:var(--brand);color:#fff;padding:6px 14px;border-radius:8px;font-size:14px;font-weight:600}
 @media (prefers-color-scheme:dark){.btn{color:#062b27}}.btn:hover{text-decoration:none;opacity:.9}
@@ -446,7 +446,7 @@ def page(ctx, path, title, body, desc="", side="", top=""):
 <p><b>投資免責聲明：</b>本站理財資訊由程式自公開資料彙整，僅供參考與教育用途，不構成任何投資建議或要約；
 投資有風險，請自行判斷並承擔損益。健康內容僅為一般衛教，不能取代專業醫療診斷。</p>
 <p>資料來源：%(sources)s。最後更新：%(now)s
-｜© %(brand)s｜<a href="%(pre)sabout.html">關於與揭露</a>｜<a href="%(pre)sprivacy.html">隱私權政策</a>%(contact)s｜<a href="%(pre)srss.xml">RSS</a></p></div></footer>%(visits)s%(tl)s%(hscroll)s
+｜© %(brand)s｜<a href="%(pre)sabout.html">關於與揭露</a>｜<a href="%(pre)sprivacy.html">隱私權政策</a>｜<a href="%(pre)sabout.html#takedown">侵權通知</a>%(contact)s｜<a href="%(pre)srss.xml">RSS</a></p></div></footer>%(visits)s%(tl)s%(hscroll)s
 </body></html>""" % {
         "hscroll": HSCROLL, "sources": SOURCES_HTML,
         "lang": site.get("lang", "zh-Hant"), "t": e(full_title), "d": e(desc or site["tagline"]),
@@ -514,10 +514,39 @@ def img_alt(x, kind="封面"):
     return e("%s %s" % (x.get("name") or "", kind)).strip()
 
 
+PIC_ICONS = {"music": "🎵", "movies": "🎬", "books": "📚", "youtube": "▶️", "lifestyle": "▶️", "drama": "📺",
+             "apps": "📱", "podcasts": "🎙️", "podcasts_world": "🎙️"}
+
+
+def drop_third_party_images(d):
+    """不顯示第三方平台的圖片（專輯封面、電影海報、影片縮圖、App 圖示等），改用本站的通用圖示。
+
+    這些圖片的著作權屬原權利人，本站有聯盟收入，較難主張合理使用。只改記憶體中的資料，不動 data/ 的快照。
+    若日後取得授權，把 config/site.json 的 third_party_images 設為 true 即可恢復。"""
+    def walk(v, icon):
+        if isinstance(v, dict):
+            if v.get("img"):
+                v["img"], v["ico"] = "", icon
+            for k, y in v.items():
+                walk(y, PIC_ICONS.get(k, icon))
+        elif isinstance(v, list):
+            for y in v:
+                walk(y, icon)
+    for k in ("music", "movies", "books", "youtube", "lifestyle", "drama", "apps"):
+        walk(d.get(k), PIC_ICONS[k])
+
+
+def pic(x, kind="封面"):
+    """榜單項目前的小圖：有圖就顯示圖，否則顯示通用圖示（裝飾用，報讀器略過）。"""
+    if x.get("img"):
+        return '<img loading="lazy" src="%s" alt="%s">' % (e(x["img"]), img_alt(x, kind))
+    return '<i class="pic" aria-hidden="true">%s</i>' % x["ico"] if x.get("ico") else ""
+
+
 def _rank_list(items, link_fn, sub_fn, limit=25, kind="封面"):
     lis = []
     for x in items[:limit]:
-        img = '<img loading="lazy" src="%s" alt="%s">' % (e(x["img"]), img_alt(x, kind)) if x.get("img") else ""
+        img = pic(x, kind)
         lis.append('<li><b>%d</b>%s<div class="t"><div><a href="%s" target="_blank" rel="sponsored nofollow noopener">%s</a></div>'
                    '<small>%s</small></div></li>' % (x["rank"], img, e(link_fn(x) or "#"), e(x["name"] or ""), e(sub_fn(x))))
     return '<ol class="rank">%s</ol>' % "".join(lis)
@@ -887,7 +916,7 @@ def movies_page(ctx, d):
     def mlist(items):
         lis = []
         for x in items[:25]:
-            img = '<img loading="lazy" src="%s" alt="%s">' % (e(x["img"]), img_alt(x, "電影海報")) if x.get("img") else ""
+            img = pic(x, "電影海報")
             yt = "https://www.youtube.com/results?search_query=" + quote("%s trailer" % (x["name"] or ""))
             lis.append('<li><b>%d</b>%s<div class="t"><div>%s</div><small>%s</small>'
                        '<div class="mlinks"><a href="%s" target="_blank" rel="noopener">▶ 看預告片</a>'
@@ -896,7 +925,7 @@ def movies_page(ctx, d):
         return '<ol class="rank">%s</ol>' % "".join(lis)
     lis = []
     for x in m.get("items", [])[:25]:
-        img = '<img loading="lazy" src="%s" alt="%s">' % (e(x["img"]), img_alt(x, "電影海報")) if x.get("img") else ""
+        img = pic(x, "電影海報")
         yt = "https://www.youtube.com/results?search_query=" + quote("%s 預告" % (x["name"] or ""))
         lis.append('<li><b>%d</b>%s<div class="t"><div>%s</div><small>%s</small>'
                    '<div class="mlinks"><a href="%s" target="_blank" rel="noopener">▶ 看預告片</a>'
@@ -1088,7 +1117,7 @@ def top10_sets(d):
 def _top_list(items, sub, k=10, extra=None):
     lis = []
     for x in items[:k]:
-        img = '<img loading="lazy" alt="%s" src="%s">' % (img_alt(x), e(x["img"])) if x.get("img") else ""
+        img = pic(x)
         more = extra(x) if extra else ""
         lis.append('<li><b>%d</b>%s<div class="t"><div><a href="%s" target="_blank" rel="noopener">%s</a></div><small>%s</small>%s</div></li>'
                    % (x["rank"], img, e(x["url"]), e(x["name"] or ""), e(sub(x)), more))
@@ -1721,7 +1750,8 @@ HOME_CSS = """
 .cgrp{position:absolute;top:10px;left:10px;right:10px;z-index:2;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}.cgrp::-webkit-scrollbar{display:none}.cgrp b{flex:none;font-size:12px;font-weight:500;padding:3px 10px;border-radius:999px;background:rgba(0,0,0,.45);color:#fff;cursor:pointer;white-space:nowrap}.cgrp b.on{background:#fff;color:#111}.ccnt{position:absolute;bottom:12px;right:16px;z-index:2;font-size:12px;color:#fff;background:rgba(0,0,0,.45);padding:2px 9px;border-radius:999px}.car .ov{padding-top:52px}.car .rk{font-size:13px;opacity:.9}.car .hit{position:absolute;inset:0;z-index:0}.car .ov{pointer-events:none}.car .ov a{pointer-events:auto;text-decoration:none}.car .cbtn{display:flex;gap:8px;flex-wrap:wrap}.car .cta.alt{background:rgba(0,0,0,.35)}.cgrp a,.cgrp b.lbl{flex:none;font-size:12px;padding:3px 10px;border-radius:999px;background:rgba(0,0,0,.45);color:#fff;text-decoration:none;white-space:nowrap}.cgrp b.lbl{background:rgba(255,255,255,.9);color:#111;font-weight:600;cursor:default}.cgrp a.on{background:#fff;color:#111}.car .cta{margin-top:8px;font-size:13px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.5);padding:3px 10px;border-radius:999px}
 .lst{list-style:none;margin:0;padding:0}.lst li{padding:7px 0;border-bottom:1px solid var(--line);font-size:14px;line-height:1.5}
 .lst li:last-child{border:0}.lst small{color:var(--mute);display:block;font-size:12px}
-.thumbs li{display:flex;gap:10px;align-items:center}.thumbs img{width:44px;height:44px;border-radius:8px;object-fit:cover;flex:none}
+.thumbs li{display:flex;gap:10px;align-items:center}.thumbs img{width:44px;height:44px;border-radius:8px;object-fit:cover;flex:none}.thumbs .pic{width:44px;height:44px;font-size:21px}
+.slide .play{position:absolute;top:50%;left:50%;width:76px;height:76px;margin:-62px 0 0 -38px;border-radius:50%;background:rgba(255,255,255,.18)}.slide .play:after{content:"";position:absolute;top:22px;left:29px;border-style:solid;border-width:16px 0 16px 26px;border-color:transparent transparent transparent #fff}@media(max-width:620px){.slide .play{display:none}}
 .wx .big{font-size:48px;font-weight:300;display:flex;align-items:center;gap:8px}.wx select{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:3px 6px}
 .wx .hrs{display:grid;grid-template-columns:repeat(6,1fr);text-align:center;font-size:12px;gap:4px;margin-top:8px}.wx .hrs b{display:block;font-size:20px;font-weight:400}
 .more{margin-top:auto;padding:10px 14px;font-size:13px;border-top:1px solid var(--line)}
@@ -1847,7 +1877,7 @@ def home_page(ctx, d, brief, posts):
     seen, pool = {}, []
     for gi, (chip, label, items, href) in enumerate(srcs):
         for x in items:
-            if not (x.get("name") and x.get("url") and "ytimg.com" in (x.get("img") or "")):
+            if not (x.get("name") and x.get("url") and "youtube.com/" in x["url"]):
                 continue
             k = x["url"]
             if k in seen and (seen[k][0].get("views") or 0) >= (x.get("views") or 0):
@@ -1864,15 +1894,18 @@ def home_page(ctx, d, brief, posts):
     gnames = [(srcs[g][0], srcs[g][3]) for g in used]
     slides = []
     for n, (x, gi, label, href) in enumerate(pool):
-        im = ytimg(x["img"])
-        fba = ' data-fb="%s" onload="%s" onerror="%s"' % (e(ytfb(x["img"])), IMG_FB, IMG_FB)
+        if x.get("img"):
+            bg = '<img class="bgimg" alt="%s" %s="%s" data-fb="%s" onload="%s" onerror="%s">' % (
+                img_alt(x), "data-src" if n else "src", e(ytimg(x["img"])), e(ytfb(x["img"])), IMG_FB, IMG_FB)
+        else:  # 不顯示影片縮圖時，用漸層底色加播放圖示
+            bg = '<span class="play" aria-hidden="true"></span>'
         slides.append(
-            '<div class="slide %s" data-g="%d"><img class="bgimg" alt="%s" %s="%s"%s>'
+            '<div class="slide %s" data-g="%d">%s'
             '<a class="hit" href="%s" target="_blank" rel="noopener" aria-label="%s"></a>'
             '<div class="ov"><a class="tag" href="%s" style="color:#fff;border-color:rgba(255,255,255,.5)">%s 第 %d 名 ›</a>'
             '<h2>%s</h2><small>%s</small><div class="cbtn"><a class="cta" href="%s" target="_blank" rel="noopener">在 YouTube 觀看 →</a>'
             '<a class="cta alt" href="%s">看完整榜單 →</a></div></div></div>'
-            % (grads[n % len(grads)], gmap[gi], img_alt(x), "data-src" if n else "src", e(im), fba, e(x["url"]), e(x["name"]),
+            % (grads[n % len(grads)], gmap[gi], bg, e(x["url"]), e(x["name"]),
                e(href), e(label), x["rank"], e(x["name"]), e(" · ".join(y for y in (x.get("artist"), views(x)) if y)),
                e(x["url"]), e(href)))
     if not slides:  # 影音資料都抓不到時，退回網站內容
@@ -1888,7 +1921,7 @@ def home_page(ctx, d, brief, posts):
             return ' target="_blank" rel="sponsored nofollow noopener"' if u.startswith("http") else ""
         return '<ul class="lst thumbs">%s</ul>' % "".join(
             '<li>%s<div><a href="%s"%s>%d. %s</a><small>%s</small></div></li>'
-            % ('<img loading="lazy" alt="%s" src="%s">' % (img_alt(x, kind), e(x["img"])) if x.get("img") else "", e(link(x) or "#"), a(link(x) or "#"), x["rank"], e(x["name"]), e(sub(x))) for x in items[:k])
+            % (pic(x, kind), e(link(x) or "#"), a(link(x) or "#"), x["rank"], e(x["name"]), e(sub(x))) for x in items[:k])
 
     def onsite(url, page_):
         """首頁放蝦皮推廣商品，依蝦皮聯盟條款 5.2(d) 不能同時連到其他電商；這類連結改連站內對應頁面。"""
@@ -1930,7 +1963,7 @@ def home_page(ctx, d, brief, posts):
     ] + [
         _tile("%s %s" % (ic, t), "top10.html#" + k, '<ul class="lst thumbs">%s</ul>' % "".join(
             '<li>%s<div><a href="%s" target="_blank" rel="noopener">%d. %s</a><small>%s</small></div></li>'
-            % ('<img loading="lazy" alt="%s" src="%s">' % (img_alt(x), e(x["img"])) if x.get("img") else "", e(x["url"]), x["rank"], e(x["name"] or ""), e(sub(x)))
+            % (pic(x), e(x["url"]), x["rank"], e(x["name"] or ""), e(sub(x)))
             for x in items[:5]))
         for k, t, ic, desc, items, sub in top10_sets(d)
     ] + [
@@ -2011,6 +2044,17 @@ def featured_posts(posts, n=5):
                ('<ul class="fside">%s</ul>' % side) if side else ""))
 
 
+def takedown_html(site):
+    """權利人通知管道。沒有設定聯絡信箱時，不寫無法做到的承諾。"""
+    mail = e(site.get("contact_email") or "")
+    if not mail:
+        return "<p>聯絡信箱設定中。</p>"
+    return ('<p>如果您是權利人，認為本站內容侵害您的權利，請來信 <a href="mailto:%s?subject=%s">%s</a>，並提供：</p>'
+            '<ul><li>您的姓名或單位，以及聯絡方式</li><li>受侵害的作品或權利說明</li><li>本站頁面網址與具體位置</li></ul>'
+            '<p>我們收到後會儘速確認，有疑慮的內容會先移除或停止顯示，再回信告知處理結果。您提供的資料只用於處理這次通知。</p>'
+            '<h2>聯絡我們</h2><p><a href="mailto:%s">%s</a></p>' % (mail, quote("侵權通知"), mail, mail, mail))
+
+
 def about_page(ctx):
     body = """<h1>關於本站與揭露</h1><div class="card"><article>
 <p>%s 以程式自動彙整公開資料，每日自動更新。</p>
@@ -2018,9 +2062,9 @@ def about_page(ctx):
 <h2>聯盟行銷揭露</h2><p>本站部分連結為聯盟行銷連結（標示「贊助推薦」或連往購物平台），若您透過連結消費，本站可能獲得佣金，您的購買價格不會因此提高。商品推薦依主題相關性自動配對。</p>
 <h2>投資免責</h2><p>本站所有理財內容為數據整理與教育資訊，非證券投資顧問業務，不提供個別有價證券之買賣建議。投資前請詳閱公開說明書並自行評估風險。</p>
 <h2>內容說明</h2><p>資料由程式自公開資料彙整，僅供參考，可能有疏漏；若發現錯誤歡迎來信更正。另請參閱<a href="privacy.html">隱私權政策</a>。</p>
-<h2>著作權</h2><p>排行榜僅列標題並連結至原始平台，封面與縮圖由各平台提供，著作權屬原權利人所有。如認為本站內容侵害您的權利，請來信告知，我們會儘速處理。</p>%s</article></div>""" % (
-        e(ctx.site["name"]), SOURCES_HTML, ('<h2>聯絡我們</h2><p><a href="mailto:%s">%s</a></p>' % (e(ctx.site["contact_email"]), e(ctx.site["contact_email"])))
-        if ctx.site.get("contact_email") else "")
+<h2>著作權</h2><p>排行榜僅列標題並連結至原始平台，不刊登專輯封面、電影海報與影片縮圖；作品名稱與內容的著作權、商標權屬原權利人所有。</p>
+<h2 id="takedown">侵權通知與下架</h2>%s</article></div>""" % (
+        e(ctx.site["name"]), SOURCES_HTML, takedown_html(ctx.site))
     return page(ctx, "about.html", "關於與揭露", body)
 
 

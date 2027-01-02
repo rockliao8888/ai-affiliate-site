@@ -260,6 +260,8 @@ def main():
     products = config("affiliates.json").get("products", []) + (shopee_aff.fetch() if not args.no_fetch else
                                                                  (load_json(shopee_aff.CACHE) or {}).get("products", []))
     d = gather(not args.no_fetch)
+    if not site.get("third_party_images", False):  # 封面、海報、影片縮圖預設不顯示，降低著作權風險
+        R.drop_third_party_images(d)
     if site.get("ai_market_brief", True):
         brief = get_brief(site, d) if (d.get("stocks") or d.get("etf")) else None
     else:  # 關閉 AI 市場摘要以節省費用，沿用最後一次的摘要（若有）
